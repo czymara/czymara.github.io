@@ -21,6 +21,13 @@ My research has been featured in prominent national and international news outle
 <div class="timeline">
 
   <div class="timeline__group">
+    <div class="timeline__year">2026</div>
+    <div class="timeline__items">
+      <div class="out-entry"><div class="out-outlet"><a href="https://www.publikationen-bundesregierung.de/resource/blob/2277952/2459744/e4d0087a1dbd5753f42c6c9898908a1e/15-integrationsbericht-11-11-2026-download-ib-data.pdf" target="_blank" rel="noopener">Beauftragte der Bundesregierung für Migration, Flüchtlinge und Integration</a><span class="timeline__tag timeline__tag--topic">Migration</span><span class="timeline__tag">Report</span></div><div class="out-headline">15. Integrationsbericht der Integrationsbeauftragten</div></div>
+    </div>
+  </div>
+
+  <div class="timeline__group">
     <div class="timeline__year">2025</div>
     <div class="timeline__items">
       <div class="out-entry"><div class="out-outlet"><a href="https://www.gov.wales/mental-health-and-wellbeing-strategy-childrens-rights-impact-assessment" target="_blank" rel="noopener">Welsh Government</a><span class="timeline__tag timeline__tag--topic">Replication</span><span class="timeline__tag">Report</span></div><div class="out-headline">Mental health and wellbeing strategy: children’s rights impact assessment</div></div>

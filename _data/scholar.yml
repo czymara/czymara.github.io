@@ -1,12 +1,12 @@
-citations_all: 2382
-citations_recent: 2204
+citations_all: 2385
+citations_recent: 2207
 hindex_all: 20
 hindex_recent: 20
 i10_all: 27
 i10_recent: 27
 since_year: 2021
 profile_url: https://scholar.google.de/citations?user=khPqHmgAAAAJ
-cites_max: 594
+cites_max: 595
 cites_per_year:
 - year: 2017
   count: 8
@@ -25,6 +25,6 @@ cites_per_year:
 - year: 2024
   count: 403
 - year: 2025
-  count: 442
+  count: 444
 - year: 2026
-  count: 594
+  count: 595

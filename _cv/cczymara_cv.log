@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2025.2.6)  4 NOV 2026 15:28
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2025.2.6)  1 DEC 2026 13:52
  restricted system commands enabled.
 **cczymara_cv.tex
 (./cczymara_cv.tex
@@ -610,10 +610,10 @@ Package rerunfilecheck Info: File `cczymara_cv.out' has not changed.
 Here is how much of LuaTeX's memory you used:
  13757 strings out of 476447
  125027,1977958 words of node,token memory allocated
- 766 words of node memory still in use:
-   3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 37 attribute, 54 glue_spec
-, 37 attribute_list, 1 write, 33 pdf_action nodes
-   avail lists: 1:1,2:1045,3:455,4:206,5:865,6:144,7:8889,8:35,9:717,10:12,11:69
+ 776 words of node memory still in use:
+   3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 38 attribute, 54 glue_spec
+, 38 attribute_list, 1 write, 34 pdf_action nodes
+   avail lists: 1:1,2:1043,3:455,4:208,5:865,6:140,7:8889,8:35,9:717,10:12,11:69
 7
  35659 multiletter control sequences out of 65536+600000
  37 fonts using 2619607 bytes
@@ -631,10 +631,10 @@ id-900.otf></usr/local/texlive/2024/texmf-dist/fonts/opentype/public/lm/lmromanc
 aps10-regular.otf></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfont
 s/cm/cmsy10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/eurosym/f
 eymr10.pfb>
-Output written on cczymara_cv.pdf (12 pages, 108491 bytes).
+Output written on cczymara_cv.pdf (12 pages, 108703 bytes).
 
-PDF statistics: 287 PDF objects out of 1000 (max. 8388607)
- 241 compressed objects within 3 object streams
+PDF statistics: 289 PDF objects out of 1000 (max. 8388607)
+ 243 compressed objects within 3 object streams
  13 named destinations out of 1000 (max. 131072)
  1 words of extra memory for PDF output out of 10000 (max. 100000000)
 

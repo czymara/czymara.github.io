@@ -67,6 +67,7 @@ My workshop [Topic Modelling in R and Python](https://sites.google.com/view/dari
   <div class="timeline__group">
     <div class="timeline__year">2026</div>
     <div class="timeline__items">
+      <div class="teach-entry"><div><div class="teach-title">Migration, Families and Households</div><div class="teach-meta">University of Groningen<span class="timeline__date">Nov</span><span class="timeline__tag">Guest lecture · MA Population Studies</span></div></div><div class="teach-score"></div></div>
       <div class="teach-entry"><div><div class="teach-title">Introduction to Migration &amp; Migrants Research</div><div class="teach-meta">NIDI<span class="timeline__date">Apr</span><span class="timeline__tag">PhD course</span></div></div><div class="teach-score"></div></div>
       <div class="teach-entry"><div><div class="teach-title">Migration, Families and Households</div><div class="teach-meta">University of Groningen<span class="timeline__date">Jan</span><span class="timeline__tag">Guest lecture · MA Population Studies</span></div></div><div class="teach-score"></div></div>
     </div>

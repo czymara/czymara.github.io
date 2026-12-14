@@ -46,6 +46,18 @@ permalink: /publications/
 
 ## Peer-reviewed Journal Articles
 
+<div class="pub-entry" data-year="forthcoming">
+  <div class="pub-grid">
+    <div class="pub-cover"><img src="/images/covers/sre.jpg" alt="Sociology of Race and Ethnicity cover" loading="lazy"></div>
+    <div class="pub-text">
+      <div class="pub-title">When the Integration Paradox Reverses: Education and Perceived Discrimination Among Jews</div>
+      <div class="pub-authors"><u>Czymara</u>, C. S., &amp; van Tubergen, F.</div>
+      <div class="pub-venue"><em>Sociology of Race and Ethnicity</em></div>
+    </div>
+    <div class="pub-badge"></div>
+  </div>
+</div>
+
 <div class="pub-entry" data-year="2026">
   <div class="pub-grid">
     <div class="pub-cover"><a href="https://doi.org/10.1007/s11577-026-01100-w" target="_blank" rel="noopener" tabindex="-1"><img src="/images/covers/kzfss.jpg" alt="Kölner Zeitschrift für Soziologie und Sozialpsychologie cover" loading="lazy"></a></div>

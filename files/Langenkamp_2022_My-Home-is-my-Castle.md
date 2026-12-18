@@ -1,6 +1,6 @@
 # My Home Is My Castle? The Role of Living Arrangements on Experiencing the COVID-19 Pandemic: Evidence From Germany
 
-Langenkamp, A., Cano, T., & Czymara, C. S. (2022). *Frontiers in Sociology*.
+Langenkamp, A., Cano, T., & Czymara, C. S. (2022). *Frontiers in Sociology*, 6, 785201.
 
 - Published version: https://doi.org/10.3389/fsoc.2021.785201
 - PDF: https://czymara.com/files/Langenkamp_2022_My%20Home%20is%20my%20Castle.pdf
@@ -9,7 +9,6 @@ Langenkamp, A., Cano, T., & Czymara, C. S. (2022). *Frontiers in Sociology*.
 
 ---
 
-ORIGINAL [RESEARCH](https://www.frontiersin.org/journals/sociology#editorial-board) published: 11 January 2022 doi: [10.3389/fsoc.2021.785201](https://doi.org/10.3389/fsoc.2021.785201) 
 
 # My Home is my [Castle?](https://www.frontiersin.org/articles/10.3389/fsoc.2021.785201/full) The Role of Living [Arrangements](https://www.frontiersin.org/articles/10.3389/fsoc.2021.785201/full) on Experiencing the COVID-19 [Pandemic:](https://www.frontiersin.org/articles/10.3389/fsoc.2021.785201/full) Evidence From [Germany](https://www.frontiersin.org/articles/10.3389/fsoc.2021.785201/full) 
 
@@ -19,13 +18,9 @@ Alexander Langenkamp<sup>1</sup> *<sup>†</sup> , Tomás Cano<sup>1,2†</sup> 
 
 Edited by: Isabella Crespi, University of Macerata, Italy Reviewed by: Almudena Moreno Mínguez, University of Valladolid, Spain Maria Letizia Bosoni, Università Cattolica del Sacro Cuore di Milano, Italy 
 
-*Correspondence: Alexander Langenkamp [langenkamp@soz.uni-frankfurt.de](mailto:langenkamp@soz.uni-frankfurt.de) 
-
 > †These authors share first authorship 
 
 Specialty section: This article was submitted to Gender, Sex and Sexualities, a section of the journal Frontiers in Sociology 
-
-Received: 28 September 2021 Accepted: 02 December 2021 Published: 11 January 2022 
 
 Citation: Langenkamp A, Cano T and Czymara CS (2022) My Home is my Castle? The Role of Living Arrangements on Experiencing the COVID-19 Pandemic: Evidence From Germany. Front. Sociol. 6:785201. doi: [10.3389/fsoc.2021.785201](https://doi.org/10.3389/fsoc.2021.785201) 
 
@@ -45,7 +40,7 @@ January 2022 | [Volume](https://www.frontiersin.org/journals/sociology#articles)
 
 Möhring et al., 2020) and cultural capital (Jæger and Blaabæk, 2020), reduced social trust and wellbeing (Sibley et al., 2020), or unequal cognitive labor of unpaid work (Czymara et al., 2020). We contribute to this growing body of literature on COVID-19 and social inequality by exploring variations in experiences based on living arrangements, focusing on Germany as a case study. Given the measures taken to control the spread of the virus, e.g., stay-at-home orders and social isolation, studying how household structures and living arrangements are associated with different types of experiences is of particular interest. This is because understanding how the restrictions’ negative effects are unequally distributed across living arrangements is essential to informing policy about who faces greater risks of psychological distress as a result of these types of measures. Correspondingly, the objective of this exploratory study is to investigate how individuals experienced the first wave of the coronavirus pandemic across living arrangements in Germany. 
 
-The analysis is based on an online survey fielded at the beginning of the pandemic in Germany (n � 1,073). In this survey, we collected socio-demographic information together with an open question that asked participants to describe how they experienced the COVID-19 pandemic in a narrative form. To analyze these narratives, we employ quantitative network analysis of words and probabilistic topic models. The four types of living arrangement we focus our analyses on are as follows: 1) single households, 2) parents living with children, 3) single parents, and 4) individuals living with others, but without children, hereafter referred to as shared living without children. 
+The analysis is based on an online survey fielded at the beginning of the pandemic in Germany (n = 1,073). In this survey, we collected socio-demographic information together with an open question that asked participants to describe how they experienced the COVID-19 pandemic in a narrative form. To analyze these narratives, we employ quantitative network analysis of words and probabilistic topic models. The four types of living arrangement we focus our analyses on are as follows: 1) single households, 2) parents living with children, 3) single parents, and 4) individuals living with others, but without children, hereafter referred to as shared living without children. 
 
 The study is structured in four parts. First, we describe the situation in Germany in March and April 2020 and the implications of the pandemic for individuals living in the four considered household types. We do so to provide the reader with more contextual information about the case study and the investigated living arrangements. Secondly, we present the data and methods used in the empirical assessment. Third, we present the results of the analyses conducted on the data collected from the online survey. Finally, the discussion section summarizes the key insights, limitations, and how the study speaks to the current debate about how the pandemic relates to household structure, living arrangements, and social inequality. 
 
@@ -154,7 +149,7 @@ Frontiers [in](https://www.frontiersin.org/journals/sociology) Sociology | www.f
 
 January 2022 | [Volume](https://www.frontiersin.org/journals/sociology#articles) 6 | Article 785201 
 
-TABLE 3 | Topics of single parents (n � 53). 
+TABLE 3 | Topics of single parents (n = 53). 
 
 |Topic 1|Topic 2|Topic 3|Topic 4|Topic 5|Topic 6|Topic 7|Topic 8|
 |---|---|---|---|---|---|---|---|
@@ -214,9 +209,7 @@ Some respondents tried to keep a more positive perspective, substituting the mis
 
 - “I miss personal contact, but there is always the telephone. Good friends are the best psychologists and are always there.” 
 
-The third most salient topic for single parents is the third topic of Table 3, which consists of terms such as burden, suffer, and crisis, indicating that the situation indeed hit single parents hard. It reflects the combination of childcare and work-related stressors and occurs in the single parent group with a probability of 14.2 
-
-percent. Topic 3 is illuminated by the answer of one single mother, who summarizes her worries in the following way: 
+The third most salient topic for single parents is the third topic of Table 3, which consists of terms such as burden, suffer, and crisis, indicating that the situation indeed hit single parents hard. It reflects the combination of childcare and work-related stressors and occurs in the single parent group with a probability of 14.2 percent. Topic 3 is illuminated by the answer of one single mother, who summarizes her worries in the following way:
 
 - “Social isolation is incredibly stressful, especially for my child. If the schools stay closed long-term, we’ll have even more intra-family conflicts. Homeschooling and a full-time job is a double burden that is very difficult to cope with under these circumstances. The social ‘uncoupling’ within my own circle of friends is causing me to have strong mood swings and emotional stress.” 
 
@@ -238,7 +231,7 @@ Frontiers [in](https://www.frontiersin.org/journals/sociology) Sociology | www.f
 
 January 2022 | [Volume](https://www.frontiersin.org/journals/sociology#articles) 6 | Article 785201 
 
-TABLE 4 | Topics of couples with child(ren) (n � 328). 
+TABLE 4 | Topics of couples with child(ren) (n = 328). 
 
 |Topic 1|Topic 2|Topic 3|Topic 4|Topic 5|Topic 6|Topic 7|Topic 8|
 |---|---|---|---|---|---|---|---|
@@ -288,9 +281,7 @@ While couples with children thusly also have childcare responsibilities, they di
 
 ## Living Alone 
 
-Respondents living alone have one big word network that deals primarily with social contacts (keeping distance, missing contacts, calling and/or visiting friends and/or family), as 
-
-shown in Figure 5. This indicates the importance of social isolation and loneliness for this group. 
+Respondents living alone have one big word network that deals primarily with social contacts (keeping distance, missing contacts, calling and/or visiting friends and/or family), as shown in Figure 5. This indicates the importance of social isolation and loneliness for this group.
 
 The results of the topic models confirm that those living alone were mostly concerned about missing anything social. This is reflected by several topics that occur in this group (see Table 5). Examples are topics 5 and 6, which seem to relate to loneliness (topic 5: missing, alone) or social distancing (topic 6: restrict, call). Similarly, topic 7 relates to social life with terms such as meeting and alone. The three topics 5, 6 and 7 together make up about 42 percent of answers of those living alone, each occurring with about the same frequency (see Figure 6). Topics 5 and 6 are particularly relevant because they are what one would expect based on this group’s living situation. Noticeably, the answers that fall under these topics are mostly from the elderly. A retired woman over 60 reports her severe personal and psychological struggles from isolated living during the pandemic: 
 
@@ -310,7 +301,7 @@ Frontiers [in](https://www.frontiersin.org/journals/sociology) Sociology | www.f
 
 January 2022 | [Volume](https://www.frontiersin.org/journals/sociology#articles) 6 | Article 785201 
 
-TABLE 5 | Topics of those living alone (n � 199). 
+TABLE 5 | Topics of those living alone (n = 199). 
 
 |Topic 1|Topic 2|Topic 3|Topic 4|Topic 5|Topic 6|Topic 7|Topic 8|
 |---|---|---|---|---|---|---|---|
@@ -344,7 +335,7 @@ Frontiers [in](https://www.frontiersin.org/journals/sociology) Sociology | www.f
 
 January 2022 | [Volume](https://www.frontiersin.org/journals/sociology#articles) 6 | Article 785201 
 
-TABLE 6 | Topics of those in shared living without children (n � 493). 
+TABLE 6 | Topics of those in shared living without children (n = 493). 
 
 |Topic 1|Topic 2|Topic 3|Topic 4|Topic 5|Topic 6|Topic 7|Topic 8|
 |---|---|---|---|---|---|---|---|
@@ -364,9 +355,7 @@ happy to have something to do. I also miss getting together with my friends. Ins
 
 However, there might even be a positive side of the restrictions caused by COVID-19 for those without children yet not living alone, which is described by another woman of a similar age who seemed quite optimistic: 
 
-“Due to the initial restrictions (no more commuting for 2 h every day, no more evening activities) I have plenty of time at home, which I have wanted for years. Now I can have it without missing anything outside, since nothing is happening anyway. But I can pursue all of my hobbies without worries (student and secure job, which can be easily done from home): reading, 
-
-meditating, writing, playing computer games, yoga, etc.” 
+“Due to the initial restrictions (no more commuting for 2 h every day, no more evening activities) I have plenty of time at home, which I have wanted for years. Now I can have it without missing anything outside, since nothing is happening anyway. But I can pursue all of my hobbies without worries (student and secure job, which can be easily done from home): reading, meditating, writing, playing computer games, yoga, etc.”
 
 While not all topics for those without children are positive, unsurprisingly, they do not address childcare-related problems. Moreover, financial worries also were less important in this group, with no topic occurring around such a theme. 
 
@@ -380,17 +369,13 @@ Our results show that narratives differ substantially in the topics they cover a
 
 Frontiers [in](https://www.frontiersin.org/journals/sociology) Sociology | www.frontiersin.org 
 
-January 2022 | [Volume](https://www.frontiersin.org/journals/sociology#articles) 6 | Article 785201 
-
-isolation. While this topic is present in all four groups, it is most salient for the group of single households. 
+January 2022 | [Volume](https://www.frontiersin.org/journals/sociology#articles) 6 | Article 785201 isolation. While this topic is present in all four groups, it is most salient for the group of single households.
 
 Our study highlights that individual experiences varied greatly during the first weeks of the COVID-19 pandemic in Germany depending on individual living arrangements and how the families of respondents were structured. In line with our expectations, depending on their living arrangement, individuals are unequally susceptible to the negative social consequences of the pandemic. While those living alone were mostly at risk of suffering from social isolation, parents faced issues related to childcare and finances, which is most pronounced for single parents, who are usually women. In contrast, those in shared living accommodations without kids were mostly concerned with changes in their leisure time and were coping with the crisis better than the other analyzed groups. These results suggest that cohabitation can increase peoples’ resilience and wellbeing compared to individuals who live alone. However, the lack of childcare facilities and social support networks can cause severe issues for parents during the crisis, especially for single parents. On a practical level, our results imply that social policies should be specifically designed to help vulnerable groups with their specific needs. 
 
 While we are confident that our study provides valuable insights, the results have some limitations. These point towards potential avenues for methodological refinement and further scholarly inquiry. First, as the sample is not representative of the entire German population and it oversamplesyoung,highlyeducatedrespondents,weexpectthat financial strugglesandhealthconcernsareconsiderablystrongeramongtheelderly and less educated. However, we believe this is a first important step in research analyzing the relationship between living arrangement structure and experiences of the pandemic. Future studies might want to replicate our findingsusingnationallyrepresentativedataandobservewhetherour conclusions change. Likewise, while studies reported lower levels of wellbeing of gender minorities during the pandemic (Buspavanich et al., 2021), studies concerned with the subjective experience of nonheterosexual fathers and mothers indicate that these individuals experienced their childcare responsibilities during the pandemic more positively (Craig and Churchill, 2021). Hence, there could be an interaction effect between household type and gender minority status for experiencing the pandemic. 
 
-Given that our sample is slightly biased towards upper-class, younger individuals, we expect results coming from representative data to find even stronger associations that those reported in this study. This assumption is in line with representative data gathered during the first weeks of the pandemic in Germany (Naumann et al., 2020). Second, in the household category of “shared living without children,” we are unable to distinguish between those individuals that were sharing a house with flatmates (e.g., university students), those living in inter-generational households (e.g., grandparents and a grandchild) or those who are couples, cohabiting or married, without children. This limitation means that in this category we have a mix of living arrangements. However, even though we are not strictly comparing concerns across all possible types of arrangements, we are confident that our results highlight important insights on how different types of household structures might compensate for the negative effects of the pandemic. Future studies should carefully distinguish types of households, living arrangements and family structures, and possibly observe how coping mechanisms and experiences vary 
-
-across these dimensions. Third, we have only captured impressions of the early stages of the pandemic in Germany. Therefore, we cannot draw any conclusions about whether the results will change over the course of the pandemic. We speculate, however, that the critical differences by living arrangements we found in our study are likely to be even stronger the longer the pandemicrelated restrictions are in place. Our fieldwork was conducted in Germany when the country was among those affected the least by COVID-19 in terms of both infections and restrictions. By the end of 2020, however, Germany was characterized by rising infection rates and, although not with a lockdown of the strictest type, regulations were severely constraining every-day life and work for long periods. The evolution of such a crisis calls for new research examining the long-term consequences of the pandemic by household type. Furthermore, we only differentiate between traditional household structures (i.e., single households, single parents, families with children and shared living without children), which might ignore the growing diversity of families and household structures, like samesex couples, for instance. Moreover, an international perspective on how concerns vary between welfare states is a promising field of investigation. Different contexts provide different resources for households and families. For example, while shared physical custody is the norm in Scandinavia, this represents a rare resource in our case study, Germany. Such differences are key to understanding variations in concerns within a household type (i.e., single-parent families) between countries. Therefore, we expect some welfare states to provide greater compensatory resources for those most concerned, like single-parent families. Ultimately, this would lead to the hypothesis that in sociodemocratic welfare states differences in concerns by living arrangement will be smaller than the differences found in a conservative-type welfare state like Germany. 
+Given that our sample is slightly biased towards upper-class, younger individuals, we expect results coming from representative data to find even stronger associations that those reported in this study. This assumption is in line with representative data gathered during the first weeks of the pandemic in Germany (Naumann et al., 2020). Second, in the household category of “shared living without children,” we are unable to distinguish between those individuals that were sharing a house with flatmates (e.g., university students), those living in inter-generational households (e.g., grandparents and a grandchild) or those who are couples, cohabiting or married, without children. This limitation means that in this category we have a mix of living arrangements. However, even though we are not strictly comparing concerns across all possible types of arrangements, we are confident that our results highlight important insights on how different types of household structures might compensate for the negative effects of the pandemic. Future studies should carefully distinguish types of households, living arrangements and family structures, and possibly observe how coping mechanisms and experiences vary across these dimensions. Third, we have only captured impressions of the early stages of the pandemic in Germany. Therefore, we cannot draw any conclusions about whether the results will change over the course of the pandemic. We speculate, however, that the critical differences by living arrangements we found in our study are likely to be even stronger the longer the pandemicrelated restrictions are in place. Our fieldwork was conducted in Germany when the country was among those affected the least by COVID-19 in terms of both infections and restrictions. By the end of 2020, however, Germany was characterized by rising infection rates and, although not with a lockdown of the strictest type, regulations were severely constraining every-day life and work for long periods. The evolution of such a crisis calls for new research examining the long-term consequences of the pandemic by household type. Furthermore, we only differentiate between traditional household structures (i.e., single households, single parents, families with children and shared living without children), which might ignore the growing diversity of families and household structures, like samesex couples, for instance. Moreover, an international perspective on how concerns vary between welfare states is a promising field of investigation. Different contexts provide different resources for households and families. For example, while shared physical custody is the norm in Scandinavia, this represents a rare resource in our case study, Germany. Such differences are key to understanding variations in concerns within a household type (i.e., single-parent families) between countries. Therefore, we expect some welfare states to provide greater compensatory resources for those most concerned, like single-parent families. Ultimately, this would lead to the hypothesis that in sociodemocratic welfare states differences in concerns by living arrangement will be smaller than the differences found in a conservative-type welfare state like Germany.
 
 While we acknowledge these limitations, we are confident that our study provides important insights into the research question at hand. The primary goal of our study lied in describing how individuals felt during the beginning of the COVID-19 restrictions in Germany, differentiated by an important characteristic: their personal living arrangements. This does not imply that living arrangements are the single cause of a certain phenomenon, such as loneliness or financial hardship. Estimating such causal effects is usually limited to analyzing single, closed survey items. In contrast, we analyze detailed, open answers of respondents that do not force people into a one-dimensional and pre-defined scale. Future studies might want to dig even deeper into how narratives of the pandemic vary across households. Using techniques like in-depth interviews or focus groups should bring additional insights into how different household configurations are associated with discourses, perceptions and possible strategies to cope with the consequences of the pandemic. However, such qualitative studies would unlikely be able to cover the large number and thereby variety of individuals our data encompass. 
 
@@ -398,9 +383,7 @@ In the broader picture, our study adds to the growing body of studies that highl
 
 Frontiers [in](https://www.frontiersin.org/journals/sociology) Sociology | www.frontiersin.org 
 
-January 2022 | [Volume](https://www.frontiersin.org/journals/sociology#articles) 6 | Article 785201 
-
-predominantly consisting of mothers. Furthermore, our study provides insights into the issue of social isolation and loneliness. Given that initial empirical evidence confirms that loneliness has surged during the pandemic, as have the manifold mental health issues associated with loneliness, our study offers multiple insights into which living conditions prevent or foster loneliness during social restrictions (Killgore et al., 2020). 
+January 2022 | [Volume](https://www.frontiersin.org/journals/sociology#articles) 6 | Article 785201 predominantly consisting of mothers. Furthermore, our study provides insights into the issue of social isolation and loneliness. Given that initial empirical evidence confirms that loneliness has surged during the pandemic, as have the manifold mental health issues associated with loneliness, our study offers multiple insights into which living conditions prevent or foster loneliness during social restrictions (Killgore et al., 2020).
 
 The narrative analysis provides empirical evidence that private living arrangements are an important factor in how respondents cope with the crisis and what central concerns they experience. Given that the pandemic seems to burden already vulnerable social groups (i.e., the mostly female single parents), our study provides additional evidence that social policies have to support these social groups in need even more. 
 
@@ -468,9 +451,7 @@ TC thanks the Spanish Ministry of Science and Innovation, Spanish Research Agenc
 
 Frontiers [in](https://www.frontiersin.org/journals/sociology) Sociology | www.frontiersin.org 
 
-January 2022 | [Volume](https://www.frontiersin.org/journals/sociology#articles) 6 | Article 785201 
-
-gesundheitspolitischer Maßnahmen. Perspekt. der Wirtschaftspolitik 21, 250–262. [doi:10.1515/pwp-2020-0019](https://doi.org/10.1515/pwp-2020-0019) 
+January 2022 | [Volume](https://www.frontiersin.org/journals/sociology#articles) 6 | Article 785201 gesundheitspolitischer Maßnahmen. Perspekt. der Wirtschaftspolitik 21, 250–262. [doi:10.1515/pwp-2020-0019](https://doi.org/10.1515/pwp-2020-0019)
 
 - Elder, G. H. (2019). Children of the Great Depression: Social Change in Life Experience. [doi:10.4324/9780429501739](https://doi.org/10.4324/9780429501739) 
 
@@ -552,9 +533,6 @@ Conflict of Interest: The authors declare that the research was conducted in the
 
 Publisher’s Note: All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher. 
 
-Copyright © 2022 Langenkamp, Cano and Czymara. This is an open-access article [distributed under the terms of the Creative Commons Attribution License (CC BY).](https://creativecommons.org/licenses/by/4.0/) The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms. 
-
 Frontiers [in](https://www.frontiersin.org/journals/sociology) Sociology | www.frontiersin.org 
 
-January 2022 | [Volume](https://www.frontiersin.org/journals/sociology#articles) 6 | Article 785201 
-
+January 2022 | [Volume](https://www.frontiersin.org/journals/sociology#articles) 6 | Article 785201

@@ -1,6 +1,6 @@
 # New Perspective? Comparing Frame Occurrence in Online and Traditional News Media Reporting on Europe’s “Migration Crisis”
 
-Czymara, C. S. & van Klingeren, M. (2022). *Communications: The European Journal of Communication Research*.
+Czymara, C. S. & van Klingeren, M. (2022). *Communications: The European Journal of Communication Research*, 47(1), 136–162.
 
 - Published version: https://doi.org/10.1515/commun-2019-0188
 - PDF: https://czymara.com/files/Czymara_2022_New-perspective.pdf
@@ -13,13 +13,9 @@ Communications 2022; 47(1): 136–162
 
 # Christian S. Czymara* and Marijn van Klingeren **New perspective? Comparing frame occurrence in online and traditional news media reporting on Europe’s “Migration Crisis”** 
 
-https://doi.org/10.1515/commun-2019-0188 
-
 **Abstract:** News media have transformed over the last decades, there being increasing numbers of online news suppliers and an increase in online news consumption. We examine how reporting on immigration differs between popular German online and print media over three crucial years of the so-called immigration crisis from 2015 to 2017. This study extends knowledge on the framing of the crisis by examining a period covering the start, peak, and time after the intake of refugees. Moreover, we establish whether online and print reporting differs in terms of both frame occurrence and variability. The period of the crisis provided an ideal test to see whether the focus of media reporting differed between online and print sources. Employing a most- similar- cases design based on (autonomous) online and print versions of three major German news outlets, we extract the dominant frames in almost 18,500 articles using algorithm-based topic modelling. While results indicate that many frames are more visible in either online or print media, these differences often do not follow theoretical expectations. Furthermore, online media are dominated by particular frames and, hence, show less diversity than print media. However, important key events happening during our period of investigation do not affect overall diversity of frames. 
 
 **Keywords:** immigration, mass media, online, print, framing, Germany, migrant crisis, refugees 
-
-> ***Corresponding author: Christian Czymara** , Department of Sociology, Goethe University [Frankfurt, Germany, christian@czymara.com, ORCID-ID: 0000-0002-9535-3559.](mailto:christian@czymara.com) **Marijn van Klingeren** , Department of Sociology, Radboud Universiteit Nijmegen, [The Netherlands, m.vanklingeren@maw.ru.nl.](mailto:m.vanklingeren@maw.ru.nl) 
 
 New perspective? **137** 
 
@@ -67,9 +63,7 @@ _RQ2: How do aspects of interactivity, convergence, and immediacy affect frame u
 
 Because news is increasingly tailored to what sells, we argue – given the opportunities to attract new audiences and bring in/out information when it is still ‘fresh’ – that this competition is even fiercer online. The fact that news media are more _interactive_ and rely for their audience on ‘clickbait’ captions and ‘need-to-know’ information, selecting the right terms (or frames) is essential in order to wheel them in. Online news can be made attractive in terms of excitement, by adding sensational elements to a story or headline (i. **!** e., clickbait). While this can also be the case for print media, there is less direct competition and therefore less of a necessity. Sensationalism is often defined as the ability to increase attention or provoke arousing responses (see Grabe, Zhou, and Barnett, 2001), and has been related to feelings of sensation that occur in situations that are deemed dangerous for human 
 
-New perspective? **141** 
-
-survival or reproduction (Davis and McLeod, 2003; Shoemaker, 1996). Given our argument that online news is more sensitive to competition, we hypothesize that: 
+New perspective? **141** survival or reproduction (Davis and McLeod, 2003; Shoemaker, 1996). Given our argument that online news is more sensitive to competition, we hypothesize that:
 
 _H1a) Online news applies sensationalist frames more often than their print counterparts, H1b) whereas we expect no differences regarding other kinds of frames._ 
 
@@ -107,9 +101,7 @@ We draw upon articles of the largest weekly news magazine in Germany, _Der Spieg
 
 > **1** [https://de.statista.com/statistik/daten/studie/164386/umfrage/verkaufte-auflagen-von-](https://de.statista.com/statistik/daten/studie/164386/umfrage/verkaufte-auflagen-von-spiegel-stern-und-focus) [spiegel-stern-und-focus/](https://de.statista.com/statistik/daten/studie/164386/umfrage/verkaufte-auflagen-von-spiegel-stern-und-focus) 
 
-New perspective? **143** 
-
-fourth largest daily newspaper, _Die Welt_ .% While _Die Welt_ is often considered more conservative, _Die Zeit_ and _Der Spiegel_ are typically regarded center-liberal. In combination, they represent a relatively wide spectrum of German quality news. Crucial for our study is that all three outlets maintain websites with autonomous online editorial boards (Zeit Online and Spiegel Online) or an autonomous online editorial board editor-in-chief (Welt Online).³ We, thus, assume that workflows and practices are (sufficiently) autonomous from their print editorial, rendering comparisons meaningful. Furthermore, all websites have many millions of visitors per month.⁴ Yet, the outlets’ websites also publish selected articles from the respective print version, which we address below. For a more specific description of the data, see Table A1 in Appendix A. 
+New perspective? **143** fourth largest daily newspaper, _Die Welt_ .% While _Die Welt_ is often considered more conservative, _Die Zeit_ and _Der Spiegel_ are typically regarded center-liberal. In combination, they represent a relatively wide spectrum of German quality news. Crucial for our study is that all three outlets maintain websites with autonomous online editorial boards (Zeit Online and Spiegel Online) or an autonomous online editorial board editor-in-chief (Welt Online).³ We, thus, assume that workflows and practices are (sufficiently) autonomous from their print editorial, rendering comparisons meaningful. Furthermore, all websites have many millions of visitors per month.⁴ Yet, the outlets’ websites also publish selected articles from the respective print version, which we address below. For a more specific description of the data, see Table A1 in Appendix A.
 
 ### **Data collection, preparation, and analysis⁵** 
 
@@ -273,9 +265,7 @@ Comparing print and online media pointed to some differences, with _fear_ , _eco
 
 Perspectives may also narrow, as we found a steady difference in the diversity of frame usage between both types of outlets, with online media emphasizing particular frames more than their print versions. Despite some of these system- 
 
-New perspective? **157** 
-
-atic differences in frame visibility and variability, we should note that both types of news outlets followed the same general trends in frame usage across time. In other words, relative issue or frame saliences are likely to be rather similar. Relating these findings to the terminology used by Karlsson and Strömbäck (2010) ( _convergence_ , _immediacy_ , and _interactivity_ ), we found that, despite online news being more interactive and relying more on ‘click-bait’ captions and writing more in terms of ‘what sells’, this did not mean that they applied more sensationalist frames than print media. 
+New perspective? **157** atic differences in frame visibility and variability, we should note that both types of news outlets followed the same general trends in frame usage across time. In other words, relative issue or frame saliences are likely to be rather similar. Relating these findings to the terminology used by Karlsson and Strömbäck (2010) ( _convergence_ , _immediacy_ , and _interactivity_ ), we found that, despite online news being more interactive and relying more on ‘click-bait’ captions and writing more in terms of ‘what sells’, this did not mean that they applied more sensationalist frames than print media.
 
 ## **5 Discussion** 
 

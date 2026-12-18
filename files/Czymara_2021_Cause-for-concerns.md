@@ -1,6 +1,6 @@
 # Cause for Concerns: Gender Inequality in Experiencing the COVID-19 Lockdown in Germany
 
-Czymara, C. S., Langenkamp, A., & Cano, T. (2021). *European Societies*.
+Czymara, C. S., Langenkamp, A., & Cano, T. (2021). *European Societies*, 23(S1), S68–S81.
 
 - Published version: https://doi.org/10.1080/14616696.2020.1808692
 - PDF: https://czymara.com/files/Czymara_2021_Cause-for-concerns.pdf
@@ -9,23 +9,6 @@ Czymara, C. S., Langenkamp, A., & Cano, T. (2021). *European Societies*.
 
 ---
 
-**European Societies** 
-
-**[ISSN: (Print) (Online) Journal homepage: https://www.tandfonline.com/loi/reus20](https://www.tandfonline.com/loi/reus20)** 
-
-# **Cause for concerns: gender inequality in experiencing the COVID-19 lockdown in Germany** 
-
-## **Christian S. Czymara, Alexander Langenkamp & Tomás Cano** 
-
-**To cite this article:** Christian S. Czymara, Alexander Langenkamp & Tomás Cano (2021) Cause for concerns: gender inequality in experiencing the COVID-19 lockdown in Germany, European [Societies, 23:sup1, S68-S81, DOI: 10.1080/14616696.2020.1808692](https://www.tandfonline.com/action/showCitFormats?doi=10.1080/14616696.2020.1808692) 
-
-**To link to this article:** <u>https://doi.org/10.1080/14616696.2020.1808692</u> 
-
-Published online: 27 Aug 2020. [Submit your article to this journal](https://www.tandfonline.com/action/authorSubmission?journalCode=reus20&show=instructions) Article views: 6692 [View related articles](https://www.tandfonline.com/doi/mlt/10.1080/14616696.2020.1808692) a [View Crossmark data](http://crossmark.crossref.org/dialog/?doi=10.1080/14616696.2020.1808692&domain=pdf&date_stamp=2020-08-27) a [Citing articles: 4 View citing articles](https://www.tandfonline.com/doi/citedby/10.1080/14616696.2020.1808692#tabModule) 
-
-Full Terms & Conditions of access and use can be found at https://www.tandfonline.com/action/journalInformation?journalCode=reus20 
-
-EUROPEAN SOCIETIES 2021, VOL. 23, NO. S1, S68–S81 https://doi.org/10.1080/14616696.2020.1808692 
 
 #### EUROPEAN SOCIETIES IN THE TIME OF THE CORONAVIRUS CRISIS 
 
@@ -37,21 +20,13 @@ Christian S. Czymara , Alexander Langenkamp and Tomás Cano Goethe-Universitat F
 
 <mark>C</mark> OVID-19 is having a tremendous impact on gender relations, as care needs have been magnified due to schools and day-care closures. Using topic modeling on over 1,100 open reports from a survey fielded during the firs <mark>t</mark> four weeks of the lockdown in Germany, we shed light on how personal experiences of the lockdown differ between women and men. Our results show that, in general, people were most concerned about social contacts an <mark>d</mark> childcare. However, we find clear differences among genders: women worried more about childcare while men were more concerned about paid work an <mark>d</mark> the economy. We argue that the COVID-19 pandemic is affecting women more heavily than men not only at the physical level of work (e.g. women are reducing more paid work hours than men), but also through increasing th <mark>e</mark> division regarding the cognitive level of work (e.g. women are more worried about childcare work while men are about paid work). These development <mark>s</mark> can potentially contribute to a future widening of the gender wage ga <mark>p</mark> during the recovery process. 
 
-ARTICLE HISTORY Received 1 July 2020; Accepted 7 August 2020 
-
 KEYWORDS Corona; cognitive labor; pandemic; gender; Germany; topic models 
 
 ### Introduction 
 
 The COVID-19 pandemic has dramatically affected Germans’ social and economic lives. To control the virus, many countries, including Germany, took severe measures like curfews, school and border closures or lockdowns. Beginning in March 2020, the German government introduced universal counter measures to slow down the spread of COVID-19, which reduced most activities and services outside the household to a minimum. There is no doubt that such measures have increased time at home with family and children while declining time in paid work for many people. But the main 
 
-> CONTACT Christian S. Czymara [christian@czymara.com](mailto:christian@czymara.com) Goethe University Frankfurt, Theodor-W.Adorno-Platz 6, 60323 Frankfurt am Main, Germany 
-
-> © 2020 European Sociological Association 
-
-EUROPEAN SOCIETIES S69 
-
-question is whether the transition to home-office, home-schooling and selfisolation is hurting women more than men. 
+EUROPEAN SOCIETIES S69 question is whether the transition to home-office, home-schooling and selfisolation is hurting women more than men.
 
 Existing research on the Covid-19 lockdown in Germany confirms that mothers predominantly provide childcare, with only a minority of households sharing care work equally among both partners (Möhring et al. 2020; Kreyenfeld and Zinn 2020; Hank and Steinbach, 2020). There are similar results from the UK (Andrew et al. 2020; Zhou et al. 2020), Canada (Shafer et al. 2020) and Spain (Farré et al. 2020). However, existing gender inequality at home did not seem to increase further by the Corona Crisis in the US (Carlson et al. 2020) or Australia (Craig and Churchill 2020). Despite extensive research on the gendered division of labor, we know little about the psychological experiences during the pandemic. 
 
@@ -71,9 +46,7 @@ However, our main research question is whether these psychological experiences a
 
 Following Daminger (2019: 610) cognitive labor refers to ‘the work of (1) anticipating needs, (2) identifying options for meeting those needs, (3) 
 
-EUROPEAN SOCIETIES S71 
-
-deciding among the options, and (4) monitoring the results’. In this study, we focus on the cognitive labor sub-dimensions 1 and 2, that is, ‘anticipating needs’ and ‘identifying options for meeting those needs’. While Daminger (2019) expands cognitive labor beyond previous studies that only focused on childcare work (e.g. Walzer 1998) to a more holistic analysis of household work, in our analysis of cognitive labor, we look beyond household work to a more holistic view of work, regardless if it is paid or unpaid, done inside or outside the home. Therefore, we augment the scope of analysis beyond household work, but we only look at its two first dimensions (i.e. anticipating needs and identifying options). 
+EUROPEAN SOCIETIES S71 deciding among the options, and (4) monitoring the results’. In this study, we focus on the cognitive labor sub-dimensions 1 and 2, that is, ‘anticipating needs’ and ‘identifying options for meeting those needs’. While Daminger (2019) expands cognitive labor beyond previous studies that only focused on childcare work (e.g. Walzer 1998) to a more holistic analysis of household work, in our analysis of cognitive labor, we look beyond household work to a more holistic view of work, regardless if it is paid or unpaid, done inside or outside the home. Therefore, we augment the scope of analysis beyond household work, but we only look at its two first dimensions (i.e. anticipating needs and identifying options).
 
 ‘Anticipating needs’ refers to the process of perceiving future problems or opportunities that may arise together with upcoming necessities, while ‘identifying options’ refers to the process where individuals or couples start thinking and working on the direction towards meeting the needs that have been previously anticipated, which can be something between a quick mental reflection and an extensive research, action or thought (Daminger, 2019). We might expect that during the COVID-19 lockdown, the cognitive labor of women was more focused on activities like childcare, while for men it was more focused on paid work or the economy. 
 
@@ -198,9 +171,7 @@ The topics where we do not find gender differences are interesting, too. Women a
 
 We analyzed the main experiences during the first weeks of the lockdown due to the COVID-19 pandemic in Germany and how these experiences differed by gender. Our results show that main concerns were social ones about contacts, childcare and family. Respondents in our study were rather optimistic about the situation during the first weeks of the lockdown, which is in line with research carried out in France, and which labeled this unexpected rise in well-being as the ‘Eye of the hurricane’ padarox (Recchi et al. 2020). Most importantly, handling childcare during the lockdown was not only highly relevant for our respondents but also more often addressed by women. In contrast, men talked more often about paid work and the economy. We interpret these results as a critical indicator of the reproduction of gender inequality in the cognitive dimension of labor during the COVID-19 pandemic in Germany, which is in tune with studies focusing on gender inequality in the physical dimension of work during the pandemic (Möhring et al. 2020; Kreyenfeld and Zinn 2020; Hank and Steinbach 2020; Alon et al. 2020a; Alon et al. 2020b; Collins et al. 2020; Andrew et al. 2020; Zhou et al. 2020). Thus, it seems that the COVID19 pandemic affects women more heavily than men at the physical level of work (e.g. women are reducing more paid work hours than men) (Collins et al. 2020). In addition, the pandemic seems to boost 
 
-EUROPEAN SOCIETIES S79 
-
-existing differences at the cognitive level of work further (e.g. women are more worried about childcare work while men about paid work). Both processes may lead to a widening of the gender wage gap during the recovery process (Alon et al. 2020b; Grunow and Baur 2014; Leopold et al. 2018; Pfau-Effinger and Smidt 2011). 
+EUROPEAN SOCIETIES S79 existing differences at the cognitive level of work further (e.g. women are more worried about childcare work while men about paid work). Both processes may lead to a widening of the gender wage gap during the recovery process (Alon et al. 2020b; Grunow and Baur 2014; Leopold et al. 2018; Pfau-Effinger and Smidt 2011).
 
 While we believe to offer important insights, our study only shows a fraction of the overall social situation in Germany. Since our analysis mainly includes young and highly educated respondents, the differences we find should be significantly stronger among the elderly or less educated, who both tend to hold more traditional values. We also do not capture some important problems the lockdown may cause, such as increasing domestic violence, child abuse, or mental health issues. Some of these problems relate to gender (e. g. domestic violence), other might not. Finally, we are only covering the first four weeks of the lockdown, but gender inequality and social tensions linked to self-isolation might have increased in subsequent weeks. 
 
@@ -221,10 +192,6 @@ Alexander Langenkamp is a PhD candidate at the Goethe University Frankfurt. His 
 Tomás Cano is currently postdoctoral researcher at the University of Frankfurt (Germany), affiliated to the Life Course Centre (The University of Queensland, Australia) and did his PhD at Pompeu Fabra University (Barcelona, Spain). His research focuses on the study of social stratification, gender inequality, and child development. His work has appeared in journals like Journal of Marriage and Family or European Sociological Review. More info: www.tomascano.eu. 
 
 S80 C. S. CZYMARA ET AL. 
-
-### ORCID 
-
-Christian S. Czymara http://orcid.org/0000-0002-9535-3559 Alexander Langenkamp http://orcid.org/0000-0002-3359-7179 Tomás Cano http://orcid.org/0000-0002-1804-164X 
 
 ### References 
 

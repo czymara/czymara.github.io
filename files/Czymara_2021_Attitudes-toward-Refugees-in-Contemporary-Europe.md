@@ -1,6 +1,6 @@
 # Attitudes toward Refugees in Contemporary Europe: A Longitudinal Perspective on Cross-national Differences
 
-Czymara, C. S. (2021). *Social Forces*.
+Czymara, C. S. (2021). *Social Forces*, 99(3), 1306–1333.
 
 - Published version: https://doi.org/10.1093/sf/soaa055
 - PDF: https://czymara.com/files/Czymara_2021_Attitudes-toward-Refugees-in-Contemporary-Europe.pdf
@@ -19,13 +19,7 @@ Czymara, C. S. (2021). *Social Forces*.
 
 n 2015, the number of people seeking asylum in Europe skyrocketed. However, asylum applications were mainly concentrated in a few destination countries such I as Germany, Austria, or Sweden. After the so-called EU-Turkey deal, asylum rates quickly dropped in subsequent years. I examine how these developments affected public opinion from both a static and a dynamic comparative perspective. The rapid and largely unpredicted rise in refugee numbers and their prominence in public debates make demographic changes potent drivers of out-group hostility. The analysis of data from over 50,000 individuals in 22 countries contained in the seventh and eighth waves of the European Social Survey shows that attitudes toward refugees do not simply follow trends in asylum applications. Significantly lowering refugee numbers, hence, did not counter anti-refugee sentiments in the European public. Based on intra-country variation over time, the model rather predicts an increase in negative attitudes during times of considerable demographic shifts. Deeper analyses reveal that this effect is stronger for conservative Europeans as well as for those who distrust EU-politics. Moreover, while a general willingness to help is associated with more openness toward refugees, actually experiencing foreigner inflow diminishes this link, suggesting limitations of humanitarian concerns. Results are stable across various modelling and sample choices and not driven by individual countries. In sum, these findings demonstrate the importance of temporal dynamics for the formation of attitudes toward refugees in contemporary Europe and point to potentially polarizing effects of immigration along ideological lines. 
 
-_I presented earlier versions of this paper at the 2019 conferences of the European Consortium for Political Research, the European Survey Research Association, the European Social Survey, the International Sociological Association RC 28 Spring Meeting 2019, and the Global Refugee and Migration conference 2018 at Georgetown University. I thank all discussants as well as Alexander Schmidt-Catran, Stephan Dochow and six anonymous reviewers for their very helpful comments and feedback and Sylvia Jones for proofreading. Contact information: Goethe University Frankfurt, Theodor-W.-Adorno-Platz 6, 60323 Frankfurt am Main, Germany. Phone:_ + _49 798 36708; Email: christian@czymara.com_ 
-
-> © The Author(s) 2020. Published by Oxford University Press on behalf of the University of North Carolina at Chapel Hill. All rights reserved. For permissions, please e-mail: journals.permissions@oup.com. 
-
-> Social Forces 99(3) 1306–1333, March 2021 doi:10.1093/sf/soaa055 Advance Access publication on 24 June 2020 
-
-Attitudes toward Refugees in Contemporary Europe 1307 
+_I presented earlier versions of this paper at the 2019 conferences of the European Consortium for Political Research, the European Survey Research Association, the European Social Survey, the International Sociological Association RC 28 Spring Meeting 2019, and the Global Refugee and Migration conference 2018 at Georgetown University. I thank all discussants as well as Alexander Schmidt-Catran, Stephan Dochow and six anonymous reviewers for their very helpful comments and feedback and Sylvia Jones for proofreading._
 
 ## **Introduction** 
 
@@ -46,8 +40,6 @@ Before turning to how the special political situation may shape how Europeans re
 ## **Immigration as a Driver of Exclusionary Attitudes** 
 
 One of the most prominent explanations of exclusionary attitudes argues that the perception that immigrants threaten the status quo in a society shapes natives’ opinions (Blalock 1967; Quillian 1995). From this perspective, newcomers pose a threat either to individual or collective economic well-being (Hainmueller and Hiscox 2010; Dancygier and Donnelly 2013) or to the national way of life or a country’s norms and values (Sniderman, Hagendoorn, and Prior 2004; Sides and Citrin 2007). Ethnic Competition Theory states that psychological mechanisms of social (contra-)identification are reinforced by real or perceived competition between ethnic groups, which are influenced by macro-social conditions (Scheepers, Gijsberts, and Coenders 2002; Savelkoul et al. 2011). Comparative research considers the size of the ethnic out-group in a country or bad state of the national economy as triggers of threat perceptions. In this reasoning, out-groups that natives consider culturally different from their own society are most likely to trigger threat perceptions, especially when the size of such an out-group is increasing (Quillian 1995; Schneider 2008; Hjerm and Nagayoshi 2011; Stephan and Stephan 2017). Cultural distance can explain why, for example, Germans were more exclusionary regarding migrants from Africa or the Middle-East independent of their skills during the times of high refugee inflow 
-
-Attitudes toward Refugees in Contemporary Europe 1309 
 
 (Czymara and Schmidt-Catran 2017). Asylum applicants in the EU by definition originate from areas outside of Europe (Connor 2016) and may thus significantly change the national way of life if they engage in political or cultural activities in the host country (Steele and Abdelaaty 2019). The perception that many claims for asylum are bogus can further boost resentments (Esses, Hamilton, and Gaucher 2017). Moreover, many of refugees’ countries of origin are predominantly Muslim (Connor 2016). Some Europeans view Muslims as a threat to liberal and secular values (Helbling and Traunmüller 2018). Various jihadist terror attacks in different European countries in recent years also affected public safety concerns (Brouard, Vasilopoulos, and Foucault 2018; Jungkunz, Helbling, and Schwemmer 2018). Some attacks were directly connected to the inflow of refugees such as the sexual assaults in Germany on New Year’s Eve 2015/16 (Czymara and Schmidt-Catran 2017) or the truck attack on a Christmas market in Berlin in 2016 (Fischer-Preßler, Schwemmer, and Fischbach 2019; Schmidt-Catran and Czymara 2020). Kustov (2019) provides another explanation for anti-immigrant sentiments related to international status hierarchies. According to Kustov (2019), immigrants from less developed countries face more hostility independent of their economic and cultural characteristics. Since refugees mainly flee from poorer and less developed countries, their lower status may also boost negative evaluations among natives. Thus, I hypothesize that natives’ views on refugees are more exclusionary in contexts of high in-migration ( _threat-hypothesis_ ). 
 
@@ -73,11 +65,7 @@ A characteristic that makes refugees a rather unique out-group is the fact that 
 
 ### **_Trust in Political Institutions_** 
 
-As discussed above, political institutions on the national as well as the EUlevel play an important role in implementing refugee policies. Hence, actual inflow should affect natives more when they exhibit lower levels of trust in these institutions. Europeans who distrust national politics may be in doubt that governments are able to solve issues of migrant integration (Mclaren 2012). Similarly, those who generally distrust European politics may not believe that 
-
-Attitudes toward Refugees in Contemporary Europe 1311 
-
-the EU is able to tackle the issue of fair refugee allocation among countries (Bansak, Hainmueller, and Hangartner 2017; Stockemer et al. 2018; Heizmann and Ziller 2020; Koos and Seibel 2019). Both should be most relevant in contexts of high actual inflow. Larger demographic changes should, thus, lead to exclusionary attitudes especially among those who distrust political institutions on the national as well as the EU level ( _institutional trust-hypotheses_ ). Comparing both kinds of institutional trust, distrust in the EU may play a more important role than distrust in national governments because the relocation of refugees among countries precedes their integration on the national level. Moreover, research has shown that Europeans know less about EU affairs compared with national politics (Clark 2014), which might result in faulty attributions of allocation problems. 
+As discussed above, political institutions on the national as well as the EUlevel play an important role in implementing refugee policies. Hence, actual inflow should affect natives more when they exhibit lower levels of trust in these institutions. Europeans who distrust national politics may be in doubt that governments are able to solve issues of migrant integration (Mclaren 2012). Similarly, those who generally distrust European politics may not believe that the EU is able to tackle the issue of fair refugee allocation among countries (Bansak, Hainmueller, and Hangartner 2017; Stockemer et al. 2018; Heizmann and Ziller 2020; Koos and Seibel 2019). Both should be most relevant in contexts of high actual inflow. Larger demographic changes should, thus, lead to exclusionary attitudes especially among those who distrust political institutions on the national as well as the EU level ( _institutional trust-hypotheses_ ). Comparing both kinds of institutional trust, distrust in the EU may play a more important role than distrust in national governments because the relocation of refugees among countries precedes their integration on the national level. Moreover, research has shown that Europeans know less about EU affairs compared with national politics (Clark 2014), which might result in faulty attributions of allocation problems.
 
 ### **_Causal Model_** 
 
@@ -103,11 +91,7 @@ The item I employ to measure Europeans’ stance on the national refugee policy 
 
 ### **_Macro-Level Explanatory Variables_** 
 
-I use data from Eurostat to investigate national conditions from 2014 to 2017. My core interest lies in the impact of national demographics, which I model 
-
-Attitudes toward Refugees in Contemporary Europe 1313 
-
-based on yearly changes. This broader perspective should ensure that conditions are actually salient, a point I will return to in the concluding section. 
+I use data from Eurostat to investigate national conditions from 2014 to 2017. My core interest lies in the impact of national demographics, which I model based on yearly changes. This broader perspective should ensure that conditions are actually salient, a point I will return to in the concluding section.
 
 There are two ways to operationalize national demographics, and for each I employ a longitudinal as well as a cross-sectional perspective (see methods section). First, I use the ratio of asylum applications from Eurostat (table migr_asyappctza) to total population (demo_gind) multiplied by 1,000. Longitudinally, this measure captures how Europeans react to asylum numbers that are above or below the national average of the period of investigation. In crosssection, it tests whether the public is more negative in countries that generally received more asylum seekers over the four years. While it is reasonable to assume that actual asylum rates were prominent in public debates, this operationalization has the drawback that it captures only newcomers and those who apply for asylum. Natives might not distinguish refugees from other immigrants with similar ethnic appearance in many everyday situations. Moreover, a rapid drop in the number of _new_ applicants might not satisfy refugee sceptics. 
 
@@ -134,8 +118,6 @@ I employ random effects modelling to decompose the variance of the outcome on th
 I hypothesized that demographic changes affect different segments of a society in different ways, which calls for cross-level interactions. To this end, I employ the modelling technique recently developed by Giesselmann and Schmidt-Catran (2019). This approach provides a genuine within estimator for the cross-level interaction term. In this way, the interaction effect uses only variation within countries over time that, again, is unaffected by unobserved heterogeneity on the country-level. In addition to the interaction term of interest, which is the interaction of demeaned variables, these models include two ancillary interaction terms: one for each demeaned variable with the mean of the respective other variable.<sup>5</sup> The idea behind this approach is that the interaction of both WE can still be driven by variance between countries as Giesselmann and Schmidt-Catran (2019) demonstrate. This is not what one typically aims for when estimating WE. Giesselmann and Schmidt-Catran (2019) show that this can be solved by adding interactions between each WE and the respective other BE. These additional interaction terms absorb all potential between country variance that could plague the WE interaction. 
 
 I standardize all continuous individual-level variables to range from 0 to 1 so that their effect sizes are directly comparable. Each estimated effect thereby contrasts a variable’s empirical minimum with its maximum.<sup>6</sup> 
-
-Attitudes toward Refugees in Contemporary Europe 1315 
 
 **Table 1 Number of observations per country and year** 
 
@@ -231,8 +213,6 @@ The descriptive evidence suggests that national circumstances seem to matter esp
 
 Table 3 shows the results of the random effect models. There is no consensus on the question of how to deal with newly arriving refugees among Europeans. The decomposition of the attitude’s variance in the null model (M0) in Table 3 shows that about 12.8 percent of this variance is among countries, 3 percent within countries over time and the remaining 84.2 percent is between individuals. Hence, while most variance occurs at the individual level, there is considerable 
 
-Attitudes toward Refugees in Contemporary Europe 1319 
-
 **Table 3 Random effects models** 
 
 |M0|M1|M2|
@@ -302,11 +282,7 @@ Attitudes toward Refugees in Contemporary Europe 1319
 
 variation at the country level and some over time. On first impressions, 3 percent might seem small but keep in mind that, while the cross-sectional variance cover all historical differences, the longitudinal variance is based on only four years. More importantly, the longitudinal variance is smaller because it excludes all variation that is due to time-invariant idiosyncrasies between countries. The lower share of within country variation is, thus, an important benefit for the resulting within effects compared to usual cross-sectional estimates as it excludes the impact of all-time stable confounding aspects. 
 
-To test the _threat-hypothesis_ , model M1 in Table 3 adds the country-level predictors<sup>10</sup> and the time trend. First, there is no statistically significant relationship between the number of asylum applications and attitudes, either between or within countries. Hence, natives in countries that, on average, took in more refugees are not per se more negative. Moreover, it is not the case that public opinion was particularly dismissive during years that were above the respective national mean in terms of asylum applications. Remember, however, that these asylum applications cover only each year’s _newcomers_ to a country. Things look different for the national proportion of non-EU foreigners. Both the WE and BE effect of this variable point to a positive relationship.<sup>11</sup> Natives became more negative toward refugees when the proportion of foreigners in a country rose in a given year, as the WE shows ( _p_ = 0.002). Natives become 0.29 points more exclusionary on the five-point scale with a one percentage point increase in the foreigner share (95 percent confidence interval (CI): 0.11–0.48). This 
-
-Attitudes toward Refugees in Contemporary Europe 1321 
-
-is somewhat corroborated by the positive BE of foreigner share ( _p_ = 0.07). However, the WE clearly outperform the BE: it is about five times larger. This means that the historically grown differences in the ethnic composition of a country matter only a little for people’s current opinion on the national refugee policy. _Current changes_ relative to the country’s baseline are what really had an impact. This is in line with previous research indicating that changing demographics are more important drivers of attitudes than stable group sizes (Newman and Velez 2014) and with the _change-hypothesis_ . However, public opinion toward refugees did not significantly differ during times of national elections, refuting the _election-hypothesis_ . The latter also holds in a model only including the election dummy as a predictor. 
+To test the _threat-hypothesis_ , model M1 in Table 3 adds the country-level predictors<sup>10</sup> and the time trend. First, there is no statistically significant relationship between the number of asylum applications and attitudes, either between or within countries. Hence, natives in countries that, on average, took in more refugees are not per se more negative. Moreover, it is not the case that public opinion was particularly dismissive during years that were above the respective national mean in terms of asylum applications. Remember, however, that these asylum applications cover only each year’s _newcomers_ to a country. Things look different for the national proportion of non-EU foreigners. Both the WE and BE effect of this variable point to a positive relationship.<sup>11</sup> Natives became more negative toward refugees when the proportion of foreigners in a country rose in a given year, as the WE shows ( _p_ = 0.002). Natives become 0.29 points more exclusionary on the five-point scale with a one percentage point increase in the foreigner share (95 percent confidence interval (CI): 0.11–0.48). This is somewhat corroborated by the positive BE of foreigner share ( _p_ = 0.07). However, the WE clearly outperform the BE: it is about five times larger. This means that the historically grown differences in the ethnic composition of a country matter only a little for people’s current opinion on the national refugee policy. _Current changes_ relative to the country’s baseline are what really had an impact. This is in line with previous research indicating that changing demographics are more important drivers of attitudes than stable group sizes (Newman and Velez 2014) and with the _change-hypothesis_ . However, public opinion toward refugees did not significantly differ during times of national elections, refuting the _election-hypothesis_ . The latter also holds in a model only including the election dummy as a predictor.
 
 Model M2 adds individual-level control variables. The relationship between the refugee attitude and actual asylum applications remains statistically insignificant, while both BE and WE of the proportion of foreigners remains stable (WE 95 percent CI: 0.11–0.48). Differences in the composition of peoples’ social status among countries, thus, do not cause this association. 
 
@@ -324,8 +300,6 @@ The _conservatism-hypothesis_ concerns politically left and right natives. Figur
 
 Figure 4 tests the _humanitarian concerns-hypothesis_ , which states that those with a low need to help others should react more negatively to refugees (third [column in table A2). Contrary to theoretical expectations, the data show that in](https://academic.oup.com/sf/article-lookup/doi/10.1093/sf/soaa055#supplementary-data) fact the opposite is true. The model predicts that those having a high need to help others are indeed less negative toward refugees (black line), but primarily during times when the share of non-EU foreigners is below the national average, and become more negative when the share of foreigners is larger. The predicted attitude of those with a low need to help depends little on the foreigner share (grey line). Hence, the difference between those with high or low motivation to help converge with a rise in the share of non-EU foreigners. In national contexts where the foreigner share is strongly above the national average, predicted attitudes of those with a low and with a high need to help are almost identical. 
 
-Attitudes toward Refugees in Contemporary Europe 1323 
-
 ![Figure 4](figures/Czymara_2021_Attitudes-toward-Refugees-in-Contemporary-Europe/figure-4.png)
 
 **Figure 4. Effect of foreigner share on anti-refugee attitude conditional on need to help (based [on Model 2 in table A2 in the online appendix)](https://academic.oup.com/sf/article-lookup/doi/10.1093/sf/soaa055#supplementary-data)** 
@@ -342,11 +316,7 @@ Finally, figure 5 shows how the WE of share of non-EU foreigners on an antirefug
 
 indicates that larger the share of foreigners, the more negative this attitude. The black line shows that those who highly trust the EP harbor a less negative attitude toward refugees, which does not depend on the share of foreigners. The differences in the WE of share of foreigners on the anti-refugee attitude is statistically significant ( _p_ = 0.006). Again, it seems that experiencing foreigner inflow on the national level leads to an attitude polarization between those that trust European politics and those who do not. 
 
-Turning to the right panel of figure 5, one can see that those who distrust the national parliament (grey line) also harbor a more negative view regarding the intake of refugees compared to those who trust the national parliament (black line). However, as the grey and the black lines are almost parallel, the correlation between the share of non-EU foreigners and individual attitudes toward refugees does not differ between those with high and low trust in the 
-
-Attitudes toward Refugees in Contemporary Europe 1325 
-
-national parliament. This is confirmed by the statistical insignificance of the WE interaction ( _p_ = 0.791). 
+Turning to the right panel of figure 5, one can see that those who distrust the national parliament (grey line) also harbor a more negative view regarding the intake of refugees compared to those who trust the national parliament (black line). However, as the grey and the black lines are almost parallel, the correlation between the share of non-EU foreigners and individual attitudes toward refugees does not differ between those with high and low trust in the national parliament. This is confirmed by the statistical insignificance of the WE interaction ( _p_ = 0.791).
 
 Hence, distrust in political institutions generally correlates with more negative attitude toward refugees. But change in national demographics affects those who distrust in the EP more than those who trust the EP. On the other hand, changes in the national share of non-EU foreigners have an impact on attitudes independent of trust in national politics. The data thereby only partly confirm the _Institutional Trust-Hypotheses_ . I will return to these findings in the discussion. 
 
@@ -372,11 +342,7 @@ Further tests show that the WE of non-EU foreigners also remain when no individu
 
 ## **Conclusion** 
 
-The flow of refugees into Europe has led to a crisis of solidarity among EUmember states. While Europeans generally seem to support a proportional allocation of asylum seekers (Bansak, Hainmueller, and Hangartner 2017), the results of the present study suggest that natives’ openness toward refugees differs among individuals, among countries, and over time. The number of new asylum applications strongly decreased in all countries after 2016, mainly due to the deal between the EU and Turkey (BBC 2016). But this decrease did not halt the rise in negative attitudes toward refugees in key countries such as Germany, Austria, or Hungary. It rather seemed to be that significant accumulation of foreigners, which was most visible for the refugee designations Germany, Austria, and Sweden, was associated with a considerable drop in natives’ openness toward refugees. The findings demonstrate the importance to take a dynamic perspective when examining recent hostility toward refugees. While time-stable differences between countries helped little to explain such attitudes, changes within countries over the four years of investigation had a significant impact. Static perspectives on foreigner shares ignore the importance 
-
-Attitudes toward Refugees in Contemporary Europe 1327 
-
-of change relative to a certain baseline (Meuleman, Davidov, and Billiet 2009; Newman and Velez 2014). This could be one reason why a substantive body of cross-sectional comparative research does not find a connection between national share of foreigners and attitudes (e.g.,: Sides and Citrin 2007; Stockemer 2016). 
+The flow of refugees into Europe has led to a crisis of solidarity among EUmember states. While Europeans generally seem to support a proportional allocation of asylum seekers (Bansak, Hainmueller, and Hangartner 2017), the results of the present study suggest that natives’ openness toward refugees differs among individuals, among countries, and over time. The number of new asylum applications strongly decreased in all countries after 2016, mainly due to the deal between the EU and Turkey (BBC 2016). But this decrease did not halt the rise in negative attitudes toward refugees in key countries such as Germany, Austria, or Hungary. It rather seemed to be that significant accumulation of foreigners, which was most visible for the refugee designations Germany, Austria, and Sweden, was associated with a considerable drop in natives’ openness toward refugees. The findings demonstrate the importance to take a dynamic perspective when examining recent hostility toward refugees. While time-stable differences between countries helped little to explain such attitudes, changes within countries over the four years of investigation had a significant impact. Static perspectives on foreigner shares ignore the importance of change relative to a certain baseline (Meuleman, Davidov, and Billiet 2009; Newman and Velez 2014). This could be one reason why a substantive body of cross-sectional comparative research does not find a connection between national share of foreigners and attitudes (e.g.,: Sides and Citrin 2007; Stockemer 2016).
 
 Further analyses reveal that conservatives and those who distrust supranational European politics are especially likely to react to strong demographic shifts. In contrast, the association between distrust in national politics and attitudes toward refugees does not seem to depend on actual immigration. This may at least partly be due to the anti-EU framing of the migration issue by many right-wing populist parties in Europe. For example, the former leader of the UK Independence Party, Nigel Farage, stated that the “ _demand for the rapid implementation of a common EU migration and asylum policy [ . . . ] would be wholly unacceptable to a United Kingdom that already has levels of immigration that are too high._ ” (cited in Stockemer et al. 2018, 328) Similarly, the Hungarian Prime Minister Viktor Orbán declared “ _there is no need for a common European migration policy: whoever needs migrants can take them, but don’t force them on us._ ” (ibid.) Part of natives’ attitudes seem to reflect this reasoning. Experiencing foreigner inflow seems to have most impact for attitudes of those skeptical of the EU. Those who do not trust European politics might blame Brussel’s political elites for letting refugee inflow happen in the first place (also see McLaren 2012). Further research could help shedding more light on this interpretation of the present findings. 
 
@@ -407,8 +373,6 @@ Christian Czymara is a postdoctoral researcher at the Department of Social Scien
 3. I assume that effects can only be top-down in a comparative setting, that is, individual-level variables do not directly affect country characteristics. 
 
 4. I use the lmer command of the R package from Bates et al. (2015) to calculate the hierarchical linear models and the very helpful packages of 
-
-Attitudes toward Refugees in Contemporary Europe 1329 
 
 [Lüdecke (2019) for plots and tables. All code is available at https://dx.doi.o](https://dx.doi.org/10.17605/OSF.IO/RPN92) [rg/10.17605/OSF.IO/RPN92.](https://dx.doi.org/10.17605/OSF.IO/RPN92) 
 
@@ -471,8 +435,6 @@ Attitudes toward Refugees in Contemporary Europe 1329
 - Czymara, Christian S. and Alexander W. Schmidt-Catran. 2017. “Refugees Unwelcome? Changes in the Public Acceptance of Immigrants and Refugees in Germany in the Course of Europe’s ‘Immigration Crisis’.” _European Sociological Review_ 33(6):735–51. 
 
 - Dancygier, Rafaela M. and Michael J. Donnelly. 2013. “Sectoral Economies, Economic Contexts, and Attitudes toward Immigration.” _Journal of Politics_ 75(1):17–35. 
-
-Attitudes toward Refugees in Contemporary Europe 1331 
 
 - Davidov,Eldad,BartMeuleman,JaakBilliet,andPeterSchmidt.2008.“ValuesandSupportforImmigration: A Cross-Country Comparison.” _European Sociological Review_ 24(5):583–99. 
 
@@ -559,8 +521,6 @@ Attitudes toward Refugees in Contemporary Europe 1331
 - Schmidt-Catran, Alexander W. and Malcolm Fairbrother. 2016. “The Random Effects in Multilevel Models: Getting Them Wrong and Getting Them Right.” _European Sociological Review_ 32(1):23–38. 
 
 - Schneider, Silke L. 2008. “Anti-Immigrant Attitudes in Europe: Outgroup Size and Perceived Ethnic Threat.” _European Sociological Review_ 24(1):53–67. 
-
-Attitudes toward Refugees in Contemporary Europe 1333 
 
 - Sides, John and Jack Citrin. 2007. “European Opinion about Immigration: The Role of Identities, Interests and Information.” _British Journal of Political Science_ 37(3):477–502. 
 

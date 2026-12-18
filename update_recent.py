@@ -4,7 +4,7 @@ Generate _data/recent.yml for the "Recent" block on the landing page.
 
 Reads _pages/publications.md — the canonical, hand-curated list — and writes
 the newest N *published* peer-reviewed journal articles to _data/recent.yml
-(entries marked "(forthcoming)" or without a "View" link are skipped), which
+(entries marked "(forthcoming)" or without a "Read" or "Published version" link are skipped), which
 _pages/about.md renders. Nothing is duplicated by hand: edit publications.md
 as usual, run this, commit.
 
@@ -42,8 +42,10 @@ for year, entry in entries:
     if not re.fullmatch(r"\d{4}", year):
         continue
 
-    # use whatever the "View" button points to (DOI or other publisher page)
-    link = re.search(r'<a href="(https?://[^"]*)"[^>]*>\s*<i class="fas fa-arrow-up-right-from-square"></i>\s*View</a>', entry)
+    # link to the site's own reading view ("Read") if the paper has one,
+    # otherwise to the "Published version" button (DOI or other publisher page)
+    link = re.search(r'<a href="(/read/\?paper=[^"]*)"[^>]*>\s*<i class="fas fa-book-open"></i>\s*Read</a>', entry) \
+        or re.search(r'<a href="(https?://[^"]*)"[^>]*>\s*<i class="fas fa-arrow-up-right-from-square"></i>\s*(?:Published version|View)</a>', entry)
     if not link:
         continue
     link = link.group(1)

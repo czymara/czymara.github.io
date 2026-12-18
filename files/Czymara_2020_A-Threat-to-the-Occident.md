@@ -1,6 +1,6 @@
 # ‘A Threat to the Occident’? Comparing Human Values of Muslim Immigrants, Christian and Non-religious Natives in Western Europe
 
-Czymara, C. S. & Eisentraut, M. (2020). *Frontiers in Sociology*.
+Czymara, C. S. & Eisentraut, M. (2020). *Frontiers in Sociology*, 5, 538926.
 
 - Published version: https://doi.org/10.3389/fsoc.2020.538926
 - PDF: https://czymara.com/files/Czymara_2020_A-Threat-to-the-Occident.pdf
@@ -9,7 +9,6 @@ Czymara, C. S. & Eisentraut, M. (2020). *Frontiers in Sociology*.
 
 ---
 
-[ORIGINAL RESEARCH](https://www.frontiersin.org/journals/sociology#editorial-board) [published: 23 October 2020](https://www.frontiersin.org/journals/sociology#editorial-board) [doi: 10.3389/fsoc.2020.538926](https://doi.org/10.3389/fsoc.2020.538926) 
 
 A Threat to the Occident? Comparing Human Values of Muslim Immigrants, Christian, and Non-religious Natives in Western Europe 
 
@@ -21,17 +20,11 @@ Edited by: Reinhard Schunck, University of Wuppertal, Germany
 
 Reviewed by: Daniel Seddig, University of Cologne, Germany Michael Windzio, University of Bremen, Germany 
 
-*Correspondence: Christian S. Czymara [christian@czymara.com](mailto:christian@czymara.com) 
-
 Specialty section: This article was submitted to Migration and Society, a section of the journal Frontiers in Sociology 
-
-Received: 28 February 2020 Accepted: 17 September 2020 Published: 23 October 2020 
 
 Citation: 
 
 Czymara CS and Eisentraut M (2020) A Threat to the Occident? Comparing Human Values of Muslim Immigrants, Christian, and Non-religious Natives in 
-
-Western Europe. Front. Sociol. 5:538926. [doi: 10.3389/fsoc.2020.538926](https://doi.org/10.3389/fsoc.2020.538926) 
 
 With a growing Muslim population, many European countries need to integrate Muslims into their societies. One aspect that can hinder successful integration are substantial differences in human values. This is because such values are consequential for attitudes as well as behavior. We compare basic human values between Muslim immigrants and non-Muslim natives in four European countries with distinct immigration histories and integration politics: Belgium, France, Germany, and Sweden. For most insightful comparisons, we contrast values of Muslim immigrants with those of Christian natives as well as those of non-religious natives. We employ data of more than 50,000 individuals based on the first eight waves of the European Social Survey. Our findings reveal significant differences in value priorities between Muslims, Christians and nonreligious individuals in all four countries. Amongst other things, Muslim immigrants score particularly high in conservation values (security and tradition/conformity). At the same time, they also score higher in self-transcendence values (benevolence as well as universalism). While many of these findings are in line with theory and previous research, the higher score in universalism is unexpected. A potential explanation is the combination of religious traditionalism and discrimination experiences. In other words, religious traditions are associated with more conservative views, but being subject to marginalization can still result in an appreciation of equal opportunities. We find only limited support for differences in hedonism. Religiosity correlates with values of tradition/conformity for Muslim immigrants as well as for Christian natives. Thus, accounting for religiosity renders differences in these values between Muslims and other groups statistically insignificant. While most of these findings hold in all countries, differences are most pronounced in Sweden and lower in the other three countries, which is also true after accounting for differences in socio-economic status and religiosity between the three groups. This suggests that a combination of a country’s history of diversity and national integration policies either encourages the convergence of values or leads to a solidification of value differences between groups. We discuss these political and social implications of our findings. 
 
@@ -45,9 +38,7 @@ Keywords: immigration, Muslims, Christians, human values, Europe, religion, inte
 
 Europe is becoming increasingly diverse in terms of religion and ethnicity, including a strong increase of Muslims (Pew Research Center, 2017). Some natives view Muslim fundamentalism as a threat to liberal achievements of Western societies (Helbling, 2014). Some far-right politicians take up public concerns to justify restrictive migration policies (e.g., Kaminski, 2015; Waterfield, 2015). This dynamic does not only influence public opinion (Czymara, 2019) but also gives rise to hate crimes targeted against Muslims, especially after Islamist terror attacks (Borell, 2015). At the same time, some native Europeans consider Muslim fundamentalism as threatening secular norms (Helbling and Traunmüller, 2018). Existing public opinion data suggest that Muslims, on average, score higher on, for example, homonegative (van Den Akker et al., 2013; Jäckle and Wenzelburger, 2015) or Anti-Semitic (Kaplan and Small, 2006; Bevelander and Hjerm, 2015) views compared to other religious groups, and are more likely to hold patriarchal values (Alexander and Welzel, 2011) as well as dismissive attitudes toward gender equality (Diehl et al., 2009). Higher levels of traditionalism (Connor, 2010) or even fundamentalism (Koopmans, 2015) might be an explanation. It seems reasonable to assume that these intertwined conflicts between Muslims, Christians and non-religious groups in Europe lead to differences in worldviews. 
 
-We know little, however, about the distribution of human values of Muslim immigrants in Europe. Human values can either foster or impede the integration of immigrants because (dis-)agreement in worldviews in terms of values is typically regarded consequential regarding peaceful cohabitation within societies. Moreover, human values of natives are directly linked to the perception of immigration and the evaluation of different minorities (Davidov et al., 2019; Eisentraut, 2019). This lack of evidence is striking given that human values are consequential regarding, for example, attitudes toward homosexuality (Kuntz et al., 2015), toward immigration (Davidov and Meuleman, 2012; Eisentraut, 2019) or toward the welfare state (Kulin and Meuleman, 2015), as well as individual well-being (Burr et al., 2011) or behavioral aspects such as alcohol consumption (Schwartz et al., 2001). Previous studies have shown that human values in European societies differ, for example, across age groups (Robinson, 2013) or, to lesser degree, with sex (Schwartz and Rubel, 2005). However, Schwartz and Rubel (2005) report that most variation in human values is not explained by such demographics but by “culture,” understood as differences across countries. We exceed the rather vague culture definition of Schwartz and Rubel (2005) by comparing basic human values across religious and non-religious groups in several European countries. We examine human values of Muslim immigrants in Europe, a group that received only limited attention in the human values literature so far with, first, Christian natives and, second, non-religious natives. The comparison of these three groups will lead to insights into the interplay of immigration and religion in the process of value formation in Europe. This is because, in case Muslim immigrants and Christian 
-
-natives share more values compared to non-religious natives, differences would likely stem from religiosity in general. If, on the other hand, Christian and non-religious natives hold more similar values, general religiosity could be ruled out as an explanation, pointing to specific effects of religion, minority status or carry-over effects of origin societies (Röder, 2015; Soehl, 2017). 
+We know little, however, about the distribution of human values of Muslim immigrants in Europe. Human values can either foster or impede the integration of immigrants because (dis-)agreement in worldviews in terms of values is typically regarded consequential regarding peaceful cohabitation within societies. Moreover, human values of natives are directly linked to the perception of immigration and the evaluation of different minorities (Davidov et al., 2019; Eisentraut, 2019). This lack of evidence is striking given that human values are consequential regarding, for example, attitudes toward homosexuality (Kuntz et al., 2015), toward immigration (Davidov and Meuleman, 2012; Eisentraut, 2019) or toward the welfare state (Kulin and Meuleman, 2015), as well as individual well-being (Burr et al., 2011) or behavioral aspects such as alcohol consumption (Schwartz et al., 2001). Previous studies have shown that human values in European societies differ, for example, across age groups (Robinson, 2013) or, to lesser degree, with sex (Schwartz and Rubel, 2005). However, Schwartz and Rubel (2005) report that most variation in human values is not explained by such demographics but by “culture,” understood as differences across countries. We exceed the rather vague culture definition of Schwartz and Rubel (2005) by comparing basic human values across religious and non-religious groups in several European countries. We examine human values of Muslim immigrants in Europe, a group that received only limited attention in the human values literature so far with, first, Christian natives and, second, non-religious natives. The comparison of these three groups will lead to insights into the interplay of immigration and religion in the process of value formation in Europe. This is because, in case Muslim immigrants and Christian natives share more values compared to non-religious natives, differences would likely stem from religiosity in general. If, on the other hand, Christian and non-religious natives hold more similar values, general religiosity could be ruled out as an explanation, pointing to specific effects of religion, minority status or carry-over effects of origin societies (Röder, 2015; Soehl, 2017).
 
 We test these considerations based on more than 50,000 individuals contained in the European Social Survey. For further insights, we distinguish differences between groups within four European countries with distinct immigration histories and integration politics (Belgium, France, Germany, and Sweden). Moreover, we examine how far potential value differences between groups can be attributed to differences in each group’s level of religiosity or to structural differences in socio-economic characteristics. Given the strong correlation between human values and both attitudes and behavior, conflicting values between social groups impede integration into host societies, ultimately threatening social cohesion within and across European countries. 
 
@@ -146,9 +137,7 @@ while most were refugees or their families (Bevelander and Otterbeck, 2010). Thi
 
 We draw upon pooled data from the first eight waves of the European Social Survey (European Social Survey Cumulative File ESS, 2018) to examine how basic human values distribute across Muslim immigrants and Christian natives in Europe. To capture basic human values, the ESS uses the Portrait Value Questionnaire (PVQ) 21, a modification of the PVQ-40 (Schwartz, 2007). It describes portraits of different people and asks respondents to evaluate how similar this portrait is to them. Each of the five values were measured by two items: universalism by the importance of equality and understanding other people, benevolence by the importance of the well-being of others and loyalty toward friends, conformity by the importance of following rules and behaving properly, tradition by the importance of being modest and following customs and religion, security by the importance of living in secure surroundings and having a strong state that defends its citizens and hedonism by the importance of having a good time and to do things that give pleasure. Responses ranged from 1 (very much like me) to 6 (not like me at all) and were recoded so that high scores indicated a high importance of the value. See **Table 3** for the wording of the items measuring each human value. 
 
-To differentiate the religious denominations, we use the following ESS item: “Do you consider yourself as belonging to any particular religion or denomination?” Using the responses “Islamic” for Muslims and combining “Roman Catholic,” “Protestant,” “Eastern Orthodox,” and “Other Christian denomination” for Christians. We define non-religious individuals as those stating that they do not belong to a religion or denomination at present. To account for religiosity, we draw upon the item “Regardless of whether you belong to a particular religion, how religious would you say you are?” with answers ranging from 0 (“Not at all religious”) to 10 (“Very religious”). Importantly, this question is asked for all 
-
-respondents, including “believers without belonging” (i.e., those that are religious but not part of an official denomination)<sup>4</sup> . In this study, we understand immigrants as first and second generation immigrants (i.e., people with a migration background), while we refer to those without a migration background as natives. We define a migration background as an individual who is herself not born in the country of residence or whose mother or father was not born in this country<sup>5</sup> . 
+To differentiate the religious denominations, we use the following ESS item: “Do you consider yourself as belonging to any particular religion or denomination?” Using the responses “Islamic” for Muslims and combining “Roman Catholic,” “Protestant,” “Eastern Orthodox,” and “Other Christian denomination” for Christians. We define non-religious individuals as those stating that they do not belong to a religion or denomination at present. To account for religiosity, we draw upon the item “Regardless of whether you belong to a particular religion, how religious would you say you are?” with answers ranging from 0 (“Not at all religious”) to 10 (“Very religious”). Importantly, this question is asked for all respondents, including “believers without belonging” (i.e., those that are religious but not part of an official denomination)<sup>4</sup> . In this study, we understand immigrants as first and second generation immigrants (i.e., people with a migration background), while we refer to those without a migration background as natives. We define a migration background as an individual who is herself not born in the country of residence or whose mother or father was not born in this country<sup>5</sup> .
 
 For deeper analysis, we account for differences in socioeconomic status (SES), which we here capture with age and education. We measure a person’s age in years. For education, we use the International Standard Classification of Education (ISCED). **Table 1** gives an overview of the descriptive statistics of these variables for each of the three groups we want to compare in each county. As **Table 1** shows, Muslim immigrants are clearly a minority in each country, their total numbers range from 268 in Sweden to 584 in Germany (which is sufficient for our SEM approach). Furthermore, Sweden is the least religious country of our comparison, with almost 70 percent of our sample of analysis being non-religious natives. In contrast, with more than half of the analyzed sample, Germany has the highest amount of Christian natives. 
 
@@ -221,9 +210,7 @@ Christian natives as well as non-religious natives. However, we also run two add
 
 # Value Differences Between Groups 
 
-Generally, the results of the MGCFA are in line with the Conservation Hypothesis that Muslims and Christians score higher in the conservation values (tradition/conformity and security) compared to non-religious natives as **Table 4** shows. Non-religious people are clearly least associated with the conservation value, which is true throughout all four countries. However, there is also considerable difference between the two religious groups. Islam, in this respect, outperforms Christianity in encouraging traditionalist and conformist values, which is in line with prior research showing higher levels of traditionalism among Muslims compared to Christians in Europe (Connor, 2010; Koopmans, 2015). Second, Muslims seem to value a strong state, as indicated by the high level of agreement with security, which, besides being related to conservation of social and individual order, might also be the result of potentially living under threat in various European contexts. We, thus, also find support for our Muslim Conservation Hypothesis. While the reported differences are statistically significant in all four countries, the high level of agreement to the conservation values 
-
-among Muslims is particularly true for Sweden and somewhat less for France and Belgium. 
+Generally, the results of the MGCFA are in line with the Conservation Hypothesis that Muslims and Christians score higher in the conservation values (tradition/conformity and security) compared to non-religious natives as **Table 4** shows. Non-religious people are clearly least associated with the conservation value, which is true throughout all four countries. However, there is also considerable difference between the two religious groups. Islam, in this respect, outperforms Christianity in encouraging traditionalist and conformist values, which is in line with prior research showing higher levels of traditionalism among Muslims compared to Christians in Europe (Connor, 2010; Koopmans, 2015). Second, Muslims seem to value a strong state, as indicated by the high level of agreement with security, which, besides being related to conservation of social and individual order, might also be the result of potentially living under threat in various European contexts. We, thus, also find support for our Muslim Conservation Hypothesis. While the reported differences are statistically significant in all four countries, the high level of agreement to the conservation values among Muslims is particularly true for Sweden and somewhat less for France and Belgium.
 
 Accounting for the different levels of religiosity, differences between Muslims and Christians in tradition/conformity remain statistically significant only in Sweden, where the effect parameter actually switches its direction (see **Table 5** ). There is no clear pattern regarding security once we control for religiosity. Hence, the idea that the degree of religiosity mediates the association between religion and values only finds limited support in our model. However, one should treat the results of **Tables 5** , **7** with some caution, as the model is somewhat demanding for our data basis<sup>7</sup> (for more information on fit measures and cut-off criteria, see **Table 2** ). What we do find, however, is that religiosity is consistently positively associated with higher levels of tradition/conformity as **Table 6** , which is based on the same model, shows<sup>8</sup> . This is true for all countries and all groups (even those not currently belonging to a religious denomination). Hence, religiosity has a stronger impact on tradition/conformity for some groups than for others. However, the size of this association is not consistent throughout countries: While religiosity has a slightly stronger effect on tradition/conformity for Christians in Belgium and France, its effect is much stronger for Muslims in Germany and Sweden. In contrast to religiosity, **Table 7**<sup>9</sup> shows that the group differences regarding tradition/conformity stay rather robust when controlling for age and education, with the exception of Sweden. Noticeably, this is true although age and education are correlated with tradition/conformity (age positively, education negatively). 
 
@@ -321,32 +308,55 @@ TABLE 3 | Continued
 
 TABLE 4 | Comparison of latent means of values. 
 
-TABLE 5 | Comparisons of latent means of values when controlling for religiosity. 
-
-||Value|Muslims compared<br>to Christians|Muslims compared<br>to non-religious||Value|Muslims compared<br>to Christians|Muslims compared<br>to non-religious|
-|---|---|---|---|---|---|---|---|
-|Belgium|Universalism|+0.113***|+0.156***|Belgium|Universalism|+0.108|−0.039|
-||Benevolence|+0.026|+0.109**||Benevolence|+0.039|−0.103|
-||Tradition/Conf.|+0.106**|+0.448***||Tradition/Conf.|+0.081|+0.003|
-||Security|+0.183***|+0.387***||Security|+0.462**|+0.328**|
-||Hedonism|+0.094*|−0.102*||Hedonism|+0.026|+0.028|
-|France|Universalism|+0.222***|+0.164***|France|Universalism|+0.435***|+0.272*|
-||Benevolence|+0.226***|+0.286***||Benevolence|+0.609***|+0.444**|
-||Tradition/Conf.|+0.079|+0.318***||Tradition/Conf.|+0.109|+0.052|
-||Security|+0.223***|+0.540***||Security|+0.371*|+0.477**|
-||Hedonism|+0.202***|−0.021||Hedonism|+0.314|+0.168|
-|Germany|Universalism|+0.107**|+0.126**|Germany|Universalism|+0.417***|+0.297**|
-||Benevolence|+0.028|+0.056||Benevolence|+0.034|−0.133|
-||Tradition/Conf.|+0.326***|+0.520***||Tradition/Conf.|+0.116|−0.058|
-||Security|+0.201***|+0.275***||Security|+0.105|+0.043|
-||Hedonism|+0.102*|−0.087||Hedonism|−0.100|−0.109|
-|Sweden|Universalism|+0.495***|+0.544***|Sweden|Universalism|+0.281**|+0.172|
-||Benevolence|+0.595***|+0.656***||Benevolence|+0.587***|+0.469***|
-||Tradition/Conf.|+0.490***|+0.701***||Tradition/Conf.|−0.265***|−0.164|
-||Security|+0.932***|+1.040***||Security|+0.480**|+0.609***|
-||Hedonism|+0.406***|+0.273**||Hedonism|+0.924***|+0.767***|
+||Value|Muslims compared<br>to Christians|Muslims compared<br>to non-religious|
+|---|---|---|---|
+|Belgium|Universalism|+0.113***|+0.156***|
+||Benevolence|+0.026|+0.109**|
+||Tradition/Conf.|+0.106**|+0.448***|
+||Security|+0.183***|+0.387***|
+||Hedonism|+0.094*|−0.102*|
+|France|Universalism|+0.222***|+0.164***|
+||Benevolence|+0.226***|+0.286***|
+||Tradition/Conf.|+0.079|+0.318***|
+||Security|+0.223***|+0.540***|
+||Hedonism|+0.202***|−0.021|
+|Germany|Universalism|+0.107**|+0.126**|
+||Benevolence|+0.028|+0.056|
+||Tradition/Conf.|+0.326***|+0.520***|
+||Security|+0.201***|+0.275***|
+||Hedonism|+0.102*|−0.087|
+|Sweden|Universalism|+0.495***|+0.544***|
+||Benevolence|+0.595***|+0.656***|
+||Tradition/Conf.|+0.490***|+0.701***|
+||Security|+0.932***|+1.040***|
+||Hedonism|+0.406***|+0.273**|
 
 *p < 0.05; **p < 0.01; ***p < 0.001. 
+
+TABLE 5 | Comparisons of latent means of values when controlling for religiosity. 
+
+||Value|Muslims compared<br>to Christians|Muslims compared<br>to non-religious|
+|---|---|---|---|
+|Belgium|Universalism|+0.108|−0.039|
+||Benevolence|+0.039|−0.103|
+||Tradition/Conf.|+0.081|+0.003|
+||Security|+0.462**|+0.328**|
+||Hedonism|+0.026|+0.028|
+|France|Universalism|+0.435***|+0.272*|
+||Benevolence|+0.609***|+0.444**|
+||Tradition/Conf.|+0.109|+0.052|
+||Security|+0.371*|+0.477**|
+||Hedonism|+0.314|+0.168|
+|Germany|Universalism|+0.417***|+0.297**|
+||Benevolence|+0.034|−0.133|
+||Tradition/Conf.|+0.116|−0.058|
+||Security|+0.105|+0.043|
+||Hedonism|−0.100|−0.109|
+|Sweden|Universalism|+0.281**|+0.172|
+||Benevolence|+0.587***|+0.469***|
+||Tradition/Conf.|−0.265***|−0.164|
+||Security|+0.480**|+0.609***|
+||Hedonism|+0.924***|+0.767***|
 
 *p < 0.05; **p < 0.01; ***p < 0.001. 
 
@@ -412,9 +422,7 @@ TABLE 7 | Comparisons of latent means of values when controlling for age and edu
 
 *p < 0.05; **p < 0.01; ***p < 0.001. 
 
-speculative at this point, this might stem from own experiences of discrimination coming from being a religious minority in Europe. At least, higher levels of universalism among Muslims can more clearly be explained by discrimination experiences than by religion, as religious people usually score low in universalism (Saroglou et al., 2004; Roccas and Elster, 2013). The higher agreement of Muslims to universalism compared to the other two 
-
-groups is statistically significant in all four countries but, again, most pronounced in Sweden. With the exception of Belgium, this even holds when controlling for religiosity, as **Table 5** shows. The differences regarding universalism between the three groups are robust when controlling for socio-economic status even though there is a significant positive correlation between education and universalism. 
+speculative at this point, this might stem from own experiences of discrimination coming from being a religious minority in Europe. At least, higher levels of universalism among Muslims can more clearly be explained by discrimination experiences than by religion, as religious people usually score low in universalism (Saroglou et al., 2004; Roccas and Elster, 2013). The higher agreement of Muslims to universalism compared to the other two groups is statistically significant in all four countries but, again, most pronounced in Sweden. With the exception of Belgium, this even holds when controlling for religiosity, as **Table 5** shows. The differences regarding universalism between the three groups are robust when controlling for socio-economic status even though there is a significant positive correlation between education and universalism.
 
 The cross-national differences we find are largely in line with the idea that, first, a national tradition of diversity and experience with immigration (as in France and Belgium) is connected to fewer differences in values between groups. A longer tradition of immigration and cohabitation, hence, seems to facilitate the social and normative integration of immigrants. In contrast, differences are usually most pronounced in Sweden, where Muslim presence is a relatively new phenomenon (Bevelander and Otterbeck, 2010). However, the similar results for Germany might be somewhat surprising in this respect, since Germany long hesitated with being ethnically diverse (Ellermann, 2015). This might be explained by national differences in integration politics. Stricter politics, as they are implemented in Germany, are meant to incentivize assimilation and might, thus, lead to a convergence of values between minority groups and the native majority. Hence, a possible explanation is that Muslim immigrants in such contexts invest more into the social and cultural capital (Esser, 2010). Similarly, differences are smaller in France, where there is a relatively rigorous legal separation of church and state (Koopmans, 2013). Notably, France’s laïcité did not result in larger value differences between religious and nonreligious groups compared to the other countries. In contrast, value differences are strongest in Sweden, which has a multicultural integration policy, is generous regarding religious rights (Koopmans, 2013), and has a public that is characterized by relatively high levels of tolerance (Strabac and Listhaug, 2008; Helbling, 2014; Czymara, 2019), which might translate into fewer investments into social and cultural capital of immigrants (Esser, 2010). However, Belgium has a multi-cultural approach to immigrant integration as well (Koopmans, 2013), but shows significantly smaller differences between Muslim immigrants and natives compared to Sweden. Hence, an interplay between historical aspects and current politics might be the key when explaining existing value differences across countries. 
 
@@ -432,9 +440,7 @@ There are indeed significant differences in the distribution of human values amo
 
 Contrary to theoretical expectations, however, Muslim immigrants in our sample agreed more to universalism than non-religious or Christian natives did. One reason for this unexpected finding could be experiences of discrimination and marginalization of Muslim immigrants in Europe. If this argument is true, then the higher agreement of Muslim immigrants to universalism would be the outcome of living under threat and in discrimination. In this case, integration would mean a decrease in the agreement to such values, approaching the levels of non-Muslim natives. While this has to remain speculation for the present study, future research based on longitudinal or time series data could shed more light on potential trends in values. 
 
-Although we see that the differences in values exist in all of the four analyzed countries, they are not all equal in size. We find that, in terms of human values, Muslims differ most strongly from Christians and non-religious natives in Sweden, while these differences are considerably weaker in Belgium, Germany, and France. The cross-national variation in the extent to which human values differ among the three groups can be explained by differences in experiences with religious diversity and ethnic co-existence, and by differences in national integration politics. Belgium and France have the longest national experiences with ethnic and religious diversity, dating back to, at least, the end of their colonial empires. In the case of France, the colonial empire to a large part covered areas with predominantly Muslim populations in Africa and the Middle East, many of which migrated to France after its collapse (Croucher, 2013; Kuru, 2016). In Sweden, in contrast, Muslim presence is just a couple of decades old (Bevelander and Otterbeck, 2010). It seems reasonable to hypothesize that cross-national differences in value gaps between Muslim immigrants and non-Muslim natives are at least in part due to the historical differences in dealing with immigration. However, value gaps in Germany were largely similar to those in Belgium in France. For a long time, Germany did not understand itself as an “immigration country” and it has less experience with integrating ethnic minorities into its host society (Ellermann, 2015). Hence, a national history of ethnic diversity seems to benefit integration outcomes, as France and Belgium 
-
-demonstrate, but does not seem to be a necessary prerequisite, as Germany shows. 
+Although we see that the differences in values exist in all of the four analyzed countries, they are not all equal in size. We find that, in terms of human values, Muslims differ most strongly from Christians and non-religious natives in Sweden, while these differences are considerably weaker in Belgium, Germany, and France. The cross-national variation in the extent to which human values differ among the three groups can be explained by differences in experiences with religious diversity and ethnic co-existence, and by differences in national integration politics. Belgium and France have the longest national experiences with ethnic and religious diversity, dating back to, at least, the end of their colonial empires. In the case of France, the colonial empire to a large part covered areas with predominantly Muslim populations in Africa and the Middle East, many of which migrated to France after its collapse (Croucher, 2013; Kuru, 2016). In Sweden, in contrast, Muslim presence is just a couple of decades old (Bevelander and Otterbeck, 2010). It seems reasonable to hypothesize that cross-national differences in value gaps between Muslim immigrants and non-Muslim natives are at least in part due to the historical differences in dealing with immigration. However, value gaps in Germany were largely similar to those in Belgium in France. For a long time, Germany did not understand itself as an “immigration country” and it has less experience with integrating ethnic minorities into its host society (Ellermann, 2015). Hence, a national history of ethnic diversity seems to benefit integration outcomes, as France and Belgium demonstrate, but does not seem to be a necessary prerequisite, as Germany shows.
 
 Integration politics that target stricter assimilation of ethnic and religious groups should encourage minorities to invest more into the social and cultural capital, ultimately leading values of immigrants to a converge to those of natives (Esser, 2010). Germany and France follow this approach more strongly (Koopmans, 2013). In contrast, Sweden has a very multi-cultural approach to integration, granting immigrants relatively easy access to equal rights and fewer incetintives for assimilation efforts regarding cultural or social capital (ibid). This could also explain why human values of Muslim immigrants and natives differ more in Sweden compared to Germany and France. However, Belgium also follows a multi-cultural approach to immigrant integration (ibid). Yet, value gaps in Belgium are more similar to those in France or Germany than to those in Sweden. Such politics, thus, do not seem to be an obstacle per se according to our data. In sum, neither a national history of diversity nor a country’s integration politics alone are able to perfectly explain differences in human values of Muslim immigrants compared to natives. Our results thus suggest that it is a combination of both aspects that is most likely to be successful. 
 
@@ -626,9 +632,6 @@ CC: conceptualization, data preparation, and writing original draft. ME: method 
 
 **Conflict of Interest:** The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. 
 
-Copyright © 2020 Czymara and Eisentraut. This is an open-access article distributed under the terms of the [Creative](http://creativecommons.org/licenses/by/4.0/) [Commons](http://creativecommons.org/licenses/by/4.0/) [Attribution](http://creativecommons.org/licenses/by/4.0/) [License](http://creativecommons.org/licenses/by/4.0/) (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms. 
-
 [Frontiers in Sociology | www.frontiersin.org](https://www.frontiersin.org/journals/sociology) 
 
-[October 2020 | Volume 5 | Article 538926](https://www.frontiersin.org/journals/sociology#articles) 
-
+[October 2020 | Volume 5 | Article 538926](https://www.frontiersin.org/journals/sociology#articles)

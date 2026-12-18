@@ -1,6 +1,6 @@
 # Do Jihadist Terrorist Attacks Cause Changes in Institutional Trust? A Multi-Site Natural Experiment
 
-Nägel, C., Nivette, A., & Czymara, C. S. (2024). *European Journal of Political Research*.
+Nägel, C., Nivette, A., & Czymara, C. S. (2024). *European Journal of Political Research*, 63, 411–432.
 
 - Published version: https://doi.org/10.1111/1475-6765.12612
 - PDF: https://czymara.com/files/Naegel-Nivette-Czymara_2024_Do%20jihadist%20terrorist%20attacks%20cause%20changes%20in%20institutional%20trust.pdf
@@ -9,8 +9,6 @@ Nägel, C., Nivette, A., & Czymara, C. S. (2024). *European Journal of Political
 
 ---
 
-
-_European Journal of Political Research_ **63** : 411–432, 2024 doi: 10.1111/1475-6765.12612 
 
 # **Do jihadist terrorist attacks cause changes in institutional trust? A multi-site natural experiment** 
 
@@ -28,9 +26,7 @@ CHRISTOF NÄGEL,<sup>1</sup> AMY NIVETTE<sup>2</sup> & CHRISTIAN CZYMARA<sup>3,4
 
 Previous research has examined how terrorist attacks influence a variety of societal outcomes, including public trust in government institutions (Dinesen & Jaeger, 2013; Fenn & Brunton-Smith, 2021; Godefroidt, 2022; Perrin & Smolek, 2009), immigration attitudes (Breton & Eady, 2021; Czymara et al., 2023; Jungkunz et al., 2019; Larsen et al., 2020; Legewie, 2013; Mancosu & Ferrín Pereira, 2021; Nägel & Lutter, 2020), well-being (Coupe, 2017; Metcalfe et al., 2011; Tsai & Venkataramani, 2015) and political behaviour (Balcells & Torrats-Espinosa, 2018; Finseraas et al., 2011; Montalvo, 2011). One of the more consistent findings is the collective increase in support for political institutions following attacks (Godefroidt, 2022; Van Hauwaert & Huber, 2020). Terrorist attacks, particularly those perpetrated by ‘out-group’ members, are expected to motivate collective feelings of angst and ‘activate’ in-group solidarity and support for national institutions (Porat et al., 2019). There is evidence that attacks motivated by Islamic ideology are associated with stronger ‘rally’ effects compared to other ideologies (Godefroidt, 2022). 
 
-> © 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
-
-> This is an open access article under the terms of the Creative [Commons](http://creativecommons.org/licenses/by/4.0/) Attribution License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited. 
+> 
 
 A growing number of studies has taken advantage of the coincidental overlap between the terrorist attack and survey fieldwork to estimate causal effects. This analytical approach, known as unexpected event during survey design (UESD), allows researchers to use the timing of the interview to assign respondents to either treatment (i.e., interviewed after the attack) or control (i.e., interviewed before the attack) group (Muñoz et al., 2020). The unexpected nature of the event means that assignment to treatment and control is exogenous to respondent characteristics, conditional on excludability and ignorability assumptions. 
 
@@ -44,7 +40,7 @@ A meta-analysis of self-conducted natural experiments has some advantages over t
 
 Research generally shows that jihadist terrorist attacks lead to relatively short-term increases in trust in institutions (Dinesen & Jaeger, 2013; Satherley et al., 2021). The explanation for this increase is known as the ‘rally effect’, whereby individuals respond to crises and threats to the in-group with more positive support for political leaders and institutions, reinforcing the political status quo (Van Hauwaert & Huber, 2020). Terrorist attacks, particularly those committed by ‘outgroup’ actors such as Islamic terror groups, generate negative emotional reactions and feelings of uncertainty among the public (Godefroidt, 2022). These cognitive and emotional responses 
 
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+ 
 
 motivate collective coping, increase in-group solidarity and strengthen attachments to national institutions and leaders (Godefroidt, 2022; Perrin & Smolek, 2009; Porat et al., 2019; Schraff, 2020). Rally effects are typically understood as emotional responses to threats as opposed to post hoc evaluations of institutional performance (Schraff, 2020). 
 
@@ -52,7 +48,7 @@ Importantly, the results from studies examining the effects of terrorist attacks
 
 An additional issue that hinders broader conclusions about rally effects is the variation in outcome measures. Studies often aim to capture some form of institutional or political trust, with measures ranging from aggregate scales including trust in parliament/government, politicians, police, and even the United Nations (Arvanitidis et al., 2016), and trust in local, state and federal governments (Perrin & Smolek, 2009), to single-item measures of trust in a government’s ability to handle health crises (Van Hauwaert & Huber, 2020), satisfaction with the current government (Satherley et al., 2021), or support for the current president or prime minister (Holman et al., 2022; Lambert et al., 2011). As a result, it is unclear to what extent rally effects apply to all relevant domestic institutions, such as the police and legal system. One could argue that the rallyeffect implies that government trust is unconditional and does not discriminate between different branches of government or government institutions. Accordingly, we should expect overall increases in trust in domestic institutions. On the other hand, it is plausible to expect variations in the public image of law enforcement institutions after high-profile political events since the police are the most visible representation of government authority (Fleming & McLaughlin, 2012). For example, Fenn and Brunton-Smith (2021) examined a range of domestic and international terrorist attacks on support for the London Metropolitan police and found that only certain Islamic extremist attacks were associated with increases in support following the attacks. While elite messaging following attacks may work to consolidate national unity towards political leaders and institutions (Groeling & Baum, 2008), other institutions, such as the police, may come under increased scrutiny for what are perceived to be failures in preventing or handling the attacks (Thomassen et al., 2014). Conversely, media coverage may become more positive towards the police during periods of terrorist threats (Sela-Shayovitz, 2015). Trust could also be understood to be instrumental (Lee et al., 2022); citizens thus might turn to executive branches of the government because they have the capacity to offer protection against immediate threats. When looking at aggregated measures of trust, these opposing effects between institutions might even cancel each other out. 
 
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+ 
 
 The current study therefore evaluates the effect of jihadist terrorist attacks on both aggregate and disaggregated measures of institutional trust. Since we are interested in the generalisability of the rally-hypothesis, our aim is to study potential heterogenous effects across domestic institutions. 
 
@@ -78,7 +74,7 @@ One issue highlighted in research on terrorist attacks and public opinion is the
 
 We pre-registered our study on OSF on 21 February 2022 [[https://osf.io/zgq2u].](https://osf.io/zgq2u) Some minor deviations were necessary due to miscoding one case study or methodological improvements concerning the analyses. We still report all pre-registered analyses and add the deviations in these instances. A list of these minor deviations can be found in Section A5 in the Appendix in the Supporting Information. 
 
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+ 
 
 ## **Methods and data** 
 
@@ -98,7 +94,7 @@ As outlined in the pre-registration plan, we conducted initial checks to compare
 
 We selected variables for analyses that were included in the core ESS questionnaire. This allowed us to use consistent instruments across attacks. We analyse both aggregated and disaggregated measures of trust in institutions as dependent variables. The aggregated variable trust in institutions consists of four items including trust in _police_ , the _legal system_ , _parliament_ and _politicians_ . Each item is measured on a scale from 0 to 10, whereby 0 means that the respondent has no trust at 
 
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+ 
 
 all in the given institution, and 10 means the respondent has complete trust. For each case study, we constructed a mean scale, which all had acceptable reliability values (Cronbach’s alpha _>_ 0.70 in all cases). We ran these analyses prior to testing any hypothesis to ensure the feasibility of our analysis plan (see Section A1.3 and Table A2 in the Appendix in the Supporting Information). 
 
@@ -114,15 +110,13 @@ Since we utilised four institutional trust variables relevant for our analyses (
 
 ## _Assumptions: Ignorability and excludability_ 
 
-The validity of conclusions drawn from our design hinges on two important causal inference assumptions. (1) _Excludability_ implies that the timing of the interview affects the outcome through © 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
-
-no other channel than the event itself, that is, the exclusion restriction in instrumental variable analysis (Labrecque & Swanson, 2018; Murray, 2006; Stock & Watson, 2007). This assumption can be violated when collateral or simultaneous events occurred, when unrelated time trends are present or the timing of the event itself is endogenous. We followed the literature (Muñoz et al., 2020) and applied the following robustness checks: Examination of pre-existing time trends as well as falsification tests on other units (placebo specifications for the previous ESS round) and on other outcomes (interpersonal trust) were assessed in each case study. (2) The _ignorability_ assumption considers whether the chance of being assigned to either the control or the treatment group is as-good-as-random (Bor et al., 2014; Gangl, 2010; Legewie, 2013; Muñoz et al., 2020). Possible violations include imbalances on observables, reachability, attrition, noncompliance, heterogeneous effects. We conducted balance tests, chose multiple bandwidth selections, adjusted for the covariates listed above, and analysed non-response patterns and placebo treatments in each respective case study. 
+The validity of conclusions drawn from our design hinges on two important causal inference assumptions. (1) _Excludability_ implies that the timing of the interview affects the outcome through no other channel than the event itself, that is, the exclusion restriction in instrumental variable analysis (Labrecque & Swanson, 2018; Murray, 2006; Stock & Watson, 2007). This assumption can be violated when collateral or simultaneous events occurred, when unrelated time trends are present or the timing of the event itself is endogenous. We followed the literature (Muñoz et al., 2020) and applied the following robustness checks: Examination of pre-existing time trends as well as falsification tests on other units (placebo specifications for the previous ESS round) and on other outcomes (interpersonal trust) were assessed in each case study. (2) The _ignorability_ assumption considers whether the chance of being assigned to either the control or the treatment group is as-good-as-random (Bor et al., 2014; Gangl, 2010; Legewie, 2013; Muñoz et al., 2020). Possible violations include imbalances on observables, reachability, attrition, noncompliance, heterogeneous effects. We conducted balance tests, chose multiple bandwidth selections, adjusted for the covariates listed above, and analysed non-response patterns and placebo treatments in each respective case study.
 
 ## _Meta-analysis and meta-regression_ 
 
 We use meta-analytical techniques to examine the distribution of effects over all cases. In these models, effect sizes are nested within case studies. We thus use a multilevel meta-analytical approach to estimate summary effects for each outcome. Multilevel meta-analyses are similar to multilevel models in that it is possible to model sampling variance of each effect size (level 1), variance between effect sizes within each case study (level 2) and variance between case studies (level 3) (Assink & Wibbelink, 2016). The dependent variable in the multilevel metaanalysis is the unstandardised beta coefficient for the treatment effect, and the variance is calculated by squaring the standard error of the effect size (Harrer et al., 2021). As pre-registered, we use a restricted maximum likelihood estimator (REML) and the Knapp–Hartung adjustment for estimating summary effects (Viechtbauer, 2010). REML is generally recommended as an estimator of heterogeneity that provides a balance between ‘unbiasedness and efficiency’ (Langan et al., 2019; Viechtbauer, 2010, p. 291). The Knapp–Hartung adjustment, which accounts for the uncertainty in the estimate of the between-study heterogeneity, is usually recommended in random-effects models since it reduces the chance of type 1 error in small samples (Harrer et al., 2021) We also estimated the _I_<sup>2</sup> statistic for each level, which reflects the percentage of variation that can be attributed to heterogeneity at that level (Cheung, 2019; Higgins, 2003). One limitation of this approach is that it does not capture the correlation in sampling errors (i.e., dependence within case studies) due to the use of the same sample to calculate multiple effects (Harrer et al., 2021). This is problematic since within each case study, our pooled estimates derive from the same data and are therefore dependent by definition. We thus also calculate correlated and hierarchical effects models with robust variance estimation for each summary effect and meta-regression (not pre-registered). Specifically, we define a constant correlation coefficient used in the model (rho = 0.80, since there are only small differences between models and we assume the correlations to be large), which is then used to calculate the variance-covariance matrix for each case study (Harrer et al., 2021). We use the bias-reduced linearisation method (‘CR2’) recommended for small samples to calculate the confidence intervals and _p_ -values (Tipton & Pustejovsky, 2015). Here we present both the pre-registered and robust meta-analytic results. 
 
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+ 
 
 Previous studies that synthesised effects of different terrorist attacks employed standard regression techniques to draw overall conclusions (e.g., Giani, 2021; Peri et al., 2021; Turkoglu & Chadefaux, 2022). We believe meta-analyses are preferable for answering our specific research question for the following two reasons: (1) Each terrorist attack should be considered a unique case study, which might affect political attitudes differently depending on the specific context. As such, meta-analyses are the appropriate tool to synthesise effects from different (case) studies. Prior research has indicated that positive rally effects could be driven largely by single and potentially exceptionable cases (Godefroidt, 2022). A meta-analytical approach allows one to evaluate each case study separately using multiple specifications and then pool analyses while accounting for dependence between and within each case study. While other researchers (e.g., Nussio, Böhmelt, & Bove, 2021), also include an analysis by terrorist attack, to avoid the problem of ‘outlier’ cases or opposing effects cancelling each other out, conceptually framing each attack as unique natural experiment, makes it reasonable that pooled results should always be compared to disaggregated findings since terror attacks are idiosyncratic by nature. (2) On a similar note, if each terrorist attack is considered to be a unique case study, it is clear that causal inference assumptions need to be tested for each respective case study. This means that the placebo and assumptions checks recommended by Muñoz et al. (2020) have to be tested for each individual case study – as each case study constitutes a natural experiment in its own right. Finally, using a meta-analysis to synthesise results conveniently allows researchers to calculate an effect size that summarises a large number of assumption checks (e.g., different bandwidth choices, different outcomes, baseline models and models with controls). 
 
@@ -132,7 +126,7 @@ To ensure the feasibility of each individual case study, we analysed non-respons
 
 The upper panel in Figure 1 shows the results of an imbalance analysis (Ferrín et al., 2020; Legewie, 2013; Mancosu & Ferrín Pereira, 2021; Rubin, 2001), which assesses whether the respondents in the pre- and post-intervention groups are sufficiently comparable regarding our included exogenous covariates. The x-axis provides the standardised difference in means and the y-axis provides the variance ratio of the covariates age, education years, gender and household net income. Different shapes correspond to the respective covariate while the colours indicate the affiliation to the respective case study. The box in the middle of the image is the ‘Rubin’s threshold’ illustrating the acceptable limit of imbalance. The absolute standardised difference in means should not exceed 0.25 and the variance ratio should be between 0.5 and 2. Case studies 1 (age), 3 (household net income), 4 (household net income) and 5 (Ethnic Minority) show problematic 
 
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+ 
 
 ![Figure 1](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-1.png)
 
@@ -140,7 +134,7 @@ _Figure 1._ Lower pattern shows number of respondents before and after each terr
 
 values. These could be due to reachability issues, reduced sample size (e.g., Case study 1), or random processes. Controlling for these covariates thus increases confidence in the assumption that the design can be considered (quasi-) experimental and that the assignment to pre- or postintervention groups is essentially exogenous. 
 
-> © 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+> 
 
 ## **Effects of terror attacks on institutional trust** 
 
@@ -160,38 +154,19 @@ Since effects can be positive or negative, we used the absolute value of the eff
 
 Figure 4. Meta regression results with bandwidth as moderator. [Colour ﬁgure can be viewed at wileyonlinelibrary.com]
 
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+ 
 
 ![Figure 2](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-2.png)
 
 _Figure 2._ Baseline results for all case studies. [Colour figure can be viewed at wileyonlinelibrary.com] 
 
-> © 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+> 
 
 ![Figure 3](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-3.png)
 
 _Figure 3._ Results from multilevel meta-analysis. Panel a presents the summary effects estimated using the threelevel mixed effects meta-analytical model. Panel b presents the summary effects using the CHE with robust variance estimator model. [Colour figure can be viewed at wileyonlinelibrary.com] 
 
-> © 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
-
-14756765, 2024, 2, Downloaded from https://ejpr.onlinelibrary.wiley.com/doi/10.1111/1475-6765.12612 by Cochrane Israel, Wiley Online Library on [05/04/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License 
-
-|at|arch.|
-|---|---|
-|viewed|olitical Rese|
-|be|m for P|
-|i<br>can|onsortiu|
-|figure|uropean C|
-|[Colour|n behalf of E|
-|moderator.|Wiley & Sons Ltd o|
-|as|ohn|
-|bandwidth|_h_published by J|
-|with|_al Researc_|
-|results|_nal of Politic_|
-|regression<br>.com]|. _European Jour_|
-|Meta<br>ibrary|Authors|
-|_4._ <br>nlinel|023 The|
-|_Figure_<br>wileyo|© 2|
+> 
 
 ## _Post hoc assumption checks_ 
 
@@ -207,7 +182,7 @@ Finally, we deleted all respondents from the analyses who were interviewed on th
 
 We also **conducted** some exploratory analyses that we did not pre-register. In these analyses, we primarily investigate whether the results vary by geographical and socio-political context. Following Turkoglu and Chadefaux (2022), we assume that countries in civil conflict, defined by Gleditsch et al (2002), might generally experience terrorist attacks more frequently. Accordingly, an attack in Russia or Israel could be perceived differently from an attack in an EU country. This threatens the Stable Unit Treatment Value Assumption (SUTVA) because respondents might not have been exposed to the treatment similarly, or in other words, ‘treatment’ might not mean the same for respondents in countries with and without civil conflict. We explored three different questions to test whether the presence of civil conflict influences our conclusions drawn from the results: (1) Do the results change when we exclude the Russian case studies? (2) Do the results change when we exclude the Israeli case studies? And finally, (3) do the results change if we exclude both the Russian and Israeli case studies? As can be seen in Section A4 in the Appendix 
 
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+ 
 
 in the Supporting Information, the answer to all three questions is ‘No’. If anything, excluding the Russian case studies leads to an unstandardised beta coefficient of 0.362 for the trust in parliament outcome with _p_ = 0.069, which, however, does not meet our pre-defined inference criterion. 
 
@@ -221,7 +196,7 @@ In this study, we applied multilevel meta-analytic techniques on a set of eight 
 
 All other individual case studies provide rather mixed results between outcomes. For example, the murder of Theo Van Gogh in 2004 has been the subject of a considerable number of previous quasi-experimental studies (Boomgaarden & de Vreese, 2007; Das et al., 2009; Finseraas et al., 2011; Gautier et al., 2009), including studies investigating potential ‘rally effects’ (Peri et al., 2021). Surprisingly, Peri et al. focus, among some other outcomes like attitudes toward immigrants, on ‘trust in the parliament’ while not considering most of the other institutional trust outcomes that could, theoretically, also be affected. Our results in Figure 2 show that ‘trust in the parliament’ is the only institutional trust outcome that consistently shows positive effects within this case study. The focus on one particular outcome can mask heterogeneity in effects on theoretically related outcomes, and lead to type 1 errors. This also raises the question on what exactly people are supposed to rally around. Outcomes used in previous studies vary widely, and it is not clear for which institutions we can expect consistent rally-effects, which might be subjected to more 
 
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+ 
 
 scrutiny, or which may not be affected at all by terrorist attacks. As our results show, differences in the effects between outcomes illustrate that the reality of findings is much less clear than previous research made it appear.<sup>6</sup> 
 
@@ -233,7 +208,7 @@ On the one hand, our results are conflicting with a large number of previous stu
 
 Relatedly, our findings have relevance for a policy-oriented audience. Following the diversionary theory of war, unpopular leaders can use crises such as the threat of terrorists from abroad to divert the public’s attention from dissatisfaction with their rule, strengthen their political prowess through the rally effect (Tir, 2010), and enforce policies which are undesirable under other circumstances (Eichenberg & Stoll, 2003). Given that our study reveals very limited evidence that people ‘rally’ around political leaders and administrations after the Jihadist terrorist attacks in our sample, enforcing questionable policies like increasing security budgets might meet public backlash in these circumstances after all. Just like researchers, policy makers should not take rallyeffects for granted. This applies similarly to law enforcement institutions, which might even be put under closer societal scrutiny as the negative net effect of the meta-analyses and the case study in Moscow imply. The public, on the other hand, should be wary that security crises can be seized and exploited politically. 
 
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+ 
 
 Of course, absence of evidence is not evidence of absence, and our null effects might be due to idiosyncrasies and limitations of our design. Additionally, comparing different terrorist attacks in different countries to identify overall effects rests on strong assumptions since terrorist attacks are unique and difficult to compare between cultural, and socio-political contexts. For instance, two attacks each happened in Israel, Russia and France, and one in the Netherlands and in Germany (see Table A1 in the Appendix in the Supporting Information for an overview and Section A1.2 in the Appendix in the Supporting Information for a detailed background on each attack). There are important differences between these cases. First, the number of fatalities ranges from one to 37. Second, while the attacks on the editorial team of Charlie Hebdo lead to the global _Je suis Charlie_ -movement, there are almost no media reports on the attack in Chechnya in 2008 (see pages 5 f. in the Supporting Information). Third, national exposure to terrorism differs between the investigated countries. While Israel has suffered countless terror attacks, especially since the Second Intifada starting in late 2000, the European countries witnessed major Islamist terrorist attacks mostly from 2015 on. Accordingly, prior studies report that terrorism has stronger effects on political trust in Israel (Godefroidt, 2022). Fourth, the political climate differs across cases. While political elites in France tend to use more anti-immigration rhetoric, elites in Germany and the Netherlands tend to be more balanced (Czymara, 2020). Such political discourses are important because they can contribute to ethnic boundary making (Wimmer, 2008) and thereby emphasise the distinction between the national in- and out-groups. Fifth, the motivations differed between cases. While all attacks were conducted by religious fundamentalists, the attacks in Israel and Russia also have a geopolitical background, while the Charlie Hebdo attacks and the Van Gogh murder particularly targeted vocal critics of Islam. Finally, the attack in Chechnya differs from the others by the fact that the victims were not from the Russian ethnic majority population but members of the Chechen community. 
 
@@ -241,7 +216,7 @@ However, the strength of our design lies particularly in considering each case s
 
 We urge researchers not to put too much confidence in individual natural experiments but rather to include their findings in meta-analyses. While natural experiments are praised for ‘maximizing’ 
 
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+ 
 
 external validity, it should be clear that one natural experiment is still a case study of one particular moment in time. 
 
@@ -275,7 +250,7 @@ Supporting Information
 
 4. To test whether our results might be due to design choices, we assessed several pre-registered and nonpreregistered changes in the design of the study. 
 
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+ 
 
 5. We also pre-registered to include another possible case study involving a ‘terrorist’ attack in Kongsberg, Norway in October 2021. We have not done so since (1) the data had not been published before submission, (2) the case is not included in the GTD and (3) there has been doubt on whether the attack was actually a Jihadist terror strike or a since the perpetrator has a history of mental illness and no clear connection to any terrorist organisation https://tinyurl.com/4kbf7td8 
 
@@ -313,7 +288,7 @@ Supporting Information
 
 - Eichenberg, R. C., & Stoll, R. (2003). Representing defense: Democratic control of the defense budget in the United States and Western Europe. _Journal of Conflict Resolution_ , _47_ (4), 399–422. [https://doi.org/10.1177/](https://doi.org/10.1177/0022002703254477) [0022002703254477](https://doi.org/10.1177/0022002703254477) 
 
-   - © 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+   - 
 
 - Epifanio, M., Giani, M., & Ivandic, R. (2023). Wait and see? Public opinion dynamics after terrorist attacks. _The Journal of Politics_ , _723978_ [. https://doi.org/10.1086/723978](https://doi.org/10.1086/723978) 
 
@@ -363,7 +338,7 @@ Supporting Information
 
 - Larsen, E. G., Cutts, D., & Goodwin, M. J. (2020). Do terrorist attacks feed populist Eurosceptics? Evidence from two comparative quasi-experiments. _European Journal of Political Research_ , _59_ (1), 182–205. https://doi.org/10.1111/1475-6765.12342 
 
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+ 
 
 - Lee, S., Callahan, J., & Kwak, D. H. (2022). Normative vs. Instrumental model of police legitimacy: Examining the mediation effects of fear of sanction. _International Journal of Comparative and Applied Criminal Justice_ , 1–18. https://doi.org/10.1080/01924036.2022.2115523 
 
@@ -407,7 +382,7 @@ Supporting Information
 
 - Thomassen, G., Strype, J., & Egge, M. (2014). Trust no matter what? Citizens’ perception of the police 1 year after the terror attacks in Norway. _Policing_ , _8_ [(1), 79–87. https://doi.org/10.1093/police/pat032](https://doi.org/10.1093/police/pat032) 
 
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+ 
 
 - Tipton, E., & Pustejovsky, J. E. (2015). Small-sample adjustments for tests of moderators and model fit using robust variance estimation in meta-regression. _Journal of Educational and Behavioral Statistics_ , _40_ (6), [604–634. https://doi.org/10.3102/1076998615606099](https://doi.org/10.3102/1076998615606099) 
 
@@ -425,6 +400,3 @@ Supporting Information
 
 - Wollebæk, D., Enjolras, B., Steen-Johnsen, K., & Ødegård, G. (2012). After Utøya: How a high-trust society reacts to terror—Trust and civic engagement in the aftermath of July 22. _PS: Political Science & Politics_ , _45_ (1), 32–37. https://doi.org/10.1017/S1049096511001806 
 
-_Address for correspondence_ : Amy Nivette, Department of Sociology, Utrecht University, Padualaan 14, 3584 CH Utrecht, The Netherlands; Email: a.e.nivette@uu.nl 
-
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research.

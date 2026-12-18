@@ -1,6 +1,6 @@
 # Mass Media and Concerns about Immigration in Germany in the 21st Century: Individual-Level Evidence over 15 Years
 
-Czymara, C. S. & Dochow, S. (2018). *European Sociological Review*.
+Czymara, C. S. & Dochow, S. (2018). *European Sociological Review*, 34(4), 381–401.
 
 - Published version: https://doi.org/10.1093/esr/jcy019
 - PDF: https://czymara.com/files/Czymara_2018_Mass-Media-and-Concerns-about-Immigration-in-Germany.pdf
@@ -9,7 +9,6 @@ Czymara, C. S. & Dochow, S. (2018). *European Sociological Review*.
 
 ---
 
-European Sociological Review, 2018, Vol. 34, No. 4, 381–401 doi: 10.1093/esr/jcy019 Advance Access Publication Date: 29 June 2018 Original Article 
 
 # Mass Media and Concerns about Immigration in Germany in the 21st Century: Individual-Level Evidence over 15 Years 
 
@@ -19,21 +18,13 @@ European Sociological Review, 2018, Vol. 34, No. 4, 381–401 doi: 10.1093/esr/j
 
 > 2Bremen International Graduate School of Social Sciences, University of Bremen, Mary-SomervilleStraße 9, Bremen 28359, Germany 
 
-*Corresponding author. Email: christian@czymara.com †Both the authors contributed equally to this work. 
-
-Submitted September 2017; revised May 2018; accepted May 2018 
-
 ### Abstract 
 
 Mass media has long been discussed as an essential determinant of the threat perceptions leading to anti-immigration attitudes. The field of empirical research on such media effects is still comparatively young, however, and lacks studies examining precise measures of the media environment an individual is likely to be actually exposed to. We employ a nuanced research design which analyses individual differences in the yearly levels of both media salience and attitudes in panel data of 25,000 persons, who were at least interviewed twice, and a time span over 15 years, from 2001 to 2015. We find a substantive and stable positive effect: comparing periods of vivid discussions with times where the issue was hardly discussed in the German media results in an increase in the predicted probability of being very concerned by about 13 percentage points. Deeper investigations reveal that the media effect is most potent for individuals living in areas with lower share of ethnic minorities and for those with lower education or conservative ideology, stressing the importance of individual receptiveness. In sum, our findings strengthen the line of reasoning stressing the importance of discursive influences on public opinion and cast doubt on the argument that threat perceptions stem primarily from the size of ethnic out-groups. 
 
 ### Introduction 
 
-Immigration is a re-occurring, hotly debated topic in most European countries. The past 2 years are examples with lively debates on rising numbers of migrants and refugees, immigrant integration, and terror attacks, accompanied by various, large-scale anti-immigration protests. We investigate the fluctuations of media reporting on immigration and its impact on individual concerns about 
-
-this issue on the example of Germany, investigating very extensive and rich data. We combine about 26,000 news articles from four major German newspapers and news magazines with panel data of 25,773 unique individuals in total and a time span of 15years. Because we rely on yearly measures over a long time span, our period of investigation covers individual attitudinal reactions to various and diverse discursive triggers, enabling us to make more generalizable inferences about the relationship between media reporting and public opinion. 
-
-> VC The Author(s) 2018. Published by Oxford University Press. All rights reserved. For permissions, please e-mail: journals.permissions@oup.com 
+Immigration is a re-occurring, hotly debated topic in most European countries. The past 2 years are examples with lively debates on rising numbers of migrants and refugees, immigrant integration, and terror attacks, accompanied by various, large-scale anti-immigration protests. We investigate the fluctuations of media reporting on immigration and its impact on individual concerns about this issue on the example of Germany, investigating very extensive and rich data. We combine about 26,000 news articles from four major German newspapers and news magazines with panel data of 25,773 unique individuals in total and a time span of 15years. Because we rely on yearly measures over a long time span, our period of investigation covers individual attitudinal reactions to various and diverse discursive triggers, enabling us to make more generalizable inferences about the relationship between media reporting and public opinion.
 
 In search for contextual explanations of immigration attitudes, many sociological studies in the tradition of the group threat-paradigm (Quillian, 1995) explain attitudes towards ethnic minorities and immigration with objective demographics like the share of immigrants in a country, arguing that the presence of a sizeable ethnic minority leads to competition for different resources which, in turn, leads to negative sentiments towards this out-group (for an overview, see Ceobanu and Escandell, 2010). However, this reasoning has been challenged by scholars who found that threat perceptions are only loosely connected to objective immigration rates (Semyonov et al., 2004; Sides and Citrin, 2007; PottieSherman and Wilkes, 2017). From this perspective, it is not surprising that objective demographics often fail to be reliable predictors of migration-related attitudes (Hainmueller and Hopkins, 2014: p. 231). 
 
@@ -41,17 +32,13 @@ Therefore, it is important to empirically assess other contextual explanations f
 
 We contribute to this growing field by employing a design which offers a very fine-grained view on the relationship between mass media and individual attitudes. To the best of our knowledge, we are the first to investigate how the same ethnic majority individuals change their opinion when going through periods of differing levels of media attention on the immigration issue (media salience), fluctuating on a daily level. In contrast to previous research, our design also accounts for individual unobserved heterogeneity which might bias the relationship between media presence of immigrationrelated news and concerns about immigration. 
 
-Subsequently, we also investigate under which conditions effects of frequent media reporting are particularly potent. We distinguish two sets of moderators: (i) contextual aspects, stressing the importance of the local opportunity structure for first-hand experiences (Voci and Hewstone, 2003) and (ii) personal characteristics, 
-
-identifying who is more prone to media effects (cf. Ward and Masgoret, 2006). 
+Subsequently, we also investigate under which conditions effects of frequent media reporting are particularly potent. We distinguish two sets of moderators: (i) contextual aspects, stressing the importance of the local opportunity structure for first-hand experiences (Voci and Hewstone, 2003) and (ii) personal characteristics, identifying who is more prone to media effects (cf. Ward and Masgoret, 2006).
 
 Germany is a very interesting case to study because it has been among the most popular destination countries in Europe since the turn of the millennium<sup>1</sup> and, accordingly, has an increasingly diverse ethnic composition.<sup>2</sup> The media attention on immigration and integration, on the other hand, has fluctuated considerably (Boomgaarden and Vliegenthart, 2009). This is related to certain events such as the reform of the German immigration policy in 2005 (Bauder, 2008), several Islamist terrorist attacks in Europe (Legewie, 2013), and the emergence of the antiimmigration PEGIDA protests in 2014. Moreover, Germany has been the most important country of destination for refugees in Europe in the course of the so-called immigration crisis (Connor, 2016). Violent acts performed by individuals reported as refugees (Czymara and Schmidt-Catran, 2017) as well as performed against refugees (Ja¨ckle and Ko¨nig, 2017) both lead to significant levels of media attention and started extensive national debates. Mass media will hence continue to play an important role in the formation of public opinion on immigration in the in the foreseeable future. 
 
 ### Mass Media as a Source of Perceived Threat: Theory and Previous Research 
 
-International migration, immigrant integration, and their social consequences are complex, multifaceted phenomena, hardly assessable by single individuals. This gives mass media considerable leeway in shaping individual opinion because they are one of the main sources providing information exceeding personal experiences (Blumer, 1958; McLaren, Boomgaarden and Vliegenthart, 2017). Moreover, the media can potentially transform the uncertainty surrounding immigrationrelated issues into threatening stereotypes (Esses, Medianu and Lawson, 2013).<sup>3</sup> Even without directly evoking negative stereotypes, increasing the visibility of immigration topics in public discourse heightens the attention given to such topics and makes information related to migration accessible in people’s minds. Issue salience hence sets the terms by which the topic is evaluated, a process called priming in communication sciences (Iyengar and Kinder, 2010: p. 63 ff., also see Zaller, 1992). Similarly, the agenda-setting approach argues that issue salience transfers ‘from the mass media’s pictures of the world to those in our heads’ (McCombs and Ghanem, 2001: p. 67). In other words, what is prominent and important in the media becomes prominent in the audience. This can be reinforced further when different media outlets decide to copy what is newsworthy and 
-
-what is not, also referred to as intermedia agenda-setting (McCombs and Ghanem, 2001). Both priming and agendasetting should lead to an increased awareness of the immigration topic for natives, which can raise anti-migration sentiments or feelings of anxiety in the individual. 
+International migration, immigrant integration, and their social consequences are complex, multifaceted phenomena, hardly assessable by single individuals. This gives mass media considerable leeway in shaping individual opinion because they are one of the main sources providing information exceeding personal experiences (Blumer, 1958; McLaren, Boomgaarden and Vliegenthart, 2017). Moreover, the media can potentially transform the uncertainty surrounding immigrationrelated issues into threatening stereotypes (Esses, Medianu and Lawson, 2013).<sup>3</sup> Even without directly evoking negative stereotypes, increasing the visibility of immigration topics in public discourse heightens the attention given to such topics and makes information related to migration accessible in people’s minds. Issue salience hence sets the terms by which the topic is evaluated, a process called priming in communication sciences (Iyengar and Kinder, 2010: p. 63 ff., also see Zaller, 1992). Similarly, the agenda-setting approach argues that issue salience transfers ‘from the mass media’s pictures of the world to those in our heads’ (McCombs and Ghanem, 2001: p. 67). In other words, what is prominent and important in the media becomes prominent in the audience. This can be reinforced further when different media outlets decide to copy what is newsworthy and what is not, also referred to as intermedia agenda-setting (McCombs and Ghanem, 2001). Both priming and agendasetting should lead to an increased awareness of the immigration topic for natives, which can raise anti-migration sentiments or feelings of anxiety in the individual.
 
 Moreover, effects of media reports are not limited to direct consumers. Rather, mass media shape the information environment and the public discourses at large. The information reported in certain outlets is not only picked up by other outlets but also disseminates within the public through indirect channels such as interpersonal communication (Schmitt-Beck, 2003, also see: Boomgaarden and Vliegenthart, 2009; Schlueter and Davidov, 2013; Van Klingeren et al., 2015). 
 
@@ -83,9 +70,7 @@ Hypothesis 2: The negative effect of media salience as postulated in Hypothesis 
 
 We furthermore hypothesize that the effect of media salience depends on personal characteristics. First, preferences of certain parties signal a more liberal or a more conservative ideological disposition, affecting the receptiveness to certain political information. Because of their political predisposition, natives who prefer more liberal parties should be less receptive to negative discursive triggers than those who prefer more conservative parties. In the German parliament, the Green and, arguably, the Left Party are more liberal, the Social Democrats are centre-liberal, and the Free Democrats as well as the Christian Democrats are centre-conservative. 
 
-Hypothesis 3: The negative effect of media salience postulated in Hypothesis 1 is weaker (stronger) for 
-
-natives who identify with more liberal (conservative) parties. (Party-Hypothesis) 
+Hypothesis 3: The negative effect of media salience postulated in Hypothesis 1 is weaker (stronger) for natives who identify with more liberal (conservative) parties. (Party-Hypothesis)
 
 Finally, we hypothesize that natives with higher education are less vulnerable to media effects. This is because we assume that natives with higher education not only exhibit a more differentiated worldview in general (cf. Hainmueller and Hiscox, 2007) but that they are also more likely to take the ambivalence and complexity of most political information into account. Assuming that education is a proxy for political knowledge, it furthermore determines motivation and ability to evaluate political information against previously stored information (Zaller, 1992; Schemer, 2012; Bechtel et al., 2015). 
 
@@ -97,9 +82,7 @@ We use the German Socio-Economic Panel (GSOEP), an annual, household-based long-
 
 #### Dependent Variable: Concerns about Immigration 
 
-Respondents are asked to rate how much they are concerned about certain topics in each year, including immigration to Germany on a three-point scale. We use a dichotomized version for our main analyses (0: ‘not concerned’ or ‘somewhat concerned’, 1: ‘very concerned’; for similar procedure see, e.g., Lancee and PardosPrado, 2013; Lancee and Schaeffer, 2015) and the ordinal variable for robustness checks. This item is likely to capture a combination of two things: a negative evaluation of immigration and individual salience of immigration issue. According to Wlezien (2005), concern measures capture the importance of issues as well as whether these issues are perceived as problematic (also see Lancee and Pardos-Prado, 2013: p. 116; PardosPrado, Lancee, and Sagarzazu, 2014: p. 855, Lancee and Schaeffer, 2015: p. 9). Hence, our dependent variable measures whether respondents express an opinion that is both negative and salient. Since our main explanatory variable is capturing macro-level issue salience, the relationship between our treatment and our outcome can theoretically be decomposed into the associations 
-
-between, first, salience in the media and salience for (direct or indirect) consumers and, second, into the effect of media salience on negative opinions. While the latter, in our view, is especially interesting, the GSOEP unfortunately does not offer the possibility to disentangle both concepts empirically. However, the outcome is related to well-established predictors of negative attitudes towards immigration (see Online Appendix O1). Independent of the conceptual shortcoming, we understand threat perceptions to be the theoretical mechanism relating media salience and individual concerns, analogous to Lancee and Pardos-Prado (2013). 
+Respondents are asked to rate how much they are concerned about certain topics in each year, including immigration to Germany on a three-point scale. We use a dichotomized version for our main analyses (0: ‘not concerned’ or ‘somewhat concerned’, 1: ‘very concerned’; for similar procedure see, e.g., Lancee and PardosPrado, 2013; Lancee and Schaeffer, 2015) and the ordinal variable for robustness checks. This item is likely to capture a combination of two things: a negative evaluation of immigration and individual salience of immigration issue. According to Wlezien (2005), concern measures capture the importance of issues as well as whether these issues are perceived as problematic (also see Lancee and Pardos-Prado, 2013: p. 116; PardosPrado, Lancee, and Sagarzazu, 2014: p. 855, Lancee and Schaeffer, 2015: p. 9). Hence, our dependent variable measures whether respondents express an opinion that is both negative and salient. Since our main explanatory variable is capturing macro-level issue salience, the relationship between our treatment and our outcome can theoretically be decomposed into the associations between, first, salience in the media and salience for (direct or indirect) consumers and, second, into the effect of media salience on negative opinions. While the latter, in our view, is especially interesting, the GSOEP unfortunately does not offer the possibility to disentangle both concepts empirically. However, the outcome is related to well-established predictors of negative attitudes towards immigration (see Online Appendix O1). Independent of the conceptual shortcoming, we understand threat perceptions to be the theoretical mechanism relating media salience and individual concerns, analogous to Lancee and Pardos-Prado (2013).
 
 #### Media Salience of Immigration-related Issues 
 
@@ -161,9 +144,7 @@ From late summer 2015 on, Europe faced a strong increase in immigration and asyl
 
 Hence, the information environment our media measure is meant to capture fluctuates strongly, encompassing a heterogeneous set of different discourses and aspects of the immigration issue. 
 
-Looking at the association between our media salience factor and individual immigration concerns, we clearly see a similar trend, shown in Figure 3: the trajectories of concerns about immigration (upper panel) and of our media salience factor (lower panel) apparently show similar patterns. This means that respondents were more likely to show higher concerns about immigration when they were interviewed on days with high media salience.<sup>14</sup> This lends initial support to the Issue Salience-Hypothesis, although some debates (in terms of 
-
-peaks in the time series) seem to be more influential than others. In the following, we put this relationship more rigorously to the test. 
+Looking at the association between our media salience factor and individual immigration concerns, we clearly see a similar trend, shown in Figure 3: the trajectories of concerns about immigration (upper panel) and of our media salience factor (lower panel) apparently show similar patterns. This means that respondents were more likely to show higher concerns about immigration when they were interviewed on days with high media salience.<sup>14</sup> This lends initial support to the Issue Salience-Hypothesis, although some debates (in terms of peaks in the time series) seem to be more influential than others. In the following, we put this relationship more rigorously to the test.
 
 The upper panel of Figure 3 also shows the number of interviews per day. It clearly decreases over the year, with very few interviews taking place during the end of each year and in January. Hence, debates happening during these times are unfortunately hardly covered in our analysis. The light grey dots in the lower panel of Figure 3 represent the raw media salience including days when no interviews took place to capture actual trends in media salience. 
 
@@ -183,9 +164,7 @@ Mind that the substantial association between media salience and worries may par
 
 #### Who Is Prone to Media-induced Concerns? 
 
-To investigate the conditionality of the media salience effect, we interact the variable with the share of 
-
-foreigners on the district level, controlling for all context characteristics discussed above (see Table A2). The emerging pattern depicted in Figure 4 clearly supports our reasoning: the marginal effect of media salience (y-axis) gets substantially smaller as the percentage of foreigners in one’s district increases. This means the concern increasing effect of media salience is most substantial for inhabitants of areas with a relatively small to medium share of foreigners. Since the ethnic composition of one’s district is a rather stable characteristic in our data, the interaction effect is likely primarily due to the within-variation of the media salience variable. Our results support Information Substitution-Hypothesis, proposing that obtaining information about immigrants from contextual sources prevents fears caused by increasing media attention. One should note, however, that the effect of media salience is still statistically larger than 0 also for individuals living in districts with many 
+To investigate the conditionality of the media salience effect, we interact the variable with the share of foreigners on the district level, controlling for all context characteristics discussed above (see Table A2). The emerging pattern depicted in Figure 4 clearly supports our reasoning: the marginal effect of media salience (y-axis) gets substantially smaller as the percentage of foreigners in one’s district increases. This means the concern increasing effect of media salience is most substantial for inhabitants of areas with a relatively small to medium share of foreigners. Since the ethnic composition of one’s district is a rather stable characteristic in our data, the interaction effect is likely primarily due to the within-variation of the media salience variable. Our results support Information Substitution-Hypothesis, proposing that obtaining information about immigrants from contextual sources prevents fears caused by increasing media attention. One should note, however, that the effect of media salience is still statistically larger than 0 also for individuals living in districts with many
 
 Table 1. Panel Fixed-Effects Linear Probability Models of effect of media salience on concerns about immigration, and effect heterogeneity by education and party 
 
@@ -275,30 +254,30 @@ Table 1. (Continued)
 |September/October/November|−0.005|−0.004|−0.004|
 ||(0.010)|(0.010)|(0.010)|
 |Monthly in-migration/1,000 (imputed before 2006)|0.001****|0.001****|0.001****|
-|Elementary�media salience, past 21 days||||
-|Secondary I�media salience, past 21 days||0.005||
+|Elementary×media salience, past 21 days||||
+|Secondary I×media salience, past 21 days||0.005||
 |||(0.003)||
-|Secondary II�media salience, past 21 days||−0.008||
+|Secondary II×media salience, past 21 days||−0.008||
 |||(0.006)||
-|Secondary II (Abitur)�media salience, past 21 days||−0.020****||
+|Secondary II (Abitur)×media salience, past 21 days||−0.020****||
 |||(0.004)||
-|Other degree/no degree�media salience, past 21 days||0.000||
+|Other degree/no degree×media salience, past 21 days||0.000||
 |||(0.009)||
-|In school�media salience, past 21 days||−0.023***||
+|In school×media salience, past 21 days||−0.023***||
 |||(0.007)||
 
 Table 1. (Continued) 
 
 ||(1)<br>Main model|(2)<br>Education interaction|(3)<br>Party preference interaction|
 |---|---|---|---|
-|No party preference�media salience, past 21 days||||
-|CDU/CSU (Christian Democrats)�media salience, past 21 days|||0.008**<br>(0.003)|
-|SPD (Social Democrats)�media salience, past 21 days|||−0.006*<br>(0.004)|
-|Die Gru¨nen (The Greens)�media salience, past 21 days|||−0.036****<br>(0.006)|
-|Die Linke (The Left)�media salience, past 21 days|||−0.012*<br>(0.007)|
-|FDP (Free Democrats)�media salience, past 21 days|||−0.004<br>(0.010)|
-|Others and mixed�media salience, past 21 days|||−0.005<br>(0.014)|
-|Radical right�media salience, past 21 days|||−0.025*<br>(0.015)|
+|No party preference×media salience, past 21 days||||
+|CDU/CSU (Christian Democrats)×media salience, past 21 days|||0.008**<br>(0.003)|
+|SPD (Social Democrats)×media salience, past 21 days|||−0.006*<br>(0.004)|
+|Die Gru¨nen (The Greens)×media salience, past 21 days|||−0.036****<br>(0.006)|
+|Die Linke (The Left)×media salience, past 21 days|||−0.012*<br>(0.007)|
+|FDP (Free Democrats)×media salience, past 21 days|||−0.004<br>(0.010)|
+|Others and mixed×media salience, past 21 days|||−0.005<br>(0.014)|
+|Radical right×media salience, past 21 days|||−0.025*<br>(0.015)|
 |Constant|0.191****|0.191****|0.191****|
 ||(0.013)|(0.013)|(0.013)|
 |Number of person-years|190,049|190,049|190,049|
@@ -312,9 +291,7 @@ foreigners. Hence, it seems that even for those who are used to immigrants in th
 
 We also hypothesized that the effect of media salience differs with individual characteristics because media information is less important for those holding a more liberal world view or having more political knowledge. The former should apply mainly to natives with a preference for the Green or the Left Party, and the latter to those with higher education. 
 
-And indeed, the effect of media salience is substantially lower for natives who favour more liberal parties, as Figure 5 indicates (also see Model 2 of Table 1). Relative to individuals without party preference, the differences for those adhering to the Social Democrats or the Left party are moderate, but preferring the Green Party is clearly associated with a smaller effect of media salience. In contrast, the media effect is strongest for those preferring the Christian Democrats. This is in line with our Party-Hypothesis and with previous findings indicating that voters converge to the position of their preferred party when exposed to media information, 
-
-independent of the toning of this information (Bechtel et al., 2015).<sup>15</sup> 
+And indeed, the effect of media salience is substantially lower for natives who favour more liberal parties, as Figure 5 indicates (also see Model 2 of Table 1). Relative to individuals without party preference, the differences for those adhering to the Social Democrats or the Left party are moderate, but preferring the Green Party is clearly associated with a smaller effect of media salience. In contrast, the media effect is strongest for those preferring the Christian Democrats. This is in line with our Party-Hypothesis and with previous findings indicating that voters converge to the position of their preferred party when exposed to media information, independent of the toning of this information (Bechtel et al., 2015).<sup>15</sup>
 
 Finally, the effect of media salience on individual concerns primarily holds for respondents with low or medium education, but it is close to 0 for those with higher education, as can be seen in Figure 6 (or Model 3 in Table 1). This supports our Education-Hypothesis. 
 
@@ -354,9 +331,7 @@ First, we did not differentiate the toning of our news measure. It is reasonable
 
 Second, we also neither differentiate topics nor aspects of our attitudinal outcome. Again, this is also due to data restrictions. But specifying which types of debates (e.g. McLaren, Boomgaarden and Vliegenthart, 2017) affect which kinds of attitudes (e.g. Czymara and Schmidt-Catran, 2017) would certainly be a promising endeavour for future research. 
 
-Moreover, individuals differ in their media consumption habits. Although we understand our media measure as a proxy of both direct individual exposure and the indirect information environments, frequent consumption 
-
-most probably increases the media effect. Unfortunately, there is no measure of individual media consumption available in the GSOEP. 
+Moreover, individuals differ in their media consumption habits. Although we understand our media measure as a proxy of both direct individual exposure and the indirect information environments, frequent consumption most probably increases the media effect. Unfortunately, there is no measure of individual media consumption available in the GSOEP.
 
 Finally, we investigated the impact of print media outlets only. First, this misses the dominating medium for political news: TV. Second, with the growing supply of (free) online news, sales of print media are decreasing steadily. Social media are of increasing importance as platforms for political debates. How these developments affect public opinion and the political culture is hardly known yet, although there are pioneering studies (e.g. Bakshy, Messing and Adamic, 2015). The increasing availability and comprehensiveness of media data provides many promising opportunities for more nuanced research regarding the impact of such media in the future. 
 
@@ -630,14 +605,14 @@ Table A2. Moderating effects of district level share of foreigners
 |---|---|---|---|
 |Share foreign|0.011***|||
 |Media salience factor|0.049***|0.058***|0.049***|
-|Share foreign�media salience factor|−0.001**|||
-|Share foreign 2001�media salience factor||−0.001***||
+|Share foreign×media salience factor|−0.001**|||
+|Share foreign 2001×media salience factor||−0.001***||
 |Share foreign categorical (per cent)||||
 |2–6|||0.015|
 |6–10|||0.027*|
 |10–15|||0.033*|
 |15–35|||0.035*|
-|Share foreign categorical�media salience factor||||
+|Share foreign categorical×media salience factor||||
 |2–6|||−0.005|
 |6–10|||−0.001|
 |10–15|||−0.012**|
@@ -656,5 +631,4 @@ Table A2. Moderating effects of district level share of foreigners
 
 Note: *P < 0.05; **P < 0.01; ***P < 0.001. 
 
-Results from FE LPMs. All models control for the full set of individuals level covariates (not shown), plus additional district level controls (unemployment rate, training positions, number of students, average household income, population density). Sample is restricted to those who had no changes in district over time to rule out individual selection into contexts. Complete table available upon request. 
-
+Results from FE LPMs. All models control for the full set of individuals level covariates (not shown), plus additional district level controls (unemployment rate, training positions, number of students, average household income, population density). Sample is restricted to those who had no changes in district over time to rule out individual selection into contexts. Complete table available upon request.

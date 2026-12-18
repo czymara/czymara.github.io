@@ -1,6 +1,6 @@
 # Hoe Nederlanders met én zonder migratieachtergrond naar immigranten kijken
 
-de Lange, M., & Czymara, C. S. (2026). *Demos: Bulletin over Bevolking en Samenleving*.
+de Lange, M., & Czymara, C. S. (2026). *Demos: Bulletin over Bevolking en Samenleving*, 42(6), 4–7.
 
 - Published version: https://nidi.nl/demos/hoe-nederlanders-met-en-zonder-migratieachtergrond-naar-immigranten-kijken/
 - PDF: https://czymara.com/files/de%20Lange_2026_Hoe%20Nederlanders%20met%20en%20zonder%20migratieachtergrond%20naar%20immigranten%20kijken.pdf
@@ -8,18 +8,6 @@ de Lange, M., & Czymara, C. S. (2026). *Demos: Bulletin over Bevolking en Samenl
 > This is a plain-text version of the PDF for search engines and AI tools. Text, tables and figures were extracted automatically and may contain errors. Please read and cite the published version.
 
 ---
-
-beleid dat zich richt op kansenongelijkheid. Migranten en de tweede generatie hebben te maken met specifieke uitdagingen, bijvoorbeeld op het gebied van Nederlandse taalbeheersing en discriminatie. Binnen veel migrantengroepen vindt bovendien een sterke sociale stijging plaats. 
-
-Levensloopuitkomsten zijn niet ‘in steen gehouwen’ als er genen bij betrokken zijn. Genen komen immers altijd tot uitdrukking in een specifieke omgeving, en hun effecten zijn daarmee onlosmakelijk verbonden. Ook wanneer uitkomsten sterk samenhangen met genen, kunnen zij worden beïnvloed en veranderd door de omgeving aan te passen. Deze studie zegt niets over wélke aangeboren eigenschappen allemaal betrokken zijn bij succes in het onderwijs in Nederland. Ongetwijfeld spelen cognitieve capaciteiten een rol, maar heel waarschijnlijk ook andere zaken, bijvoorbeeld psychologische en persoonlijkheidskenmerken. “Dezelfde kansen voor iedereen” houdt niet automatisch in dat alle 
-
-kinderen krijgen wat zij nodig hebben om in het onderwijssysteem te floreren; verschillende kinderen kunnen immers verschillende specifieke behoeften hebben. Een kind met een beweeglijke aanleg heeft andere behoeften rondom de inrichting van het onderwijs dan een kind met dyslexie, of een kind dat van nature meer moeite heeft met plannen en organiseren. Onderzoek naar de invloed van genen, de omgeving en het samenspel daartussen helpt beleid om gerichtere interventies te ontwerpen, die beter toegespitst zijn op specifieke behoeften en kwetsbaarheden van verschillende personen en groepen. 
-
-**Marjolijn Das** , Centraal Bureau voor de Statistiek, e-mail: m.das@cbs.nl 
-
-<mark>LITERATUUR:</mark> 
-
-- Das, M. en M. Nollet (2026), Trends in inequality of opportunity: changes in heritability of education over time in the Netherlands. _European Sociological Review,_ 42(2), pp. 183-199. 
 
 # Hoe Nederlanders met én zonder migratieachtergrond naar immigranten kijken 
 
@@ -33,9 +21,7 @@ Foto: Roel Wijnants /Flickr
 
 Europa, Turkije en Marokko wonen hier nu ook hun nabestaanden, mensen uit voormalige Nederlandse kolonies, arbeidsmigranten uit OostEuropa en vluchtelingen. Hierdoor heeft volgens het Centraal Bureau voor de Statistiek (CBS) in 2026 meer dan een kwart van de hedendaagse Nederlandse samenleving een migratieachtergrond. Ongeveer 17 procent van de bevolking is van de eerste generatie en 12 procent van de tweede generatie. De eerste generatie is zelf in het buitenland geboren en de tweede generatie is in Nederland geboren, met één of twee in het buitenland geboren ouders. 
 
-Migratie is een van de meest besproken en gepolitiseerde onderwerpen in Nederland. Voor- en tegenstanders staan steeds meer tegenover elkaar, wat een evenwichtige discussie over migratiebeleid in de weg staat. Bovendien zijn houdingen tegenover migranten niet alleen relevant voor het maatschappelijke debat, maar ook voor migranten zelf: hoe zij door de ontvangende samenleving worden beoordeeld beïnvloedt hun integratie, de toegang tot werk en hun gevoel van erbij horen. Tegelijkertijd zegt de manier waarop zij zelf denken over mensen met een vergelijkbare achtergrond iets over hoe zij zich verhouden tot zowel de ontvangende samenleving als de migran- 
-
-tengemeenschap, en daarmee over integratie- en identificatieprocessen die zich over generaties heen voltrekken. 
+Migratie is een van de meest besproken en gepolitiseerde onderwerpen in Nederland. Voor- en tegenstanders staan steeds meer tegenover elkaar, wat een evenwichtige discussie over migratiebeleid in de weg staat. Bovendien zijn houdingen tegenover migranten niet alleen relevant voor het maatschappelijke debat, maar ook voor migranten zelf: hoe zij door de ontvangende samenleving worden beoordeeld beïnvloedt hun integratie, de toegang tot werk en hun gevoel van erbij horen. Tegelijkertijd zegt de manier waarop zij zelf denken over mensen met een vergelijkbare achtergrond iets over hoe zij zich verhouden tot zowel de ontvangende samenleving als de migrantengemeenschap, en daarmee over integratie- en identificatieprocessen die zich over generaties heen voltrekken.
 
 Eerder onderzoek naar houdingen tegenover migranten in Nederland wordt vaak gedaan vanuit het oogpunt van de Nederlander zonder migratieachtergrond of de totale bevolking. Het Sociaal Cultureel Planbureau schetste bijvoorbeeld in 2025 een duidelijk beeld van hoe de bevolking denkt over de huidige migratie en welke criteria men belangrijk vindt bij toelating. In dit rapport wordt echter geen onderscheid gemaakt in standpunten tussen groepen met en zonder een migratieachtergrond. Dit onderscheid is relevant: zo stemmen mensen met een migratieachtergrond bijvoorbeeld vaker op kandidaten met een migratieachtergrond of partijen die etnische minderheden vertegenwoordigen, zoals DENK en BIJ1. 
 
@@ -65,6 +51,10 @@ NIDI-ONDERZOEK MIGRANTEN
 
 Dit onderzoek is gebaseerd op het project “Crossing boundaries: Migrants’ attitudes toward immigration and their political consequences” . De survey is in maart 2026 uitgevoerd door Ipsos I&O in opdracht van het NIDI-KNAW en gefinancierd door NWO. Het is een grootschalige steekproef die representatief is voor de Nederlandse bevolking zonder migratieachtergrond (1.709 respondenten), en oververtegenwoordigd voor de bevolking met een migratieachtergrond (1.023 eerste-generatie- en 1.129 tweede-generatie-migranten). Van de 11.261 uitgenodigde panelleden leverden er 3.861 een bruikbare vragenlijst op (34 procent), hun antwoorden liggen ten grondslag aan de analyses in dit artikel. Hiermee konden meningsverschillen tussen mensen met en zonder migratieachtergrond worden bestudeerd. 
 
+![Figure 2](figures/de-Lange_2026_Hoe-Nederlanders-met-en-zonder-migratieachtergrond-naar-immigranten-kijken/figure-2.png)
+
+**Figuur 2.** Effecten van immigrantenkenmerken op de beoordeling of het profiel van een immigrant in de Nederlandse samenleving past (in vergelijking met een referentiecategorie)
+
 Noot: Deze figuur laat de gemiddelde effecten zien van de kenmerken die onderdeel zijn van de migrantenprofielen. De referentiecategorie is steeds waarmee het kenmerk wordt vergeleken in de schatting van effecten. 
 
 sommige kenmerken zwaarder meetellen in het oordeel dan andere. De respondenten hechten het meeste belang aan beroep. In vergelijking met een werkloze immigrant, beoordelen de respondenten een immigrant die als schoonmaker werkt gemiddeld 19 punten hoger op de schaal en een IT-specialist 23 punten hoger. Opvallend is dat de scores van een schoonmaker en IT-specialist dicht bij elkaar liggen: of iemand een baan heeft lijkt belangrijker dan het prestige van het beroep. Aan de andere kant zijn er ook kenmerken die negatiever worden beoordeeld. Zo zouden moslim-migrantenprofielen gemiddeld minder goed in de Nederlandse samenleving passen (-6 punten) dan niet-religieuze migranten. Ook Marokkaanse en Turkse migrantenprofielen zouden minder goed in de Nederlandse samenleving passen dan migranten met een Duitse achtergrond (-4 en -3 punten respectievelijk). Deze effecten zijn echter kleiner dan die van beroep. Daarentegen worden Surinaamse migranten niet anders beoordeeld dan Duitsers. Wat ook weinig verschil lijkt te maken, is het geslacht van de migrant en hoe lang deze al in Nederland verblijft. 
@@ -75,9 +65,7 @@ elk profiel legden we respondenten de vraag voor: “In hoeverre vindt u dat [me
 
 De kenmerken die wij varieerden, zijn deels cultureel van aard (herkomstland, religie en verblijfsduur) en deels economisch (beroep). Een verklaring voor het verschil in belangen bij de verschillende kenmerken kan zijn dat oordelen over migranten vaak op twee overwegingen berusten: draagt iemand economisch bij, en staat iemand cultureel dichtbij of juist veraf? De economische overweging betreft werkgelegenheid, inkomen en het beroep dat iemand doet op collectieve voorzieningen. De culturele overweging betreft waarden, tradities en de vraag of iemands achtergrond aansluit bij wat men als de Nederlandse cultuur beschouwt. De negatievere beoordeling van een bepaalde herkomst of religie hangt vermoedelijk samen met de culturele afstand die wordt ervaren. Het juist positieve gewicht van een beroep laat zich economisch verklaren: van een werkende migrant wordt eerder gedacht dat hij of zij bijdraagt en geen beroep zal doen. Geslacht zegt 
 
-Foto: Roel Wijnants /Flickr 
-
-daarentegen weinig over economische bijdrage of culturele nabijheid en telt daarom misschien minder in de beoordeling. 
+Foto: Roel Wijnants /Flickr daarentegen weinig over economische bijdrage of culturele nabijheid en telt daarom misschien minder in de beoordeling.
 
 ## **Verschillen tussen groepen in de samenleving** 
 
@@ -99,9 +87,9 @@ Noten: De figuur toont per respondentengroep het gemiddelde effect van elk kenme
 
 en politieke debat over migratie gebaat is bij meer nuance: niet alle migranten worden hetzelfde beoordeeld als mensen hun gevoel laten spreken, en niet alle Nederlanders – met en zonder migratieachtergrond – denken er hetzelfde over. 
 
-**Madelief de Lange** , Universiteit Utrecht, e-mail: madeliefdelange@gmail.com **Christian Czymara** , NIDI-KNAW/Rijksuniversiteit 
+**Madelief de Lange** , Universiteit Utrecht **Christian Czymara** , NIDI-KNAW/Rijksuniversiteit 
 
-Groningen, e-mail: czymara@nidi.nl 
+Groningen 
 
 <mark>LITERATUUR:</mark> 
 
@@ -111,5 +99,4 @@ Groningen, e-mail: czymara@nidi.nl
 
 - Schneider, J., T. Fokkema, R. Matias, S. Stojčić, D. Ugrina en C. Vera-Larrucea (2012), Identities: Urban belonging and intercultural relations. In: M. Crul, J. Schneider en F. Lelie (red.), _The European second generation compared: Does the integration context matter?_ Amsterdam: Amsterdam University Press, pp. 285-340. 
 
-- Stephan, W.G. en C.W. Stephan (2000), An integrated threat theory of prejudice. In: S. Oskamp (red.), _Reducing prejudice and discrimination_ . Mahwah, NJ: Erlbaum, pp. 23-45. 
-
+- Stephan, W.G. en C.W. Stephan (2000), An integrated threat theory of prejudice. In: S. Oskamp (red.), _Reducing prejudice and discrimination_ . Mahwah, NJ: Erlbaum, pp. 23-45.

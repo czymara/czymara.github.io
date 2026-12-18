@@ -9,7 +9,6 @@ Czymara, C. S. & Schmidt-Catran, A. W. (2016). *Kölner Zeitschrift für Soziolo
 
 ---
 
-Köln Z Soziol DOI 10.1007/s11577-016-0361-x 
 
 <mark>ABHANDLUNGEN</mark> 
 
@@ -17,17 +16,15 @@ Köln Z Soziol DOI 10.1007/s11577-016-0361-x
 
 **Christian S. Czymara · Alexander W. Schmidt-Catran** 
 
-© Springer Fachmedien Wiesbaden 2016 
-
 **Zusammenfassung** Vor dem Hintergrund der aktuellen Einwanderungswelle untersuchen wir in dieser Vignettenstudie, welche Einwanderer in Deutschland akzeptiert werden und welche Rechte ihnen von der einheimischen Bevölkerung zuerkannt werden. Dabei unterscheiden wir zwischen einem generellen Aufenthaltsrecht, dem Recht auf Arbeit und dem Recht auf Sozialleistungen. Unsere Ergebnisse zeigen, dass die Akzeptanz von politisch verfolgten Personen deutlich höher ist als die Akzeptanz von Personen, die aus ökonomischen Motiven einwandern, dies gilt insbesondere für den Sozialleistungsbezug. Gleichzeitig legen unsere Analysen nahe, dass es eine deutliche Präferenz für Einwanderer mit hoher Humankapitalausstattung und geringer kultureller Distanz gibt. Individuelle Arbeitsmarktkonkurrenz scheint für die Akzeptanz von Einwanderern dagegen eher eine untergeordnete Rolle zu spielen. 
 
 **Schlüsselwörter** Faktorielles Survey · Vignettendesign · Migration · Migranten · Einwanderung · Flüchtlinge · Geflüchtete · Asyl · Kulturelle Bedrohung · Ökonomische Bedrohung · Gruppenkonflikte · Deutschland 
 
-C. Czymara (� P= ) Cologne Graduate School, Universität zu Köln Albertus-Magnus-Platz, 50923 Köln, Deutschland E-Mail: czymara@wiso.uni-koeln.de 
+C. Czymara, Cologne Graduate School, Universität zu Köln Albertus-Magnus-Platz, 50923 Köln, Deutschland 
 
-A. Schmidt-Catran (� = ) 
+A. Schmidt-Catran
 
-Institut für Soziologie und Sozialpsychologie, Universität zu Köln Albertus-Magnus-Platz, 50923 Köln, Deutschland E-Mail: alex@alexanderwschmidt.de 
+Institut für Soziologie und Sozialpsychologie, Universität zu Köln Albertus-Magnus-Platz, 50923 Köln, Deutschland 
 
 ## **Who is welcome in Germany?** 
 
@@ -61,9 +58,7 @@ Ein entsprechender Zusammenhang sollte insbesondere in Bezug auf Einstellungen z
 
 Es gibt allerdings auch Zweifel an der These, dass sich die Ablehnung von Einwanderung primär aus der direkten ökonomischen Konkurrenz speist. Zum einen finden viele Studien keine signifikanten Zusammenhänge zwischen individuellen ökonomischen Merkmalen, wie Einkommen oder Arbeitsmarktstatus, und negativen Einstellungen gegenüber Einwanderung (z. B. Quillian 1995; Sides und Citrin 2007); zum anderen gibt es Hinweise darauf, dass vorhandene ökonomische Ängste keinen signifikanten Effekt auf die Abwertung von Ausländern haben und sich nur schwach auf die Abneigung gegenüber Flüchtlingen auswirken (Sniderman et al. 2004). Ökonomische Ängste und negative Einstellungen gegenüber Einwanderern stehen also keineswegs immer in einer kausalen Beziehung. 
 
-Zudem liegt einem Großteil der bisherigen Studien zum Einfluss des ökonomischen Eigeninteresses die Annahme zugrunde, dass Einwanderer grundsätzlich geringqualifiziert sind und somit in erster Linie eine Konkurrenz für geringqualifizierte Einheimische darstellen (McLaren 2013, S. 52; Scheve und Slaughter 2001, S. 135). Diese Annahme ist meist aufgrund der Einschränkungen nötig, die mit den Daten der großen (inter-)nationalen Umfrageprogrammen einhergehen (Hainmueller und Hopkins 2014b, S. 15; Zick et al. 2011, S. 166). Studien, die gezielt Einwanderungspräferenzen untersuchen und dabei zwischen hoch- und geringqualifizierten Einwanderern unterscheiden, zeigen allerdings, dass hochqualifizierte Einwanderer solchen mit geringer Qualifikation oft generell vorgezogen werden. Entscheidend ist hierbei die Erkenntnis, dass hochgebildete Einheimische auch hochgebildete Einwanderer 
-
-positiv bewerten, obwohl diese als potenzielle Konkurrenten auf dem Arbeitsmarkt verstanden werden könnten (Hainmueller und Hiscox 2007; Hainmueller und Hiscox 2010; aber siehe auch Facchini und Mayda 2012). 
+Zudem liegt einem Großteil der bisherigen Studien zum Einfluss des ökonomischen Eigeninteresses die Annahme zugrunde, dass Einwanderer grundsätzlich geringqualifiziert sind und somit in erster Linie eine Konkurrenz für geringqualifizierte Einheimische darstellen (McLaren 2013, S. 52; Scheve und Slaughter 2001, S. 135). Diese Annahme ist meist aufgrund der Einschränkungen nötig, die mit den Daten der großen (inter-)nationalen Umfrageprogrammen einhergehen (Hainmueller und Hopkins 2014b, S. 15; Zick et al. 2011, S. 166). Studien, die gezielt Einwanderungspräferenzen untersuchen und dabei zwischen hoch- und geringqualifizierten Einwanderern unterscheiden, zeigen allerdings, dass hochqualifizierte Einwanderer solchen mit geringer Qualifikation oft generell vorgezogen werden. Entscheidend ist hierbei die Erkenntnis, dass hochgebildete Einheimische auch hochgebildete Einwanderer positiv bewerten, obwohl diese als potenzielle Konkurrenten auf dem Arbeitsmarkt verstanden werden könnten (Hainmueller und Hiscox 2007; Hainmueller und Hiscox 2010; aber siehe auch Facchini und Mayda 2012).
 
 Das bedeutet, dass der Zusammenhang zwischen eigener Qualifikation und der Akzeptanz von Einwanderung zumindest nicht immer vom tatsächlichen oder wahrgenommenen Konkurrenzdruck auf dem Arbeitsmarkt abhängt. Vielmehr scheint es eine generelle Präferenz für Einwanderer mit einem hohen Humankapital zu geben (siehe auch Hainmueller und Hiscox 2013; Hainmueller et al. 2011). Für die USamerikanische Bevölkerung wird diese Einschätzung durch eine kürzlich veröffentlichte Conjoint-Analyse gestützt (Hainmueller und Hopkins 2014b). Die Befragten bevorzugten Einwanderer mit höherer Bildung, mit mehr Berufserfahrung und mit höherem beruflichem Status. Diese Effekte unterscheiden sich kaum zwischen Befragten mit geringer und solchen mit höherer Bildung. Dies ist konträr zur Hypothese, dass die Akzeptanz von Einwanderung in erster Linie von ökonomischem Eigeninteresse gesteuert ist. Daher scheint eher der wahrgenommene Einfluss auf die Wirtschaft und Gesellschaft insgesamt von Bedeutung zu sein. Dies ist unsere zweite Hypothese: 
 
@@ -117,9 +112,7 @@ Da das Vignettenuniversum den Kombinationsmöglichkeiten entspricht, die sich au
 
 3.2 Ein Vignettendesign zur Akzeptanz von Einwanderern in Deutschland 
 
-Unsere Vignetten beschreiben potenzielle Einwanderer, die nach Deutschland kommen möchten, und von den Befragten im Hinblick auf drei Aspekte bewertet werden: (1) generelle Aufenthaltserlaubnis, (2) Arbeitserlaubnis und (3) Recht auf Sozialleistungen. Die Beschreibung der Einwanderer basiert auf insgesamt sechs Dimensionen: Geschlecht, Einwanderungsmotiv, Religionszugehörigkeit, Herkunftsland, Sprachkenntnisse und Bildung. Der Faktor Bildung signalisiert das Humankapital der potenziellen Einwanderer, während die Religionszugehörigkeit, das Herkunfts- 
-
-land und die Sprachkenntnisse<sup>4</sup> die kulturelle Distanz beschreiben. Um das Vignettenuniversum überschaubar zu halten, haben wir die Zahl der Stufen eines Faktors grundsätzlich so klein wie möglich gehalten. 
+Unsere Vignetten beschreiben potenzielle Einwanderer, die nach Deutschland kommen möchten, und von den Befragten im Hinblick auf drei Aspekte bewertet werden: (1) generelle Aufenthaltserlaubnis, (2) Arbeitserlaubnis und (3) Recht auf Sozialleistungen. Die Beschreibung der Einwanderer basiert auf insgesamt sechs Dimensionen: Geschlecht, Einwanderungsmotiv, Religionszugehörigkeit, Herkunftsland, Sprachkenntnisse und Bildung. Der Faktor Bildung signalisiert das Humankapital der potenziellen Einwanderer, während die Religionszugehörigkeit, das Herkunftsland und die Sprachkenntnisse<sup>4</sup> die kulturelle Distanz beschreiben. Um das Vignettenuniversum überschaubar zu halten, haben wir die Zahl der Stufen eines Faktors grundsätzlich so klein wie möglich gehalten.
 
 Der Faktor _Motivation für den Einwanderungswunsch_ setzt sich aus drei Stufen zusammen: (1) Wunsch nach besserem Leben, (2) Politische Verfolgung und (3) Arbeitsstelle in Aussicht. Diese drei Ausprägungen entsprechen drei Idealtypen von Einwanderern. Politisch Verfolgte sind asylberechtigt und verlassen ihre Heimat nicht freiwillig. Demgegenüber stehen Einwanderer, die freiwillig und aus ökonomischen Motiven nach Deutschland kommen wollen. Dabei unterscheiden wir zwischen solchen Einwanderern, die nach Deutschland kommen, weil sie bereits eine Arbeitsstelle in Aussicht haben, und solchen, die ohne Aussicht auf eine Arbeitsstelle kommen. Letzterer Typus entspricht dem, was im medialen Diskurs häufig als „Armutsmigration“ bezeichnet wird. Zur Vermeidung von suggestiven Effekten haben wir allerdings bewusst _nicht_ formuliert, dass die potenziellen Einwanderer „auf den Bezug von Sozialleistungen“ in Deutschland hoffen. 
 
@@ -246,9 +239,7 @@ Der Bildungsstand wirkt sich positiv auf die Akzeptanz von Einwanderung aus, una
 
 ### 4.2 Mehrebenenanalyse von Interaktionseffekten 
 
-Unsere Hypothesen gehen davon aus, dass sich die Ablehnung von Einwanderung mit zunehmender kultureller Distanz zwischen den Befragten und den Einwanderern verstärkt ( _Kulturelle- und Religiöse-Distanz-Hypothese_ ). Außerdem gehen wir davon aus, dass die Ablehnung von Einwanderung wächst, je stärker die direkte 
-
-ökonomische Konkurrenz zwischen Einwanderern und den Befragten ist ( _Ökonomische-Konkurrenz-Hypothese_ ). Wir haben eine Reihe von Analysen durchgeführt, um diese Hypothesen einzeln und mit verschiedenen Variablen zu testen. Innerhalb der beiden Blöcke (ökonomische und kulturelle Bedrohungen) haben wir dann die aussagekräftigsten Modelle identifiziert und in ein Gesamtmodell integriert (siehe M8 in Tab. 5). Aus Platzgründen präsentieren wir die Zwischenschritte von Modell M2 zu M8 nicht im Artikel selbst, sondern in einem Online-Anhang. Zur Überprüfung der _Distanz-Hypothesen_ haben wir die Religionszugehörigkeit der Befragten mit der Religion (M3) und dem Herkunftsland (M4) der Vignetten interagiert. 
+Unsere Hypothesen gehen davon aus, dass sich die Ablehnung von Einwanderung mit zunehmender kultureller Distanz zwischen den Befragten und den Einwanderern verstärkt ( _Kulturelle- und Religiöse-Distanz-Hypothese_ ). Außerdem gehen wir davon aus, dass die Ablehnung von Einwanderung wächst, je stärker die direkte ökonomische Konkurrenz zwischen Einwanderern und den Befragten ist ( _Ökonomische-Konkurrenz-Hypothese_ ). Wir haben eine Reihe von Analysen durchgeführt, um diese Hypothesen einzeln und mit verschiedenen Variablen zu testen. Innerhalb der beiden Blöcke (ökonomische und kulturelle Bedrohungen) haben wir dann die aussagekräftigsten Modelle identifiziert und in ein Gesamtmodell integriert (siehe M8 in Tab. 5). Aus Platzgründen präsentieren wir die Zwischenschritte von Modell M2 zu M8 nicht im Artikel selbst, sondern in einem Online-Anhang. Zur Überprüfung der _Distanz-Hypothesen_ haben wir die Religionszugehörigkeit der Befragten mit der Religion (M3) und dem Herkunftsland (M4) der Vignetten interagiert.
 
 Während die Interaktion zwischen den Religionszugehörigkeiten der Befragten und der Einwanderer offensichtlich ist, bedarf die Interaktion zwischen Religionszugehörigkeit der Befragten und dem Herkunftsland der Einwanderer weiterer Erklärungen. Deutschland gilt als ein Land mit einer christlichen Werteorientierung und wir gehen davon aus, dass die Identifikation mit der deutschen Kultur für in Deutschland lebende Christen höher ist als für Nicht-Christen. Dementsprechend ließe sich erwarten, dass die wahrgenommene kulturelle Distanz zwischen in Deutschland lebenden Christen und Einwanderern aus dem Libanon oder Kenia, beides keine Länder mit christlich geprägten Grundwerten, größer ist als die kulturelle Distanz zwischen nicht-religiösen Personen und Einwanderern aus diesen beiden Ländern. Frankreich dagegen ist, wie Deutschland, eine christlich geprägte Kultur, sodass die Distanz zwischen in Deutschland lebenden Christen und Einwanderern aus Frankreich als geringer wahrgenommen werden sollte. 
 
@@ -622,5 +613,4 @@ Hopkins, Daniel J. 2015. The upside of accents: language, inter-group difference
 
 **Christian S. Czymara** 1988, Msc., Doktorand an der Cologne Graduate School in Management, Economics and Social Sciences, Universität zu Köln. Forschungsgebiete: Migration, Integration, Methoden und Statistik in den Sozialwissenschaften 
 
-**Alexander W. Schmidt-Catran** 1983, Dr. rer. pol., akademischer Rat am Institut für Soziologie und Sozialpsychologie, Universität zu Köln. Forschungsgebiete: Methoden und Statistik in den Sozialwissenschaften, Soziologie des Wohlfahrtstaates. Veröffentlichungen: Immigration and Welfare Support in Germany. American Sociological Review (2016); Applied Panel Data Analysis for Social and Economic Surveys, Wiesbaden 2013 
-
+**Alexander W. Schmidt-Catran** 1983, Dr. rer. pol., akademischer Rat am Institut für Soziologie und Sozialpsychologie, Universität zu Köln. Forschungsgebiete: Methoden und Statistik in den Sozialwissenschaften, Soziologie des Wohlfahrtstaates. Veröffentlichungen: Immigration and Welfare Support in Germany. American Sociological Review (2016); Applied Panel Data Analysis for Social and Economic Surveys, Wiesbaden 2013

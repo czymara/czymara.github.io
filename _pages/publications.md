@@ -72,7 +72,7 @@ permalink: /publications/
     <a href="#" class="abstract-toggle">▼ Abstract</a>
     <a href="/read/?paper=Czymara_2026_Attitudes-Toward-Jews-Among-Muslim-Youths-in-Germany" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2026_Attitudes%20Toward%20Jews%20Among%20Muslim%20Youths%20in%20Germany.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-    <a href="https://doi.org/10.1007/s11577-026-01100-w" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1007/s11577-026-01100-w" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://osf.io/zdcga/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   </div>
 
@@ -93,7 +93,7 @@ permalink: /publications/
     <a href="#" class="abstract-toggle">▼ Abstract</a>
     <a href="/read/?paper=de-Lange_2026_Hoe-Nederlanders-met-en-zonder-migratieachtergrond-naar-immigranten-kijken" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/de%20Lange_2026_Hoe%20Nederlanders%20met%20en%20zonder%20migratieachtergrond%20naar%20immigranten%20kijken.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-    <a href="https://nidi.nl/demos/hoe-nederlanders-met-en-zonder-migratieachtergrond-naar-immigranten-kijken/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://nidi.nl/demos/hoe-nederlanders-met-en-zonder-migratieachtergrond-naar-immigranten-kijken/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   </div>
 
   <div class="pub-abstract">Meer dan een kwart van de mensen in Nederland heeft een migratieachtergrond, maar hun stem klinkt nauwelijks door in het verhitte migratiedebat. Hoe kijken zij zelf naar migranten, en verschilt dat van mensen zonder migratieachtergrond? Op basis van een enquête onder circa 3.900 Nederlanders met en zonder migratieachtergrond laten we zien dat werk zwaarder weegt dan herkomst of religie, en dat dit geldt voor mensen met én zonder migratieachtergrond — al wegen deze kenmerken bij mensen zonder migratieachtergrond wel zwaarder.</div>
@@ -114,7 +114,7 @@ permalink: /publications/
     <a href="/read/?paper=Czymara_2026_Public-responses-to-jihadist-terrorism-on-social-media" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2026_Public%20responses%20to%20jihadist%20terrorism%20on%20social%20media.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/Czymara_2026_Public%20responses%20to%20jihadist%20terrorism%20on%20social%20media_appendix.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1016/j.ssaho.2026.103569" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1016/j.ssaho.2026.103569" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   
     <a href="https://osf.io/hfj7y/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   </div>
@@ -134,7 +134,7 @@ permalink: /publications/
   </div>
   <div class="pub-links">
     <a href="#" class="abstract-toggle">▼ Abstract</a>
-    <a href="https://doi.org/10.1073/pnas.2524747123" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1073/pnas.2524747123" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   
   </div>
 
@@ -153,7 +153,7 @@ permalink: /publications/
   </div>
   <div class="pub-links">
     <a href="#" class="abstract-toggle">▼ Abstract</a>
-    <a href="https://doi.org/10.1038/s41586-026-10251-x" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1038/s41586-026-10251-x" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   
   </div>
 
@@ -172,7 +172,7 @@ permalink: /publications/
   </div>
   <div class="pub-links">
     <a href="#" class="abstract-toggle">▼ Abstract</a>
-    <a href="https://doi.org/10.1038/s41586-025-09844-9" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1038/s41586-025-09844-9" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   </div>
   <div class="pub-abstract">The same dataset can be analysed in different justifiable ways to answer the same research question, potentially challenging the robustness of empirical science. In this crowd initiative, we investigated the degree to which research findings in the social and behavioural sciences are contingent on analysts' choices. We examined a stratified random sample of 100 studies published between 2009 and 2018, in which, for one claim per study, at least five reanalysts independently reanalysed the original data. We found that 34% of the independent reanalyses yielded the same result as the original report; with a four times broader tolerance region, this increased to 57%. Of the reanalyses conducted, 74% reached the same conclusion as the original investigation, 24% yielded no effects or inconclusive results and 2% reported the opposite effect. This exploratory study indicates that the common single-path analyses in social and behavioural research should not be simply assumed to be robust to alternative analyses.</div>
 </div>
@@ -192,7 +192,7 @@ permalink: /publications/
     <a href="/read/?paper=Czymara_2025_Political-Legacies-and-Present-Perceptions-of-Migrants" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2025_Political%20Legacies%20and%20Present%20Perceptions%20of%20Migrants.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/Czymara_2025_Political%20Legacies%20and%20Present%20Perceptions%20of%20Migrants_supplementary%20material.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1186/s40878-025-00490-8" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1186/s40878-025-00490-8" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://doi.org/10.17605/OSF.IO/4YDWN" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -215,7 +215,7 @@ permalink: /publications/
     <a href="/read/?paper=Czymara_2025_Antisemitism-among-Muslims-in-Germany" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2025_Antisemitism%20among%20Muslims%20in%20Germany.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/Czymara_2025_Antisemitism%20Among%20Muslims%20in%20Germany_Appendix.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1093/esr/jcaf017" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1093/esr/jcaf017" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://osf.io/eqnw4/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -235,7 +235,7 @@ permalink: /publications/
   </div>
   <div class="pub-links">
     <a href="#" class="abstract-toggle">▼ Abstract</a>
-    <a href="https://doi.org/10.1098/rsos.241038" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1098/rsos.241038" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   
   </div>
 
@@ -257,7 +257,7 @@ permalink: /publications/
     <a href="/read/?paper=Czymara_2024_Hostility-on-Twitter-in-the-Aftermath-of-Terror-Attacks" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2024_Hostility%20on%20Twitter%20in%20the%20Aftermath%20of%20Terror%20Attacks.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/Czymara_2024_Hostility%20on%20Twitter%20in%20the%20Aftermath%20of%20Terror%20Attacks_supplementary%20material.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1007/s42001-024-00272-9" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1007/s42001-024-00272-9" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://doi.org/10.17605/OSF.IO/ZDT5B" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -280,7 +280,7 @@ permalink: /publications/
     <a href="/read/?paper=May-Czymara_2024_Careless-whisper-Political-elite-discourses-activate-national-identities-for-far-right-voting-preferences" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/May-Czymara_2024_Careless%20whisper%20Political%20elite%20discourses%20activate%20national%20identities%20for%20far-right%20voting%20preferences.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/May-Czymara_2024_Careless%20whisper%20Political%20elite%20discourses%20activate%20national%20identities%20for%20far-right%20voting%20preferences_Appendix.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1111/nana.12985" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1111/nana.12985" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://osf.io/ntexg/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -303,7 +303,7 @@ permalink: /publications/
     <a href="/read/?paper=Czymara_2025_Discursive-Shifts-in-the-German-Right-Wing-Newspaper-Junge-Freiheit" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2025_Discursive%20Shifts%20in%20the%20German%20Right%20Wing%20Newspaper%20Junge%20Freiheit.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/Czymara_2025_Discursive%20Shifts%20in%20the%20German%20Right%20Wing%20Newspaper%20Junge%20Freiheit_Appendix.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1080/09644008.2023.2231353" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1080/09644008.2023.2231353" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://osf.io/v9e36/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -326,7 +326,7 @@ permalink: /publications/
     <a href="/read/?paper=Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Naegel-Nivette-Czymara_2024_Do%20jihadist%20terrorist%20attacks%20cause%20changes%20in%20institutional%20trust.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/Naegel-Nivette-Czymara_2024_Do%20jihadist%20terrorist%20attacks%20cause%20changes%20in%20institutional%20trust_Appendix.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1111/1475-6765.12612" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1111/1475-6765.12612" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://osf.io/e2mn8/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -349,7 +349,7 @@ permalink: /publications/
     <a href="/read/?paper=Czymara_2024_Real-World-Developments-Predict-Immigration-News-in-Right-Wing-Media" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2024_Real%20World%20Developments%20Predict%20Immigration%20News%20in%20Right%20Wing%20Media.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/Czymara_2024_Real%20World%20Developments%20Predict%20Immigration%20News%20in%20Right%20Wing%20Media_Appendix.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1080/15205436.2023.2240307" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1080/15205436.2023.2240307" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://osf.io/bwh78/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -372,7 +372,7 @@ permalink: /publications/
     <a href="/read/?paper=Schmidt-Catran-Czymara_2023_Political-elite-discourses-polarize-attitudes" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Schmidt-Catran-Czymara_2023_Political%20elite%20discourses%20polarize%20attitudes.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/Schmidt-Catran-Czymara_2023_Political%20elite%20discourses%20polarize%20attitudes_Appendix.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1080/1369183X.2022.2132222" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1080/1369183X.2022.2132222" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="http://www.schmidt-catran.de/polarization.html" target="_blank" rel="noopener"><i class="fas fa-code"></i> Materials</a>
   
   </div>
@@ -392,7 +392,7 @@ permalink: /publications/
   </div>
   <div class="pub-links">
     <a href="#" class="abstract-toggle">▼ Abstract</a>
-    <a href="https://doi.org/10.1073/pnas.2203150119" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1073/pnas.2203150119" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   
   </div>
 
@@ -414,7 +414,7 @@ permalink: /publications/
     <a href="/read/?paper=Czymara_2023_Catalyst-of-hate-Ethnic-insulting-on-YouTube" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2023_Catalyst-of-hate-Ethnic-insulting-on-YouTube.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/Czymara_2023_Catalyst-of-hate-Ethnic-insulting-on-YouTube_Appendix.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1080/1369183X.2022.2100552" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1080/1369183X.2022.2100552" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   
     <a href="https://osf.io/mxncq/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   </div>
@@ -434,7 +434,7 @@ permalink: /publications/
   </div>
   <div class="pub-links">
     <a href="#" class="abstract-toggle">▼ Abstract</a>
-    <a href="https://doi.org/10.1080/2153599X.2022.2070255" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1080/2153599X.2022.2070255" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   
   </div>
 
@@ -456,7 +456,7 @@ permalink: /publications/
     <a href="/read/?paper=Czymara_2023_All-cops-are-trusted" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2023_All-cops-are-trusted.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/Czymara_2023_All-cops-are-trusted_Appendix.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1080/01419870.2022.2060711" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1080/01419870.2022.2060711" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://doi.org/10.17605/OSF.IO/BWXEA" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -478,7 +478,7 @@ permalink: /publications/
     <a href="#" class="abstract-toggle">▼ Abstract</a>
     <a href="/read/?paper=Langenkamp_2022_My-Home-is-my-Castle" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Langenkamp_2022_My%20Home%20is%20my%20Castle.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-    <a href="https://doi.org/10.3389/fsoc.2021.785201" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.3389/fsoc.2021.785201" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   
     <a href="https://osf.io/mva5w/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   </div>
@@ -501,7 +501,7 @@ permalink: /publications/
     <a href="/read/?paper=Czymara_2022_New-perspective" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2022_New-perspective.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/Czymara_2022_New-perspective_Appendix.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1515/commun-2019-0188" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1515/commun-2019-0188" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://osf.io/etg5h/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -523,7 +523,7 @@ permalink: /publications/
     <a href="#" class="abstract-toggle">▼ Abstract</a>
     <a href="/read/?paper=Czymara_2020_A-Threat-to-the-Occident" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2020_A-Threat-to-the-Occident.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-    <a href="https://doi.org/10.3389/fsoc.2020.538926" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.3389/fsoc.2020.538926" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://osf.io/yxr45/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -545,7 +545,7 @@ permalink: /publications/
     <a href="#" class="abstract-toggle">▼ Abstract</a>
     <a href="/read/?paper=Czymara_2021_Cause-for-concerns" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2021_Cause-for-concerns.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-    <a href="https://doi.org/10.1080/14616696.2020.1808692" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1080/14616696.2020.1808692" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   
     <a href="https://osf.io/6s7rp/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   </div>
@@ -567,7 +567,7 @@ permalink: /publications/
     <a href="#" class="abstract-toggle">▼ Abstract</a>
     <a href="/read/?paper=Schmidt-Catran-Czymara_2020_Did-you-read-about-Berlin" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Schmidt-Catran-Czymara_2020_Did-you-read-about-Berlin.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-    <a href="https://doi.org/10.5771/0038-6073-2020-1-2-201" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.5771/0038-6073-2020-1-2-201" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://osf.io/y5u84/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -590,7 +590,7 @@ permalink: /publications/
     <a href="/read/?paper=Czymara_2021_Attitudes-toward-Refugees-in-Contemporary-Europe" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2021_Attitudes-toward-Refugees-in-Contemporary-Europe.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/Czymara_2021_Attitudes-toward-Refugees-in-Contemporary-Europe_Appendix.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1093/sf/soaa055" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1093/sf/soaa055" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://osf.io/rpn92/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -613,7 +613,7 @@ permalink: /publications/
     <a href="/read/?paper=Czymara_2020_Propagated-Preferences" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2020_Propagated-Preferences.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/Czymara_2020_Propagated-Preferences_Appendix.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1177/0197918319890270" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1177/0197918319890270" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://osf.io/ew6aj/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -636,7 +636,7 @@ permalink: /publications/
     <a href="/read/?paper=Czymara_2018_Mass-Media-and-Concerns-about-Immigration-in-Germany" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2018_Mass-Media-and-Concerns-about-Immigration-in-Germany.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/Czymara_2018_Mass-Media-and-Concerns-about-Immigration-in-Germany_Appendix.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1093/esr/jcy019" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1093/esr/jcy019" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://osf.io/w8uz9/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -656,7 +656,7 @@ permalink: /publications/
   </div>
   <div class="pub-links">
     <a href="#" class="abstract-toggle">▼ Abstract</a>
-    <a href="https://doi.org/10.1007/s11577-018-0516-z" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1007/s11577-018-0516-z" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   
     <a href="https://osf.io/quvmb/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   </div>
@@ -679,7 +679,7 @@ permalink: /publications/
     <a href="/read/?paper=Czymara_2017_Refugees-Unwelcome" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2017_Refugees-Unwelcome.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="/files/Czymara_2017_Refugees-Unwelcome_Appendix.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Appendix</a>
-    <a href="https://doi.org/10.1093/esr/jcx071" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1093/esr/jcx071" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://osf.io/veqrh/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -701,7 +701,7 @@ permalink: /publications/
     <a href="#" class="abstract-toggle">▼ Abstract</a>
     <a href="/read/?paper=Czymara_2016_Wer-ist-in-deutschland-willkommen" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2016_Wer-ist-in-deutschland-willkommen.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-    <a href="https://doi.org/10.1007/s11577-016-0361-x" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1007/s11577-016-0361-x" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://osf.io/ebr4h/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   
   </div>
@@ -725,7 +725,7 @@ permalink: /publications/
     <a href="#" class="abstract-toggle">▼ Abstract</a>
     <a href="/read/?paper=Czymara_2018_Discursive-Determinants-of-Attitudes-towards-Immigrants" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2018_Discursive%20Determinants%20of%20Attitudes%20towards%20Immigrants.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-    <a href="https://kups.ub.uni-koeln.de/9150/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://kups.ub.uni-koeln.de/9150/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="https://osf.io/kjmsc/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   </div>
   <div class="pub-abstract">Immigration has been a vividly discussed topic in Europe in recent years, leading to an increased polarisation in many Western societies. This relates to rising immigration rates as well as to significant, dramatic events such as terrorist attacks and acts of xenophobic violence. A plethora of studies has investigated the impact of a country’s actual immigration on individual attitudes towards migrants. However, the impact of national discourses about immigration has received significantly less attention in empirical-quantitative research. This imbalance is striking because research has shown that natives’ perceptions of their country’s ethnic composition are largely biased. Combining sociology and communication sciences, I argue that immigration related discourses influence exclusionary attitudes and ethnic resentment beyond actual demographic circumstances. This is because such discourses are potent activators of feelings of threat, especially regarding specific kinds of ethnic out-groups. I examine effects of mass media, political parties and public speakers on general as well as on group-specific attitudes. To this end, I analyse longitudinal, cross-national, and experimental data sources. The accumulated evidence supports my argument. General media salience affects general concerns about immigration. Moreover, specific kinds of discourses also have group-specific effects, depending on the overall tone and on the particular content. Furthermore, individual receptiveness to messages and discourses is crucial, as indicated by the fact that discourse effects are significantly stronger for certain individuals throughout all studies. This includes those with conservative ideology, lower education, or few daily experiences with foreigners. In sum, I argue that social scientists are well advised to pay attention to the discursive and political climate characterising a particular research setting. Moreover, analysing differentiated attitudinal measures allow a more nuanced understanding of the contextual processes that shape public opinion in a historical period.</div>
@@ -747,7 +747,7 @@ permalink: /publications/
   </div>
   <div class="pub-links">
     <a href="#" class="abstract-toggle">▼ Abstract</a>
-    <a href="https://doi.org/10.4324/9781003412007-36" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.4324/9781003412007-36" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
     <a href="http://www.schmidt-catran.de/polarization.html" target="_blank" rel="noopener"><i class="fas fa-code"></i> Materials</a>
   </div>
   <div class="pub-abstract">Immigration is a hotly debated topic in many countries around the world. We examine how immigration-related political elite discourses affect natives’ attitudes towards immigration and how these discourses contribute to polarisation along political and socio-economic dimensions. Drawing upon longitudinal cross-national data from the European Social Survey over 18 years and a genuine within-country estimator for both country-level main effects and cross-level interactions, our results show that, controlling for actual immigration, anti-immigrant attitudes increase when political elites express more exclusionary sentiments towards immigration and decrease when political elites express more inclusionary sentiments. Deeper analyses reveal exclusionary political elite discourses primarily resonate with voters on the right, whereas the effects of inclusionary discourses do not vary with political orientation. We do not find any attitude polarisation between lower and highly educated individuals. In sum, our results indicate that ideological and discursive aspects of inter-group conflict are more important than real-world conditions.</div>
@@ -767,7 +767,7 @@ permalink: /publications/
     <a href="#" class="abstract-toggle">▼ Abstract</a>
     <a href="/read/?paper=Lee_2026_Linguistic-Polarization-in-Minority-Representation" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Lee_2026_Linguistic%20Polarization%20in%20Minority%20Representation.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-    <a href="https://link.springer.com/chapter/10.1007/978-3-032-01373-6_7" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://link.springer.com/chapter/10.1007/978-3-032-01373-6_7" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   
   </div>
 
@@ -788,7 +788,7 @@ permalink: /publications/
     <a href="#" class="abstract-toggle">▼ Abstract</a>
     <a href="/read/?paper=Langenkamp_2026_Zuwanderung-Sorgen-vor-Islamismus-und-AfD-Wahl" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Langenkamp_2026_Zuwanderung%2C%20Sorgen%20vor%20Islamismus%20und%20AfD-Wahl.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-    <a href="https://doi.org/10.1007/978-3-658-49448-3_12" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.1007/978-3-658-49448-3_12" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   
   </div>
 
@@ -809,7 +809,7 @@ permalink: /publications/
     <a href="#" class="abstract-toggle">▼ Abstract</a>
     <a href="/read/?paper=Czymara_2024_Catalyst-of-hate-Ethnic-insulting-on-YouTube" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2024_Catalyst-of-hate-Ethnic-insulting-on-YouTube.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-    <a href="https://doi.org/10.4324/9781003533368-8" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://doi.org/10.4324/9781003533368-8" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   
     <a href="https://osf.io/mxncq/" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>
   </div>
@@ -831,7 +831,7 @@ permalink: /publications/
     <a href="#" class="abstract-toggle">▼ Abstract</a>
     <a href="/read/?paper=Velasquez_2024_Processes-and-Pathways-of-Stigmatization-and-Destigmatization-over-Time" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Velasquez_2024_Processes%20and%20Pathways%20of%20Stigmatization%20and%20Destigmatization%20over%20Time.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-    <a href="https://direct.mit.edu/books/oa-edited-volume/5753/chapter-standard/4672090/Processes-and-Pathways-of-Stigmatization-and" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+    <a href="https://direct.mit.edu/books/oa-edited-volume/5753/chapter-standard/4672090/Processes-and-Pathways-of-Stigmatization-and" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   
   </div>
 

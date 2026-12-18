@@ -1,6 +1,6 @@
 # Political Elite Discourses Polarize Attitudes toward Immigration Along Ideological Lines. A Comparative Longitudinal Analysis of Europe in the Twenty-First Century
 
-Schmidt-Catran, A. W., & Czymara, C. S. (2023). *Journal of Ethnic and Migration Studies*.
+Schmidt-Catran, A. W., & Czymara, C. S. (2023). *Journal of Ethnic and Migration Studies*, 49(1), 85–109.
 
 - Published version: https://doi.org/10.1080/1369183X.2022.2132222
 - PDF: https://czymara.com/files/Schmidt-Catran-Czymara_2023_Political%20elite%20discourses%20polarize%20attitudes.pdf
@@ -8,22 +8,6 @@ Schmidt-Catran, A. W., & Czymara, C. S. (2023). *Journal of Ethnic and Migration
 > This is a plain-text version of the PDF for search engines and AI tools. Text, tables and figures were extracted automatically and may contain errors. Please read and cite the published version.
 
 ---
-
-**Journal of Ethnic and Migration Studies** 
-
-**[ISSN: (Print) (Online) Journal homepage: https://www.tandfonline.com/loi/cjms20](https://www.tandfonline.com/loi/cjms20)** 
-
-**Political elite discourses polarize attitudes toward immigration along ideological lines. A comparative longitudinal analysis of Europe in the twenty-first century** 
-
-# **Alexander W. Schmidt-Catran & Christian S. Czymara** 
-
-**To cite this article:** Alexander W. Schmidt-Catran & Christian S. Czymara (2023) Political elite discourses polarize attitudes toward immigration along ideological lines. A comparative longitudinal analysis of Europe in the twenty-first century, Journal of Ethnic and Migration Studies, 49:1, 85-109, [DOI: 10.1080/1369183X.2022.2132222](https://www.tandfonline.com/action/showCitFormats?doi=10.1080/1369183X.2022.2132222) 
-
-**To link to this article:** <u>https://doi.org/10.1080/1369183X.2022.2132222</u> 
-
-Full Terms & Conditions of access and use can be found at https://www.tandfonline.com/action/journalInformation?journalCode=cjms20 
-
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 2023, VOL. 49, NO. 1, 85–109 https://doi.org/10.1080/1369183X.2022.2132222 
 
 Political elite discourses polarize attitudes toward immigration along ideological lines. A comparative longitudinal analysis of Europe in the twenty-first century Alexander W. Schmidt-Catran and Christian S. Czymara 
 
@@ -33,8 +17,6 @@ Goethe-University Frankfurt, Institute of Sociology, Frankfurt am Main, Germany
 
 Immigration is a hotly-debated topic in many countries around the world. We examine how immigration-related political elite discourses affect natives’ attitudes towards immigration and how these discourses contribute to polarisation along political and socio-economic dimensions. Drawing upon longitudinal crossnational data from the European Social Survey over 18 years and a genuine within-country estimator for both country-level main effects and cross-level interactions, our results show that, controlling for actual immigration, anti-immigrant attitudes increase when political elites express more exclusionary sentiments towards immigration and decrease when political elites express more inclusionary sentiments. Deeper analyses reveal exclusionary political elite discourses primarily resonate with voters on the right, whereas the effects of inclusionary discourses do not vary with political orientation. We do not find any attitude polarisation between lower- and highly-educated individuals. In sum, our results indicate that ideological and discursive aspects of intergroup conflict are more important than real-world conditions. 
 
-ARTICLE HISTORY Received 12 May 2022 Accepted 29 September 2022 
-
 ### KEYWORDS 
 
 Migration; political discourse; polarisation; antiimmigration attitudes; multilevel 
@@ -43,25 +25,13 @@ Migration; political discourse; polarisation; antiimmigration attitudes; multile
 
 Immigration has become one of the most contested political issues in Europe in recent years (Green-Pedersen and Otjes 2019; Hutter and Kriesi 2021). Far-right politicians have framed immigration as an existential threat to Western societies, with one example being Hungary’s prime minister Viktor Orbán’s statement that ‘all the terrorists are migrants’ in 2015 (Kaminski 2015). Anti-immigrant rhetoric, however, is not limited to far-right parties (Abou-Chadi, Cohen, and Wagner 2021; van Spanje 2010) and might even affect left-wing parties (Alonso and da Fonseca 2012). At the same time, prior research has documented significant differences in public openness toward newcomers between EU-member states (Quillian 1995; Semyonov et al. 2004; Semyonov, Raijman, and Gorodzeisky 2008; Sides and Citrin 2007), as well as a polarising trend in public attitudes toward immigration (Bohman and Hjerm 2016; van der Brug and Harteveld 2021; 
 
-> CONTACT Alexander W. Schmidt-Catran [alex@alexanderwschmidt.de](mailto:alex@alexanderwschmidt.de) Supplemental data for this article can be accessed online at https://doi.org/10.1080/1369183X.2022.2132222 
-
-> © 2022 The Author(s). Published by Informa UK Limited, trading as Taylor & Francis Group 
-
-> This is an Open Access article distributed under the terms of the Creative Commons Attribution-NonCommercial-NoDerivatives License [(http://creativecommons.org/licenses/by-nc-nd/4.0/),](http://creativecommons.org/licenses/by-nc-nd/4.0/) which permits non-commercial re-use, distribution, and reproduction in any medium, provided the original work is properly cited, and is not altered, transformed, or built upon in any way. 
-
-86 A. W. SCHMIDT-CATRAN AND C. S. CZYMARA 
-
 Semyonov, Raijman, and Gorodzeisky 2006). Our goal is to test how variation in national elite discourses polarise certain segments of society over time, based on comparative data over 18 years. We define polarisation as a growing difference in attitudes between groups (similar to, e.g. Bail et al. 2018). 
 
 One of the most common explanations of anti-immigration attitudes is the argument that natives perceive immigrants as a threat to the national status quo (Blalock 1967; Blumer 1958). However, the cause of such threat perception is debated. Some crossnational studies operationalised threat by the stock or the inflow of immigrants (Meuleman, Davidov, and Billiet 2009; Quillian 1995; Semyonov et al. 2008). A growing share of research, however, casts doubt on the impact of actual immigration numbers on hostility toward newcomers (Hjerm 2007; Semyonov et al. 2004; Sides and Citrin 2007), not least because natives tend to significantly misperceive immigration numbers (Alba, Rumbaut, and Marotz 2005; Gorodzeisky and Semyonov 2020; Herda 2010; Hopkins 2010; Wong 2007). If natives misperceive real-world conditions, these conditions cannot be (directly) the origin of their views. We, thus, add an important theoretical component that has received less attention in previous research: The country’s political climate shaped by its political elites. Political elites play an important role in defining the semantic space in which the immigration issue is discussed (Blumer 1958; Flores 2018). It seems reasonable to assume that they also shape the perception of immigrants as more or less threatening. In line with this reasoning, prior cross-sectional research found that exclusionary political elites are associated with more hostile public opinion (Bohman 2011; Hjerm 2007), while openness toward newcomers is more common in countries with inclusionary political elites (Czymara 2020). However, these studies are based on comparisons between countries, which might be plagued by unobserved confounders. There is a lack of longitudinal evidence. Two notable exceptions are Heizmann and Huth (2021), who find that short-term effects on economic threat perceptions are stronger for actual immigration numbers while party positions are better predictors of long term differences, and Mitchell (2021), who shows that anti-immigration attitudes are higher in countries with patriotic and nationalistic political elites, but this connection is not statistically significant within countries. We want to contribute to this line of research by testing how within-country variation in different types of political elite discourses, first, influence anti-immigration attitudes and, second, how they polarise the European public along political and socio-economic dimensions. To this end, we draw upon public opinion data from the first eight waves of the European Social Survey (ESS), manifesto data from the Manifesto Project Database, and demographic data from the OECD. In total, our data includes information on over 320,000 respondents from 22 countries over 18 years. Statistically, we employ within-country estimators for both the countrylevel coefficients and the cross-level interactions (Giesselmann and Schmidt-Catran 2019), controlling for all time-invariant country characteristics, such as national histories or differences in political or legal factors. Our empirical approach thus offers a more thorough test of the impact of national conditions and their polarising effects over time. 
 
 ## Political elite discourses and anti-immigration attitudes 
 
-One of the most prominent explanations for the emergence of anti-immigrant attitudes is the group threat-paradigm (Blalock 1967; Quillian 1995). According to this reasoning, 
-
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 87 
-
-exclusionary attitudes on the side of the native population are the result of struggles over the allocation of resources. In this view, migrants are threats to the social status quo. These resources are not necessarily economic in nature, but can also be cultural (Sniderman, Hagendoorn, and Prior 2004). In fact, cultural concerns have more impact than economic ones on immigration-related attitudes (Card, Dustmann, and Preston 2012; Sides and Citrin 2007; Sniderman et al. 2004). 
+One of the most prominent explanations for the emergence of anti-immigrant attitudes is the group threat-paradigm (Blalock 1967; Quillian 1995). According to this reasoning, exclusionary attitudes on the side of the native population are the result of struggles over the allocation of resources. In this view, migrants are threats to the social status quo. These resources are not necessarily economic in nature, but can also be cultural (Sniderman, Hagendoorn, and Prior 2004). In fact, cultural concerns have more impact than economic ones on immigration-related attitudes (Card, Dustmann, and Preston 2012; Sides and Citrin 2007; Sniderman et al. 2004).
 
 The classic hypothesis derived from the group threat-paradigm in comparative social research is that public opinion responds to real immigration (Ceobanu and Escandell 2010). That is, natives should become more exclusionary as the size of the ethnic outgroup increases because a larger outgroup implies a stronger competitor (Blalock 1967). However, empirical evidence of this relationship is mixed at best. While some studies report that greater numbers of migrants are associated with more negative attitudes (Meuleman et al. 2009; Quillian 1995; Semyonov et al. 2006), others fail to find such correlations (Hjerm 2007; Pottie-Sherman and Wilkes 2017; Semyonov et al. 2004; Sides and Citrin 2007). Our first aim is to test the effect of the actual inflow of immigrants on anti-immigrant attitudes. In contrast to much of previous comparative research, which was often based on cross-sectional research designs, we take a longitudinal perspective, estimating models that control for all unobserved time-constant country characteristics. Indeed, prior research indicates that threat arises primarily when the outgroup gains relative advantage, meaning that natives react more to changes in the outgroup size than they notice the average level of group size (Czymara 2021; Heizmann and Huth 2021; Meuleman et al. 2009; Newman and Velez 2014). Our first aim is to test the classical group threat hypothesis, but from a longitudinal perspective: 
 
@@ -70,8 +40,6 @@ Hypothesis 1: Public opinion becomes more negative during times of high in-migra
 Many studies on the group threat-paradigm draw upon the work of (Blumer 1958), who argued that racial prejudice stems from perceptions about the relative positions of a society’s ethnic groups. However, the lion’s share of these studies so far has neglected an important aspect of Blumer’s original argument. Blumer states that ‘representatives and agents of the dominant group’ play an important role in ‘characterising the subordinate group as such’ (Blumer 1958:6). Generating a collective image of the ethnic outgroup through public speakers is hence an important prerequisite of ethnic prejudice. Political elites are one of the key sources of such images because they inform the general public about social and political conditions and developments (Flores 2018). By interpreting such information, political elites influence natives’ understanding of social reality (Careja 2015; Chong and Druckman 2007). This reasoning is corroborated by a literature review of Hainmueller and Hopkins (2014), who conclude that ‘elite rhetoric play[s a] central theoretical role[..] in explanations of immigration attitudes’ (244). 
 
 Following Czymara (2020), we define political elite discourses as ‘the sum of political elites’ frames, arguments, and narratives’ and as a ‘contextual character, in the sense that they are a feature of a country at a certain time point’ (1215). Individuals are exposed to political elite discourses either directly, such as through the consumption of mass media (Meltzer et al. 2020), or indirectly, such as through personal communication (Kalogeropoulos and Hopmann 2018) or the use of social media (Bail et al. 2018). Political elite discourses hence theoretically concern all natives, although not to the same degree. 
-
-88 A. W. SCHMIDT-CATRAN AND C. S. CZYMARA 
 
 Accordingly, research has shown that a more negative political climate is associated with more exclusionary public opinion (Bohman 2011; Hjerm 2007). This relationship is not limited to negative views, as countries where political elites are more inclusionary tend to have more open populaces (Czymara 2020). However, the aforementioned studies mostly compare differences between countries, which complicates causal claims. We investigate temporal variation in political elite discourses and variation in public opinion within countries, thereby ruling out time-constant omitted variable bias on the country-level (also see: Heizmann and Huth 2021; Mitchell 2021). We formulate the following complementary hypotheses: 
 
@@ -91,11 +59,7 @@ Similarly, research unambiguously shows that individuals with a higher education
 
 Crucially, the macro- and micro-level determinants we discussed so far can also have a combined effect on anti-immigration attitudes. That is, changes in macro-level conditions might affect certain segments of society more than others, which can lead to polarisation. 
 
-Based on the idea of group threat, increasing immigration rates should resonate most with the political right and those with lower education. The political right’s out-group 
-
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 89 
-
-hostility (Abou-Chadi et al. 2021; Gessler and Hunger 2021) should be most relevant in contexts where immigration is rising. Hence, those on the political right should react most to immigration. This reasoning has been supported in the context of the 2015/16 refugee influx to Europe (Czymara 2021:1321 f.). 
+Based on the idea of group threat, increasing immigration rates should resonate most with the political right and those with lower education. The political right’s out-group hostility (Abou-Chadi et al. 2021; Gessler and Hunger 2021) should be most relevant in contexts where immigration is rising. Hence, those on the political right should react most to immigration. This reasoning has been supported in the context of the 2015/16 refugee influx to Europe (Czymara 2021:1321 f.).
 
 Hypothesis 3: Polarization among the political left and right increases in times of high immigration. (Immigration Ideology Polarization-Hypothesis) 
 
@@ -115,11 +79,7 @@ Hypothesis 6: Inclusionary and exclusionary political elite discourses increase 
 
 ## Data 
 
-Individual-level data come from eight rounds of the European Social Survey (ESS), covering 2002–2019. Instead of the survey rounds, which refer to broad periods (regularly 
-
-90 A. W. SCHMIDT-CATRAN AND C. S. CZYMARA 
-
-stretching over two years) we measure the exact year of the interviews to construct our indicator of time. This results in a variable which captures 18 consecutive years. Table A1 in the appendix provides an overview of our sample. It shows the countries, years, and sample sizes at all levels of the analysis. In total, our sample includes 22 countries, 290 country-time combinations, and 322,044 individual observations, of which 35,029 observations (10.88%) could be included by means of multiple imputation (see below). 
+Individual-level data come from eight rounds of the European Social Survey (ESS), covering 2002–2019. Instead of the survey rounds, which refer to broad periods (regularly stretching over two years) we measure the exact year of the interviews to construct our indicator of time. This results in a variable which captures 18 consecutive years. Table A1 in the appendix provides an overview of our sample. It shows the countries, years, and sample sizes at all levels of the analysis. In total, our sample includes 22 countries, 290 country-time combinations, and 322,044 individual observations, of which 35,029 observations (10.88%) could be included by means of multiple imputation (see below).
 
 ## Outcome: anti-immigration attitudes 
 
@@ -130,8 +90,6 @@ Three items in the ESS are surveyed each round and aim to measure anti-immigrati
 At the country-level, we measure the actual inflow of foreigners as a percent of the total population. The absolute inflow is taken from the OECD’s International Migration Data Base. To calculate the relative inflow as a percent of the population, we used additional data from the OECD’s Historical Population Data Base. We control for economic prosperity, using the Gross Domestic Product per Capita (GDP/c). GDP/c is measured in thousands of US dollars and comes from the OECD’s Dataset Gross Domestic Product. To control for short-term economic conditions, we also include the unemployment rate as a percent of the labour force, which is taken from the OECD’s Annual Labor Force Statistics Summary Tables. The OECD data on unemployment rates had some missing values, which have been imputed by linear inter- and extrapolation (7.2% of the data). 
 
 In addition to OECD data, we draw upon the data of the Manifesto Project Database to measure political elite discourses (Werner, Lacewell, and Volkens 2015). The Manifesto Project Database is based on quantitative content analyses of party manifestos before elections. In particular, the data report the share of each party’s manifesto that is devoted to certain pre-defined topics (Klingemann et al. 2006). The share could theoretically range from 0 (issue not mentioned) to 100 (nothing else mentioned). Importantly, the coding is based on the same instructions across all countries and time points, which makes the data ideally suited for cross-national as well as temporal comparisons (Careja 2015; Schmidt and Spies 2014). 
-
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 91 
 
 Following Czymara (2020), we use the positive and the negative versions of two broader categories that include immigration-related issues: national way of life and multiculturalism.<sup>1</sup> A country’s political elite discourse is operationalised in the following way: We first take the values for each of the four items [national way of life positive (per601), national way of life negative (per602), multiculturalism positive (per607), and multiculturalism negative (per608)] for each party in a national election. To account for the fact that statements put forward by larger parties are more likely to influence public opinion, we weight these values with a party’s actual vote share. Based on the values for each party on each issue, we generate four new variables for each country. These variables are the country means for each of the four items over all parties during one election. Finally, we combine these country means to operationalise exclusionary party discourse as the country mean of multiculturalism(negative) added to the country mean of national way of life(positive) and inclusionary party discourse as the country mean of multiculturalism(positive) and national way of life(negative). 
 
@@ -145,8 +103,6 @@ At the individual level, our interest lies in political orientation, which we ca
 
 For the dependent variable as well as the independent variables of sex, age, education, and migration background, we find only a small number of missing values, ranging from 0.08% for sex to 1.38% for anti-immigrant sentiments. The latter number holds because we estimated the index of anti-immigrant sentiments whenever the data provides at least one valid response. Following the general recommendation that missing data of less than 5% can be ignored (Schafer 1999), we performed listwise deletion of our data if any of the aforementioned variables had a missing value. In total this amounts to 2.87% of observations. With the remaining observations (n = 322,044), we performed multiple imputations for the left-right self-placement, which has a substantial number of missing values (11.55%). In total, we imputed m = 5 values for every missing observation of leftright self-placement. All estimates presented in the following are based on these multiple imputations, using Rubin’s rules for the combination of multiple estimates (Rubin 2004). Section D in the online appendix provides more details about the imputation procedure. 
 
-92 A. W. SCHMIDT-CATRAN AND C. S. CZYMARA 
-
 ## Standardization 
 
 For the multivariate statistical analysis, we z-standardised all non-dichotomous variables: anti-immigrant attitudes – the dependent variable – and the independent variables of left-right self-placement, age, GDP/c, unemployment rate, inflow of foreigners, exclusionary discourse, and inclusionary discourse. This allows for better comparability of effect sizes across these measures. More importantly, centering around zero is helpful for the interpretation of the complex interaction models. 
@@ -155,15 +111,11 @@ For the multivariate statistical analysis, we z-standardised all non-dichotomous
 
 We pool data from eight waves of the ESS, which provides a data set with a three-level structure in which individuals are nested in country-years, which are, in turn, nested in countries (Schmidt-Catran and Fairbrother 2016). This structure allows for an estimation of within-country effects of macro-level variables (Fairbrother 2014; SchmidtCatran, Fairbrother, and Andreß 2019). Following Fairbrother, we employ a hierarchical mixed effects model and decompose all country-level variables’ effects into their withinand between-country components. The basic model has the following form: 
 
-y jti = / + bX jti + g<sup>BE</sup> Zj + g<sup>WE</sup> (Z jt − Zj) + u0j + u1jt + e jti 
-
-where y jti is the value of the dependent variable in country j, at year t for individual i. X jti is a vector of individual-level variables with corresponding coefficients b. Country-level characteristics are included in the vector Z, which is decomposed into its within (Z jt − Zj) and between (Zj) country components. While the between effects (g<sup>BE</sup> ) are based on cross-sectional variation and describe differences between countries, the within effects (g<sup>WE</sup> ) are identified from longitudinal variation within countries over time and are controlled for any time-constant characteristics on the country-level. This modelling technique has become very prominent, as it combines the virtues of panel data analysis with multilevel modelling and promises to provide better causal estimates (Schmidt-Catran et al. 2019). 
+y jti = / + bX jti + g<sup>BE</sup> Zj + g<sup>WE</sup> (Z jt − Zj) + u0j + u1jt + e jti where y jti is the value of the dependent variable in country j, at year t for individual i. X jti is a vector of individual-level variables with corresponding coefficients b. Country-level characteristics are included in the vector Z, which is decomposed into its within (Z jt − Zj) and between (Zj) country components. While the between effects (g<sup>BE</sup> ) are based on cross-sectional variation and describe differences between countries, the within effects (g<sup>WE</sup> ) are identified from longitudinal variation within countries over time and are controlled for any time-constant characteristics on the country-level. This modelling technique has become very prominent, as it combines the virtues of panel data analysis with multilevel modelling and promises to provide better causal estimates (Schmidt-Catran et al. 2019).
 
 We have a specific interest in cross-level interaction effects, for which Giesselmann and Schmidt-Catran (2019) have demonstrated that the standard modelling approach, as proposed by Fairbrother, does not work, because it mixes within and between components in the estimation of such interaction effects. We, therefore, employ a model specification that identifies also the cross-level interactions solely from within-country variation. For example, we estimate how the effect of political orientation depends on within-country variation in political elite discourse. This is done via an extension of Fairbrother’s model, which decomposes also the cross-level interaction effects into their within- and between-country components (Giesselmann and Schmidt-Catran 2019). At the country level, this specification controls not only for unobserved heterogeneity, but also for unobserved effect heterogeneity in the individual-level variable of interest. Specifically, we partial out the between-effects of the interaction of interest: 
 
 y jti = / + bX jti + gX<sup>BE</sup> Xj + gZ<sup>BE</sup> Zj + g<sup>WE</sup> (Z jt − Zj) + d<sup>WE</sup> X jti(Z jt − Zj) + d<sup>BE</sup> X jtiZj + u00j + u01jX jti + u10jt + u10jtX jti + e jti 
-
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 93 
 
 Note that X and Z are vectors of individual- and country-level variables, but the interactions are estimated only for the variables of interest, not the entire vector. To estimate these interactions the model adds a number of terms: d<sup>WE</sup> X jti(Z jt − Zj) + d<sup>BE</sup> X jtiZj decomposes the interaction effect into its within and between components, where d<sup>WE</sup> is the within and d<sup>BE</sup> the between effect. g<sup>BE</sup> X Xj partials out the between effect of the individual variable of interest, which is not strictly necessary to decompose the within and between effect of the interaction, but it makes the coefficient b a within country estimate. Due to the centering of the interacted variables Z, b then provides the average within effect across all countries. As the decomposition only accounts for effect heterogeneity of X that is correlated with Z, we also add random slopes of the individual-level variable of interest (u01jX jti and u10jtX jti), accounting for the general effect heterogeneity of X. This is important to avoid downward bias in the standard errors (Heisig and Schaeffer 2019) and allows us to quantify the variation explained by the cross-level interactions. 
 
@@ -210,8 +162,6 @@ Table 1. Main effects on anti-immigrant sentiments.
 
 Notes: * p<.05, ** p<.01, *** p<.001 (one-sided tests). Estimates are based on multiple imputations (m = 5). For variance estimates, we report standard errors (se) instead of significance-levels. N (country) = 22, N(country-year) = 290, N(individual) = 322,044. 
 
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 95 
-
 contrast to the unexpected effect of within-country variation in actual immigration, our measures of exclusionary political elite discourse show the positive within and between effects on anti-immigration attitudes that we would theoretically assume (see model M6). The positive and significant within effect of exclusionary discourse also holds in the models controlling for the actual inflow (M9) and additional controls (M10). In contrast to exclusionary discourse, inclusionary discourse is negatively associated with anti-immigrant attitudes within countries. The significant within effect of inclusionary discourse shows up in any of the model specifications (M7 to M10). This means we can confirm Hypothesis H2a as well as Hypothesis 2b, as both discourse variables have the effect we expected. 
 
 Looking at the final model M10 in Table 1, we conclude that the actual inflow of foreigners has a negative effect on anti-immigrant attitudes, while exclusionary discourses have a positive effect and inclusionary discourses have a negative effect. Interestingly, the within estimates of the positive and negative discourse effects are of a somewhat comparable size. Thus, the net effect of political discourse on anti-immigrant attitudes depends on how the political discourse is balanced. From the control variables, GDP/c and unemployment rate, only GDP/c has a significant effect, while the unemployment rate does not. We therefore excluded the unemployment rate from all further models. For each country-level variable we find that the within and between effects point in the same direction, though the between effects are mostly not significant. However, this is still interesting, as we see the within effects as better tests for causal relationships. The between effects, however, indicate that the relationships suggested by the within-estimates may also shape the patterns we observe between countries. 
@@ -228,19 +178,13 @@ When tested separately, the interactions between political orientation on the on
 
 Figure 1. Predicted anti-immigrant sentiment from cross-level interaction effects with left-right, conditioned on within-country variation. Notes: * p<.05, ** p<.01, *** p<.001, one-sided tests (significance stars after coefficients relate to the estimated within effect of the cross-level interaction itself, while the 95%-confidence intervals of predictions are based on additional uncertainty from the complete regression function). All estimates use multiple imputation (m = 5). The upper panel shows three separate models, each including only one interaction at a time (models M12, M13, and M14 from Table A3). The lower panel shows the three cross-level interactions estimated from a combined model, which includes them all simultaneously (model M15 in Table A3). 
 
-When all three interactions are tested simultaneously, only the interaction with exclusionary discourse remains significant (at the .1 percent-level, one-sided test), while the other two interactions are no longer significant. This, however, may also be due to the 
-
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 97 
-
-high collinearity in the model, which simultaneously includes three cross-level interactions with and a random slope of the same individual-level variable. The interaction effects from this complete model are depicted in the lower panel of Figure 1. Exclusionary discourse is clearly the strongest driver of polarisation between left and right. The conditional effect of left-right self-placement varies between 0.016, when exclusionary discourse is at its minimum, and 0.255 when it is at its maximum. The interactions with actual inflow and inclusionary discourse are much smaller in size. In the separate models (upper panel of Figure 1), this is also reflected in the variance reductions in the random slope of the left-right self-placement. While the interaction effects with actual immigration and inclusionary discourse explain less than 3 percent of withincountry variation in the effect of political ideology, the interaction with exclusionary discourse explains 23 percent of the variation in the slope. Again, exclusionary discourse seems to be the main driver of polarisation between left and right. 
+When all three interactions are tested simultaneously, only the interaction with exclusionary discourse remains significant (at the .1 percent-level, one-sided test), while the other two interactions are no longer significant. This, however, may also be due to the high collinearity in the model, which simultaneously includes three cross-level interactions with and a random slope of the same individual-level variable. The interaction effects from this complete model are depicted in the lower panel of Figure 1. Exclusionary discourse is clearly the strongest driver of polarisation between left and right. The conditional effect of left-right self-placement varies between 0.016, when exclusionary discourse is at its minimum, and 0.255 when it is at its maximum. The interactions with actual inflow and inclusionary discourse are much smaller in size. In the separate models (upper panel of Figure 1), this is also reflected in the variance reductions in the random slope of the left-right self-placement. While the interaction effects with actual immigration and inclusionary discourse explain less than 3 percent of withincountry variation in the effect of political ideology, the interaction with exclusionary discourse explains 23 percent of the variation in the slope. Again, exclusionary discourse seems to be the main driver of polarisation between left and right.
 
 Immigration and immigration-related discourses may not only polarise people along ideological lines, but also regarding educational levels. In the next step, we test the crosslevel interactions with education. Figure 2 summarises these results. Again, the upper 
 
 ![Figure 2](figures/Schmidt-Catran-Czymara_2023_Political-elite-discourses-polarize-attitudes/figure-2.png)
 
 Figure 2. Cross-level interaction effects with education, conditioned on within-country variation in three country-level variables. Notes: * p<.05, ** p<.01, *** p<.001, one-sided tests (significance stars in boxes relate to the estimated within effect of the cross-level interaction itself, while the 95%-confidence intervals of the predictions are based on additional uncertainty from the complete regression function). All estimates use multiple imputation (m = 5). The upper panel shows three separate models, each including only one cross-level interaction (models M17, M18, and M19 in Table OA1). The lower panel shows the three cross-level interactions estimated from a combined model (model M20), which includes them all simultaneously. Full models are shown in section A, Table OA1, in the online appendix. 
-
-98 A. W. SCHMIDT-CATRAN AND C. S. CZYMARA 
 
 panel shows results from three separate models, in which education interacts with only one of the macro-level variables, while the lower panel presents results from a combined model, in which all three macro-level variables are interacted simultaneously. All models include random slopes for the educational levels at the country- and country-year level. The full models are in the online appendix (Section A, Table OA1). Although we find one significant interaction in the separate models, the overall pattern of the estimated conditional effects clearly speaks against the Hypotheses of increasing polarisation based on education levels (H4 and H6). In the separate models (upper panel in Figure 2), exclusionary discourse has a significant negative effect on lower-educated individuals, reducing the polarisation between those with high and low educations. This relationship is the opposite of what Hypothesis H6 suggested, but we do not view this model as an indicator of decreasing polarisation either. In fact, there is no consistent effect across the educational groups, as the model also suggests that polarisation between those of high and mid-level education increases at the same time. In the combined model, we do not find any significant interaction between the three country-level variables of interest and educational levels of the respondents. 
 
@@ -258,8 +202,6 @@ JOURNAL OF ETHNIC AND MIGRATION STUDIES 99 we obtained from linear interpolation
 
 Figure 3. Country-level within effects from delete-one estimation (M10). Notes: Compare Table A1 for explanation of country codes. We re-estimated model M10, excluding each of the countries one at a time. The presented coefficients are the within-country effects from the three country-level variables of interest. The dots represent the point estimates and the lines represent 90% confidence intervals, which, if they do not overlap with the vertical line at values 0, indicate significance at the 5%-level with a one-sided test. Estimates are based on multiple imputations (m = 3). 
 
-100 A. W. SCHMIDT-CATRAN AND C. S. CZYMARA 
-
 ![Figure 4](figures/Schmidt-Catran-Czymara_2023_Political-elite-discourses-polarize-attitudes/figure-4.png)
 
 Figure 4. Cross-level interactions with left-right (within effects) from delete-one estimation (M15). Notes: Compare Table A1 for explanation of country codes. We re-estimated model M15, excluding each of the countries one at a time. The presented coefficients are the within-country cross-level interactions between inflow of foreigners (in % of population), exclusionary political discourse and inclusionary political discourse. The dots represent the point estimates and the lines represent 90% confidence intervals, which, if they do not overlap with the vertical line at values 0, indicate significance at the 5%-level with a one-sided test. Estimates are based on multiple imputations (m = 3). 
@@ -267,8 +209,6 @@ Figure 4. Cross-level interactions with left-right (within effects) from delete-
 Apart from small changes in the coefficients, the results are substantially identical. We also estimated models which allowed the time trend to vary across countries. This was done in a fixed effects framework, as these models did not converge with a random effects specification. The results are presented in section C of the online appendix and show that our conclusions remain robust. 
 
 Multilevel models impose distributional assumptions about the random effects and shrink estimates towards the normal distribution. An alternative is a two-stage approach 
-
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 101 
 
 (Gelman 2005), which does not shrink towards the normal distribution and generally imposes fewer restrictions. This is because any individual-level variable’s effect is freely estimated for each country, while the multilevel models restrict all individuallevel effects without a random slope to being equal across countries. We, therefore, estimated two-stage models to test the main effects and the cross-level interactions for robustness. These models confirm our results, as they replicate the effects from the multilevel models. Please see Section B and Table OA3 in the online appendix for details. 
 
@@ -280,11 +220,7 @@ Overall, we conclude from the robustness checks that the main effects of our cou
 
 In contemporary Europe, few social phenomena are discussed as vividly as immigration. However, the relationship between immigration and public opinion is still subject to scholarly debate. In this study, we examined how both actual immigration and political discourses on this issue shape anti-immigration attitudes. Our results reveal that, in contrast to the argument of the group threat theory, rising immigration numbers are associated with less negative attitudes. At the same time, political elite discourses play an important role: When political elites in a country become more positive on immigration-related issues, Europeans – on average – tend to be more open as well. On the other hand, the public becomes more hostile toward foreigners in times where political elites are more exclusionary. Crucially, our results show that all these developments can lead to attitude polarisation along ideological lines. We found strong evidence that the gap in attitudes between the political left and right increases when political elites become more exclusionary. Some models also suggested that increasing immigration inflows and inclusionary discourse could increase polarisation. This implies that even positive and inclusionary rhetoric can have the unintended consequence of dividing the public. Modelling all interactions simultaneously, however, suggests that exclusionary discourses trump inclusionary ones in terms of attitude polarisation. We find no evidence for a polarisation based on educational levels. 
 
-In sum, our findings clearly rule out realistic group conflict as a driver of inter-group hostility. If anything, more immigration was associated with attitudes that are more positive. Yet, the results are in line with the broader argument that perceiving newcomers as threatening triggers exclusionary attitudes. As we show, however, the cause of these threat perceptions are not the actual conditions (i.e. immigration itself), but rather how national political elites frame immigration. This implies that the national context does 
-
-102 A. W. SCHMIDT-CATRAN AND C. S. CZYMARA 
-
-matter, but not so much in a demographic sense (mirroring the findings of the meta-analysis of Pottie-Sherman and Wilkes 2017). Rather, political discourses often concern, for example, the national way of life in a given country. Thus, it is likely that these discourses have nation-wide outreach (or at least are less limited to certain sub-national areas). In other words, from a country-perspective, discursive aspects are more important than objective conditions. Our findings extend the group threat paradigm in a second relevant way: In addition to the focus on negative attitudes that dominates the group threat literature, our findings suggest an ‘anti-threat’ effect, with positive discourses being associated with more welcoming attitudes. Since decreasing out-group hostility is an important goal, focusing on such positive effects could be a promising approach for future research and a fruitful political strategy to enhance inter-group relations. 
+In sum, our findings clearly rule out realistic group conflict as a driver of inter-group hostility. If anything, more immigration was associated with attitudes that are more positive. Yet, the results are in line with the broader argument that perceiving newcomers as threatening triggers exclusionary attitudes. As we show, however, the cause of these threat perceptions are not the actual conditions (i.e. immigration itself), but rather how national political elites frame immigration. This implies that the national context does matter, but not so much in a demographic sense (mirroring the findings of the meta-analysis of Pottie-Sherman and Wilkes 2017). Rather, political discourses often concern, for example, the national way of life in a given country. Thus, it is likely that these discourses have nation-wide outreach (or at least are less limited to certain sub-national areas). In other words, from a country-perspective, discursive aspects are more important than objective conditions. Our findings extend the group threat paradigm in a second relevant way: In addition to the focus on negative attitudes that dominates the group threat literature, our findings suggest an ‘anti-threat’ effect, with positive discourses being associated with more welcoming attitudes. Since decreasing out-group hostility is an important goal, focusing on such positive effects could be a promising approach for future research and a fruitful political strategy to enhance inter-group relations.
 
 The positive association between immigration and attitudes might be seen as somewhat puzzling. The most popular explanation for this is inter-group contact. Pettigrew (1998) most prominently brought forward the argument that interaction between ethnic groups can have the power to reduce ethnic and racial prejudice. However, we are cautious to apply this explanation to our study, as the national level is a very broad one. It is unlikely that people have contact with immigrants nationwide. Prior research rather has shown that contact is more likely on local levels (Weber 2015). Another explanation for our finding is that immigrants may self-select into more friendly countries. This should be particularly true for the years 2015/16, when refugees fled primarily to more welcoming countries such as Germany and Sweden. The dynamics between a ‘welcoming culture’ and selective immigration could be subject to further research. Similarly, our proxy for the political elite climate is somewhat crude, as it is based on party manifestos and thereby limited to election years. To solve this, we imputed values for the years between elections. Future research might want to use a more fine-grained measure of political rhetoric, perhaps by drawing upon parliamentary debates, politicians’ posts on social media, or press releases (Gessler and Hunger 2021). One should keep in mind, though, that collecting such data systematically across a large number of countries and over a long time span would be a very demanding project. Finally, we deliberately abstracted from the actual content of elite discourses to enable our cross-national and longitudinal comparisons. However, future research might want to look at the effects of specific arguments in more detail. 
 
@@ -299,12 +235,6 @@ The positive association between immigration and attitudes might be seen as some
 ## Disclosure statement 
 
 No potential conflict of interest was reported by the author(s). 
-
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 103 
-
-## ORCID 
-
-Alexander W. Schmidt-Catran http://orcid.org/0000-0002-9485-6314 Christian S. Czymara http://orcid.org/0000-0002-9535-3559 
 
 ## References 
 
@@ -339,8 +269,6 @@ Alexander W. Schmidt-Catran http://orcid.org/0000-0002-9485-6314 Christian S. Cz
 - Czymara, Christian S. 2020. “Propagated Preferences? Political Elite Discourses and Europeans’ Openness Toward Muslim Immigrants’.” International Migration Review 54 (4): 1212–1237. [doi:10.1177/0197918319890270.](https://doi.org/10.1177/0197918319890270) 
 
 - Czymara, Christian S. 2021. “Attitudes Toward Refugees in Contemporary Europe: A Longitudinal Perspective on Cross-National Differences.” Social Forces 99 (3): 1306–1333. [doi:10.1093/sf/soaa055.](https://doi.org/10.1093/sf/soaa055) 
-
-104 A. W. SCHMIDT-CATRAN AND C. S. CZYMARA 
 
 - de Vries, Catherine E., Armen Hakhverdian, and Bram Lancee. 2013. “The Dynamics of Voters’ Left/Right Identification: The Role of Economic and Cultural Attitudes.” Political Science Research and Methods 1 [(02): 223–238. doi:10.1017/psrm.2013.4.](https://doi.org/10.1017/psrm.2013.4) 
 
@@ -384,8 +312,6 @@ Alexander W. Schmidt-Catran http://orcid.org/0000-0002-9485-6314 Christian S. Cz
 
 - Klingemann, Hans-Dieter, Andrea Volkens, Judith Bara, Ian Budge, and Michael D. McDonald. 2006. Mapping Policy Preferences II: Estimates for Parties, Electors and Governments in Central and Eastern Europe, European Union and OECD 1990-2003. New York: Oxford University Press. 
 
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 105 
-
 - Kuntz, Anabel, Eldad Davidov, and Moshe Semyonov. 2017. “The Dynamic Relations Between Economic Conditions and Anti-Immigrant Sentiment: A Natural Experiment in Times of the European Economic Crisis.” International Journal of Comparative Sociology 58 (5): 392–415. [doi:10.1177/0020715217690434.](https://doi.org/10.1177/0020715217690434) 
 
 - Lancee, Bram, and Oriane Sarrasin. 2015. “Educated Preferences or Selection Effects? A Longitudinal Analysis of the Impact of Educational Attainment on Attitudes Towards Immigrants.” European Sociological Review 31 (4): 490–501. [doi:10.1093/esr/jcv008.](https://doi.org/10.1093/esr/jcv008) 
@@ -421,8 +347,6 @@ JOURNAL OF ETHNIC AND MIGRATION STUDIES 105
 - Semyonov, Moshe, Rebeca Raijman, and Anastasia Gorodzeisky. 2006. “The Rise of AntiForeigner Sentiment in European Societies, 1988–2000.” American Sociological Review 71 (3): 1988–2000. 
 
 - Semyonov, Moshe, Rebeca Raijman, and Anastasia Gorodzeisky. 2008. “Foreigners’ Impact on European Societies: Public Views and Perceptions in a Cross-National Comparative Perspective.” International Journal of Comparative Sociology 49 (1): 5–29. [doi:10.1177/](https://doi.org/10.1177/0020715207088585) [0020715207088585.](https://doi.org/10.1177/0020715207088585) 
-
-A. W. SCHMIDT-CATRAN AND C. S. CZYMARA 
 
 - Semyonov, Moshe, Rebeca Raijman, Anat Yom Tov, and Peter Schmidt. 2004. “Population Size, Perceived Threat, and Exclusion: A Multiple-Indicators Analysis of Attitudes Toward Foreigners in Germany.” Social Science Research 33 (4): 681–701. 
 
@@ -482,8 +406,6 @@ Table A1. Sample description.
 |Total|22,378|11,028|23,710|10,844|22,247|9,538|22,689|11,805|19,637|16,713|23,638|16,544|20,295|16,244|23,029|15,211|19,129|17,365|322,044|
 
 Note: Sample size after multiple imputation of missing values in left-right self-placement. Sample size before imputation was 287,015. 
-
-108 A. W. SCHMIDT-CATRAN AND C. S. CZYMARA 
 
 Table A2. Empty model and time trend of anti-immigrant sentiments. 
 

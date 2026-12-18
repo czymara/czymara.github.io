@@ -1,6 +1,6 @@
 # Hostility on Twitter in the Aftermath of Terror Attacks
 
-Czymara, C. S. & Gorodzeisky, A. (2024). *Journal of Computational Social Science*.
+Czymara, C. S. & Gorodzeisky, A. (2024). *Journal of Computational Social Science*, 7, 1305–1325.
 
 - Published version: https://doi.org/10.1007/s42001-024-00272-9
 - PDF: https://czymara.com/files/Czymara_2024_Hostility%20on%20Twitter%20in%20the%20Aftermath%20of%20Terror%20Attacks.pdf
@@ -9,23 +9,18 @@ Czymara, C. S. & Gorodzeisky, A. (2024). *Journal of Computational Social Scienc
 
 ---
 
-Journal of Computational Social Science (2024) 7:1305–1325 https://doi.org/10.1007/s42001-024-00272-9 
 
 **<mark>RESEARCH ARTICLE</mark>** 
 
 # **Hostility on Twitter in the aftermath of terror attacks** 
 
-# **Christian S. Czymara**<sup>**1,2**</sup> [©](http://orcid.org/0000-0002-9535-3559) **· Anastasia Gorodzeisky**<sup>**1**</sup> 
-
-Received: 25 November 2023 / Accepted: 17 March 2024 / Published online: 27 April 2024 © The Author(s) 2024 
+# **Christian S. Czymara**<sup>**1,2**</sup> **· Anastasia Gorodzeisky**<sup>**1**</sup> 
 
 ### **Abstract** 
 
 This study investigates the relationship between major Jihadist terror attacks and manifestations of ethno-religious hostility on social media. Analyzing approximately 4.5 million time-stamped Tweets from 1.2 million users across five European countries, the study focuses on content discussing migration and related topics in the weeks before and after ten significant terror attacks. The findings show a notable and robust increase in hostile Tweets after an attack. An interrupted time series analysis demonstrates a 10% point surge at the time of the attack, followed by a gradual decline. Accordingly, the impact of such attacks on online hostility diminishes approximately seven days after the event. Further analyses reveal that while attacks have the strongest effect on Tweets about Muslims and Islam, the attacks also increase hostility in Tweets about migration in general. We find that the overall attack effect is driven by both intra-user changes in Tweeting and changes in the composition of users posting after an attack. The findings underscore the importance of understanding the interplay between terrorist events and online discourse, shedding light on the dynamics of ethno-religious hostility in the digital realm. 
 
 **Keywords** Terrorism · Migration · Muslims · Hostility · Hate speech · Incivility · Attitudes · Twitter · X · Europe 
-
-> Christian S. Czymara czymara@tauex.tau.ac.il 
 
 > 1 
 
@@ -55,9 +50,7 @@ Beyond methodological benefits in studying changes in ethno-religious hostility 
 ```
 ```
 
-<mark>1307</mark> 
-
-marketplace of ideas” [23], one that plays an important role for public and political discourse. Social science research has recently come to appreciate Twitter data as a means of testing theories that hitherto had mainly been examined empirically in the context of survey data analysis. In the area of public attitudes toward immigration and immigrants, a pioneering example is the study of Menshikova and van Tubergen [24], who tested the predictions of group threat theory (see below) using Twitter. Mirroring findings from attitudinal survey research [25–27], Menshikova and van Tubergen [24] reported more negative Tweets on immigration when the topic is salient in the news. Following this path, we employed Twitter to test the impact of terrorist attacks on ethno-religious hostility. While this effect has been extensively studied in the context of survey research [for example: 8–13], it has received limited attention in research on social media. Our goal is to analyze, from a computational social science perspective, the much-debated hypothesis that terrorism shapes antiimmigrant attitudes. 
+<mark>1307</mark> marketplace of ideas” [23], one that plays an important role for public and political discourse. Social science research has recently come to appreciate Twitter data as a means of testing theories that hitherto had mainly been examined empirically in the context of survey data analysis. In the area of public attitudes toward immigration and immigrants, a pioneering example is the study of Menshikova and van Tubergen [24], who tested the predictions of group threat theory (see below) using Twitter. Mirroring findings from attitudinal survey research [25–27], Menshikova and van Tubergen [24] reported more negative Tweets on immigration when the topic is salient in the news. Following this path, we employed Twitter to test the impact of terrorist attacks on ethno-religious hostility. While this effect has been extensively studied in the context of survey research [for example: 8–13], it has received limited attention in research on social media. Our goal is to analyze, from a computational social science perspective, the much-debated hypothesis that terrorism shapes antiimmigrant attitudes.
 
 More broadly, analyzing shifts in social media debates is also important because hostile discussions on social media can influence the reporting of traditional news outlets, as suggested by intermedia agenda-setting theory [28, 29]. Likewise, online language use can have consequences with respect to offline behavior. For example, the level of online hate speech has been shown to correlate with the vote share of farright parties [30]. Even more dramatically, hate speech against refugees on Facebook has also predicted anti-refugee violence in Germany [31]. 
 
@@ -85,9 +78,7 @@ However, the effect of terrorism on social media debates is likely to change ove
 ```
 ```
 
-<mark>1309</mark> 
-
-types of disasters [47]. Attitudinal survey studies have also shown that the potential effects of terrorism on hostility tend to be short-lived [10] and abate over time [11]. Turkoglu and Chadefaux [38] reported that the effects of attacks on attitudes toward immigration disappear within two weeks. Similarly, Helbling and Meierrieks [48] concluded in their review paper that the effects of terrorism on anti-immigration attitudes tend to be short-lived. We expect that online discussions on immigration-related topics after terrorist attacks follow a similar trajectory as in [45, 46]. This implies that the immediate increase in hostility levels should weaken over several days and, ultimately, return to baseline levels. We formulate the following hypothesis: 
+<mark>1309</mark> types of disasters [47]. Attitudinal survey studies have also shown that the potential effects of terrorism on hostility tend to be short-lived [10] and abate over time [11]. Turkoglu and Chadefaux [38] reported that the effects of attacks on attitudes toward immigration disappear within two weeks. Similarly, Helbling and Meierrieks [48] concluded in their review paper that the effects of terrorism on anti-immigration attitudes tend to be short-lived. We expect that online discussions on immigration-related topics after terrorist attacks follow a similar trajectory as in [45, 46]. This implies that the immediate increase in hostility levels should weaken over several days and, ultimately, return to baseline levels. We formulate the following hypothesis:
 
 **Hypothesis 2** The effect postulated in H1 levels off over several days. 
 
@@ -102,9 +93,7 @@ Finally, we want to test the mechanisms that cause the rise of hostility on soci
 ```
 ```
 
-<mark>1310</mark> 
-
-more peaceful ones may leave. The competing hypothesis is that individual users actually update their views— and thus become more hostile in their Tweets. 
+<mark>1310</mark> more peaceful ones may leave. The competing hypothesis is that individual users actually update their views— and thus become more hostile in their Tweets.
 
 Existing research on social media data mainly favors the explanation of composition effects [42, 54, 55]. However, these studies have not provided a sensitive test of within-user changes in posting on social media platforms following a terror attack. Flores [54], for example, did not examine terrorist attacks but rather the influence of the introduction of an anti-immigration law in the US on Twitter. In contrast, Spörlein and Schlueter [55] and Czymara et al. [42] both analyzed data from YouTube comments on immigration issues made before and after terrorist attacks. However, YouTube is structurally different from Twitter: while debates on Twitter are often highly interactive, users might post only a single comment under a given video on YouTube. This complicates the identification of changes in the content of individual user’s comments on YouTube. Czymara et al. [42] reflected this by observing that “most users who comment before a terror attack do not comment after an attack, which renders a general statement on within-user change complicated” [42 (p. 546)]. We believe that Twitter’s vivid and interactive culture makes it an ideal platform to test the question of whether individual users actually become more hostile on social media due to significant events. Thus, to understand the sources of the rise in ethnoreligious hostility in the aftermath of terrorist attacks, we ask whether individual users became more hostile, and formulated the following hypothesis: 
 
@@ -174,9 +163,7 @@ Generally, Tweets about migrants, refugees, and Muslims increased strongly after
 ```
 ```
 
-<mark>1313</mark> 
-
-data. This is to be expected though; the English-speaking public is by far the largest one on Twitter. The fewest Tweets came from the German attack, which makes up 0.9% of the overall data. Importantly for this study, all cases follow patterns similar to that in Fig. 1, albeit on different levels overall (see Table 2 or Fig A1 in the supplementary material). 
+<mark>1313</mark> data. This is to be expected though; the English-speaking public is by far the largest one on Twitter. The fewest Tweets came from the German attack, which makes up 0.9% of the overall data. Importantly for this study, all cases follow patterns similar to that in Fig. 1, albeit on different levels overall (see Table 2 or Fig A1 in the supplementary material).
 
 ### **Sample** 
 
@@ -191,9 +178,7 @@ To validate the results obtained through Jigsaw’s API, we drew a random sample
 ```
 ```
 
-<mark>1314</mark> 
-
-probabilities as 0 ( < = 90%) and 1 (> 90%) and calculated F1 scores.<sup>6</sup> This led to an F1 score of 0.9, with a precision of 0.98 and a recall of 0.82. Thus, in all metrics, our approach appears to be reliable. We assume that the two algorithms are largely independent, as they follow a different logic and are mostly based on different training data. This, in combination with the fact that ChatGPT has already performed well with other tasks, gives us the confidence that our machine-learning predictions are well suited to capturing a Tweet’s hostility accurately. 
+<mark>1314</mark> probabilities as 0 ( < = 90%) and 1 (> 90%) and calculated F1 scores.<sup>6</sup> This led to an F1 score of 0.9, with a precision of 0.98 and a recall of 0.82. Thus, in all metrics, our approach appears to be reliable. We assume that the two algorithms are largely independent, as they follow a different logic and are mostly based on different training data. This, in combination with the fact that ChatGPT has already performed well with other tasks, gives us the confidence that our machine-learning predictions are well suited to capturing a Tweet’s hostility accurately.
 
 ### **Statistical models** 
 
@@ -242,9 +227,7 @@ _Note_ M1 compares the average probability that a Tweet is hostile before and af
 ```
 ```
 
-<mark>1316</mark> 
-
-to the attack is expected to have leveled off about seven days after an attack. These findings are in line with both Hypotheses 1 and 2. 
+<mark>1316</mark> to the attack is expected to have leveled off about seven days after an attack. These findings are in line with both Hypotheses 1 and 2.
 
 Next, we examine how these findings differ across cases by adding a three-way interaction between the attack dummy, the time variable, and the cases (full model shown in Table A1 in the supplementary material). Results of this model reveal some variation in both the effect of the attack itself and the trends. Fig 2 shows that the attack effect ranges from 15.3 points in the case of the Barcelona attack to 6.91 for the Strasbourg attack—the most recent attack in our data. All cases have a negative trend in the after period (from − 0.08 points per hour for the Manchester attacks to -0.04 for the Strasbourg attack). This signals that the impact of an attack is relatively short-lived and, in all cases, returns to its initial value a few days after an attack. Differences across cases notwithstanding, the results support Hypotheses 1 and 2. 
 
@@ -281,9 +264,7 @@ _Note_ M1 is a within-user comparison of the average probability that a Tweet is
 ```
 ```
 
-<mark>1318</mark> 
-
-all, the results confirm Hypothesis 4, suggesting that the same users post more hostile Tweets after attacks than before. 
+<mark>1318</mark> all, the results confirm Hypothesis 4, suggesting that the same users post more hostile Tweets after attacks than before.
 
 Interacting the effect of the attacks with the case variable in the user FE model shows again some interesting heterogeneity. While the Tweeting hostility of users changed most after the German attack with an increase of 3.54 points, it is weakest in the case of the Westminster Bridge attack, with an increase of 1.42% points (see the first model in Table A2 in the supplementary material). However, in all cases, the effect remains positive and statistically significant ( _p_ < 0.001). For the immediate effect directly after the attack, the estimate is again strongest for Germany with an increase of 5.73% points, and weakest for the Manchester bombing in 2017, with an increase of 2.1 points (all _p_ < 0.001 see the second model in Table A2 in the supplementary material). 
 
@@ -343,9 +324,7 @@ In sum, our results show that major Jihadist terrorist attacks boost ethno-relig
 ```
 ```
 
-<mark>1322</mark> 
-
-lead to increased online visibility and influence of right-wing extremists [66]. Finally, social media plays a crucial role as a source of political information for the younger generation. The rise of online ethno-religious hostility, thus, may have an especially pronounced impact on those who are in their impressionable years. 
+<mark>1322</mark> lead to increased online visibility and influence of right-wing extremists [66]. Finally, social media plays a crucial role as a source of political information for the younger generation. The rise of online ethno-religious hostility, thus, may have an especially pronounced impact on those who are in their impressionable years.
 
 The rise of ethno-religious hostility is likely to become even stronger following the takeover of Twitter (now called X) by Elon Musk, who sees himself as a “free speech absolutist” and purchased the platform with the explicit goal of keeping more controversial content. With this new policy in place, online hatred is likely to become even more widespread — or, at least, will remain more visible. This will likely make the platform (even) more toxic after terrorist attacks. Unfortunately, the abolition of the free academic API by Elon Musk will be a great barrier to future research using Twitter or X data. 
 
@@ -360,8 +339,6 @@ The rise of ethno-religious hostility is likely to become even stronger followin
 ### **Declarations** 
 
 **Conflict of interest** On behalf of all authors, the corresponding author states that there is no conflict of interest. 
-
-**Open Access** This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit [http://creativecommons.org/](http://creativecommons.org/licenses/by/4.0/) [licenses/by/4.0/.](http://creativecommons.org/licenses/by/4.0/) 
 
 ## **References** 
 
@@ -511,8 +488,6 @@ The rise of ethno-religious hostility is likely to become even stronger followin
 65. Czymara, C. S. (2024). Real-world developments Predict Immigration News in Right-Wing Media: Evidence from Germany. _Mass Communication and Society_ , _27_ [(1), 50–74. https://doi.org/10.1080/1](https://doi.org/10.1080/15205436.2023.2240307) [5205436.2023.2240307.](https://doi.org/10.1080/15205436.2023.2240307) 
 
 66. Van Der Vegt, I., Mozes, M., Gill, P., & Kleinberg, B. (2021). Online influence, offline violence: Language use on YouTube surrounding the ‘Unite the right’ rally. _Journal of Computational Social Science_ , _4_ [(1), 333–354. https://doi.org/10.1007/s42001-020-00080-x.](https://doi.org/10.1007/s42001-020-00080-x) 
-
-**Publisher’s Note** Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations. 
 
 ```
 ```

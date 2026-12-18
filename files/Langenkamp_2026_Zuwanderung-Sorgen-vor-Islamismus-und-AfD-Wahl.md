@@ -1,6 +1,6 @@
 # Zuwanderung, Sorgen vor Islamismus und AfD-Wahl: Eine Studie auf Gemeindeebene in Sachsen
 
-Langenkamp, A., & Czymara, C. S. (2026). *In: Subjektive Sicherheit und politische Kultur (Springer VS) ✓*.
+Langenkamp, A., & Czymara, C. S. (2026). In R. Melcher et al. (Hrsg.), *Subjektive Sicherheit und politische Kultur*. Springer VS.
 
 - Published version: https://doi.org/10.1007/978-3-658-49448-3_12
 - PDF: https://czymara.com/files/Langenkamp_2026_Zuwanderung%2C%20Sorgen%20vor%20Islamismus%20und%20AfD-Wahl.pdf
@@ -23,17 +23,11 @@ Korrespondierend damit nimmt eine Mehrheit der in Deutschland lebenden Bevölker
 
 > A. Langenkamp (B) 
 
-Institut für Soziologie, Goethe-Universität Frankfurt, Frankfurt, Deutschland [E-Mail: langenkamp@soz.uni-frankfurt.de](mailto:langenkamp@soz.uni-frankfurt.de) 
+Institut für Soziologie, Goethe-Universität Frankfurt, Frankfurt, Deutschland  
 
 C. Czymara 
 
-Netherlands Interdisciplinary Demographic Institute, Den Haag, Niederlande [E-Mail: Czymara@soz.uni-frankfurt.de; czymara@nidi.nl](mailto:Czymara@soz.uni-frankfurt.de) 
-
-© Der/die Autor(en), exklusiv lizenziert an Springer Fachmedien Wiesbaden GmbH, ein Teil von Springer Nature 2026 
-
-R. Melcher et al. (Hrsg.), _Subjektive Sicherheit und politische Kultur,_ Wahlen und [politische Einstellungen, https://doi.org/10.1007/978-3-658-49448-3_12](https://doi.org/10.1007/978-3-658-49448-3_12) 
-
-zunehmend versuchen, aus migrationsbedingten Ängsten und sozialer Spaltung Profit zu schlagen (Amnesty International, 2018; Diekmann & Janzen, 2024). 
+Netherlands Interdisciplinary Demographic Institute, Den Haag, Niederlande zunehmend versuchen, aus migrationsbedingten Ängsten und sozialer Spaltung Profit zu schlagen (Amnesty International, 2018; Diekmann & Janzen, 2024).
 
 Während die meisten Studien, welche sich mit den Zusammenhängen zwischen Migrationsdynamik, Sorgen in der Bevölkerung vor Islamismus und Wahlverhalten beschäftigen, großräumige, meist Länder vergleichende Daten analysieren, können nur wenige Arbeiten aus dem deutschen Raum auf kleinräumige Daten aufbauen, welche die unmittelbare Lebenssituation der befragten Personen widerspiegeln. Dies ist jedoch nötig, da neben der Salienz der Themen Migration und Islamismus in der Medienberichterstattung (Czymara & Dochow, 2018; Czymara & Klingeren, 2021; Hopkins, 2010; Meltzer et al., 2021) die unmittelbare Situation in der eigenen Lebensumgebung eine wichtige Rolle für die Bildung der individuellen Einstellung spielt (Bolet, 2020; Liu et al., 2020). Zudem erlaubt der Vergleich von kleinräumigen Clustern im Gegensatz zu Ländervergleichen, sich kulturell und politisch stark ähnliche Regionen zu vergleichen („MostSimilar-System Design“) und damit das Risiko durch potenzielle Störvariablen auf Clusterebene, wie unterschiedliche Gesetze oder Normen, zu reduzieren. Der Mangel an Studien, die den Einfluss der unmittelbaren Wohnumgebung auf Sorgen und Wahlverhalten in Deutschland untersuchen, ist insbesondere einer unzureichenden Datenlage geschuldet und stellt eine substanzielle Lücke im Forschungsstand dar. 
 
@@ -47,9 +41,7 @@ Der Zusammenhang zwischen Zuwanderung und Ressentiments in der einheimischen Bev
 
 Die Gruppenkonflikttheorie nimmt an, dass mit zunehmender Zuwanderung der Konkurrenzdruck zwischen der zugewanderten Minderheit und der restlichen Bevölkerung wächst, was wiederum zu verstärkten Ressentiments zwischen den Gruppen führt (Blalock, 1957; Quillian, 1995). Die Theorie postuliert zum einen, dass eine wahrgenommene Bedrohung durch eine Fremdgruppe („Outgroup“) zu einer erhöhten Kohäsion der Eigengruppe führe. Zum anderen würden Mitglieder der Fremdgruppe negativer bewertet und stärker ausgeschlossen (Meuleman et al., 2009; Stephan & Stephan, 2017). Einige empirische Studien unterstützen diese Theorie. So konnte im deutschen Kontext gezeigt werden, dass Flüchtlingsunterkünfte insbesondere in kleineren ländlichen und ökonomisch deprivierten Regionen zu Stimmgewinnen der AfD geführt haben (Stecker & Debus, 2019), was nahelegt, dass Ressourcenkonflikte den Zusammenhang von Migration und Unterstützung migrationsfeindlicher Positionen verstärken. Andere ländervergleichende Studien sowie sozialpsychologische Experimente unterstützen den Zusammenhang zwischen Migration und Bedrohungswahrnehmung (Brader et al., 2008; Kaufmann & Goodwin, 2018). 
 
-Ein wichtiger Befund ist hierbei, dass insbesondere Migrationsdynamik, also starke Änderungen in der Zuwanderung über die Zeit, ein Prädiktor für Einstellungen gegenüber Migration ist, während Bevölkerungsanteile zu einem 
-
-gegebenen Zeitpunkt tendenziell weniger prädiktive Kraft haben (Czymara, 2020; Margalit & Solodoch, 2022). 
+Ein wichtiger Befund ist hierbei, dass insbesondere Migrationsdynamik, also starke Änderungen in der Zuwanderung über die Zeit, ein Prädiktor für Einstellungen gegenüber Migration ist, während Bevölkerungsanteile zu einem gegebenen Zeitpunkt tendenziell weniger prädiktive Kraft haben (Czymara, 2020; Margalit & Solodoch, 2022).
 
 Dennoch bezweifelt eine Vielzahl von Studien, dass grobe demografische Entwicklungen wie objektive Migrationsbewegungen auf Länderebene ein ausreichender erklärender Mechanismus für die Zunahme von Gruppenkonflikten und migrationsbezogenen Einstellungen und Sorgen sind (Hjerm, 2007; Semyonov et al., 2004; Sides & Citrin, 2007). So zeigt eine Meta-Analyse von 55 Studien, dass von fast 500 Korrelationen zwischen objektiven Einwanderungszahlen und Migrationseinstellungen mehr als die Hälfte nicht statistisch signifikant waren (Pottie-Sherman & Wilkes, 2017). Dies deutet darauf hin, dass weitere Mechanismen die Bedrohungswahrnehmung beeinflussen. 
 
@@ -57,9 +49,7 @@ Neben der Gruppenkonflikttheorie bauen viele sozialpsychologische Modelle auf de
 
 Wenn die individuell wahrgenommene Salienz der Migrationsthematik stark von der unmittelbaren Lebenssituation der Personen abhängt, ist es naheliegend, dass die wahrgenommene Situation in der Bevölkerung nicht notwendigerweise die realen Bedingungen widerspiegelt. Verschiedene Studien basierend auf Länder vergleichenden Daten aus Europa und den USA zeigen, dass Personen dazu neigen, die Einwanderungszahlen deutlich zu überschätzen (Alba et al., 2005; Daniel, 2010; Gorodzeisky & Semyonov, 2020; Wong, 2007). 
 
-Die Diskrepanz zwischen der unmittelbaren Erlebenswelt der Personen und gemessenen Veränderungen in der Soziodemografie einer Region wird größer, je grober die analytische Ebene der Studien ist (Weber, 2015): So ist die Diskrepanz zwischen der subjektiven Wahrnehmung und der objektiven Zahl der Zuwanderer tendenziell größer, wenn die Zahl der Zuwanderer in größeren räumlichen Einheiten gemessen werden (Wong, 2007). Dies begründet sich damit, dass Personen Erfahrungen aus der unmittelbaren Wohnumgebung sammeln und Zuwanderung nicht gleichmäßig durch das Land verteilt ist. Entsprechend können hohe durchschnittliche Zuwanderungsraten in einem Land ohne Zusammenhang zu der Migrationsentwicklung in einer kleinräumigen Region stehen. Ähnlich 
-
-argumentieren Hainmueller und Hopkins (2014), dass objektive Migrationszahlen auf Länderebene keine zuverlässigen Prädiktoren für Bedrohungswahrnehmungen sind. 
+Die Diskrepanz zwischen der unmittelbaren Erlebenswelt der Personen und gemessenen Veränderungen in der Soziodemografie einer Region wird größer, je grober die analytische Ebene der Studien ist (Weber, 2015): So ist die Diskrepanz zwischen der subjektiven Wahrnehmung und der objektiven Zahl der Zuwanderer tendenziell größer, wenn die Zahl der Zuwanderer in größeren räumlichen Einheiten gemessen werden (Wong, 2007). Dies begründet sich damit, dass Personen Erfahrungen aus der unmittelbaren Wohnumgebung sammeln und Zuwanderung nicht gleichmäßig durch das Land verteilt ist. Entsprechend können hohe durchschnittliche Zuwanderungsraten in einem Land ohne Zusammenhang zu der Migrationsentwicklung in einer kleinräumigen Region stehen. Ähnlich argumentieren Hainmueller und Hopkins (2014), dass objektive Migrationszahlen auf Länderebene keine zuverlässigen Prädiktoren für Bedrohungswahrnehmungen sind.
 
 Zusammengefasst postulieren beide Theorien sich widersprechende Erwartungen hinsichtlich des Zusammenhangs zwischen Migration und Bedrohungswahrnehmung. So lässt sich aus der Kontakttheorie die Erwartung ableiten, dass mit zunehmendem Zuzug von Migranten auch die Gelegenheiten zu positiven Erfahrungen mit der Fremdgruppe zunehmen, was zum Abbau von Stereotypen führt. Damit steht die Kontakttheorie in ihren Prognosen diametral denen der Gruppenkonflikttheorie entgegen, welche in Regionen mit hohen Zuwanderungsraten eher migrationsskeptischere Einstellungen erwartet. Empirische Studien legen nahe, dass beide Theorien potenziell wirken können (Schlueter & Scheepers, 2010). So konnten Studien erste Hinweise finden, dass Zuwanderung und Diversität auf der Makroebene mit einer erhöhten, auf einer kleinräumigen Ebene jedoch mit geringerer Gefahrenwahrnehmung assoziiert ist (Kaufmann & Goodwin, 2018; Weber, 2015). 
 
@@ -71,9 +61,7 @@ Basierend auf der Theorie der realistischen Gruppenkonflikte stellen wir unsere 
 
 - H1b: Je stärker der Zuwachs des Migrationsanteils in einer Region, desto migrationsfreundlicher ist die Bevölkerung. (Kontakttheorie) 
 
-Als darauf aufbauende Fragestellung untersuchen wir, inwieweit diese Bedrohungswahrnehmungen nachgelagerte Wahlpräferenzen beeinflussen. Dabei konzentrieren wir uns auf den Einfluss der Bedrohungswahrnehmungen auf die Wahrscheinlichkeit, die AfD zu wählen, die sich programmatisch auf eine migrationsfeindliche und rechtskonservative Politik ausgerichtet hat. Dementsprechend 
-
-erwarten wir, dass eine erhöhte Wahrnehmung von islamistischer Bedrohung positiv mit einer Unterstützung der AfD zusammenhängt. 
+Als darauf aufbauende Fragestellung untersuchen wir, inwieweit diese Bedrohungswahrnehmungen nachgelagerte Wahlpräferenzen beeinflussen. Dabei konzentrieren wir uns auf den Einfluss der Bedrohungswahrnehmungen auf die Wahrscheinlichkeit, die AfD zu wählen, die sich programmatisch auf eine migrationsfeindliche und rechtskonservative Politik ausgerichtet hat. Dementsprechend erwarten wir, dass eine erhöhte Wahrnehmung von islamistischer Bedrohung positiv mit einer Unterstützung der AfD zusammenhängt.
 
 - H2: Je größer die migrationsskeptischen Einstellungen, desto höher ist die Wahrscheinlichkeit, die AfD zu wählen. 
 
@@ -274,9 +262,7 @@ Die Ergebnisse bestätigen, dass Migrationsentwicklung innerhalb eines Clusters 
 |Direkter Effekt|−0,127<sup>**</sup>|0,009|85,81 %|
 |Indirekter Effekt|−0,021<sup>*</sup>|0,039|14,19 %|
 
-N = 1559;<sup>*</sup> _p_ < 0.05,<sup>**</sup> _p_ < 0.01,<sup>***</sup> _p_ < 0.001; Werte sind auf dritte Nachkommastelle gerundet. Kontrollvariablen: Alter, Geschlecht, Einkommen, Links-Rechts Skala, Bildungsabschluss 
-
-signifikant Bedrohungswahrnehmungen vor Islamismus reduziert und damit indirekt die AfD Wahlneigung mindert. Dieser Zusammenhang ist jedoch substanziell klein. Diese Ergebnisse bleiben unverändert, wenn wir Personen aus der Analyse ausschließen, welche selbst einen Migrationshintergrund in der ersten Generation haben (erste Generation = 24 Personen und 41 Personen ohne Angabe, welche als fehlende Werte behandelt wurden). 
+N = 1559;<sup>*</sup> _p_ < 0.05,<sup>**</sup> _p_ < 0.01,<sup>***</sup> _p_ < 0.001; Werte sind auf dritte Nachkommastelle gerundet. Kontrollvariablen: Alter, Geschlecht, Einkommen, Links-Rechts Skala, Bildungsabschluss signifikant Bedrohungswahrnehmungen vor Islamismus reduziert und damit indirekt die AfD Wahlneigung mindert. Dieser Zusammenhang ist jedoch substanziell klein. Diese Ergebnisse bleiben unverändert, wenn wir Personen aus der Analyse ausschließen, welche selbst einen Migrationshintergrund in der ersten Generation haben (erste Generation = 24 Personen und 41 Personen ohne Angabe, welche als fehlende Werte behandelt wurden).
 
 ### **5 Diskussion** 
 

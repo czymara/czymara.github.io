@@ -30,7 +30,7 @@ sitemap: false
 (function () {
   var box = document.getElementById('paper');
   var slug = new URLSearchParams(location.search).get('paper') || '';
-  // only names of the Markdown files in /files/ are accepted
+  /* only names of the Markdown files in /files/ are accepted */
   if (!/^[A-Za-z0-9_-]+$/.test(slug)) {
     box.innerHTML = '<p>No paper selected. See the <a href="/publications/">publications</a>.</p>';
     return;
@@ -41,14 +41,14 @@ sitemap: false
   load.then(function (md) {
     var html = DOMPurify.sanitize(marked.parse(md, { gfm: true }));
     box.innerHTML = html;
-    // figures are stored next to the Markdown files
+    /* figures are stored next to the Markdown files */
     box.querySelectorAll('img').forEach(function (img) {
       var s = img.getAttribute('src') || '';
       if (s.indexOf('figures/') === 0) img.setAttribute('src', '/files/' + s);
       img.setAttribute('loading', 'lazy');
     });
     box.querySelectorAll('a[href^="http"]').forEach(function (a) { a.target = '_blank'; a.rel = 'noopener'; });
-    // the paper's title becomes the page heading
+    /* the paper's title becomes the page heading */
     var h1 = box.querySelector('h1');
     if (h1) {
       var t = h1.textContent.trim();
@@ -57,7 +57,7 @@ sitemap: false
       if (pt) pt.textContent = t;
       h1.remove();
     }
-    // the header's link list is replaced by the bar above the text
+    /* the header's link list is replaced by the bar above the text */
     var ul = box.querySelector('ul');
     if (ul && /PDF:/.test(ul.textContent)) ul.remove();
     var note = box.querySelector('blockquote');

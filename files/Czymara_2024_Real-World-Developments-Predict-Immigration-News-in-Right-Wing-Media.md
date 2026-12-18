@@ -11,9 +11,6 @@ Czymara, C. S. (2024). *Mass Communication and Society*.
 
 **Mass Communication and Society** 
 
-<!-- Start of picture text -->
-R Routledge<br><!-- End of picture text -->
-
 **[ISSN: (Print) (Online) Journal homepage: https://www.tandfonline.com/loi/hmcs20](https://www.tandfonline.com/loi/hmcs20)** 
 
 # **Real-World Developments Predict Immigration News in Right-Wing Media: Evidence from Germany** 
@@ -23,9 +20,6 @@ R Routledge<br><!-- End of picture text -->
 **To cite this article:** Christian S. Czymara (2024) Real-World Developments Predict Immigration News in Right-Wing Media: Evidence from Germany, Mass Communication and Society, 27:1, [50-74, DOI: 10.1080/15205436.2023.2240307](https://www.tandfonline.com/action/showCitFormats?doi=10.1080/15205436.2023.2240307) 
 
 **To link to this article:** <u>https://doi.org/10.1080/15205436.2023.2240307</u> 
-
-<!-- Start of picture text -->
-© 2023 The Author(s). Published with View supplementary material<br>6) license by Taylor & Francis Group, LLC. + a<br>9 Published online: 31 Aug 2023. e Submit your article to this journal  2<br>Article views: 555 View related articles<br>Lull IQ] a<br>View Crossmark data Citing articles: 1 View citing articles<br>This article has been awarded the Centre<br>So for Open Science 'Open Materials' badge.<br><!-- End of picture text -->
 
 Full Terms & Conditions of access and use can be found at https://www.tandfonline.com/action/journalInformation?journalCode=hmcs20 
 
@@ -137,8 +131,7 @@ Established in 1986, the _Junge Freiheit_ (JF) is Germany’s largest right-wing
 
 Ideologically, the JF is located between the conservative and the far-right, often bridging democratic conservatism and the radical right (Braun et al., 
 
-<!-- Start of picture text -->
-40000<br>35000<br>5<br>2<br>$ 20000:<br>£<br>5<br>25000<br>20000<br>2008-1 2010-1 2012-1 206-1 2016-1 2018-1 2020-1<br>Quarter<br><!-- End of picture text -->
+MASS COMMUNICATION AND SOCIETY 
 
 ![Figure 1](figures/Czymara_2024_Real-World-Developments-Predict-Immigration-News-in-Right-Wing-Media/figure-1.png)
 
@@ -167,6 +160,8 @@ For _Terrorism_ , I draw upon data from the Fondation pour l’innovation politi
 > 3The regular expression is _”migran*t|fl(u|ü)cht|asyl|(ein|zu)wander|ausländer|integration| aufenthaltsgenehmigung|einbürgerung.”_ 
 
 > 4These scores are similar but somewhat exceed von Nordheim et al. (2019), who use a search string-based approach to identify articles on the Migration Crisis in the JF. Alternatively, I also trained a support vector machine, which performed a little better regarding precision (0.82) but worse regarding recall (0.84). 
+
+MASS COMMUNICATION AND SOCIETY 
 
 **Table 1.** Descriptive statistics <u>(</u> _n_ = 53,818). 
 
@@ -200,9 +195,6 @@ of each topic on each real-world indicator (see the estimateEffect() function of
 
 Plotting articles over time in Figure 2 (black line) shows that immigrationrelated content has increased in the past 20 years. In 1998, the first year of the analyzed period, the average number of weekly articles on immigration issues was merely 2.37. During the peak of the refugee debate in 2016, this number increased more than sixfold to 15.1. After 2016, there is a downward tendency, but attention remains at significantly higher levels 
 
-<!-- Start of picture text -->
-60:<br>o<br>— Articles on<br>immigration<br>_—— ForeignerfinImmigration(in 100percent)crime<br>20:<br>0<br>2000 2005 2010 2015 ‘2020<br><!-- End of picture text -->
-
 ![Figure 2](figures/Czymara_2024_Real-World-Developments-Predict-Immigration-News-in-Right-Wing-Media/figure-2.png)
 
 **Figure 2.** Development of immigration news in _Junge Freiheit_ , actual immigration numbers, foreigner crime rates, and terror attacks. LOESS for rescaled variables for readability. Grey vertical lines are Jihadist attacks in Western countries, black vertical lines are attacks in Germany. 
@@ -216,9 +208,6 @@ The importance of immigration in right-wing media has increased over time, which
 #### **_The relationship between issue salience and real-world indicators_** 
 
 All four predictors are positively associated with the overall issue salience of immigration ( _p <_ .01 in all cases). Figure 3 shows the coefficients of the four hierarchical linear probability models (full models shown in Table A1 in the 
-
-<!-- Start of picture text -->
-Immigration rate —_——<br>Foreigner crime rate: ———<br>Terror attack —_——<br>Terror attack (DE) —<br>060 obs O70 o1 on0<br><!-- End of picture text -->
 
 ![Figure 3](figures/Czymara_2024_Real-World-Developments-Predict-Immigration-News-in-Right-Wing-Media/figure-3.png)
 
@@ -240,20 +229,33 @@ After establishing that the real-world indicators correlate with overall issue s
 
 > 5These estimates are based on separate models for each predictor since my interest lies in the total relationship between each predictor and issue salience and one should generally refrain from substantively interpreting multiple coefficients of the same model (cf. Westreich & Greenland, 2013). 
 
-|||Economy|billion<br>money<br>company<br>cost<br>bank<br>tax<br>private|he appendix).|
-|---|---|---|---|---|
-|<br>Demography|population<br>share<br>demographer<br>statistician<br>studies<br>immigration<br>development|_Economic topics_<br>Welfare state|Hartz (Germany’s social system)<br>iv<br>unemployed<br>benefit<br>claim<br>roma<br>social assistance|German original, see Table A7 in t|
-|<br>Illegal immigration|illegal<br>african<br>migrant<br>africa<br>ship<br>mediterranean<br>itali|_ral topics_<br>National identity|people<br>culture<br>cultural<br>identity<br>concept<br>nation<br>history|re not duplicates in the|
-|_gration topics_<br>Asylum|asylum applicant<br>deportation<br>authorities<br>asylum<br>condition<br>rejected<br>month|_Cultu_<br>Islam|islam<br>muslim<br>religion<br>moslem<br>religios<br>christ<br>christian|terms (duplicates a|
-|_Immi_<br>Integration/citizenship|integration<br>objection<br>state citizenship<br>immigration<br>citizenship<br>immigration<br>immigration|<br>Ethnic violence|youth<br>school<br>violence<br>migration background<br>game<br>racism<br>arab|s of the stemmed German|
-|German immigrationpolicy<br>EU immigrationpolicy|immigration<br>migration<br>migrant<br>international<br>asylum<br>migrant<br>illegal<br>global<br>welcome culture<br>pact<br>mass immigration<br>un<br>uncontrolled<br>destination|_Security topics_<br>Terrorism<br>Crime|islamist<br>police<br>attack<br>offense<br>terrorist<br>victim<br>terror<br>policeman<br>attack<br>crime<br>afghanistan<br>officer<br>authorities<br>man|_Note_: The table shows the most likely English translation|
+#### **Table 2.** Topics. 
+
+|||_Immi_|_gration topics_||||
+|---|---|---|---|---|---|---|
+|German immigrationpolicy|EU immigrationpolicy|Integration/citizenship|Asylum|Illegal immigration|Demography||
+|immigration|migration|integration|asylum applicant|illegal|population||
+|migrant|international|objection|deportation|african|share||
+|asylum|migrant|state citizenship|authorities|migrant|demographer||
+|illegal|global|immigration|asylum|africa|statistician||
+|welcome culture|pact|citizenship|condition|ship|studies||
+|mass immigration|un|immigration|rejected|mediterranean|immigration||
+|uncontrolled|destination|immigration|month|itali|development||
+||_Security topics_||_Cultur_|_al topics_|_Economic topics_||
+|Terrorism|Crime|Ethnic violence|Islam|National identity|Welfare state|Economy|
+|islamist|police|youth|islam|people|Hartz (Germany’s social system)|billion|
+|attack|offense|school|muslim|culture|iv|money|
+|terrorist|victim|violence|religion|cultural|unemployed|company|
+|terror|policeman|migration background|moslem|identity|benefit|cost|
+|attack|crime|game|religios|concept|claim|bank|
+|afghanistan|officer|racism|christ|nation|roma|tax|
+|authorities|man|arab|christian|history|social assistance|private|
+
+_Note_ : The table shows the most likely English translations of the stemmed German terms (duplicates are not duplicates in the German original, see Table A7 in the appendix). 
 
 64 C. S. CZYMARA 
 
 the relevant topics and their most probable terms. Six topics directly relate to immigration ( _German immigration policy, EU immigration policy, Integration/citizenship, Asylum, Illegal immigration, Demography_ ), two correspond to cultural ( _Religion, National identity_ ), and two to economic ( _Economy, Welfare state_ ) issues, and one is _Ethnic violence_ . Moreover, there is also one topic particularly addressing _Terrorism_ and a _Crime_ topic.<sup>6</sup> Figure 4 plots the coefficients of the models that regress the articles’ probabilities for each topic on actual immigration. The two topics most 
-
-<!-- Start of picture text -->
-Welfare state<br>Terrorism: —<br>National identity —_——<br>Islam: ——<br>Integrationcitzenship i ——<br>legal immigration —_——<br>German immigration policy ———<br>EU immigration policy<br>Ethnic violence ———<br>Economy<br>Demography —_——<br>Crime<br>Asylum —<br>01050 01025 (0.000 (0.025 (0.050 0.075<br><!-- End of picture text -->
 
 ![Figure 4](figures/Czymara_2024_Real-World-Developments-Predict-Immigration-News-in-Right-Wing-Media/figure-4.png)
 
@@ -272,9 +274,6 @@ Contrary to theoretical expectations, there is no evidence that crime reporting 
 Finally, reporting on terrorism is more present in immigration news after an attack. Figure 5 shows that attacks in Western countries lead to an increase in the _Terrorism_ topic by about 1.2 percentage points ( _p =_ .004). Moreover, attacks that happened in Germany increased the _Terrorism_ topic strongly by about 6.5 points ( _p_ < .001). The _Terrorism_ topic thus reacted more than five times stronger when an attack happened in Germany. However, this effect is again estimated with much statistical uncertainty due to the relatively low number of attacks, 95% CI [.03, .10]. H3b and H3c stated that terrorism is featured more in right-wing immigration news after an attack and that this is especially true for attacks in Germany. The results clearly show this: Islamist terrorism in the West generally increased media attention and attacks conducted in Germany had the strongest effect. 
 
 66 C. S. CZYMARA 
-
-<!-- Start of picture text -->
-Teor (DE) on ee<br>cieea Tope<br>0.000 00 0680 0075 o00<br><!-- End of picture text -->
 
 ![Figure 5](figures/Czymara_2024_Real-World-Developments-Predict-Immigration-News-in-Right-Wing-Media/figure-5.png)
 

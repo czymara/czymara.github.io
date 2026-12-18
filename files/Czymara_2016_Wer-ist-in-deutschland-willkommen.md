@@ -13,9 +13,6 @@ Köln Z Soziol DOI 10.1007/s11577-016-0361-x
 
 <mark>ABHANDLUNGEN</mark> 
 
-<!-- Start of picture text -->
-KOiner Zeitschrift<br>fir Sozie ‘und<br>Sozial<br><!-- End of picture text -->
-
 **Wer ist in Deutschland willkommen? Eine Vignettenanalyse zur Akzeptanz von Einwanderern** 
 
 **Christian S. Czymara · Alexander W. Schmidt-Catran** 
@@ -32,9 +29,6 @@ A. Schmidt-Catran (� = )
 
 Institut für Soziologie und Sozialpsychologie, Universität zu Köln Albertus-Magnus-Platz, 50923 Köln, Deutschland E-Mail: alex@alexanderwschmidt.de 
 
-<!-- Start of picture text -->
-Published online: 20 June 2016<br><!-- End of picture text -->
-
 ## **Who is welcome in Germany?** 
 
 A Vignette Study on the Acceptance of Immigrants 
@@ -45,11 +39,9 @@ A Vignette Study on the Acceptance of Immigrants
 
 ## **1 Einleitung** 
 
-Die Frage nach dem Umgang mit Einwanderung wurde in den letzten Monaten zu einem der zentralen politischen Konflikte in Deutschland. Dies ist vor allem dem Umstand geschuldet, dass die Zahl der Einwanderer in Deutschland aktuell einen Höchststand erreicht hat (DeStatis 2015) und ein Rückgang in den nächsten Jahren kaum zu erwarten ist. Deutschland ist momentan nach den USA das zweitwichtigste Einwanderungsland unter den OECD-Mitgliedsstaaten (OECD 2014), zudem werden momentan in Deutschland weltweit die meisten Asylanträge gestellt (UNHCR 2014). In den letzten Monaten dominierte insbesondere der Zustrom von Geflüchteten die medialen und politischen Debatten. Die Nachrichten über steigende Migrationsraten werden zunehmend auch von fundamentalen Protesten gegen Einwanderung begleitet. Ausgehend von Diskussionen um sogenannte „Armutsmigration“ und „Islamisierung“ hat sich in Deutschland eine Gegenöffentlichkeit etabliert, welche die aktuelle Einwanderungspolitik grundsätzlich ablehnt. Prominentestes Beispiel hierfür sind die zahlreichen (PE)GIDA-Proteste, welche seit über einem Jahr wöchentlich bis zu 15.000 Teilnehmer anziehen. Nach eigener Darstellung ist das zentrale Anliegen dieser Proteste, klare Unterscheidungen zu treffen, welche Einwanderer in Deutschland willkommen sein sollten und welche nicht.<sup>1</sup> Dass die Ablehnung von Einwanderern auch reale Auswirkungen hat, zeigt sich am deutlichen Anstieg der physischen Gewalt gegen Geflüchtete und an Brandanschlägen auf deren Unterkünfte. Zeitgleich mit Aufkommen der (PE)GIDA-Bewegungen entstanden jedoch auch verschiedene Gruppierungen, deren Mitglieder für einen humanen Umgang mit Einwanderern und für ein generelles Bleiberecht protestie- 
+Die Frage nach dem Umgang mit Einwanderung wurde in den letzten Monaten zu einem der zentralen politischen Konflikte in Deutschland. Dies ist vor allem dem Umstand geschuldet, dass die Zahl der Einwanderer in Deutschland aktuell einen Höchststand erreicht hat (DeStatis 2015) und ein Rückgang in den nächsten Jahren kaum zu erwarten ist. Deutschland ist momentan nach den USA das zweitwichtigste Einwanderungsland unter den OECD-Mitgliedsstaaten (OECD 2014), zudem werden momentan in Deutschland weltweit die meisten Asylanträge gestellt (UNHCR 2014). In den letzten Monaten dominierte insbesondere der Zustrom von Geflüchteten die medialen und politischen Debatten. Die Nachrichten über steigende Migrationsraten werden zunehmend auch von fundamentalen Protesten gegen Einwanderung begleitet. Ausgehend von Diskussionen um sogenannte „Armutsmigration“ und „Islamisierung“ hat sich in Deutschland eine Gegenöffentlichkeit etabliert, welche die aktuelle Einwanderungspolitik grundsätzlich ablehnt. Prominentestes Beispiel hierfür sind die zahlreichen (PE)GIDA-Proteste, welche seit über einem Jahr wöchentlich bis zu 15.000 Teilnehmer anziehen. Nach eigener Darstellung ist das zentrale Anliegen dieser Proteste, klare Unterscheidungen zu treffen, welche Einwanderer in Deutschland willkommen sein sollten und welche nicht.<sup>1</sup> Dass die Ablehnung von Einwanderern auch reale Auswirkungen hat, zeigt sich am deutlichen Anstieg der physischen Gewalt gegen Geflüchtete und an Brandanschlägen auf deren Unterkünfte. Zeitgleich mit Aufkommen der (PE)GIDA-Bewegungen entstanden jedoch auch verschiedene Gruppierungen, deren Mitglieder für einen humanen Umgang mit Einwanderern und für ein generelles Bleiberecht protestie-ren. Die Frage, wie in Deutschland mit Einwanderern umgegangen werden sollte, gewinnt also zunehmend an Brisanz. 
 
 > 1 [Siehe http://www.i-finger.de/pegida-positionspapier.pdf.](http://www.i-finger.de/pegida-positionspapier.pdf) 
-
-ren. Die Frage, wie in Deutschland mit Einwanderern umgegangen werden sollte, gewinnt also zunehmend an Brisanz. 
 
 In dieser Arbeit widmen wir uns dieser Frage mit Hilfe einer Vignettenstudie, bei der die Befragten fiktive Einwanderer auf Grundlage bestimmter Merkmale bewerten. Diese Methode erlaubt es, die Einflüsse, die verschiedene Merkmale von Einwanderern auf ihre Akzeptanz ausüben, gleichzeitig zu untersuchen und miteinander zu vergleichen. Dies ermöglicht, konkurrierende Hypothesen direkter zu testen, als es die Sekundärdaten der meisten großen Surveys erlauben, welche meist nicht primär zum Ziel der Untersuchung von Migrationseinstellungen erhoben wurden (vgl. Hainmueller und Hopkins 2014b, S. 15; Zick et al. 2011, S. 166), aber auch als es die meisten Experimente, bei denen typischerweise nur ein einzelner Stimulus variiert, erlauben (z. B. Hainmueller und Hiscox 2010; Hopkins 2015; Sniderman et al. 2004). Trotz ihrer Stärken sind Vignettenstudien in der Forschung zu Einstellungen gegenüber Einwanderern bisher relativ selten. So behandeln bisherige Studien entweder gänzlich andere Forschungsfragen (z. B. Mäs et al. 2005; Wright et al. 2014) oder beschränken sich auf andere Länder, vor allem den USamerikanischen Raum (z. B. Hainmueller und Hopkins 2014a; Iyengar et al. 2013; Jasso 1988). US-amerikanische Befunde sind aufgrund signifikanter Unterschiede in der historischen, kulturellen und politischen Bedeutung von Einwanderung jedoch kaum auf die deutsche Bevölkerung übertragbar. Diese Arbeit soll daher zur aktuellen Meinungsforschung im Bereich Migration und Integration beitragen, indem sie die Effekte verschiedener Eigenschaften von Einwanderern auf drei verschiedene Formen der Akzeptanz vergleicht (generelles Aufenthaltsrecht, Arbeitsrecht, Recht auf Sozialleistungen). Damit versuchen wir der Mehrdimensionalität, nicht nur der Determinanten, sondern auch der Akzeptanz an sich, gerecht zu werden. Durch die spezifische Auswahl der Einwanderermerkmale in unserer Studie versuchen wir außerdem, den aktuellen Diskurs in der Bundesrepublik adäquat einzufangen. 
 
@@ -139,9 +131,6 @@ Der Faktor Sprachkenntnisse signalisiert ebenfalls die kulturelle Distanz und wi
 
 > 4 Es lässt sich offensichtlich argumentieren, dass Sprachkenntnisse ebenfalls eine ökonomische Komponente beinhalten. So ist der Erfolg auf dem Arbeitsmarkt auch von der Fähigkeit, die Landessprache zu sprechen, abhängig. Bei der Interpretation der Ergebnisse werden wir dies entsprechend berücksichtigen. 
 
-<!-- Start of picture text -->
-SSS<br>Herr G. méchte aus Kenia nach Deutschland einwander, da er hier eine Arbeitsstelle in<br>Aussicht hat. Er hat einen Hochschulabschluss, spricht gut Deutsch und ist glaubiger Muslim.<br>‘Stimme ‘Stimme<br>‘bernaupt ‘voll und<br>nicht zu ganz zu<br>Herr G. sollte in Deutschland aufgenommen werden. OO O70 0 OO<br>Herr G. sollte in Deutschland arbeiten dirfen. oO000000<br>Herr G. sollte ein Recht auf Soziaihilfe in Deutschland haben, = OO OO 0 O<br>Zurdick Weiter<br><!-- End of picture text -->
-
 ![Figure 1](figures/Czymara_2016_Wer-ist-in-deutschland-willkommen/figure-1.png)
 
 **Abb. 1** Vignettenbeispiel 
@@ -209,9 +198,6 @@ Neben den Variablen Arbeitsmarkstatus, höchster Bildungsabschluss und Religions
 
 Die abhängigen Variablen unserer Analyse sind die drei Bewertungen der einzelnen Vignetten. Da alle Befragten 14 Vignetten bewerten, erzeugt unser Design eine hierarchische Datenstruktur, in der Vignettenbewertungen in Befragten genestet sind. Um diese statistische Abhängigkeit zu berücksichtigen, analysieren wir die Daten mit hierarchischen _mixed effects_ -Modellen (Mehrebenenmodellen). Unser Modell hat die folgende Form: 
 
-<!-- Start of picture text -->
-yi j =  α  +  βXi j  +  γZ j  +  u j  +  ei j<br><!-- End of picture text -->
-
 _Xij_ ist ein Vektor mit den Vignettenmerkmalen und variiert daher zwischen den Befragten _j_ und den einzelnen Vignetten _i_ . Der Vektor _Z_ j enthält die Befragtenmerkmale und variiert dementsprechend nur zwischen den Befragten _j. u_ j ist ein Fehlerterm auf der Ebene der Befragten, während _eij_ den idiosynkratischen Fehler auf der Vignettenebene darstellt. Eine notwendige Annahme bei der Verwendung von 
 
 > 9 Berlin ist hier als Ostdeutsch definiert. Eine Zuordnung von Berlin zu Westdeutschland hat keinen Einfluss auf die Ergebnisse. 
@@ -219,9 +205,6 @@ _Xij_ ist ein Vektor mit den Vignettenmerkmalen und variiert daher zwischen den 
 ![Figure 2](figures/Czymara_2016_Wer-ist-in-deutschland-willkommen/figure-2.png)
 
 **Abb. 2** Verteilungen der drei abhängigen Variablen im Vergleich (die _senkrechten Linien_ geben den Mittelwert der jeweiligen Verteilung an) 
-
-<!-- Start of picture text -->
-1 2 3 4 5 6 7<br>Aufenthaltserlaubnis<br>1 2 3 4 5 6 7<br>Arbeitserlaubnis<br>1 2 3 4 5 6 7<br>Sozialhilfe<br>50<br>40<br>Anteil in % 3020<br>10<br>0<br>50<br>40<br>Anteil in % 3020<br>10<br>0<br>50<br>40<br>Anteil in % 3020<br>10<br>0<br><!-- End of picture text -->
 
 _mixed effects_ -Modellen ist, dass es zwischen dem Fehlerterm uj und den Variablen in den Vektoren X und Z keine Korrelationen gibt (sogenannte Exogenitätsannahme, Andreß et al. 2013, S. 152 f.). Während wir nicht ausschließen können, dass zwischen den beobachteten Befragtenmerkmalen _Z_ und den unbeobachteten Befragtenmerkmalen _u_ Korrelationen bestehen, stellt das verwendete Design sicher, dass die Vignettenmerkmale _X_ unkorreliert sind mit den beobachteten und unbeobachteten Eigenschaften der Befragten. 
 
@@ -239,9 +222,6 @@ Im nächsten Schritt wenden wir uns den Ergebnissen der Mehrebenenanalyse zu. Zu
 
 > 11 An dieser Stelle sei allerdings nochmals darauf hingewiesen, dass die verwendete Stichprobe nicht repräsentativ ist. 
 
-<!-- Start of picture text -->
-Geschlecht (Ref. = Frau)<br>   Mann<br>Herkunftsland (Ref. = Frankreich)<br>   Libanon<br>   Kenia<br>Motiv (Ref. = besseres Leben)<br>   Verfolgt<br>   Arbeitsplatz<br>Qualifikation (Ref. = gering)<br>   Hochqualifiziert<br>Deutschkenntnisse (Ref. = kaum)<br>   Gut<br>Religion (Ref. = keine)<br>   Christ<br>   Moslem<br>-.5 0 .5 1 1.5<br>Koeffizient<br>Aufenthaltserlaubnis Arbeitserlaubnis<br>a Sozialleistungen<br>Geschlecht (Ref. = Frau)<br>   Mann<br>Alter (Ref. = < 30 years)<br>   30-44 years<br>   45-56 years<br>   >56 years<br>Arbeitsmarktstatus (Ref. = Vollzeit)<br>   Teilzeit<br>   Arbeitslos<br>   Nicht erwerbstätig<br>Bildung (Ref. = geringe)<br>   Mittlere Bildung<br>   Hohe Bildung<br>Migrationshintergrund (Ref. = nein)<br>   Ja<br>Religion (Ref. = keine)<br>   Christ<br>   Andere<br>Wohnort (Ref. = Westdeutschland)<br>   Ostdeutschland<br>-1 -.5 0 .5 1 1.5<br>Koeffizient<br>Aufenthaltserlaubnis Arbeitserlaubnis<br>b Sozialleistungen<br><!-- End of picture text -->
-
 ![Figure 3](figures/Czymara_2016_Wer-ist-in-deutschland-willkommen/figure-3.png)
 
 **Abb. 3** Mehrebenenanalysen – Haupteffekte. **a** Effekte der Vignettenmerkmale, **b** Effekte der Befragtenmerkmale. Dargestellt werden die Punktschätzer/Koeffizienten ( _Punkte in der Grafik_ ) und deren 95 %-Konfidenzintervalle ( _Linien um die Punkte_ ) aus Modell M2 
@@ -256,11 +236,9 @@ Ebenso gibt es eine negative Diskriminierung von muslimischen Einwanderern im Ve
 
 In Bezug auf die ökonomischen Eigenschaften der fiktiven Einwanderer zeigen sich ebenfalls die erwarteten Effekte. So ergibt sich eine positive Diskriminierung von Einwanderern, die hochqualifiziert sind (im Vergleich zu geringqualifizierten). Die Effekte bezüglich der beiden Variablen Qualifikation und Sprachkenntnisse sind fast identisch. Im direkten Vergleich zwischen kulturellen und ökonomischen Variablen sind die Effekte der ökonomischen Dimension etwas stärker, wenn man Sprachkenntnisse an dieser Stelle aus dem Vergleich ausnimmt, da sie weder ein rein ökonomischer noch ein rein kultureller Indikator sind. Leicht überraschend ist das Ergebnis hinsichtlich des Geschlechts der Einwanderer. So ergibt sich für die generelle Aufenthaltserlaubnis und für die Arbeitserlaubnis eine signifikant höhere Präferenz für männliche Einwanderer. Diese Präferenzen erklären sich möglicherweise durch die wahrgenommenen Potenziale auf dem Arbeitsmarkt. 
 
-Für alle Vignettenmerkmale, außer dem Einwanderungsmotiv, ergibt sich eine deutliche Reihenfolge der Koeffizienten für die drei abhängigen Variablen. Die Effekte auf die generelle Aufenthaltserlaubnis sind grundsätzlich stärker als die Ef- 
+Für alle Vignettenmerkmale, außer dem Einwanderungsmotiv, ergibt sich eine deutliche Reihenfolge der Koeffizienten für die drei abhängigen Variablen. Die Effekte auf die generelle Aufenthaltserlaubnis sind grundsätzlich stärker als die Ef-fekte auf die Arbeitserlaubnis, diese wiederum sind stärker als die Effekte auf das Recht auf Sozialleistungen. Einerseits spiegeln diese unterschiedlichen Effektstärken die oben angesprochene stärkere Differenzierung hinsichtlich des Aufenthalts- und Arbeitsrechtes wider, andererseits ergibt sich aus dem auffällig anderen Muster im Falle des Einwanderungsmotives eine interessante Beobachtung: Die Akzeptanz von Personen, die politisch verfolgt werden, ist auf dem Arbeitsmarkt vergleichsweise schwach, die Zustimmung zu einem generellen Aufenthaltsrecht und dem Recht auf Sozialleistungen dagegen ist relativ stark. 
 
 > 12 Die R<sup>2</sup> -Werte in allen Mehrebenenregressionen wurden mit dem mlt-Package für Stata berechnet (Möhring und Schmidt 2013). 
-
-fekte auf die Arbeitserlaubnis, diese wiederum sind stärker als die Effekte auf das Recht auf Sozialleistungen. Einerseits spiegeln diese unterschiedlichen Effektstärken die oben angesprochene stärkere Differenzierung hinsichtlich des Aufenthalts- und Arbeitsrechtes wider, andererseits ergibt sich aus dem auffällig anderen Muster im Falle des Einwanderungsmotives eine interessante Beobachtung: Die Akzeptanz von Personen, die politisch verfolgt werden, ist auf dem Arbeitsmarkt vergleichsweise schwach, die Zustimmung zu einem generellen Aufenthaltsrecht und dem Recht auf Sozialleistungen dagegen ist relativ stark. 
 
 Die Variablen auf der Befragtenebene werden in Abb. 3b dargestellt. Im Gegensatz zu den Effekten auf der Vignettenebene lassen sich kaum Eigenschaften identifizieren, die einen signifikanten Effekt haben. So ergibt sich kein Unterschied im Antwortverhalten von Männern und Frauen oder zwischen Ost- und Westdeutschen. Tendenziell weisen ältere Befragte eine stärkere Ablehnung von Einwanderern auf als jüngere, die Effekte sind allerdings nur vereinzelt signifikant. Hinsichtlich des generellen Aufenthaltsrechts unterscheiden sich Befragte mit unterschiedlichem Arbeitsmarktstatus nicht signifikant voneinander. Auch für das Arbeitsrecht ergeben sich keine signifikanten Unterschiede zwischen den Befragten, allerdings zeigt sich tendenziell für Arbeitslose eine geringe Akzeptanz von Einwanderern (der Effekt ist jedoch gerade nicht signifikant, _p_ = 0,054). Diese Tendenz entspricht den Erwartungen aus der Theorie der antizipierten Arbeitsmarktkonkurrenz, da Arbeitslose am direktesten mit Einwanderern konkurrieren. Der Bezug von Sozialleistungen wird von Teilzeit-Erwerbstätigen und Arbeitslosen hingegen signifikant stärker akzeptiert als von Vollzeit- und Nicht-Erwerbstätigen. 
 
@@ -280,9 +258,6 @@ In den Modellen M5 bis M7 testen wir die Hypothesen zur ökonomischen Bedrohung.
 
 In Modell M7 fügen wir eine dreifache Interaktion zwischen dem Arbeitsmarktstatus und der Bildung der Befragten sowie der Bildung der Einwanderer ein. Im Vergleich zu Modell M5, in dem der Effekt der Bildung eines Einwanderers nur 
 
-<!-- Start of picture text -->
-Konditionale Effekte der Vignettenreligion<br>Ref. Vignette = Keine Religion<br>Befragte(r)<br>= Christ<br>Befragte(r) =<br>Andere Religion<br>Befragte(r) =<br>Keine Religion<br>Befragte(r)<br>= Christ<br>Befragte(r) =<br>Andere Religion<br>Befragte(r) =<br>Keine Religion<br>-.4 -.2 0 .2 .4<br>Aufenthaltserlaubnis Arbeitserlaubnis<br>Sozialleistungen<br>e<br>tt<br>e<br>n<br>gi<br>V = Christ<br>e m<br>tt<br>e els<br>n o<br>gi M<br>V =<br><!-- End of picture text -->
-
 ![Figure 4](figures/Czymara_2016_Wer-ist-in-deutschland-willkommen/figure-4.png)
 
 **Abb. 4** Konditionale Effekte der Vignettenreligion (marginale Effekte basieren auf den Modellen M9) 
@@ -292,9 +267,6 @@ von der Bildung des Befragten abhängt, ergibt sich in diesem Modell, eine signi
 In Modell M9 fügen wir als Robustheitstest noch die Variable Kontakt mit Migranten hinzu. Die zentralen Ergebnisse bleiben von dieser zusätzlichen Kontrollvariable unbeeinflusst. Eindeutig ist jedoch, dass Befragte, die freundschaftlichen Kontakt zu Migranten haben, eine deutlich höhere Akzeptanz von Einwanderung aufweisen als Befragte ohne solche Kontakte. 
 
 Abb. 4 basiert auf den Modellen M9 und zeigt die marginalen Effekte der Religionszugehörigkeit der Einwanderer in Abhängigkeit der Religion der Befragten. Grundsätzlich zeigt sich eine negative Diskriminierung von muslimischen im Vergleich zu christlichen und nicht-religiösen Einwanderern, wie auch in Modell M2. Die geringere Akzeptanz von muslimischen im Vergleich zu nicht-religiösen Einwanderern ist sowohl für christliche als auch für nicht-religiöse Befragte signifikant. Befragte, die einer anderen Religion angehören, lehnen muslimische Einwanderer dagegen nicht signifikant stärker ab. Eine Erklärung hierfür ist offensichtlich, dass in die Kategorie „Andere“ auch muslimische Befragte fallen (ca. ein Drittel der Fälle innerhalb der Kategorie). Eine zweite interessante Beobachtung ergibt sich aus dem Vergleich der konditionalen Effekte der Vignettenreligion innerhalb 
-
-<!-- Start of picture text -->
-Konditionale Effekte: Vignettenqualifikation<br>Effekt: Bildung = hoch (Ref. = gering)<br>Befragte(r) =<br>Vollzeit, geringe Bildung<br>Befragte(r) =<br>Vollzeit, hohe Bildung<br>Befragte(r) =<br>Arbeitslos, geringe Bildung<br>Befragte(r) =<br>Arbeitslos, hohe Bildung<br>Befragte(r) =<br>Nicht erwerbstätig, geringe Bildung<br>Befragte(r) =<br>Nicht erwerbstätig, hohe Bildung<br>0 .5 1 1.5<br>Aufenthaltserlaubnis Arbeitserlaubnis<br><!-- End of picture text -->
 
 ![Figure 5](figures/Czymara_2016_Wer-ist-in-deutschland-willkommen/figure-5.png)
 

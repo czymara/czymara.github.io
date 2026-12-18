@@ -161,9 +161,6 @@ The relevant frames are presented in Table 1, which shows the terms with the hig
 
 > **146** ~~—~~ Christian S. Czymara and Marijn van Klingeren 
 
-<!-- Start of picture text -->
-we<br>a<br>8 — cone<br>: soM Se ots.<br><!-- End of picture text -->
-
 ![Figure 1](figures/Czymara_2022_New-perspective/figure-1.png)
 
 **Figure 1:** Reporting on immigration in German media. 
@@ -210,9 +207,6 @@ _Note:_ Stemmed tokens translated with most likely meaning.
 
 New perspective? ~~—_—~~ **149** 
 
-<!-- Start of picture text -->
-Difference in frame salience<br>Fear —e— :<br>Economy ——e— :<br>{Route —*—<br>Turkey —e—<br>Right-wing extremism | —e—<br>Crime |=—»—<br>Refugee crossing | —*—<br>Terrorism = —ei~<br>Border {—+—<br>Accommodation —e—<br>Asylum ie<br>Middle East war ei<br>Religious conflict. —-e—<br>Right-wing populism : —<br>-0.10 -0.05 0.00 0.05 0.10<br><!-- End of picture text -->
-
 ![Figure 2](figures/Czymara_2022_New-perspective/figure-2.png)
 
 **Figure 2:** Differences in frame salience between online and print. 
@@ -233,24 +227,13 @@ Figure 3 shows time trends by plotting each frame’s salience as a smooth funct
 
 As the number of those trying to cross the Mediterranean Sea began to rise in the summer of 2015 (Eurostat, 2016), the focus of media reporting quickly shifted from the _extreme-right_ frame to the _refugee crossing_ , and to the _route_ frame somewhat later. Regarding _refugee crossing_ , online news peaks much more strongly in the early summer of 2015. Yet as the issue ‘normalizes’, the reporting on this frame converges and both outlets follow largely similar trends after fall 2015. The _route_ frame is more visible in online news, but only in the summer of 2015 and spring 2016 (panel 3). The _asylum_ frame gets considerable attention in 2017, which holds true for online and print. Similar to the findings of Greussing and Boomgaarden (2017), there is a rise in the _crime_ frame, but this is again more the case for online media than for print. In contrast, the _terrorism_ frame rises mostly during the 
 
-<!-- Start of picture text -->
-Fear Economy Route:<br>© -<br>3i<br>a<br>ae Y e1\\ ff . Jn A) pay) PAA<br>°<br>Jaruar Mai Okiober Mire Jui Dezember Mai Oktober Januar Mai Oktober Marz Jk Dezember Mai Oktober Januar Mai Oktober Miz Jul Dezember Mai Okiober<br>Turkey . antatng cine<br>8 cow 8 8 Ne, i ia T wei<br>J g . Joos<br>Januar Mai Oktober Marz Jul Dezember Mai Oktober unr nt Ouwoe Mae OA Demers One Januar Mai Oktober Marz Ail Deanmber Mai Oktober<br><!-- End of picture text -->
-
 | 
 
-<!-- Start of picture text -->
-categee—) Terrorism Border<br>2 in 8 nN ix BP oor, bs |<br>aeye \ . { al’ 3 f Ne | ae iwLi<br>2 7 i i<br>econ - a —<br>‘Accommodation ‘Asylum MiddleEast<br>87 AP RN ob FAN<br>al ee 8 . S Up . cv id Se<br>8 Se eon .<br>Jonar Mal Onther Miz A Desmber” al” Ouaber Janar Mal uber Mam” ud Demers cber Jonar Wal Otter Maa a Desmber Mal Onber<br>eco eco paones<br><!-- End of picture text -->
-
-New perspective? ~~—_~~ **153** 
-
-<!-- Start of picture text -->
-Aetaous hing<br>. nt oncte<br>i<br>at<br>3<br>oon aes)<br><!-- End of picture text -->
+New perspective? ~~—_~~ **153** sexual assaults of New Year’s Eve 2015/16, and during the Berlin Christmas attack 2016. The peaks of _terrorism_ occur similarly in online and print media. 
 
 ![Figure 3](figures/Czymara_2022_New-perspective/figure-3.png)
 
 **Figure 3:** Trends of frame salience online and print. _Note:_ Black: online, red: print (plus 95 % confidence intervals). 
-
-sexual assaults of New Year’s Eve 2015/16, and during the Berlin Christmas attack 2016. The peaks of _terrorism_ occur similarly in online and print media. 
 
 Although these time trends do not follow our expected pattern, there are distinct differences between outlet types, and these differences sometimes change across time. This indicates that eventual frame exposure of outlet-divided audiences can differ substantially, making some aspects seem disproportionally more salient than others. 
 
@@ -258,27 +241,19 @@ To see whether online and print frame usage follows the logic of key events, we 
 
 ### **Variability in media reporting in online and print** 
 
-In order to test Hypotheses 2 and 3a/b, we generated a measure for the variety of frame usage in online and print media. To this end, we first calculated the distance of a frame’s probability from the overall probability for all frames in each article. Subsequently, we generated the standard deviations of these distances for each frame. Finally, we compared the standard deviations of online with print news averaged per week. We subtracted these scores from 1 so that this measure 
+In order to test Hypotheses 2 and 3a/b, we generated a measure for the variety of frame usage in online and print media. To this end, we first calculated the distance of a frame’s probability from the overall probability for all frames in each article. Subsequently, we generated the standard deviations of these distances for each frame. Finally, we compared the standard deviations of online with print news averaged per week. We subtracted these scores from 1 so that this measure captures whether the overall spread of frames in a week is more (values closer to 0) or less (values closer to 1) equal. A higher score therefore indicates a more diverse range of frames used within articles during a week. 
 
 > **154** ~~—~~ Christian S. Czymara and Marijn van Klingeren 
-
-<!-- Start of picture text -->
-Tukey -<br>Terronsm °<br>Route .<br>Fight-wingPopulism .<br>Right-wingarena .<br>Rebgious‘cenit .<br>Refugescessing .<br>Mie East,<br>Economy .<br>crime .<br>order<br>Asylum -<br>Accommodation .<br>“aoe ona<br>pint Difference after events nine<br><!-- End of picture text -->
 
 ![Figure 4](figures/Czymara_2022_New-perspective/figure-4.png)
 
 **Figure 4:** Differences in frame salience between online and print media during key events. _Note:_ Estimates based on models of Table B2 in Appendix B (plotted are interactions between online/print dummy and event dummy; the respective main effects are shown in Table B2). 
-
-captures whether the overall spread of frames in a week is more (values closer to 0) or less (values closer to 1) equal. A higher score therefore indicates a more diverse range of frames used within articles during a week. 
 
 Figure 5 shows that, while frame variability fluctuates over time, it is almost always larger in print than in online media. This means print media exhibit a more diverse pattern, whereas online media are slightly but consistently more dominated by particular frames. Averaged over all weeks, this difference is statistically significant (p < 0.001), which is in line with our second hypothesis, stating that print news shows more frame diversity.¹% 
 
 > **12** This difference remains statistically significant even when duplicates are not removed from the data (p < 0.001). 
 
 New perspective? ~~_—~~ **155** 
-
-<!-- Start of picture text -->
-086. i<br>a aia a<br>Date<br><!-- End of picture text -->
 
 ![Figure 5](figures/Czymara_2022_New-perspective/figure-5.png)
 

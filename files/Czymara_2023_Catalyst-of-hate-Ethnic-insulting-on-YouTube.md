@@ -21,9 +21,6 @@ Czymara, C. S., Dochow-Sondershaus, S., Drouhot, L. G., Şimşek, M., & Spörlei
 
 **To link to this article:** <u>https://doi.org/10.1080/1369183X.2022.2100552</u> 
 
-<!-- Start of picture text -->
-© 2022 The Author(s). Published by Informa View supplementary material<br>UK Limited, trading as Taylor & Francis<br>Group<br>Published online: 16 Aug 2022. Submit your article to this journal<br>Article views: 1223 View related articles<br>View Crossmark data Citing articles: 2 View citing articles<br><!-- End of picture text -->
-
 Full Terms & Conditions of access and use can be found at https://www.tandfonline.com/action/journalInformation?journalCode=cjms20 
 
 JOURNAL OF ETHNIC AND MIGRATION STUDIES 2023, VOL. 49, NO. 2, 535–553 https://doi.org/10.1080/1369183X.2022.2100552 
@@ -186,13 +183,11 @@ The impact of terror attacks on liking ethnically insulting comments on YouTube
 
 Having examined the changes in insulting comments in the three weeks before and after the attacks, we now turn to the changes in popularity of insulting comments in the same time period. Figure 3 shows counts of likes of overall comments (left panel) and counts of likes of insulting comments (right panel) for the sample pooled across all countries. The overall patterns we see in Figure 1 are substantially mirrored in Figure 3. In particular, we see in the left panel that the absolute number of positive ratings given to all types of comments increased most drastically after the Brussel bombings and the Manchester Arena bombing, and to a lesser degree after the Paris attacks. For other attacks, the change was 
 
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 545 
+JOURNAL OF ETHNIC AND MIGRATION STUDIES 545 only marginal (the Charlie Hebdo shootings), and even in the opposite direction (the Nice and Berlin attacks). A similar picture emerges with respect to the total number of likes given to all insulting comments in our data. Two exceptions are the Nice and Berlin attacks after which the number of likes of insulting comments increased despite a drop in the number of likes given to comments in general. 
 
 ![Figure 3](figures/Czymara_2023_Catalyst-of-hate-Ethnic-insulting-on-YouTube/figure-3.png)
 
 Figure 3. Total number of likes of all comments (left panel) and all insulting comments (right panel) before and after attacks. 
-
-only marginal (the Charlie Hebdo shootings), and even in the opposite direction (the Nice and Berlin attacks). A similar picture emerges with respect to the total number of likes given to all insulting comments in our data. Two exceptions are the Nice and Berlin attacks after which the number of likes of insulting comments increased despite a drop in the number of likes given to comments in general. 
 
 ## Regression models 
 
@@ -214,13 +209,11 @@ Figure 5 shows the predicted probabilities of ethnic insulting before and after 
 
 Based on a large body of comments on immigration-themed YouTube videos, we examined whether major Islamist terrorist attacks increase ethnically insulting behaviour. Our 
 
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 547 
+JOURNAL OF ETHNIC AND MIGRATION STUDIES 547 results reveal that the absolute number of insulting comments tends to increase after an attack. Importantly, this increase even outperforms the growth of general (i.e. non-insulting) commenting after a terror attack in four out of six cases. This implies that a given person is likely to encounter an ethnic insult after an attack when scrolling through a subset of the comments for these attacks. This result is largely stable to different modelling choices and mirrors other natural experimental studies that report more negative attitudes in survey data after such attacks (Hopkins 2010; Legewie 2013; Nussio, Bove, and Steele 2019), including spillover effects to other countries (Böhmelt, Bove, and Nussio 2019). However, we do not find a similar result when it comes to liking ethnically insulting comments after terror attacks, which might be an artefact of our measurement strategy, as we address below. 
 
 ![Figure 5](figures/Czymara_2023_Catalyst-of-hate-Ethnic-insulting-on-YouTube/figure-5.png)
 
 Figure 5. Linear models with user fixed-effects predicting the within-person change in the number of ethnic insults before and after each attack (Charlie Hebdo/Ile-de-France, Nobs = 156; Paris attacks, Nobs = 472; Brussels bombings, Nobs = 334; Nice truck attack, Nobs = 236; Berlin attack, Nobs = 500; Manchester Arena bombing, Nobs = 992). 
-
-results reveal that the absolute number of insulting comments tends to increase after an attack. Importantly, this increase even outperforms the growth of general (i.e. non-insulting) commenting after a terror attack in four out of six cases. This implies that a given person is likely to encounter an ethnic insult after an attack when scrolling through a subset of the comments for these attacks. This result is largely stable to different modelling choices and mirrors other natural experimental studies that report more negative attitudes in survey data after such attacks (Hopkins 2010; Legewie 2013; Nussio, Bove, and Steele 2019), including spillover effects to other countries (Böhmelt, Bove, and Nussio 2019). However, we do not find a similar result when it comes to liking ethnically insulting comments after terror attacks, which might be an artefact of our measurement strategy, as we address below. 
 
 Importantly, we do not replicate the effect of terrorism on posting ethnically insulting videos in our fixed-effects models of highly active users. Although one should be cautious with generalisations based on this rather specific subsample, this indicates that observed discursive shifts at the aggregate level after terror attacks are less driven by changing behaviour among individual users than a change in the composition of the population of users. In other words, typical commenters do not seem to become more hateful after attacks, while hateful users join the discussion and thus alter the aggregate trends. This mirrors other research on racist and anti-immigrant behaviour on social media: Flores (2017) and Spörlein and Schlueter (2020) come to a similar conclusion using American Twitter data and German YouTube comments, respectively. A possible explanation is that hateful commenters have no interest in real discussions. Hence, they might often comment once on each video and then move on to the next. While our 
 

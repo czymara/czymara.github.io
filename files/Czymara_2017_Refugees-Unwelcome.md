@@ -63,9 +63,6 @@ In 2015, more than 1.3 million asylum seekers first registered in European Union
 
 This strong increase in asylum applications was accompanied by fundamental, and partly violent, protests against the German immigration and asylum policy. The most prominent example is the so-called Patriotic Europeans Against the Islamisation of the West (Occident) (PEGIDA) movement. Starting as a weekly 
 
-<!-- Start of picture text -->
-Articles referring to immigration and ...<br>Africa / Middle East Islam sexual violence<br>C. H. Copen. Apr 15 Paris NYE Feb 16<br>30 70<br>60<br>20<br>50<br>40<br>10<br>Number of articles per day<br>Asylum applications (in thousands)<br>30<br>0 20<br><!-- End of picture text -->
-
 ![Figure 1](figures/Czymara_2017_Refugees-Unwelcome/figure-1.png)
 
 Figure 1. Salience of different aspects of the immigration issue in popular German online media over time 
@@ -108,9 +105,6 @@ In an innovative and unique design, we combine the analysis of external events (
 
 Our data come from a two-wave panel survey of a convenience online pool administered through the 
 
-<!-- Start of picture text -->
-Wave 1 (Apr 2015)<br>39.41<br>4.88 5.12<br>14.70<br>11.61 12.07<br>10.19<br>6.71<br>5.31<br>Wave 2 (Feb 2016)<br>4.88 5.12<br>33.83<br>14.83<br>11.61 12.88 12.66<br>7.09 7.11<br>1 2 3 4 5 6 7<br>Acceptance of immigrant profiles<br>40<br>30<br>20<br>Percent<br>10<br>0<br>40<br>30<br>20<br>Percent<br>10<br>0<br><!-- End of picture text -->
-
 ![Figure 2](figures/Czymara_2017_Refugees-Unwelcome/figure-2.png)
 
 Figure 2. Distribution of dependent variable (in per cent) 
@@ -125,7 +119,7 @@ Respondents were asked to rate their willingness to give various fictive immigra
 
 #### Treatments: Immigrant Characteristics 
 
-Each immigrant profile consists of the six attributes: gender, country of origin, reason for migrating, qualification, language skills, and religious denomination. Table 1 presents all six characteristics with their values. Qualification and language skills are, at least partly, indicators of economic characteristics, while country of origin and religious denomination indicate cultural distance. The reason for migrating was included to test whether respondents differentiated between those who came as refugees, i.e. fleeing from political persecution, and those who came for economic reasons. We included three countries of origin: Lebanon, Kenya, and France. While the latter is culturally similar to Germany, Lebanon, and Kenya represent one country from the Middle East and one from Africa, two culturally more distant areas. These particular countries were chosen because they were not in the centre of public debates and therefore not confounded with specific aspects like war. Furthermore, they have religiously mixed populations, making the different combinations of countries and religious denominations plausible. For a detailed description of these profiles and their attributes and 
+Each immigrant profile consists of the six attributes: gender, country of origin, reason for migrating, qualification, language skills, and religious denomination. Table 1 presents all six characteristics with their values. Qualification and language skills are, at least partly, indicators of economic characteristics, while country of origin and religious denomination indicate cultural distance. The reason for migrating was included to test whether respondents differentiated between those who came as refugees, i.e. fleeing from political persecution, and those who came for economic reasons. We included three countries of origin: Lebanon, Kenya, and France. While the latter is culturally similar to Germany, Lebanon, and Kenya represent one country from the Middle East and one from Africa, two culturally more distant areas. These particular countries were chosen because they were not in the centre of public debates and therefore not confounded with specific aspects like war. Furthermore, they have religiously mixed populations, making the different combinations of countries and religious denominations plausible. For a detailed description of these profiles and their attributes and values also, see the [Supplementary](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcx071#supplementary-data) Appendix A as well as Czymara and Schmidt-Catran (2016). 
 
 Table 1. Immigrant profile characteristics 
 
@@ -137,8 +131,6 @@ Table 1. Immigrant profile characteristics
 |Qualification|(1) Low (‘low qualification’)<br>(2) High (‘university degree’)|
 |Language skills|(1) Bad<br>(2) Good|
 |Religion|(1) No religion<br>(2) Christ<br>(3) Muslim|
-
-values also, see the [Supplementary](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcx071#supplementary-data) Appendix A as well as Czymara and Schmidt-Catran (2016). 
 
 Respondents were asked to rate the same set of 14 profiles in each wave, with randomized order. The 14 profiles contain a specific set of all possible combinations of attribute values. We drew a sample from all possible combinations in such a way that the values of each attribute tend to occur with the same frequency (balance) and to be uncorrelated (orthogonality).<sup>8</sup> This allows the estimation of the attributes’ causal effects under the assumption that interaction effects between them are negligible (Du¨lmer, 2007: p. 386). For two reasons our set is only approximately balanced and orthogonal: first, because it is practically impossible to divide all values for all attributes equally in 14 profiles and, secondly, because we imposed a restriction for the highly implausible combination of immigrants originating from France and migrating because of political persecution. This is no drawback, however, since ‘semi-orthogonal’ designs can be more efficient than perfectly orthogonal ones, e.g. in case of asymmetric numbers of values across attributes (Kuhfeld et al., 1994; Du¨lmer, 2016)—which is true for our set. Still, our set comes very close to the ideal of perfect balance and orthogonality.<sup>9</sup> [Supplementary](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcx071#supplementary-data) Table SA1 [(Supplementary](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcx071#supplementary-data) Appendix) shows the correlations between the attribute values and Table A1 their descriptive statistics. 
 
@@ -241,9 +233,6 @@ But the most striking finding in our eyes is that immigrants who flee from perse
 In contrast to our expectations, the change in the acceptance of Muslims migrants between both waves was modest and insignificant, though the baseline of the initial acceptance of Muslims was already low. The media coverage in the first days after NYE focused mainly on reports from witnesses, who mostly described the offenders as originating from Arab or (North)African countries (cf. Figure 1). Religion was less a manifest characteristic in this context. While not overinterpreting our finding, one could derive that this reporting did not set Islam very high on the public agenda directly after NYE. 
 
 Looking at men’s and women’s preferences separately, we observed that women tended to evaluate immigrants more based on gender than men, while men tended to discriminate more by country of origin. An obvious explanation for the finding that women’s initial preference for male immigrants mostly vanished in the second wave is that women are primarily affected by sexual assaults. They may thus see male immigrants after NYE not only as a threat to the collective, and somewhat more abstract, security but also as threatening their concrete individual safety. It is far less clear why male respondents rejected immigrants from the Middle East and Africa even more in the second wave, while this pattern was far less observable for women. Since we are not able to perfectly disentangle individual 
-
-<!-- Start of picture text -->
-A<br>Marginal effects of male immigrant profiles (ref.: female)<br>Female<br>Male<br>-.05 0 .05 .1 .15 .2<br>B<br>Marginal effects of immigrant profile's origin (ref.: France)<br>Lebanon<br>Kenya<br>Lebanon<br>Kenya<br>-.8 -.6 -.4 -.2 0<br>C<br>Marginal effects of immigrant profile's reason of migration (ref.: better life)<br>C<br>Marginal effects of immigrant profile's reason of Political migration (ref.: b etter life)<br>persec.<br>Political<br>persec.<br>Prospec.<br>job<br>Prospec.<br>job<br>Political<br>persec.<br>Political<br>persec.<br>Prospec.<br>job<br>Prospec.<br>job<br>. 8 1 1.2 1.4 1.6 1.8<br>.8 1 1.2 1.4 1.6 1.8<br>Wave 1 (t=0) Wave 2 (t=1)<br>re<br>d<br>n<br>e<br>g<br>s‘t<br>n<br>e<br>d<br>n<br>o<br>p<br>s<br>e<br>R<br>st<br>n<br>e<br>d<br>n<br>o<br>p<br>s<br>er<br>ela<br>m<br>e<br>F<br>st<br>n<br>e<br>d<br>n<br>o<br>p<br>s<br>er<br>Male<br>st<br>n<br>e<br>d<br>n<br>o<br>p<br>s<br>er<br>ela<br>m<br>e<br>F<br>st<br>n<br>e<br>d<br>n<br>o<br>p<br>s<br>er<br>Male<br><!-- End of picture text -->
 
 ![Figure 4](figures/Czymara_2017_Refugees-Unwelcome/figure-4.png)
 

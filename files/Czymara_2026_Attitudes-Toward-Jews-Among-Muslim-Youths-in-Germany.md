@@ -13,12 +13,6 @@ Köln. Z. Soziol. Sozialpsychologie https://doi.org/10.1007/s11577-026-01100-w
 
 <mark>RESEARCH ARTICLE</mark> 
 
-<!-- Start of picture text -->
-lars at<br><!-- End of picture text -->
-
-<!-- Start of picture text -->
-=<br><!-- End of picture text -->
-
 # **Attitudes Toward Jews Among Muslim Youths in Germany: The Diverging Roles of German, Origin, and Religious Identification** 
 
 **Christian S Czymara** [©](http://orcid.org/0000-0002-9535-3559) **· Lars Leszczensky** 
@@ -30,9 +24,6 @@ Received: 2 June 2026 / Accepted: 29 September 2026 © The Author(s), under excl
 ~~=—————~~ � C. S. Czymara Netherlands Interdisciplinary Demographic Institute, KNAW/University of Groningen The Hague, The Netherlands E-Mail: christian@czymara.com 
 
 L. Leszczensky Goethe University Frankfurt Frankfurt am Main, Germany 
-
-<!-- Start of picture text -->
-Published online: 04 November 2026<br><!-- End of picture text -->
 
 **Keywords** Social identification · Religion · Islam · Antisemitism · Adolescence · Integration 
 
@@ -191,11 +182,9 @@ Figure 1 also indicates that the gap between attitudes toward Jews and other rel
 
 Why do Muslim youths view Jews more negatively than their Christian and nonreligious peers do? To answer this question, we estimated a series of pooled ordinary least squares models. Figure 2 displays all coefficients. The full results are shown in Table 2 in the appendix. 
 
-Model 1 replicates the Muslim gap in attitudes toward Jews, showing that they view Jews almost 0.7 scale point more negatively than Christian youths do, which is 
+Model 1 replicates the Muslim gap in attitudes toward Jews, showing that they view Jews almost 0.7 scale point more negatively than Christian youths do, which is substantial for a five-point scale. This difference corresponds to approximately 0.57 standard deviation of attitudes toward Jews and is thus substantial in magnitude. The model also confirms that Christian and nonreligious youths do not differ significantly in their attitudes toward Jews. 
 
 > 4 In the present case, pooling the data has several advantages over the use of panel models. Most importantly, it enables us to estimate differences in time-stable characteristics that are a crucial part of our research question (i.e., between Muslim and non-Muslim youths). Moreover, within-person estimators for time-varying characteristics would limit our conclusions to youths whose identification or religious practice _actually_ changes and, thus, would ignore stable strong identifications or pronounced religious practices, even though such effects should be most important from a theoretical point of view. We return to this in the discussion. 
-
-substantial for a five-point scale. This difference corresponds to approximately 0.57 standard deviation of attitudes toward Jews and is thus substantial in magnitude. The model also confirms that Christian and nonreligious youths do not differ significantly in their attitudes toward Jews. 
 
 Model 2 adds sociodemographic controls, namely family origin, gender, and age. Accounting for these variables reduces the Muslim coefficient by about half, which primarily reflects the strong association with country of origin. Yet the difference remains statistically significant and substantial in size. Model 3 further adds economic and cultural capital. This further slightly reduces but does not substantially diminish the Muslim coefficient. The same applies to M4 and M5, which, respectively, add German identification and frequency of praying. 
 
@@ -205,15 +194,9 @@ In sum, controlling for demographics, socioeconomic status, cultural capital, Ge
 
 Our previous models cannot fully explain Muslim youths’ more negative attitudes toward Jews. Moreover, our models so far are not indicative of what factors are associated with Muslim youths’ attitudes toward Jews. To test our hypotheses, we thus estimated models for _Muslim_ youths only. As stated above, we considered German identification, origin identification, religious identification, and religious practice separately to have a clearly defined estimate and to avoid overcontrol bias (Kohler et al. 2024). For each identification predictor, we ran two models: The first included the respective identification type alone, and the second added the control variables. 
 
-<!-- Start of picture text -->
-*<br>very mun MuslimC i| Christian | | No Religion |<br>2<br>H en | |<br>g a G Goat<br>3 | [| me ss | sa |<br>3 Neither nor ae<br>5 a8<br>: x<br>$ 253<br>€ Rather not<br>3<br>. Not at alla9 a|<br>Attitudes towards * Jews * Muslims ¢ Christians<br><!-- End of picture text -->
-
 ![Figure 1](figures/Czymara_2026_Attitudes-Toward-Jews-Among-Muslim-Youths-in-Germany/figure-1.png)
 
 **Fig. 1** Mean attitudes toward Jews, Muslims, and Christians by religious affiliation, based on the pooled sample 
-
-<!-- Start of picture text -->
-Muslim (Ref=Christian) A— : —avi Se raphics<br>No Religion re.H' “* M3:Ma: +SES+ Germanand identificationNumber of Books<br>H “* MS: + Frequeneyof Praying<br>Turkey (Ref=Europe) —= —s<br>oi<br>MENA ——See==<br>Other —=+eH  =<br>Boy (Ref=Girl) a ''<br>‘Age Fyi<br>SES (ISEI) t<br>'<br>Numberlumber be<br>of BooksBook: Hi 3<br>German identification +:<br>i<br>Frequency of Praying a<br>'<br>05 0.0 05 1.0<br><!-- End of picture text -->
 
 ![Figure 2](figures/Czymara_2026_Attitudes-Toward-Jews-Among-Muslim-Youths-in-Germany/figure-2.png)
 
@@ -224,9 +207,6 @@ Muslim (Ref=Christian) A— : —avi Se raphics<br>No Religion re.H' “* M3:Ma:
 Figure 3 shows that Muslim youths who identify more strongly with _Germany_ have more _positive_ views about Jews (lower panel), whereas those who identify more strongly with their _origin_ country hold more _negative_ views (upper panel). Both patterns hold when sociodemographics, socioeconomic status, and number of books are controlled for, as shown in the full regression tables in Tables 3 and 4 in the appendix. A one-point increase on the German identification scale is associated with approximately a 0.25-point increase in attitudes toward Jews (out of five points, _p_ < 0.001), and a one-point increase in origin identification is associated with a 0.3 decrease. In standardized terms, a one-standard-deviation difference in German and origin identification corresponds to approximately 0.16 and 0.13 standard deviations of attitudes toward Jews, respectively. This confirms our first hypothesis and emphasizes the importance of the normative context that a national identification refers to. 
 
 The full models in Tables 3 and 4 in the appendix show that, in contrast to the model on the full sample shown in Fig. 2, we observe a significantly negative coefficient of MENA origin among Muslim youths only, which is also true for those of Turkish origin. Similar to the prior model, we do not see any differences by socioeconomic status. Because these associations are largely the same in all identification models, we do not show them in these plots. 
-
-<!-- Start of picture text -->
-H1: Origin identification<br>i<br>1<br>1<br>1<br>1<br>he 11<br>1<br>1<br>1<br>1<br>1<br>1<br>1<br>1<br>1<br>' ' I 1<br>0.5 0.2 0.0 0.2<br>German identification<br>7<br>1<br>1<br>1<br>1<br>1<br>1 a<br>1<br>1<br>1<br>1<br>1<br>1<br>1<br>1<br>1<br>' . I 1<br>0.5 0.2 0.0 0.2<br>A M1: Only identification M2: Full model (with controls)<br><!-- End of picture text -->
 
 ![Figure 3](figures/Czymara_2026_Attitudes-Toward-Jews-Among-Muslim-Youths-in-Germany/figure-3.png)
 
@@ -239,12 +219,6 @@ The model specification for religious identification (hypothesis 2a), frequency 
 ![Figure 4](figures/Czymara_2026_Attitudes-Toward-Jews-Among-Muslim-Youths-in-Germany/figure-4.png)
 
 Figure 4 shows the associations for religious identification (left), frequency of praying (middle), and mosque attendance (right), all of which we hypothesized to be related to more negative attitudes toward Jews. The figure supports all three hypotheses, most clearly for religious identification but also for both measures of religious practice. Hypotheses 2a, 2b, and 2c are thus all supported. Comparing the 
-
-<!-- Start of picture text -->
-TT4<br>i 1 “3<br>3 1<br>:<br>H :<br>g<br>3g<br>i<br>=3<br>i<br>gz 3 4<br>Ei<br>53<br>3<br>28<br>-§<br>3<br>:<br>8<br>ceetceeeeeeeeeee--g<br>4<br>§ 8<br>; ;<br>2<br>3=<br>1|<br>4a 4<br>The role of religious identification,frequency of praying, and mosque attendancefor Muslim youths’ attitudestoward Jews. model  M<br>Fig. 4<br><!-- End of picture text -->
-
-<!-- Start of picture text -->
-Hl<br>German identification 1' H—_A—_,<br>1<br>1<br>1<br>Origin identification Ha<br>1<br>1<br>Frequency of Praying -——4—1<br>1<br>1<br>Frequency of Mosque Attendance a1<br>1<br>1<br>1<br>Religious identification = | ———-&——{ |<br>1<br>1<br>05 0.2 0.0 02<br>Coefficient (Attitude towards Jews)<br>© Full model (All Hypotheses)<br><!-- End of picture text -->
 
 ![Figure 5](figures/Czymara_2026_Attitudes-Toward-Jews-Among-Muslim-Youths-in-Germany/figure-5.png)
 
@@ -489,9 +463,6 @@ _OLS_ ordinary least squares, _M_ model, _MENA_ Middle East and North Africa, _S
 |R<sup>2</sup>|0.189|
 
 > + _p_ < 0.1, * _p_ < 0.05, ** _p_ < 0.01, *** _p_ < 0.001 _OLS_ ordinary least squares, _MENA_ Middle East and North Africa, _SES_ socioeconomic status, _ISEI_ International Socio-Economic Index of Occupational Status 
-
-<!-- Start of picture text -->
-&sRS, se* x &9<br>& & 1<br>os<br>German id. 0.05 0.04 0.02 0.02<br>os<br>os<br>Origin id. 0.48 0.12 0.19 02<br>0<br>02<br>Religious id. 0.42 0.41<br>04<br>08<br>Praying 0.65 08<br>a<br><!-- End of picture text -->
 
 ![Figure 6](figures/Czymara_2026_Attitudes-Toward-Jews-Among-Muslim-Youths-in-Germany/figure-6.png)
 

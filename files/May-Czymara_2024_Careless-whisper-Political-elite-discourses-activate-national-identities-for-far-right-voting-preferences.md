@@ -148,9 +148,6 @@ TABLE 1 Item availability across study waves.
 |to have [COUNTRY NATIONALITY] ancestors||X|X|X|X|
 |to share [NATIONAL] culture|||||X|
 
-<!-- Start of picture text -->
-188° 1905 18° 2003 IssP 2013<br>cto cxzenshe cveranp<br>ot tet eos ot teow tn<br>women<br>i<br>lowe toed tan td tows<br>ae<br>ter roe tem sree<br>7 gen -<br>en en igen<br>Evs 2008 evs2017<br>1 crane tyose<br>mee eoge<br>1 excite<br>lowe este Assniets<br>SS Paraten<br>ten tem<br>\ \<br>“scot sere<br><!-- End of picture text -->
-
 ![Figure 1](figures/May-Czymara_2024_Careless-whisper-Political-elite-discourses-activate-national-identities-for-far-right-voting-preferences/figure-1.png)
 
 FIGURE 1 Representations of national identity by survey wave. [Colour figure can be viewed at [wileyonlinelibrary.com]](http://wileyonlinelibrary.com) 
@@ -235,9 +232,6 @@ FIGURE 2 Trends in exclusionary political elite discourses.
 
 ~~wt~~ MAY and CZYMARA ~~<mark>tE</mark> Y~~ 101 
 
-<!-- Start of picture text -->
-5<br>HUN_20186<br>4 © HUN_2010 POL_2017<br>_£3 © HUN_2008<br>$ -<br>5 © HUN_2003 oa<br>& 2 per<br>aa PRR L008 ©ia CHE_2017 an<br>zor” a7<br>ogameey state ay bbea“ 2018 © DNK_2017<br>1 SHEED BLSP 2018<br><p e 08 *°EST_2008<br>° nAREROT MAE s © GEGGHO2A0082013<br>-2.00 0.00 2.00 4.00 6.00<br>Exclusionary political elite discourse<br><!-- End of picture text -->
-
 ![Figure 3](figures/May-Czymara_2024_Careless-whisper-Political-elite-discourses-activate-national-identities-for-far-right-voting-preferences/figure-3.png)
 
 FIGURE 3 Far-right voting preferences and political elite discourses in Europe. 
@@ -281,10 +275,7 @@ A major objection against the theoretical model we proposed to explain the corre
 
 Third, one can argue that far-right voting preferences are mainly possible in contexts in which a far-right party exists in the first place. Accounting for this in our dataset is complex because survey waves do not always overlap with elections and because our outcome includes questions on prospective voting and questions on general party preferences. To proxy the existence of a far-right party for a country at a given point in time, we re-estimated the models including only country-waves where at least one respondent chose a far-right party, assuming that if there was a far-right party, at least one surveyed person would choose it. Two-thirds of our respondents belong to a country-wave where at least one respondent exhibited a far-right voting preference. However, this strategy is likely overly conservative because the number of far-right voters might be too low in several countries to be included in the surveyed population by chance. Far-right voting is not very common overall and is additionally subject to social desirability bias. In any case, the results reported above are stable to this sample decision: Both the individual-level national identity effect and the macro-level exclusionary discourse within effect remain similar in size and statistically significant at p < .001. The same is true for the interaction, which remains at roughly 15 points ( p < .000). As an even more conservative test, we experimented with models that drop contexts in which fewer than 100 respondents voted far right. This dramatically reduced our number of cases, as it drops 80 country-waves. Even in this extreme 
 
-~~Wa~~ MAY and CZYMARA ~~<mark>LEY</mark>~~ 103 
-
-<!-- Start of picture text -->
-©<br>o<br><<br>2<br>t<br>gZB<br>8 F<br>ole<br>3 |e<br>of |s<br>3% |3<br>alg<br>og \a<br>a23 ||<br>af<br>2 |2<br>Ss |e<br>o 3 |2<br>“QZ |z<br>@ \s<br>o |e<br>-3 |z<br>2 is<br>o |3<br>of |e<br>£8<br>Sle<br>= 8<br>aan<br>a<br>Q a od N ad eo<br>(Buon yy6u-se})q<br><!-- End of picture text -->
+14698129, 2024, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/nana.12985 by Tel Aviv University, Wiley Online Library on [27/02/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License 
 
 case, however, our results remain similar: The interaction term ranges from 0.021 to 0.024 and is always significant at least p < .01. 
 

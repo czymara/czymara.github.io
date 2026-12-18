@@ -209,13 +209,11 @@ migration background and with missing values<sup>7</sup> and removing country-ye
 
 Europeans’ openness toward refugees shifted over time. Averaged over all countries for which data are available in a certain year, attitudes were similar 
 
-Attitudes toward Refugees in Contemporary Europe 1317 
+Attitudes toward Refugees in Contemporary Europe 1317 in 2014 and 2015, with a value of around 2.8 on the five-point scale. Natives became more exclusionary in 2016, but the value drops back to the initial value in 2017. The aggregated proportion of those with the most positive attitude (strongly agree) is rather stable at about 9–10 percent, with a slight drop in 2016. On the other hand, the relative proportion of Europeans who strongly oppose a liberal refugee policy more than doubled in two years, rising from 7.6 percent in 2014 to 14.9 percent in 2016.<sup>8</sup> 
 
 ![Figure 2](figures/Czymara_2021_Attitudes-toward-Refugees-in-Contemporary-Europe/figure-2.png)
 
 **Figure 2. Trends of anti-refugee attitudes in Europe** 
-
-in 2014 and 2015, with a value of around 2.8 on the five-point scale. Natives became more exclusionary in 2016, but the value drops back to the initial value in 2017. The aggregated proportion of those with the most positive attitude (strongly agree) is rather stable at about 9–10 percent, with a slight drop in 2016. On the other hand, the relative proportion of Europeans who strongly oppose a liberal refugee policy more than doubled in two years, rising from 7.6 percent in 2014 to 14.9 percent in 2016.<sup>8</sup> 
 
 Examining the trends in attitudes by country offers additional insights. Figure 2 indicates that public opinion in many countries has changed in the course of time. In most cases, attitudes became more negative (indicated by higher values). For example, negative sentiments increased from below three to almost 3.6 in four years in Germany. Austria, the Czech Republic, Hungary, and Estonia show similar trends. The latter three exhibit the most exclusionary attitudes in the data. Hungary, Austria, and Germany are part of the route 
 

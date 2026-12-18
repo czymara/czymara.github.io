@@ -1,0 +1,77 @@
+---
+title: "Paper"
+permalink: /read/
+author_profile: false
+sitemap: false
+---
+
+<style>
+.paper-tools { margin: 0 0 1.5em 0; padding: 0.6em 1em; background: var(--global-box-bg-color); border-left: 3px solid var(--global-base-color); font-size: 0.8em; }
+.paper-tools a { color: var(--global-link-color); text-decoration: none; margin-right: 14px; }
+.paper-tools a:hover { text-decoration: underline; }
+#paper { line-height: 1.6; }
+#paper h1 { font-size: 1.6em; margin-top: 0; }
+#paper img { display: block; max-width: 100%; height: auto; margin: 1.2em auto 0.4em auto; border: 1px solid var(--global-box-border-color); }
+#paper table { display: block; overflow-x: auto; font-size: 0.75em; border-collapse: collapse; margin: 1em 0; }
+#paper th, #paper td { border: 1px solid var(--global-box-border-color) !important; padding: 3px 8px; vertical-align: top; }
+#paper tr:nth-child(even) td { background: var(--global-box-bg-color); }
+#paper blockquote { font-size: 0.9em; }
+#paper pre { white-space: pre-wrap; }
+.paper-note { font-size: 0.8em; opacity: 0.75; }
+#paper blockquote.paper-note { margin: 0.5em 0 1em 0; padding: 0; border: none; font-style: italic; }
+</style>
+
+<div class="paper-tools" id="paper-tools" hidden></div>
+<div id="paper"><p class="paper-note">Loading…</p></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+<script>
+(function () {
+  var box = document.getElementById('paper');
+  var slug = new URLSearchParams(location.search).get('paper') || '';
+  // only names of the Markdown files in /files/ are accepted
+  if (!/^[A-Za-z0-9_-]+$/.test(slug)) {
+    box.innerHTML = '<p>No paper selected. See the <a href="/publications/">publications</a>.</p>';
+    return;
+  }
+  var src = '/files/' + slug + '.md';
+  var load = window.PAPER_MD !== undefined ? Promise.resolve(window.PAPER_MD)
+    : fetch(src).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); });
+  load.then(function (md) {
+    var html = DOMPurify.sanitize(marked.parse(md, { gfm: true }));
+    box.innerHTML = html;
+    // figures are stored next to the Markdown files
+    box.querySelectorAll('img').forEach(function (img) {
+      var s = img.getAttribute('src') || '';
+      if (s.indexOf('figures/') === 0) img.setAttribute('src', '/files/' + s);
+      img.setAttribute('loading', 'lazy');
+    });
+    box.querySelectorAll('a[href^="http"]').forEach(function (a) { a.target = '_blank'; a.rel = 'noopener'; });
+    // the paper's title becomes the page heading
+    var h1 = box.querySelector('h1');
+    if (h1) {
+      var t = h1.textContent.trim();
+      document.title = t + ' | Christian S. Czymara';
+      var pt = document.querySelector('.page__title');
+      if (pt) pt.textContent = t;
+      h1.remove();
+    }
+    // the header's link list is replaced by the bar above the text
+    var ul = box.querySelector('ul');
+    if (ul && /PDF:/.test(ul.textContent)) ul.remove();
+    var note = box.querySelector('blockquote');
+    if (note) note.className = 'paper-note';
+    var pdf = (md.match(/^- PDF: (\S+)/m) || [])[1];
+    var pub = (md.match(/^- Published version: (\S+)/m) || [])[1];
+    var tools = document.getElementById('paper-tools');
+    tools.innerHTML = '<a href="/publications/">← Publications</a>'
+      + (pub ? '<a href="' + pub + '" target="_blank" rel="noopener">Published version</a>' : '')
+      + (pdf ? '<a href="' + pdf + '" target="_blank" rel="noopener">PDF</a>' : '')
+      + '<a href="' + src + '">Raw Markdown</a>';
+    tools.hidden = false;
+  }).catch(function () {
+    box.innerHTML = '<p>This paper could not be loaded. See the <a href="/publications/">publications</a>.</p>';
+  });
+})();
+</script>

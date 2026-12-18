@@ -53,9 +53,6 @@ Er zijn dus duidelijk meningsverschillen tussen de groepen. Opvallend is dat de 
 
 **Figuur 1.** Aandeel dat het eens is met stellingen over mensen met een migratieachtergrond in Nederland (in procenten), onder respondenten zonder migratieachtergrond en met een eerste of tweedegeneratie migratieachtergrond 
 
-<!-- Start of picture text -->
-Mensen met een migratieachtergrond…<br>…kosten Nederland meer dan ze opbrengen<br>Eerste generatie 39 41 20<br>Tweede generatie 42 40 18<br>Zonder migratieachtergrond 29 42 29<br>…nemen banen weg van Nederlanders<br>Eerste generatie 55 36 10<br>Tweede generatie 60 33 7<br>Zonder migratieachtergrond 46 42 12<br>…moeten zich aanpassen aan de Nederlandse cultuur<br>Eerste generatie 6 36 72<br>Tweede generatie 5 33 67<br>Zonder migratieachtergrond 2 42 78<br>…verrijken het culturele leven in Nederlands<br>Eerste generatie 9 31 60<br>Tweede generatie 11 32 57<br>Zonder migratieachtergrond 19 39 42<br>…veroorzaken het tekort aan betaalbare woningen in Nederland<br>Eerste generatie 41 35 24<br>Tweede generatie 45 33 22<br>Zonder migratieachtergrond 31 34 34<br>…verhogen de criminaliteit in Nederland<br>Eerste generatie 36 35 25<br>Tweede generatie 39 33 24<br>Zonder migratieachtergrond 27 34 35<br>0 25 50 75 100<br>%<br>Oneens Neutraal Eens<br><!-- End of picture text -->
-
 Bron: NIDI (2026, zie kader). 
 
 nen zonder migratieachtergrond (78 procent) en het kleinst onder tweede generatie migranten (67 procent). 
@@ -68,11 +65,6 @@ NIDI-ONDERZOEK MIGRANTEN
 
 Dit onderzoek is gebaseerd op het project “Crossing boundaries: Migrants’ attitudes toward immigration and their political consequences” . De survey is in maart 2026 uitgevoerd door Ipsos I&O in opdracht van het NIDI-KNAW en gefinancierd door NWO. Het is een grootschalige steekproef die representatief is voor de Nederlandse bevolking zonder migratieachtergrond (1.709 respondenten), en oververtegenwoordigd voor de bevolking met een migratieachtergrond (1.023 eerste-generatie- en 1.129 tweede-generatie-migranten). Van de 11.261 uitgenodigde panelleden leverden er 3.861 een bruikbare vragenlijst op (34 procent), hun antwoorden liggen ten grondslag aan de analyses in dit artikel. Hiermee konden meningsverschillen tussen mensen met en zonder migratieachtergrond worden bestudeerd. 
 
-<!-- Start of picture text -->
-![Figure 2](figures/de-Lange_2026_Hoe-Nederlanders-met-en-zonder-migratieachtergrond-naar-immigranten-kijken/figure-2.png)
-
-Figuur 2.  Effecten van immigrantenkenmerken op de beoordeling of het profiel van een immigrant in de<br>Nederlandse samenleving past (in vergelijking met een referentiecategorie)<br>Past in de Nederlandse samenleving<br>Beroep (ref. = werkloos)<br>Schoonmaker<br>IT-specialist<br>Religie (ref. = niet religeus)<br>Christelijk<br>Moslim<br>Herkomst (ref. = Duitsland)<br>Suriname<br>Turkije<br>Marokko<br>Geslacht (ref. = man)<br>Vrouw<br>Verblijfsduur (ref. = 1 jaar)<br>10 jaar<br>irinae -5 0 5 10 15 20<br>Verandering in oordeel (t.o.v. referentiecategorie)<br><!-- End of picture text -->
-
 Noot: Deze figuur laat de gemiddelde effecten zien van de kenmerken die onderdeel zijn van de migrantenprofielen. De referentiecategorie is steeds waarmee het kenmerk wordt vergeleken in de schatting van effecten. 
 
 sommige kenmerken zwaarder meetellen in het oordeel dan andere. De respondenten hechten het meeste belang aan beroep. In vergelijking met een werkloze immigrant, beoordelen de respondenten een immigrant die als schoonmaker werkt gemiddeld 19 punten hoger op de schaal en een IT-specialist 23 punten hoger. Opvallend is dat de scores van een schoonmaker en IT-specialist dicht bij elkaar liggen: of iemand een baan heeft lijkt belangrijker dan het prestige van het beroep. Aan de andere kant zijn er ook kenmerken die negatiever worden beoordeeld. Zo zouden moslim-migrantenprofielen gemiddeld minder goed in de Nederlandse samenleving passen (-6 punten) dan niet-religieuze migranten. Ook Marokkaanse en Turkse migrantenprofielen zouden minder goed in de Nederlandse samenleving passen dan migranten met een Duitse achtergrond (-4 en -3 punten respectievelijk). Deze effecten zijn echter kleiner dan die van beroep. Daarentegen worden Surinaamse migranten niet anders beoordeeld dan Duitsers. Wat ook weinig verschil lijkt te maken, is het geslacht van de migrant en hoe lang deze al in Nederland verblijft. 
@@ -84,9 +76,6 @@ elk profiel legden we respondenten de vraag voor: “In hoeverre vindt u dat [me
 De kenmerken die wij varieerden, zijn deels cultureel van aard (herkomstland, religie en verblijfsduur) en deels economisch (beroep). Een verklaring voor het verschil in belangen bij de verschillende kenmerken kan zijn dat oordelen over migranten vaak op twee overwegingen berusten: draagt iemand economisch bij, en staat iemand cultureel dichtbij of juist veraf? De economische overweging betreft werkgelegenheid, inkomen en het beroep dat iemand doet op collectieve voorzieningen. De culturele overweging betreft waarden, tradities en de vraag of iemands achtergrond aansluit bij wat men als de Nederlandse cultuur beschouwt. De negatievere beoordeling van een bepaalde herkomst of religie hangt vermoedelijk samen met de culturele afstand die wordt ervaren. Het juist positieve gewicht van een beroep laat zich economisch verklaren: van een werkende migrant wordt eerder gedacht dat hij of zij bijdraagt en geen beroep zal doen. Geslacht zegt 
 
 Foto: Roel Wijnants /Flickr 
-
-<!-- Start of picture text -->
-Os Mae 1%<br><!-- End of picture text -->
 
 daarentegen weinig over economische bijdrage of culturele nabijheid en telt daarom misschien minder in de beoordeling. 
 
@@ -105,9 +94,6 @@ Houdingen tegenover migranten in Nederland blijken niet uniform te zijn, maar va
 ![Figure 3](figures/de-Lange_2026_Hoe-Nederlanders-met-en-zonder-migratieachtergrond-naar-immigranten-kijken/figure-3.png)
 
 **Figuur 3.** Oordeel van respondenten zonder migratieachtergrond en met een eerste- of tweedegeneratie migratieachtergrond over kenmerken van immigranten of zij in de samenleving passen 
-
-<!-- Start of picture text -->
-Passen in de Nederlandse samenleving per achtergrond<br>Beroep (ref. = werkloos)<br>Schoonmaker<br>IT-specialist<br>Religie (ref. = niet religeus)<br>Christelijk<br>Moslim<br>Herkomst (ref. = Duitsland)<br>Suriname<br>Turkije<br>Marokko<br>Geslacht (ref. = man)<br>Vrouw<br>Verblijfsduur (ref. = 1 jaar)<br>10 jaar<br>-10 -5 0 5 10 15 20 25<br>Verandering in oordeel (t.o.v. referentiecategorie)<br>Eerste generatie Tweede generatie Zonder migratieachtergrond<br><!-- End of picture text -->
 
 Noten: De figuur toont per respondentengroep het gemiddelde effect van elk kenmerk van migranten ten opzichte van het referentiekenmerk. Bron: NIDI (2026, zie kader). 
 

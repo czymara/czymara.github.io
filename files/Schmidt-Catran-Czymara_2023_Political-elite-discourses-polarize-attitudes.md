@@ -21,9 +21,6 @@ Schmidt-Catran, A. W., & Czymara, C. S. (2023). *Journal of Ethnic and Migration
 
 **To link to this article:** <u>https://doi.org/10.1080/1369183X.2022.2132222</u> 
 
-<!-- Start of picture text -->
-© 2022 The Author(s). Published by Informa View supplementary material<br>UK Limited, trading as Taylor & Francis<br>Group<br>Published online: 25 Oct 2022. Submit your article to this journal<br>Article views: 2455 View related articles<br>View Crossmark data<br><!-- End of picture text -->
-
 Full Terms & Conditions of access and use can be found at https://www.tandfonline.com/action/journalInformation?journalCode=cjms20 
 
 JOURNAL OF ETHNIC AND MIGRATION STUDIES 2023, VOL. 49, NO. 1, 85–109 https://doi.org/10.1080/1369183X.2022.2132222 
@@ -225,13 +222,11 @@ Figure 1 summarises the results with regards to political orientation as measure
 
 When tested separately, the interactions between political orientation on the one hand and actual inflow, inclusionary discourse, and exclusionary discourse on the other hand, are all significantly positive (one-sided tests), but the interaction with exclusionary discourse is about three times the size of the other two interaction effects. The conditional effects from three separate models, each including only one cross-level interaction, are 
 
-96 A. W. SCHMIDT-CATRAN AND C. S. CZYMARA 
+96 A. W. SCHMIDT-CATRAN AND C. S. CZYMARA shown in the upper panel of Figure 1 (models M12, M13, and M14 in Table A3). These models suggest that polarisation between the political left and right increases when the actual inflow of foreigners increases, as suggested in Hypothesis 3. More importantly, polarisation between the political poles increases with political elite discourses – independent of whether these discourses are positive or negative, as suggested in Hypothesis 5. This is particularly interesting because the main effects of exclusionary and inclusionary discourse are in the opposite direction. Put differently, exclusionary political elites, on average, lead to more hostile attitudes, and this effect is stronger for those on the political right, leading to a polarisation between left and right. Inclusionary political elites, on the other hand, generally reduce anti-immigrant attitudes, but primarily on the political left. This also results in polarisation between the left and the right. In other words, inclusionary discourses may be able to counteract exclusionary discourses on the aggregate level, but they resonate with different parts of society. Consequently, both kinds of discourse may increase polarisation between left and right. 
 
 ![Figure 1](figures/Schmidt-Catran-Czymara_2023_Political-elite-discourses-polarize-attitudes/figure-1.png)
 
 Figure 1. Predicted anti-immigrant sentiment from cross-level interaction effects with left-right, conditioned on within-country variation. Notes: * p<.05, ** p<.01, *** p<.001, one-sided tests (significance stars after coefficients relate to the estimated within effect of the cross-level interaction itself, while the 95%-confidence intervals of predictions are based on additional uncertainty from the complete regression function). All estimates use multiple imputation (m = 5). The upper panel shows three separate models, each including only one interaction at a time (models M12, M13, and M14 from Table A3). The lower panel shows the three cross-level interactions estimated from a combined model, which includes them all simultaneously (model M15 in Table A3). 
-
-shown in the upper panel of Figure 1 (models M12, M13, and M14 in Table A3). These models suggest that polarisation between the political left and right increases when the actual inflow of foreigners increases, as suggested in Hypothesis 3. More importantly, polarisation between the political poles increases with political elite discourses – independent of whether these discourses are positive or negative, as suggested in Hypothesis 5. This is particularly interesting because the main effects of exclusionary and inclusionary discourse are in the opposite direction. Put differently, exclusionary political elites, on average, lead to more hostile attitudes, and this effect is stronger for those on the political right, leading to a polarisation between left and right. Inclusionary political elites, on the other hand, generally reduce anti-immigrant attitudes, but primarily on the political left. This also results in polarisation between the left and the right. In other words, inclusionary discourses may be able to counteract exclusionary discourses on the aggregate level, but they resonate with different parts of society. Consequently, both kinds of discourse may increase polarisation between left and right. 
 
 When all three interactions are tested simultaneously, only the interaction with exclusionary discourse remains significant (at the .1 percent-level, one-sided test), while the other two interactions are no longer significant. This, however, may also be due to the 
 
@@ -257,13 +252,11 @@ We also tested the cross-level interaction models (M15 and M20) with a delete-on
 
 The models M10 and M15 have been re-estimated with an alternative operationalisation of the discourse variables, in which we did not use linear interpolation but instead forward interpolation. This results in a step function, rather than the continuous function 
 
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 99 
+JOURNAL OF ETHNIC AND MIGRATION STUDIES 99 we obtained from linear interpolation. We thereby follow Bohman (2011) and Mitchell (2021), who have worked with the same data and opted for this alternative (for more information, see section F in the online appendix). With this alternative operationalisation, the main effects decrease in size – by 35% for exclusionary and 24% for inclusionary discourse, but they remain significant. The interaction with the ideological position is unaffected by the operationalisation. Please see Section B and Table OA2 in the online appendix for details. Finally, we have re-estimated models M10 and M15 without a time trend to make sure that its inclusion does not produce methodological artifacts. 
 
 ![Figure 3](figures/Schmidt-Catran-Czymara_2023_Political-elite-discourses-polarize-attitudes/figure-3.png)
 
 Figure 3. Country-level within effects from delete-one estimation (M10). Notes: Compare Table A1 for explanation of country codes. We re-estimated model M10, excluding each of the countries one at a time. The presented coefficients are the within-country effects from the three country-level variables of interest. The dots represent the point estimates and the lines represent 90% confidence intervals, which, if they do not overlap with the vertical line at values 0, indicate significance at the 5%-level with a one-sided test. Estimates are based on multiple imputations (m = 3). 
-
-we obtained from linear interpolation. We thereby follow Bohman (2011) and Mitchell (2021), who have worked with the same data and opted for this alternative (for more information, see section F in the online appendix). With this alternative operationalisation, the main effects decrease in size – by 35% for exclusionary and 24% for inclusionary discourse, but they remain significant. The interaction with the ideological position is unaffected by the operationalisation. Please see Section B and Table OA2 in the online appendix for details. Finally, we have re-estimated models M10 and M15 without a time trend to make sure that its inclusion does not produce methodological artifacts. 
 
 100 A. W. SCHMIDT-CATRAN AND C. S. CZYMARA 
 

@@ -11,13 +11,7 @@ Czymara, C. S. & Bauer, L. (2025). *German Politics*.
 
 **German Politics** 
 
-<!-- Start of picture text -->
-GermanPolitics<br>eae<br>Se Reem,<br><!-- End of picture text -->
-
 **[ISSN: (Print) (Online) Journal homepage: www.tandfonline.com/journals/fgrp20](https://www.tandfonline.com/journals/fgrp20?src=pdf)** 
-
-<!-- Start of picture text -->
-[2 Routledge<br><!-- End of picture text -->
 
 # **Discursive Shifts in the German Right-Wing Newspaper** **_Junge Freiheit_ 1997–2019: A Computational Approach** 
 
@@ -26,9 +20,6 @@ GermanPolitics<br>eae<br>Se Reem,<br><!-- End of picture text -->
 **To cite this article:** Christian S. Czymara & Leo Bauer (2025) Discursive Shifts in the German Right-Wing Newspaper _Junge Freiheit_ 1997–2019: A Computational Approach, German Politics, [34:1, 128-155, DOI: 10.1080/09644008.2023.2231353](https://www.tandfonline.com/action/showCitFormats?doi=10.1080/09644008.2023.2231353) 
 
 **To link to this article:** <u>https://doi.org/10.1080/09644008.2023.2231353</u> 
-
-<!-- Start of picture text -->
-© 2023 The Author(s). Published by Informa<br>3<br>UK Limited, trading as Taylor & Francis<br>Group<br>View supplementary material<br>Gi a<br>Published online: 25 Jul 2023.<br>&<br>Submit your article to this journal<br>we a<br>Article views: 1469<br>AC<br>View related articles<br>a] a<br>View Crossmark data<br>Citing articles: 1 View citing articles<br>ey a<br><!-- End of picture text -->
 
 Full Terms & Conditions of access and use can be found at https://www.tandfonline.com/action/journalInformation?journalCode=fgrp20 
 
@@ -48,13 +39,11 @@ aFaculty of Social Sciences, Tel Aviv University, Tel Aviv, Israel; bDepartment 
 
 #### **Introduction** 
 
-Over the last 20 years, the political right has gained political and discursive power in Germany (Arzheimer 2019; Salzborn 2016) and other European democracies (Mudde 2019). In Germany, this includes the establishment and electoral success of the right-wing party Alternative for Germany (AfD) (Arzheimer and Berning 2019) and the formation of the PEGIDA movement. While the former became the second strongest party in local elections in Saxony in 2017, the latter organised weekly demonstrations 
+Over the last 20 years, the political right has gained political and discursive power in Germany (Arzheimer 2019; Salzborn 2016) and other European democracies (Mudde 2019). In Germany, this includes the establishment and electoral success of the right-wing party Alternative for Germany (AfD) (Arzheimer and Berning 2019) and the formation of the PEGIDA movement. While the former became the second strongest party in local elections in Saxony in 2017, the latter organised weekly demonstrations against Islam, refugees and immigration, attracting up to 25,000 participants during its peak (Schwemmer 2021). Right-wing media play a crucial role in this development (Figenschou and Ihlebæk 2019; Rone 2021). The weekly newspaper _Junge Freiheit_ ( _JF_ ) is an important part of the media environment of the political right in Germany (Braun and Vogt 2007; Salzborn 2016) and has become the country’s sixth-largest weekly newspaper overall (IVW 2021). In this study, we analyse the content that _JF_ communicates to its audience and how the newspaper adapted its content while significantly increasing its readership. To this end, we investigate trends in _all_ content published in _JF_ ’s printed edition between 1997 and 2019. We use algorithm-based topic modelling on a rich, web-scraped dataset consisting of roughly 57,000 unique articles. We focus on three aspects that we consider particularly relevant in the context of the far-right in Germany: (i) reporting on party politics, (ii) the references to nationalistic topics, and (iii) the perceived cultural threat posed by minorities and immigrants. We quantify how much space the _JF_ devotes to each of these aspects vis-à-vis all other content and analyse the trends in these topics over time. 
 
 > **CONTACT** Christian S. Czymara [christian@czymara.com](mailto:christian@czymara.com) 
 
 > © 2023 The Author(s). Published by Informa UK Limited, trading as Taylor & Francis Group [This is an Open Access article distributed under the terms of the Creative Commons Attribution License (http://](http://creativecommons.org/licenses/by/4.0/) [creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any](http://creativecommons.org/licenses/by/4.0/) medium, provided the original work is properly cited. The terms on which this article has been published allow the posting of the Accepted Manuscript in a repository by the author(s) or with their consent. 
-
-against Islam, refugees and immigration, attracting up to 25,000 participants during its peak (Schwemmer 2021). Right-wing media play a crucial role in this development (Figenschou and Ihlebæk 2019; Rone 2021). The weekly newspaper _Junge Freiheit_ ( _JF_ ) is an important part of the media environment of the political right in Germany (Braun and Vogt 2007; Salzborn 2016) and has become the country’s sixth-largest weekly newspaper overall (IVW 2021). In this study, we analyse the content that _JF_ communicates to its audience and how the newspaper adapted its content while significantly increasing its readership. To this end, we investigate trends in _all_ content published in _JF_ ’s printed edition between 1997 and 2019. We use algorithm-based topic modelling on a rich, web-scraped dataset consisting of roughly 57,000 unique articles. We focus on three aspects that we consider particularly relevant in the context of the far-right in Germany: (i) reporting on party politics, (ii) the references to nationalistic topics, and (iii) the perceived cultural threat posed by minorities and immigrants. We quantify how much space the _JF_ devotes to each of these aspects vis-à-vis all other content and analyse the trends in these topics over time. 
 
 Results show that the right-wing discourse has shifted in recent years. While the political left served as the main enemy in the late 1990s, _JF_ now focuses more on immigration and integration issues and propagates the AfD as its (unofficial) parliamentary representation. These findings are relevant to scholars of Germany’s far-right and the development of European far-right politics at large. The results on the representation of German party politics and national identity in _JF_ demonstrate the crucial role the AfD plays in right-wing media (and vice versa, see Bachl 2018), and the far-right’s self-conception in a decidedly German context. Our results pertaining to representations of ethnic threats are relevant for a broader scholarship on European far-right politics: as Germany has been only one country among several in receiving refugees, our findings on this issue are particularly relevant for the comparative study of reactions to these developments in right-wing media across the continent. 
 
@@ -73,9 +62,6 @@ _JF_ is the largest right-wing print outlet in Germany, and the fifth largest we
 #### **Theory** 
 
 We are interested in three domains that are particularly relevant in the context of the New Right in Germany. First, we will investigate the prominence of German parties in the reporting of the _JF_ and how the _JF_ reacted to the establishment of Germany’s first successful right-wing party, the 
-
-<!-- Start of picture text -->
-40000<br>35000<br>5<br>g<br>$ 30000<br>8<br>3<br>25000<br>20000<br>2008-1 2010-1 2012-1 201 2016-1 2018-1 2020-1<br>Quarter<br><!-- End of picture text -->
 
 ![Figure 1](figures/Czymara_2025_Discursive-Shifts-in-the-German-Right-Wing-Newspaper-Junge-Freiheit/figure-1.png)
 
@@ -127,9 +113,6 @@ majority’ (von Nordheim, Müller, and Scheppe 2019, 50). As a final aim, we co
 
 _Junge Freiheit_ provides articles published in its print edition since March 1997 openly on its website.<sup>2</sup> We downloaded a comprehensive data set covering 24 years, with 50 to 51 issues per year. Our aim is to show what readers of _JF_ were exposed to during this period. Thus, we do not remove any content a priori except for duplicates and articles with missing date information. This allows us to examine how present a given topic is in the output of _JF_ in general, and should proxy the experience of a reader during this period. Our final dataset consists of 56,726 unique documents. 
 
-<!-- Start of picture text -->
-,<br>* * . .<br>. . oe? hd we<br>8 o fe o 8 ot, ee<br>FS ot8 “Gb 2 fake* er<br>= 2 . .<br>5%<br>25)<br>é<br>.<br><!-- End of picture text -->
-
 ![Figure 2](figures/Czymara_2025_Discursive-Shifts-in-the-German-Right-Wing-Newspaper-Junge-Freiheit/figure-2.png)
 
 **Figure 2.** Trend in published articles. 
@@ -166,38 +149,54 @@ Strikingly, the AfD is already the party the _JF_ writes about most, ranking as 
 
 The dominance of the AfD is also evident in Figure 3, which plots the topic proportions of the four party topics over time. The plot starts in September 2012 when the Wahlalternative 2013, the predecessor of the AfD, was officially founded. We see a clear trend in Figure 3: ever since its establishment, the AfD dominates the content of _JF_ and this tendency increases over time, as lower left panel of Figure 3 shows. In contrast, the prevalence of other parties is relatively stable at about 2 per cent. With more than 4 per cent, the AfD topic is more than twice as prominent in _JF_ as any of the other political party topics from mid-2017 onwards. Thus, the average proportion of the AfD topic shown in Table 1 is an overly conservative estimate of the overall dominance of the party since its foundation in 2012. 
 
-Looking at the time before 2013 (Figure A5 in the appendix) shows other far-right parties were more prominently discussed in the late 1990s but their presence in the _JF_ declined already in the early 2000s and has remained below 2 per cent since the establishment of the AfD. The CDU was not 
+Looking at the time before 2013 (Figure A5 in the appendix) shows other far-right parties were more prominently discussed in the late 1990s but their presence in the _JF_ declined already in the early 2000s and has remained below 2 per cent since the establishment of the AfD. The CDU was not discussed more before the AfD was founded. Throughout the whole investigated period, the CDU topic fluctuates between roughly 2 to 2.5 per cent. Other major parties were more present in the _JF_ during the time of the government coalition between the Social Democrats and the Green Party 1998 to 2002 but then declined. Hence, it seems that, at least in the decade before the establishment of the AfD, the _JF_ does not seem to have been aligned with any right-wing or conservative party in particular. Rather it seemed to have spoken to right-wing voters without parliamentary representation. The _JF_ became unprecedently partisan with the establishment of the AfD and has remained like this since. 
 
-140 GERMAN POLITICS 
+**Table 1.** Political <u>party topics.</u> 
 
-|Far-rightparties|0.0200<br>22/50<br>election<br>hamburg<br>saxony<br>schill<br>baden<br>republikaner<br>württemberg<br>Republicans: Asserted as<br>strongest right-wing party<br>(02.10.98)<br>Home state: Local elections<br>in Baden-Württemberg<br>(04.06.04)<br>Rolf Schlierer [right-wing<br>politician] elected to<br>Stuttgart city council<br>(18.06.04)|
-|---|---|
-|AfD|0.0283<br>10/50<br>afd<br>member<br>delegate<br>chair<br>parliamentary group<br>bundestag<br>criticism<br>AfD: There is much suggesting that the<br>directional dispute will enter its decisive<br>phase in the coming week (15.05.15)<br>AfD Federal Executive Board Warns Björn<br>Höcke: On probation (25.12.15)<br>Party spokesman Bernd Lucke causes<br>irritation with an admission ban for ex-<br>members of the Islam-critical Die<br>Freiheitparty(11.10.13)|
-|Majorparties|0.0264<br>11/50<br>greens<br>spd<br>fdp<br>red<br>schröder<br>coalition<br>cdu<br>Just in time for the hot phase of the state<br>election campaign, SPD and Greens forge<br>an alliance against Prime Minister Jürgen<br>Rüttgers (16.04.10)<br>Mining as a contentious issue (18.04.08)<br>Even two weeks after the state elections, it<br>is not yet clear which coalition will<br>govern the Rhine and Ruhr in future<br>(21.05.10)|
-|CDU/CSU|Probability<br>0.0210<br>Rank<br>18/50<br>Terms<br>cdu<br>merkel<br>csu<br>union<br>kohl<br>angela<br>chancellor<br>Examples (publication date)<br>Leadership crisis: The traditional political<br>Ash Wednesday in Passau made clear<br>how thin the CSU’s personnel cover is<br>(15.02.08)<br>Horst Seehofer has dared a clear new<br>beginning with his personnel policy<br>and initiated a generational change in<br>the party (07.11.08)<br>Defeat in the dispute over nuclear phase-<br>out (13.01.06)|
-
-<!-- Start of picture text -->
-CDU/CSU Major parties<br>88<br>S3<br>Bs 28<br>ge 3°<br>s g ‘<br>ee ~ ee<br>3e<br>88<br>6 3<br>2012 2013 2015 2016 2017 2019 2012 2013 2015 2016 2017 2019<br>AfD Far-right parties<br>88<br>s;Ss<br>eos 8 os 2<br>3e<br>88<br>3 3<br>2012 2013 2015 2016 2017 2019 2012 2013 2015 2016 2017 2019<br><!-- End of picture text -->
+||CDU/CSU|Majorparties|AfD|Far-rightparties|
+|---|---|---|---|---|
+|Probability|0.0210|0.0264|0.0283|0.0200|
+|Rank|18/50|11/50|10/50|22/50|
+|Terms|||||
+||cdu|greens|afd|election|
+||merkel|spd|member|hamburg|
+||csu|fdp|delegate|saxony|
+||union|red|chair|schill|
+||kohl|schröder|parliamentary group|baden|
+||angela|coalition|bundestag|republikaner|
+||chancellor|cdu|criticism|württemberg|
+|Examples (p|ublication date)||||
+||Leadership crisis: The traditional political<br>Ash Wednesday in Passau made clear|Just in time for the hot phase of the state<br>election campaign, SPD and Greens forge|AfD: There is much suggesting that the<br>directional dispute will enter its decisive|Republicans: Asserted as<br>strongest right-wing party|
+||how thin the CSU’s personnel cover is<br>(15.02.08)|an alliance against Prime Minister Jürgen<br>Rüttgers (16.04.10)|phase in the coming week (15.05.15)|(02.10.98)|
+||Horst Seehofer has dared a clear new<br>beginning with his personnel policy<br>and initiated a generational change in<br>the party (07.11.08)|Mining as a contentious issue (18.04.08)|AfD Federal Executive Board Warns Björn<br>Höcke: On probation (25.12.15)|Home state: Local elections<br>in Baden-Württemberg<br>(04.06.04)|
+||<br>Defeat in the dispute over nuclear phase-<br>out (13.01.06)|Even two weeks after the state elections, it<br>is not yet clear which coalition will<br>govern the Rhine and Ruhr in future|Party spokesman Bernd Lucke causes<br>irritation with an admission ban for ex-<br>members of the Islam-critical Die|Rolf Schlierer [right-wing<br>politician] elected to<br>Stuttgart city council|
+|||(21.05.10)|Freiheitparty(11.10.13)|(18.06.04)|
 
 ![Figure 3](figures/Czymara_2025_Discursive-Shifts-in-the-German-Right-Wing-Newspaper-Junge-Freiheit/figure-3.png)
 
 **Figure 3.** Trend of political party topics. 
 
-discussed more before the AfD was founded. Throughout the whole investigated period, the CDU topic fluctuates between roughly 2 to 2.5 per cent. Other major parties were more present in the _JF_ during the time of the government coalition between the Social Democrats and the Green Party 1998 to 2002 but then declined. Hence, it seems that, at least in the decade before the establishment of the AfD, the _JF_ does not seem to have been aligned with any right-wing or conservative party in particular. Rather it seemed to have spoken to right-wing voters without parliamentary representation. The _JF_ became unprecedently partisan with the establishment of the AfD and has remained like this since. 
-
 ##### **_Nationalism_** 
 
 To examine _JF_ ’s reporting on nationalism and national identity, we look at six topics, two ideological ( _national identity_ and _ideology_ ) and four historical ( _Nazi Germany_ , _German Empire, Nazi resistance_ , and _GDR_ (German Democratic Republic, former East Germany)). This relatively strong focus on the national history is noticeable for a newspaper. These topics are shown in 
 
-142 GERMAN POLITICS 
+##### **Table 2.** Nationalism topics. 
 
-|Nazi resistance|0.0035<br>50/50<br>july<br>betrayal<br>summer<br>may<br>june<br>father<br>finally<br>Marianne Meyer-Krahmer,<br>daughter of the resistance<br>fighter Carl Goerdeler,<br>about her father and 20 July<br>1944 (16.07.04)<br>Was 20 July treason? Books<br>are still being published<br>today that try to prove this<br>(13.07.12)<br>The wasted legacy (28.07.00)|
-|---|---|
-|German Empire|0.0167<br>28/50<br>friedrich<br>king<br>empire [Reich]<br>wilhelm<br>emperor<br>prussian<br>history<br>The equestrian statue of<br>Frederick the Great has<br>returned to its original<br>home (17.11.00)<br>Prussia’s history (23.02.07)<br>750 years ago, the last<br>Staufer, Konradin, was<br>executed in Naples: End<br>of German rule in Sicily<br>(26.10.18)|
-|Nazi Germany|0.0113<br>40/50<br>august<br>hitler<br>resistance<br>ns [abbreviation for<br>national socialism]<br>national socialist<br>beck<br>count<br>20 July 1944: The course<br>and failure of<br>Operation Valkyrie<br>(18.07.14)<br>Register of persons [in<br>the conservative Nazi<br>resistance 1944]<br>(16.07.04)<br>Focal Points and Actors<br>of 20 July 1944<br>(20.07.07)|
-|GDR (German<br>Democratic Republic)|0.0167<br>27<br>gdr<br>west<br>sed (GDR ruling party)<br>federal republic (West<br>Germany)<br>east<br>stasi<br>reunification<br> <br>Gysi as keynote<br>speaker in Leipzig:<br>Mockery of the SED<br>victims (05.07.19)<br> <br>Unity as an agenda<br>(12.11.99)<br>Carl-Wolfgang<br>Holzapfel: For<br>Germany (13.06.03)|
-|Ideology|0.0304<br>8/50<br>left<br>conservative<br>social<br>democracy<br>democrats<br>liberal<br>right<br> <br>Renaissance of the<br>nation states<br>(11.01.08)<br>Socialism has a<br>future (19.09.97)<br>The right-left<br>attribution is<br>abused<br>(04.05.12)|
-|National identity|Probability<br>0.0124<br>Rank<br>38/50<br>Terms<br>Volk [people]<br>national<br>nation<br>identity<br>netherlands<br>culture<br>pride<br>Examples (publication date)<br>Flanders’ quest for<br>independence is an<br>example to all European<br>peoples (24.08.12)<br>The right of the nation<br>(19.06.98)<br>The new patriotism<br>(07.01.05)|
+||National identity|Ideology|GDR (German<br>Democratic Republic)|Nazi Germany|German Empire|Nazi resistance|
+|---|---|---|---|---|---|---|
+|Probability|0.0124|0.0304|0.0167|0.0113|0.0167|0.0035|
+|Rank<br>Terms|38/50|8/50|27|40/50|28/50|50/50|
+||Volk [people]|left|gdr|august|friedrich|july|
+||national|conservative|west|hitler|king|betrayal|
+||nation|social|sed (GDR ruling party)|resistance|empire [Reich]|summer|
+||identity|democracy|federal republic (West<br>Germany)|ns [abbreviation for<br>national socialism]|wilhelm|may|
+||netherlands|democrats|east|national socialist|emperor|june|
+||culture|liberal|stasi|beck|prussian|father|
+||pride|right|reunification|count|history|finally|
+|Examples (p|ublication date)||||||
+||Flanders’ quest for<br>independence is an<br>example to all European<br>peoples (24.08.12)|Renaissance of the<br>nation states<br>(11.01.08)|Gysi as keynote<br>speaker in Leipzig:<br>Mockery of the SED<br>victims (05.07.19)|20 July 1944: The course<br>and failure of<br>Operation Valkyrie<br>(18.07.14)|The equestrian statue of<br>Frederick the Great has<br>returned to its original<br>home (17.11.00)|Marianne Meyer-Krahmer,<br>daughter of the resistance<br>fighter Carl Goerdeler,<br>about her father and 20 July<br>1944 (16.07.04)|
+||The right of the nation<br>(19.06.98)|Socialism has a<br>future (19.09.97)|Unity as an agenda<br>(12.11.99)|Register of persons [in<br>the conservative Nazi<br>resistance 1944]<br>(16.07.04)|Prussia’s history (23.02.07)|Was 20 July treason? Books<br>are still being published<br>today that try to prove this<br>(13.07.12)|
+||The new patriotism<br>(07.01.05)|The right-left<br>attribution is<br>abused<br>(04.05.12)|Carl-Wolfgang<br>Holzapfel: For<br>Germany (13.06.03)|Focal Points and Actors<br>of 20 July 1944<br>(20.07.07)|750 years ago, the last<br>Staufer, Konradin, was<br>executed in Naples: End<br>of German rule in Sicily<br>(26.10.18)|The wasted legacy (28.07.00)|
 
 Table 2. _Ideology_ and _national identity_ deserve special attention because both could feature prominently in the New Right’s self-conception. The topic _national identity_ encompasses the _völkisch_ nationalism that characterises _JF_ (Salzborn 2016, 46), as it includes terms such as _Volk_ , nation, identity, culture, and pride. It deals with Germans as one people ( _Volk_ ), that shares a common culture and history, which also separates it from other people. Titles of articles in this topic include those such as: National Consciousness: No One Wants the European Einheitsmensch, German history as an opportunity, and In search of the Volk. Thus, the idea of a German _Volk_ is often connected with nationalism and pride. However, with a probability of 1.8 per cent this topic only ranks 38th out of 50. The topic we labelled _Ideology_ consists of terms such as _left_ , _right_ , _conservative_ , or _liberal_ . As these terms demonstrate, this topic includes _JF_ ’s understanding of conservatism, often as compared to the left. Many articles on the topic discuss the ideological underpinnings of conservatism, such as nationalism (Renaissance of the Nation States, 11 Jan 2008). Others discuss ideas and philosophies from the left, for example stating: The grandchildren of Critical Theory in the radical left have not further developed the theoretical approach of the ‘Dialectic of Enlightenment’ but have trivialised and flattened it  (in: The misery of metaphysics, 10 May 2002). Interestingly, with a probability of 3 per cent the _ideology_ topic is much more prevalent than the _national identity_ topic. 
 
@@ -211,9 +210,6 @@ focus on conservative army officers’ resistance against the Hitler regime. The
 
 The GDR topic, lastly, deals with the former German Democratic Republic and issues around the Reunification of both Germanies in 1990. These articles are clearly negative toward the former East German state and Real Socialism. Some address civic resistance against the dictatorial regime, such as Standing up to the dictatorship: Coming to terms with the past: For decades, numerous organisations have been taking care of the victims of the SED regime and dealing with the history of the GDR (17 Aug 2007). 
 
-<!-- Start of picture text -->
-National identity Ideology GDR<br>Hy g g<br>28 gS4X. g 3<br>Ze gel \ es Be |.<br>8 8 8<br>1987 2002 2008 2013 2018 4867 2002 2008 2018 2018 4867 2002 2008 2013. 2019<br>Nazi Germany German Empire Nazi resistance<br>Hy g g<br>23 g3 23<br>¥ 6 Be Bg<br>g8g8<br>88 8<br>1987 2002 2008 2013 2018 4867 2002 2008 2013 2018 1867 2002 2008 2013. 2018<br><!-- End of picture text -->
-
 ![Figure 4](figures/Czymara_2025_Discursive-Shifts-in-the-German-Right-Wing-Newspaper-Junge-Freiheit/figure-4.png)
 
 **Figure 4.** Trends of nationalism-related topics. 
@@ -226,24 +222,29 @@ We identify three topics that are related to the concept of cultural and ethnic 
 
 Averaged over the whole period, these four topics were not very present in the content of _JF_ , with no topic having a probability above 1.6 per cent and with all raking below 30 out of 50. However, Figure 5 reveals strong temporal variation. Before 2015, immigration played only a minor role in _JF_ , making up 1 to 1.5 per cent of all content (represented by the upper left panel in Figure 5). This picture changed significantly with the sudden inflow of refugees. At its peak in early 2016, the probability of the _immigration_ topic almost tripled, making it one of the most dominant topics during this time. The attention levelled off after 2016 but remained on a higher level compared to pre-2015. 
 
-As most refugees originate from Muslim-majority countries and many are Muslims themselves, _immigration_ was also frequently connected with _Islam_ (also see Figure A4 in the Appendix). Articles about _Islam_ are typically about Islamisation, political Islam, and religious fundamentalism, for example: Misunderstood tolerance: Germany is being Islamised, but politicians ignore the problems (16 Jun 2017) or A New Reconquista under reversed signs (08 Aug 2003). Further, the _Islam_ topic correlates with the _Middle East_ topic, which is where many recent refugees in Europe originate from. Interestingly though, the _Islam_ topic is not very present in _JF_ overall 
+As most refugees originate from Muslim-majority countries and many are Muslims themselves, _immigration_ was also frequently connected with _Islam_ (also see Figure A4 in the Appendix). Articles about _Islam_ are typically about Islamisation, political Islam, and religious fundamentalism, for example: Misunderstood tolerance: Germany is being Islamised, but politicians ignore the problems (16 Jun 2017) or A New Reconquista under reversed signs (08 Aug 2003). Further, the _Islam_ topic correlates with the _Middle East_ topic, which is where many recent refugees in Europe originate from. Interestingly though, the _Islam_ topic is not very present in _JF_ overall and only ranks 45th of all 50 topics. This is in contrast to our expectations. As Figure 5 shows, both the _Islam_ (lower left panel) and the _Middle East_ (upper right panel) topics follow similar trends as the _Immigration_ topic. Hence, the refugee inflow also gave rise to the _Islam_ and the _Middle East_ topics, with both peaking in early 2016. In contrast, the _Christianity_ topic, which correlates with _Islam_ but not strongly with _immigration_ or _Middle East_ (Figure A4 in the Appendix), actually decreased from about 2007 onward (lower right line in Figure 5). 
 
-146 GERMAN POLITICS 
+##### **Table 3.** Cultural threat topics. 
 
-|Christianity|0.0138<br>35/50<br>church<br>catholic<br>christian<br>pope<br>christ<br>evangelical<br>faith<br>Christians around the world pay tribute to<br>the Pope (08.04.05)<br>Eucharist: German bishops have turned to<br>Rome to clarify a central question of the<br>Catholic faith (13.04.18)<br> <br>Conservatives call for spiritual renewal<br>(19.12.08)|
-|---|---|
-|Islam|0.0098<br>45/50<br>islam<br>muslim<br>religion<br>religious<br>muslem<br>culture<br>islamist<br>The Western trivialisation of<br>religion will not work with<br>Islam (14.10.16)<br>For the masses, violence<br>counts (05.07.19)<br>Rita Breuer on Christians in the<br>Islamic World (17.07.15)|
-|Middle East|0.0112<br>41/50<br>iran<br>al<br>syria<br>government<br>arab<br>president<br>is [Islamic State]<br>Russian arms deliveries cause irritation<br>(24.05.13)<br>Yemen: In the dispute with Saudi<br>Arabia, the Shiite Huthis show<br>surprising resistance (11.05.18)<br>International struggle for power and<br>influence (15.06.12)|
-|Immigration|Probability<br>0.0160<br>Rank<br>31/50<br>Terms<br>foreign [country]<br>turkish<br>turkey<br>refugee<br>immigration<br>illegal<br>integration<br>Examples (publication date)<br>Cheaters welcome (20.09.19)<br>The new crime statistics prove it: Many<br>criminals came to Germany with the<br>influx of refugees (28.04.17)<br>The Federal Government’s current<br>migration report reveals surprising<br>results (08.02.13)|
-
-<!-- Start of picture text -->
-Immigration Middle East<br>8 ro<br>3 3<br>23 2s<br>ge g¢<br>g os g<br>8 8<br>1997 2001 2005 2009 2014 2018 1997 2001 2005 2009 2014 2018<br>Islam Christianity<br>88<br>33<br>23 2s<br>as a3<br>g g<br>sg sal. a<br>38<br>sSs<br>1997 2001 2005 2009 2014 2018 1997 2001 2005 2009 2014 2018<br><!-- End of picture text -->
+||Immigration|Middle East|Islam|Christianity|
+|---|---|---|---|---|
+|Probability|0.0160|0.0112|0.0098|0.0138|
+|Rank|31/50|41/50|45/50|35/50|
+|Terms|||||
+||foreign [country]|iran|islam|church|
+||turkish|al|muslim|catholic|
+||turkey|syria|religion|christian|
+||refugee|government|religious|pope|
+||immigration|arab|muslem|christ|
+||illegal|president|culture|evangelical|
+||integration|is [Islamic State]|islamist|faith|
+|Examples (p|ublication date)||||
+||Cheaters welcome (20.09.19)|Russian arms deliveries cause irritation<br>(24.05.13)|The Western trivialisation of<br>religion will not work with<br>Islam (14.10.16)|Christians around the world pay tribute to<br>the Pope (08.04.05)|
+||The new crime statistics prove it: Many<br>criminals came to Germany with the<br>influx of refugees (28.04.17)<br>The Federal Government’s current<br>migration report reveals surprising<br>results (08.02.13)|Yemen: In the dispute with Saudi<br>Arabia, the Shiite Huthis show<br>surprising resistance (11.05.18)<br>International struggle for power and<br>influence (15.06.12)|For the masses, violence<br>counts (05.07.19)<br>Rita Breuer on Christians in the<br>Islamic World (17.07.15)|Eucharist: German bishops have turned to<br>Rome to clarify a central question of the<br>Catholic faith (13.04.18)<br>Conservatives call for spiritual renewal<br>(19.12.08)|
 
 ![Figure 5](figures/Czymara_2025_Discursive-Shifts-in-the-German-Right-Wing-Newspaper-Junge-Freiheit/figure-5.png)
 
 **Figure 5.** Trends of cultural threat related topics. 
-
-and only ranks 45th of all 50 topics. This is in contrast to our expectations. As Figure 5 shows, both the _Islam_ (lower left panel) and the _Middle East_ (upper right panel) topics follow similar trends as the _Immigration_ topic. Hence, the refugee inflow also gave rise to the _Islam_ and the _Middle East_ topics, with both peaking in early 2016. In contrast, the _Christianity_ topic, which correlates with _Islam_ but not strongly with _immigration_ or _Middle East_ (Figure A4 in the Appendix), actually decreased from about 2007 onward (lower right line in Figure 5). 
 
 #### **Discussion and Conclusion** 
 

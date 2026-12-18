@@ -11,17 +11,11 @@ Czymara, C. S. (2026). *Social Sciences & Humanities Open*.
 
 [Social Sciences & Humanities Open 14 (2026) 103569](https://doi.org/10.1016/j.ssaho.2026.103569) 
 
-<!-- Start of picture text -->
-ELSEVIER<br><!-- End of picture text -->
-
 Contents lists available at ScienceDirect 
 
 # Social Sciences & Humanities Open 
 
 [journal homepage: www.sciencedirect.com/journal/social-sciences-and-humanities-open](https://www.sciencedirect.com/journal/social-sciences-and-humanities-open) 
-
-<!-- Start of picture text -->
-ae<br><!-- End of picture text -->
 
 #### Regular Article 
 
@@ -79,11 +73,9 @@ _Terror management theory_ is a psychological theory that posits that humans hav
 
 According to sociological _group threat theory_ , negative views of outgroups such as immigrants and ethnic or religious minorities arise when the social majority perceives them as threatening their interests, well-being, or the social status quo. In his influential work on racial prejudice in the US, Herbert Blumer posited that events “loaded with great collective significance” are “particularly potent in shaping the sense of social position” (Blumer, 1958, p. 6). Put differently, significant events play a crucial role in fostering exclusionary and discriminatory views and hostile behavior by reinforcing the majority's perception of minority groups as threats. Jihadist terror attacks, often attributed to immigrants, are examples of such significant events, as they threaten both individual and collective security as well as social norms (Czymara & Schmidt-Catran, 2017; Legewie, 2013). 
 
-In line with this reasoning, several studies reported greater levels of anti-immigration attitudes after jihadist terrorist attacks based on quasi- 
+In line with this reasoning, several studies reported greater levels of anti-immigration attitudes after jihadist terrorist attacks based on quasi-experimental secondary survey data (Finseraas et al., 2011; Hopkins, 2010; N¨agel & Lutter, 2020; Nussio et al., 2019). It should be noted, however, that there is also an increasing number of studies showing limited to no effect of terrorism on immigration attitudes based on similar research designs (Brouard et al., 2018; Castanho Silva, 2018; Savelkoul et al., 2022). Existing research on social media content suggests that public reactions to terrorism on these platforms tend to be more pronounced compared to those typically observed in survey data (Czymara et al., 2023; Czymara & Gorodzeisky, 2024; Giavazzi et al., 2023; Hurtado Bodell and Menshikova, 2026; Sporlein ¨ & Schlueter, 2020). A likely explanation is that people actively turn to social media to process and discuss events. Thus, Twitter is an excellent case to study how jihadist terrorism shapes the prominence of exclusionary topics in social media debates about migration. 
 
 > 2 The proximal reactions include shock and disbelief, diverting attention, withdrawing, and willingness to sacrifice individual freedom and privacy (Pyszczynski et al., 2003). 
-
-experimental secondary survey data (Finseraas et al., 2011; Hopkins, 2010; N¨agel & Lutter, 2020; Nussio et al., 2019). It should be noted, however, that there is also an increasing number of studies showing limited to no effect of terrorism on immigration attitudes based on similar research designs (Brouard et al., 2018; Castanho Silva, 2018; Savelkoul et al., 2022). Existing research on social media content suggests that public reactions to terrorism on these platforms tend to be more pronounced compared to those typically observed in survey data (Czymara et al., 2023; Czymara & Gorodzeisky, 2024; Giavazzi et al., 2023; Hurtado Bodell and Menshikova, 2026; Sporlein ¨ & Schlueter, 2020). A likely explanation is that people actively turn to social media to process and discuss events. Thus, Twitter is an excellent case to study how jihadist terrorism shapes the prominence of exclusionary topics in social media debates about migration. 
 
 Such exclusionary sentiments correspond to terror management theory's reactions of “patriotism and nationalistic sentiment” and “prejudice or stereotyping” (which Yum and Schenck-Hamlin (2005) merge into one category). Thus, I expect that posts relating to migration after terror attacks feature _nationalism_ as well as _prejudice_ . 
 
@@ -251,7 +243,7 @@ In contrast to the two topics discussed so far, the _Counterbigotry_ topic captu
 
 Overall, the two inclusive and empathizing topics, _Counterbigotry_ and _Prosocial_ , are more prevalent than the group threat-related topics of _Nationalism_ and _Prejudice_ in all four languages, as shown in Fig. 2 ( _Counterbigotry_ and _Prosocial_ also rank in the top five topics overall, as shown by Figs. A1–A4 in the Appendix).<sup>4</sup> Fig. 2 indicates that the two threat-related topics, _Prejudice_ and _Nationalism,_ occur with 3.1 to 5.2 percent in all languages. This, thus, confirms the theoretical expectations, particularly for the Counterbigotry and Prosocial topics, and somewhat less for the Prejudice and Nationalism topics. 
 
-Combined, the four keyword topics comprise roughly a quarter of the English and of the Spanish corpus, and just over a fifth of the French and of the German corpus, respectively. Given that the expected proportion of these topics would be 17 percent if all topics occurred with the same frequency (1/24*4, as they are four out of 24), the four keyword topics jointly account for a disproportionately high share of the total data (see Tables A2.1 to A2.4 in the Appendix for all topics). Yet, as argued above, one benefit of the keyATM approach is that it also learns other, nonkeyword topics from the data. This residual part of the data allows for identifying aspects that were not identified ex-ante. While discussing all of the 20 non-keyword topics in four languages is not feasible, there are some interesting patterns. There are some attack-specific topics (e.g. the French topic 10, which discusses the Charlie Hebdo attack, or the German topic 7 on the Breitscheidplatz Christmas market attack). Others refer to the broader political contexts of the attacks. For example, there are several topics mentioning Brexit and its relation to asylum and immigration in the English data (e. g., “Mass immigration [is] part of being in EU”). The occurrence of Merkel in various topics in the German data points to users blaming the then chancellor Angela Merkel and her 
+Combined, the four keyword topics comprise roughly a quarter of the English and of the Spanish corpus, and just over a fifth of the French and of the German corpus, respectively. Given that the expected proportion of these topics would be 17 percent if all topics occurred with the same frequency (1/24*4, as they are four out of 24), the four keyword topics jointly account for a disproportionately high share of the total data (see Tables A2.1 to A2.4 in the Appendix for all topics). Yet, as argued above, one benefit of the keyATM approach is that it also learns other, nonkeyword topics from the data. This residual part of the data allows for identifying aspects that were not identified ex-ante. While discussing all of the 20 non-keyword topics in four languages is not feasible, there are some interesting patterns. There are some attack-specific topics (e.g. the French topic 10, which discusses the Charlie Hebdo attack, or the German topic 7 on the Breitscheidplatz Christmas market attack). Others refer to the broader political contexts of the attacks. For example, there are several topics mentioning Brexit and its relation to asylum and immigration in the English data (e. g., “Mass immigration [is] part of being in EU”). The occurrence of Merkel in various topics in the German data points to users blaming the then chancellor Angela Merkel and her liberal border policy for the attack (e.g. “Merkel wanted refugees as truck drivers - The result: Breitscheidplatz BerlinAttack. Resign Mrs. Merkel!”). Comparing these topics across cases is difficult, however, since they are very context-specific. 
 
 > 3 All translations were done with the neural machine translation service DeepL, with manual corrections in some cases to improve readability or ensure anonymity. 
 
@@ -260,8 +252,6 @@ Combined, the four keyword topics comprise roughly a quarter of the English and 
 ![Figure 2](figures/Czymara_2026_Public-responses-to-jihadist-terrorism-on-social-media/figure-2.png)
 
 **Fig. 2.** Overall Prevalence of Keyword Topics 
-
-liberal border policy for the attack (e.g. “Merkel wanted refugees as truck drivers - The result: Breitscheidplatz BerlinAttack. Resign Mrs. Merkel!”). Comparing these topics across cases is difficult, however, since they are very context-specific. 
 
 ##### _4.2. Temporal analysis_ 
 
@@ -281,13 +271,11 @@ In sum, the results are largely, but not always, in line with the theoretical ex
 
 ##### _4.3. Robustness checks_ 
 
-I assess the robustness of the findings reported above to the choice of the temporal cut-point and the number of topics specified in the model. First, the main analysis contrasts the aftermath of an attack (Days 1–2) with the subsequent period (Days 3–7). However, defining these periods may have consequences for the observed early-versus-late 
+I assess the robustness of the findings reported above to the choice of the temporal cut-point and the number of topics specified in the model. First, the main analysis contrasts the aftermath of an attack (Days 1–2) with the subsequent period (Days 3–7). However, defining these periods may have consequences for the observed early-versus-late dynamic. To examine this, I re-estimate topic prevalence under two alternative splits, comparing Day 1 against Days 2–7, and Days 1–3 against Days 4–7 (Panel A in Fig. A6 in the Appendix). The substantive pattern is robust to the cut-off: Nationalism was more prevalent in the earlier window (except Spain) and declined thereafter, while Counterbigotry and Prosocial content were consistently more prevalent in the later window in all cases. Prejudice increased in the later period in English and French, but is flat or somewhat higher early in German and Spanish. The direction and ordering of effects, therefore, by and large do not depend on the specific cut-point, though Prejudice remains the topic that does not behave as theoretically expected. 
 
 ![Figure 3](figures/Czymara_2026_Public-responses-to-jihadist-terrorism-on-social-media/figure-3.png)
 
 **Fig. 3.** Changes in Topic Prevalence Over Time Note: Posterior topic-probability estimates with 90% credible intervals. 
-
-dynamic. To examine this, I re-estimate topic prevalence under two alternative splits, comparing Day 1 against Days 2–7, and Days 1–3 against Days 4–7 (Panel A in Fig. A6 in the Appendix). The substantive pattern is robust to the cut-off: Nationalism was more prevalent in the earlier window (except Spain) and declined thereafter, while Counterbigotry and Prosocial content were consistently more prevalent in the later window in all cases. Prejudice increased in the later period in English and French, but is flat or somewhat higher early in German and Spanish. The direction and ordering of effects, therefore, by and large do not depend on the specific cut-point, though Prejudice remains the topic that does not behave as theoretically expected. 
 
 Second, keyATM requires the analyst to fix the number of topics the model should identify. Eshima et al. (2024) note that keyATM is less sensitive to the number of topics compared to other topic model approaches. I nevertheless re-estimated the model with 10 and with 30 non-keyword topics (Panel B in Fig. A6 in the Appendix). Naturally, absolute topic probabilities are lower when the overall content is divided among more topics, but the substantive contrasts are stable: Nationalism was higher in the first two days across all languages, though this change is weaker for Germany in the 30- and for Spanish in the 10-topic model, where the difference is rather small and, in some cases, not statistically significant. The later increase in Counterbigotry and Prosocial content holds across both specifications and all four languages. Prejudice is again heterogeneous, as it remains larger in the later period in English and French, but significantly more prevalent in the early period in German and Spanish in the 30-topic model. 
 

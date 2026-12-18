@@ -218,9 +218,6 @@ To systematically examine how our topics relate to each other, we plot their cor
 
 Page 12 of 19 
 
-<!-- Start of picture text -->
-Unspected ¢ P|<br>Recatze image<br>8 |<br>sa and Midi East ;<br>unspeced 8 Y<br>Racaized image<br>Labor MigrationA Y||<br>Unspectieg A ||<br>Dieu Answer |<br>Topic proportion<br><!-- End of picture text -->
-
 ![Figure 1](figures/Czymara_2025_Political-Legacies-and-Present-Perceptions-of-Migrants/figure-1.png)
 
 ##### **Fig. 1** Topic proportions 
@@ -235,15 +232,9 @@ The two topics of our theoretical interest, _Soviet internal migration_ and _Pos
 
 Page 13 of 19 
 
-<!-- Start of picture text -->
-Life Improvement<br>AsiaandMiddle East \<br>CN {Ls Pons<br>UkrainianGenericRefageDefinition YN /J<br>\ = ernal Migration<br>Racializednlwith Children Labor /Migration<br>Racialized Image A<br><!-- End of picture text -->
-
 ![Figure 2](figures/Czymara_2025_Political-Legacies-and-Present-Perceptions-of-Migrants/figure-2.png)
 
 **Fig. 2** Correlations between the topics based on the posterior probabilities of the topics. Note: Lines represent the 20% strongest correlations; green lines represent positive correlations, red lines negative correlations; irrelevant topics removed for clarity 
-
-<!-- Start of picture text -->
-Soviet Internal Migration Positive Perceptions<br>H Estonia —e— Estonia: ie<br>latvia. —*— Lalvia -*<br>Lithuania i Lithuania _<br>0.00 0.10 0.20 0.00 0.10 0.20<br>Topic proportion Topic proportion<br><!-- End of picture text -->
 
 ![Figure 3](figures/Czymara_2025_Political-Legacies-and-Present-Perceptions-of-Migrants/figure-3.png)
 

@@ -93,11 +93,9 @@ In light of recent findings indicating that marriage has a very similar effect o
 
 ## DATA AND METHODS 
 
-We draw upon an online survey fielded in Germany between March 27 and April 26, 2020, which were the first weeks of the COVID-19-related restrictions, to examine personal experiences with these policies for different living situations. The data are [available at: https://doi.org/10.7802/2034; the underlying code is](https://doi.org/10.7802/2034) [available at: (https://dx.doi.org/10.17605/OSF.IO/MVA5W). We](https://dx.doi.org/) created the online questionnaire using SoSciSurvey (Leiner, 2020). The survey was advertised in a press release by Goethe University Frankfurt and was shared on the Psychologie Heute website and on the official Facebook pages of German cities<sup>1</sup> . Participation in the survey was voluntary and no financial incentive was given. After a set of close-ended questions, the 
+We draw upon an online survey fielded in Germany between March 27 and April 26, 2020, which were the first weeks of the COVID-19-related restrictions, to examine personal experiences with these policies for different living situations. The data are [available at: https://doi.org/10.7802/2034; the underlying code is](https://doi.org/10.7802/2034) [available at: (https://dx.doi.org/10.17605/OSF.IO/MVA5W). We](https://dx.doi.org/) created the online questionnaire using SoSciSurvey (Leiner, 2020). The survey was advertised in a press release by Goethe University Frankfurt and was shared on the Psychologie Heute website and on the official Facebook pages of German cities<sup>1</sup> . Participation in the survey was voluntary and no financial incentive was given. After a set of close-ended questions, the participants were asked to answer an open-ended question about their personal experience with the COVID-19-related restrictions. This item was introduced with the prompt: “The social lives of many people have changed as the coronavirus spreads. Here you get the opportunity to report your personal situation, your family life or your experience of being together in general.” The question was neutrally worded to avoid priming individuals to report only positive or negative narratives, and it does not hint at our expected topics. In total, 2,274 individuals participated in the survey. Of those, 1,119 participants provided answers to the open-ended question. After removing short, and thus unusable, answers, our analysis is based on 1,073 respondents. While couples with children wrote the shortest answers (mean: 533.66), those living alone wrote with an average length of 657.76 characters (see Table 2). For our analysis, we removed stop words and non-character symbols from these answers, and stemmed words using Silge and Robinson (2016) and Benoit et al. (2018). For topic models, we also removed words that occurred in more than 20 or less than 0.1 percent of all answers to reduce dimensionality. 
 
 > 1For more information on the sample and data collection, see: [https://doi.org/10.](https://doi.org/10.7802/2034) [7802/2034.](https://doi.org/10.7802/2034) 
-
-participants were asked to answer an open-ended question about their personal experience with the COVID-19-related restrictions. This item was introduced with the prompt: “The social lives of many people have changed as the coronavirus spreads. Here you get the opportunity to report your personal situation, your family life or your experience of being together in general.” The question was neutrally worded to avoid priming individuals to report only positive or negative narratives, and it does not hint at our expected topics. In total, 2,274 individuals participated in the survey. Of those, 1,119 participants provided answers to the open-ended question. After removing short, and thus unusable, answers, our analysis is based on 1,073 respondents. While couples with children wrote the shortest answers (mean: 533.66), those living alone wrote with an average length of 657.76 characters (see Table 2). For our analysis, we removed stop words and non-character symbols from these answers, and stemmed words using Silge and Robinson (2016) and Benoit et al. (2018). For topic models, we also removed words that occurred in more than 20 or less than 0.1 percent of all answers to reduce dimensionality. 
 
 We are interested in differences in worries based on peoples’ living arrangements. Our survey asked respondents, “Which of the following best fits your living situation?”, with six possible answers: “Living with partner and children” (hereafter: couples with child(ren)); “Living with partner”; “Living alone”; “Living without partner, but with children” (hereafter: single parents); “Living in another kind of shared apartment”; “None of the above options”. Our analysis does not include those in the last category (52 observations) or those with missing values (3 observations). In line with our conceptual model shown in Table 1, we combined couples without children and those who share their apartment in another way into the category, Shared living without children. Table 2 breaks down the descriptive statistics for each of the four groups<sup>2</sup> . 
 
@@ -184,9 +182,6 @@ The word correlations in Figure 1 show that single parents—which mainly means 
 
 - The longer it lasts, the sooner I will lose my house, and my children won’t be able to build a future. Shocking. And I am very afraid for my old parents (91 and 85 years). We can only talk when one of us is on the balcony and the other is in the courtyard. It’s absolutely terrible for all of us.”<sup>3</sup> 
 
-<!-- Start of picture text -->
-Single parents<br>suffer<br>call Sotiety situation job<br>live<br>house<br>Negron, single parent<br>\ old motrer— hild difficulti<br>| single parent<br>person go care otherwise<br>—_—keep il<br>distance<br>week family<br>sion/ find<br>worry Resive7 support<br>\S\eaily<br>important<br>healthy a7 —,<br><!-- End of picture text -->
-
 ![Figure 1](figures/Langenkamp_2022_My-Home-is-my-Castle/figure-1.png)
 
 FIGURE 1 | Word network for single parents (correlations >0.5). 
@@ -202,9 +197,6 @@ Single parents were also concerned about a lack of social interactions, as indic
 Frontiers [in](https://www.frontiersin.org/journals/sociology) Sociology | www.frontiersin.org 
 
 January 2022 | [Volume](https://www.frontiersin.org/journals/sociology#articles) 6 | Article 785201 
-
-<!-- Start of picture text -->
-Single parents<br>worries<br>“woes Ps<br>contacts,<br>ce Fs<br>coer Pe<br>*eelngs Fe<br>‘an |<br>effects<br>“ec |<br>ie<br>“ni |<br>Negative<br>effects<br>0.00 0.05 0.10 018 0.20<br>Topic probability<br><!-- End of picture text -->
 
 ![Figure 2](figures/Langenkamp_2022_My-Home-is-my-Castle/figure-2.png)
 
@@ -238,9 +230,6 @@ These results show the clear dominance of financial worries and lack of social i
 
 In contrast to single parents, households in which at least one child lives together with both parents (i.e., couples with children) have one larger word cluster, as Figure 3 shows. This cluster corresponds to organizing everyday life with a child 
 
-<!-- Start of picture text -->
-Couple with child(ren)<br>miss<br>contact<br>attempt friend meet<br>daily sobel find currently<br>child stay tt"Y shoppingkeep crisis<br>care<br>together hope<br>play offic®\home<br>son<br>house<br>financial<br>situation<br>worry<br>current<br><!-- End of picture text -->
-
 ![Figure 3](figures/Langenkamp_2022_My-Home-is-my-Castle/figure-3.png)
 
 FIGURE 3 | Word network for couples with child(ren) (correlations >0.25). 
@@ -260,9 +249,6 @@ TABLE 4 | Topics of couples with child(ren) (n � 328).
 |high-risk group|we|enjoy|childcare|home office|alone|changed|possible|
 |school|keep|meet|spend time|find|social|everyday life|keep|
 |hope|shopping|week|burden|do|land|evening|visit|
-
-<!-- Start of picture text -->
-Couple with child(ren)<br>wife<br>“i PF<br>‘ene FS<br>ernie Fi<br>weston PF<br>Sereoine |S<br>oneare |<br>worries<br>veel |<br>Health<br>worries<br>0.00 0.05 0.10 0.15<br>Topic probability<br><!-- End of picture text -->
 
 ![Figure 4](figures/Langenkamp_2022_My-Home-is-my-Castle/figure-4.png)
 
@@ -289,9 +275,6 @@ However, the situation was not exclusively positive for couples with children. T
 Frontiers [in](https://www.frontiersin.org/journals/sociology) Sociology | www.frontiersin.org 
 
 January 2022 | [Volume](https://www.frontiersin.org/journals/sociology#articles) 6 | Article 785201 
-
-<!-- Start of picture text -->
-Living alone<br>— old<br>measures alonelive<br>take<br>feelings near<br>visit shopping .) wr<br>familyit homeoffice work<br>miss<br>trend i keep<br>seen\\ neet /contact phone9 distancefind<br>\ currently 4<br>\ social<br>\call<br>do<br>week wofty situation _Suftent_erisis<br>know fear<br>daily ___F? tation ———<br>render<br>™<br>corona<br><!-- End of picture text -->
 
 ![Figure 5](figures/Langenkamp_2022_My-Home-is-my-Castle/figure-5.png)
 
@@ -339,15 +322,9 @@ TABLE 5 | Topics of those living alone (n � 199).
 |keep|worry|meet|worry|inside|difficult|see|most|
 |home office|corona|hope|visit|due to|missing|financial|bad|
 
-<!-- Start of picture text -->
-Living alone<br>Seneiere aaa<br>Negative<br>consequences<br>Isolation<br>Every<br>‘onetoess |<br>Seca |<br>ae SSS<br>Activities<br>0.00 0.05 0.10 015<br>Topic probability<br><!-- End of picture text -->
-
 ![Figure 6](figures/Langenkamp_2022_My-Home-is-my-Castle/figure-6.png)
 
 FIGURE 6 | Predicted topic probabilities for those living alone. 
-
-<!-- Start of picture text -->
-Shared living without children<br>office<br>—<br>alice altough<br>gee feeling<br>phone Rocial athe get<br>media strong know<br>flatshare<br>mother be<br>see hope™ “ ” work<br>garden homeoffice<br>is daily cay)<br>nose together — gt<br>waik-490, feat sallyfriend<br>shopping<br>virus<br><!-- End of picture text -->
 
 FIGURE 7 | Word network for shared living without children (correlations >0.25). 
 
@@ -378,9 +355,6 @@ TABLE 6 | Topics of those in shared living without children (n � 493).
 |positive|parents|find|daily|call|meet|worry|see|
 |before|public|safe|out|house|parents|fear|home|
 |together|space|burden|go|keep|heavy|meet|office|
-
-<!-- Start of picture text -->
-Shared living without children<br>lite<br>0.00 005 0.10 018<br>Topic probability<br><!-- End of picture text -->
 
 ![Figure 8](figures/Langenkamp_2022_My-Home-is-my-Castle/figure-8.png)
 

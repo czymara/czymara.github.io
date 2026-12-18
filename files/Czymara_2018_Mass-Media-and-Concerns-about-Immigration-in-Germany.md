@@ -31,11 +31,9 @@ Mass media has long been discussed as an essential determinant of the threat per
 
 Immigration is a re-occurring, hotly debated topic in most European countries. The past 2 years are examples with lively debates on rising numbers of migrants and refugees, immigrant integration, and terror attacks, accompanied by various, large-scale anti-immigration protests. We investigate the fluctuations of media reporting on immigration and its impact on individual concerns about 
 
-this issue on the example of Germany, investigating very extensive and rich data. We combine about 26,000 news articles from four major German newspapers and news magazines with panel data of 25,773 unique individuals in total and a time span of 15years. Because we rely on yearly measures over a long time span, our period of investigation covers individual attitudinal reactions to various and diverse discursive triggers, enabling us to make 
+this issue on the example of Germany, investigating very extensive and rich data. We combine about 26,000 news articles from four major German newspapers and news magazines with panel data of 25,773 unique individuals in total and a time span of 15years. Because we rely on yearly measures over a long time span, our period of investigation covers individual attitudinal reactions to various and diverse discursive triggers, enabling us to make more generalizable inferences about the relationship between media reporting and public opinion. 
 
 > VC The Author(s) 2018. Published by Oxford University Press. All rights reserved. For permissions, please e-mail: journals.permissions@oup.com 
-
-more generalizable inferences about the relationship between media reporting and public opinion. 
 
 In search for contextual explanations of immigration attitudes, many sociological studies in the tradition of the group threat-paradigm (Quillian, 1995) explain attitudes towards ethnic minorities and immigration with objective demographics like the share of immigrants in a country, arguing that the presence of a sizeable ethnic minority leads to competition for different resources which, in turn, leads to negative sentiments towards this out-group (for an overview, see Ceobanu and Escandell, 2010). However, this reasoning has been challenged by scholars who found that threat perceptions are only loosely connected to objective immigration rates (Semyonov et al., 2004; Sides and Citrin, 2007; PottieSherman and Wilkes, 2017). From this perspective, it is not surprising that objective demographics often fail to be reliable predictors of migration-related attitudes (Hainmueller and Hopkins, 2014: p. 231). 
 
@@ -125,9 +123,6 @@ We also include monthly immigration inflow to account for possible demographic d
 
 We include individual time-varying controls to adjust for confounding influences which are correlated with immigration concerns and possibly also influenced by macrolevel developments. For example, individual economic worries partly capture periods of economic deprivation taking place at a certain time in Germany. These variables encompass general interest in politics, age, employment status, satisfaction with own household income, concerns about the own economic situation, and concerns about the general economic situation in Germany. Table A1 contains descriptive statistics and the coding for all variables included in our models. 
 
-<!-- Start of picture text -->
-Media<br>Salience:<br>Persons:<br>: - }--50-}} -=e -4|-------l-c#<br>My2001 My2002 My2003, My2012<br>i - -}-<- 9 oe =<br>My2001 M2202 Mz2003 M2012<br>‘Year: 2001 2002 2003 2012<br><!-- End of picture text -->
-
 ![Figure 1](figures/Czymara_2018_Mass-Media-and-Concerns-about-Immigration-in-Germany/figure-1.png)
 
 Figure 1. Stylized research design. 
@@ -145,9 +140,6 @@ The measure of media salience is most likely exogenous of respondent-specific ch
 #### Immigration Issues in Germany: Time Trends and Key Events 
 
 The overall time trend in immigration-related news is shown in Figure 2. The figure illustrates the weekly total 
-
-<!-- Start of picture text -->
-g<br>Fd<br>2 : ‘<br>$ S|<br>=g5 ‘ e '<br>2s 7:<br>3" . ’ B<br>5 e ee e .<br>8 e 4. ). r ©. r<br>z2 J L Mee tle” fet. fend Neth| + 1 0 Mil @<br>fe Ce“ieeeMEPana TB.- . RAT+, 3 ROak, beetsWS Feeger eet ses 0 *<br>e nS id e Pe i ber ee? ae te ae .<br>3 . ve - ee FL le<br>°<br>1.4.01 1.1.02 1.1.03 1.1.04 1.1.05 1.1.06 1.1.07 1.1.08 1.1.09 1.1.10 1.1.11 1.1.12 1.1.13 1.1.14 1.1.15 1.1.16<br>Datein days<br>© None e ‘9711, 2001 @ = Macria, 2004<br>© Fret EU aster Enlargement,2004 van Gogh Murcer, 2008 © London, 2005<br>© Monamme<br>Cartons test printed, 2005 e FrstGermansam Conference, 2008 @ Second EU Eastem Enlargement,200;<br>@  Sarazzin pubication, 2010 e Islam belongs to Germany (Wut), 2010 @ Toulouse, 2012<br>IntlalPEGIOA demonstration, 2014 ————_Localy weighted regressimo o thn<br><!-- End of picture text -->
 
 ![Figure 2](figures/Czymara_2018_Mass-Media-and-Concerns-about-Immigration-in-Germany/figure-2.png)
 
@@ -180,9 +172,6 @@ The upper panel of Figure 3 also shows the number of interviews per day. It clea
 The association between media salience and worries about immigration in the FE models is substantial. The coefficient of media salience is 0.05 (Table 1), implying that a one unit increase of our media salience factor predicts an increase in the probability of being very concerned by 5 percentage points. Respondents interviewed during periods when media salience was at its 95 per cent quantile value (1.65) have a 12.76 percentage points higher average predicted probability of being very concerned about immigration than those who were interviewed during times where immigration was not a salient issue (5 per cent quantile: −0.92). In comparison, preferring the conservative Christian Democrats increases this probability by about 3 percentage points (relative to no party preference) and being very concerned about one’s own economic situation increases it by about 6 percentage points (relative to not concerned). In addition, monthly immigration rates also have a statistically significant positive association with public concerns. 
 
 To give a better interpretability of the results from our first model in Table 1, we predict changes in concerns about immigration for changes in media salience related to a selection of important events discussed above. For example, our media salience factor increases by 2.57 units between 9/11 and 21 days after 9/11. This predicts an increase in concerns about immigration of 12.81 percentage points according to our model. Similarly, the Madrid terror attacks lead to an increase of 1.90 units in media salience predicting an increase of 9.44 percentage points in concerns. The publication of Sarazzins book ‘Deutschland schafft sich ab’, a major event influencing German wide debates on immigration, went along with an increase of media salience of 2.60 units which predicts an increase in concerns of 12.91 percentage points. 
-
-<!-- Start of picture text -->
-a<br>i :<br>6<br>i * a2<br>5 2g<br>E * 8<br>&<br>* e<br>Shor 1802409]ero of daly SOEP riersNNG? 4408Date———caysNNO] concernNANO. UMNsnoutmeiraton,SOEPaR saree ANN<br>,<br>ago t . : $ _ +f<br>:<br>P<br>7<br>1Hor 140249090‘Scaterpt mac slence, no SOEP days NNOBNAOT+ Seater mada4408Daten salence, aysNNO]SOEP sameNATOMAStran eatecefacto, at dys NAB<br><!-- End of picture text -->
 
 ![Figure 3](figures/Czymara_2018_Mass-Media-and-Concerns-about-Immigration-in-Germany/figure-3.png)
 
@@ -331,47 +320,29 @@ Finally, the effect of media salience on individual concerns primarily holds for
 
 #### Robustness Checks 
 
-We intensively tested the robustness of our findings. First, we restricted the analysis to years with similar distributions of media salience to check whether results are driven by excessively high media salience in single years. Second, we restricted the sample to oral interviews to ensure that the date of the interview is not biased due to wrong dates for postal questionnaires. Third, we checked whether our results are affected by the construction of our media salience measure, generating other versions based on 7, 14, or 28 days before each interview instead of 21. Fourth, we checked whether replacing the factor with a weighted count variable changes the results (for past 21 days’-treatment: dailies divided by 18, 
-
-<!-- Start of picture text -->
-0.06<br>Pa eens— MarginalLower 95% effect ofCl  media salience<br>008 | svn Upper 95% Cl<br>ae ee Sn<br>003a —<—<br>(102$a<br>(0<br>© 1 2.3 45 67 B 9 1011121314 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33.34 35<br><!-- End of picture text -->
+We intensively tested the robustness of our findings. First, we restricted the analysis to years with similar distributions of media salience to check whether results are driven by excessively high media salience in single years. Second, we restricted the sample to oral interviews to ensure that the date of the interview is not biased due to wrong dates for postal questionnaires. Third, we checked whether our results are affected by the construction of our media salience measure, generating other versions based on 7, 14, or 28 days before each interview instead of 21. Fourth, we checked whether replacing the factor with a weighted count variable changes the results (for past 21 days’-treatment: dailies divided by 18, weeklies by 3). Fifth, we ran panel random effects-(RE) and FE-ordered logistic regression models to see whether the regression link function affects results (for results of RE logistic regression model see Figure 7). Sixth, we included the moderate left Frankfurter Rundschau to the media salience variable.<sup>16</sup> Finally, we allowed for effect heterogeneity of media salience between years and calculated the average effect over all years. In all cases, the results are similar to the ones of our main analyses 
 
 ![Figure 4](figures/Czymara_2018_Mass-Media-and-Concerns-about-Immigration-in-Germany/figure-4.png)
 
 Figure 4. Marginal effect of media salience on concerns about immigration conditional on the local share of foreigners (x-axis), with 95 per cent confidence interval (based on models in Table A2). 
 
-<!-- Start of picture text -->
-Marginal effect of media salience conditional on party preference. FE LPM.<br>8<br>8<br>8<br>3<br>5<br>&<br>8<br>><br>s5 5 :<br>8<br>2<br>3<br>33 t<br>8<br>s<br>3<br>e<br>.<br>8s<br>.<br>3&2<br>&<br>2<br>SO ———_<br>No party preference ‘SPO (Social Democrats) Unke Let)<br>(GOUIESU (Cheisan Democrat) ‘Gruene (Greens) FOP (Free Democrats)<br>Party preference<br><!-- End of picture text -->
-
 ![Figure 5](figures/Czymara_2018_Mass-Media-and-Concerns-about-Immigration-in-Germany/figure-5.png)
 
 Figure 5. Marginal effects of media salience on concerns about immigration conditional on party preference, with 95 per cent confidence intervals (based on Model 2 in Table 1). 
-
-weeklies by 3). Fifth, we ran panel random effects-(RE) and FE-ordered logistic regression models to see whether the regression link function affects results (for results of RE logistic regression model see Figure 7). Sixth, we included the moderate left Frankfurter Rundschau to the media salience variable.<sup>16</sup> Finally, we allowed for effect heterogeneity of media salience between years and calculated the average effect over all years. In all cases, the results are similar to the ones of our main analyses 
 
 [(see the Online Appendix for selected robustness checks,](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcy019#supplementary-data) all further results are available upon request). 
 
 ### Summary and Discussion 
 
-Investigating a period of 15years, we find that public concerns about immigration in Germany vary systematically with the amount of media attention on this issue. The probability of being very concerned about 
-
-<!-- Start of picture text -->
-Marginal effect of media salience conditional on education. FE LPM.<br>ge<br>=<br>$<br>Ss<br>gs<br>5=<br>Ss<br>8<br>5<br>3Be<br>33<br>E<br>3g<br>5<br>Ze<br>52<br>&<br>=<br>a<br>‘emertary Secondary! Secondary (FAR) Secondary (Abu)<br>‘School degree<br><!-- End of picture text -->
+Investigating a period of 15years, we find that public concerns about immigration in Germany vary systematically with the amount of media attention on this issue. The probability of being very concerned about immigration is about 13 percentage points higher when immigration was vividly discussed before an interview compared to times when the issue played a minor role in the press. Moreover, we have shown that media attention varies considerably on a short-term basis. Hence, we suggest that it is very well suited to explain fluctuation in public opinion, adding theoretical and statistical explanatory power beyond general immigration rates. 
 
 ![Figure 6](figures/Czymara_2018_Mass-Media-and-Concerns-about-Immigration-in-Germany/figure-6.png)
 
 Figure 6. Average marginal effects of media salience on concerns about immigration conditional on education, with 95 per cent confidence intervals (based on Model 3 in Table 1). FHR: Fachhochschulreife. 
 
-<!-- Start of picture text -->
-Predicted probabilities from RE ordered logit<br>1.<br>i<br>|.<br>é<br>4<br>2 B Hi Mea saknce,Hy past H 3 H<br>2 dys<br><!-- End of picture text -->
-
 ![Figure 7](figures/Czymara_2018_Mass-Media-and-Concerns-about-Immigration-in-Germany/figure-7.png)
 
 Figure 7. Predicted probabilities from an RE ordered logistic regression. Variables set at means. 
-
-immigration is about 13 percentage points higher when immigration was vividly discussed before an interview compared to times when the issue played a minor role in the press. Moreover, we have shown that media attention 
-
-varies considerably on a short-term basis. Hence, we suggest that it is very well suited to explain fluctuation in public opinion, adding theoretical and statistical explanatory power beyond general immigration rates. 
 
 Deeper analyses reveal that individuals who live in districts with a higher share of ethnic minorities are much less likely to be concerned in times of high media salience. These findings are contrary to the realistic group threatparadigm according to which feelings of ethnic competition should increase in contexts with high or increasing shares of out-group members, particularly when this outgroup is made salient (see Hopkins, 2010). These different findings might be due to the comparatively stable regional share of foreigners within districts in our data, pointing to the importance of familiarization with ethnic minorities. 
 

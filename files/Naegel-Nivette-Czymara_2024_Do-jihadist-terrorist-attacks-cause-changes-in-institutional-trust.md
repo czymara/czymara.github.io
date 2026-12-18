@@ -134,12 +134,6 @@ The upper panel in Figure 1 shows the results of an imbalance analysis (Ferrín 
 
 © 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
 
-<!-- Start of picture text -->
-111<br><!-- End of picture text -->
-
-<!-- Start of picture text -->
-1'1<br>1. 1 1<br>1 1 : 1<br>''1<br>1' 1<br>1-'.<br><!-- End of picture text -->
-
 ![Figure 1](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-1.png)
 
 _Figure 1._ Lower pattern shows number of respondents before and after each terrorist strike for each case study. Upper panel provides an imbalance analysis of before/after covariate differences for each case study. [Colour figure can be viewed at wileyonlinelibrary.com] 
@@ -162,10 +156,11 @@ To address H6, we examined the size of the after-period in days as a moderator i
 
 Since effects can be positive or negative, we used the absolute value of the effect size as the dependent variable. We treat bandwidth as a continuous variable to estimate whether the absolute size of the effect is a function of time since the incident. Figure 4 summarises the results from these meta-regressions, which suggest that the effect size is unrelated to chosen bandwidth. Thus, we do not find support for H6 either. 
 
-© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+![Figure 4](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-4.png)
 
-<!-- Start of picture text -->
-Main treatment effects (full bandwidth, no covariates)<br>Tel Aviv 2003 | ' i °<br>Amsterdam 2004 | ' ' oe '<br>Chechnya 2008 ' ' ' '<br>Moscow 2011 ‘ ' ' ' outcome<br>' 1 ——_ ' H * Politicians<br>1 ' ' ' H * Police<br>H ' ' ' * Parliament<br>Kiryat Malachi City 2012 :| 'y ': '- * LegalIndex System<br>Paris 2015. | : ' ae<br>Berlin 2016 | i H i<br>Strasbourg 2018 | t \ ' '<br>AS 10 05 Oo) 05 1.0<br>Effect size (unstandardized b)<br><!-- End of picture text -->
+Figure 4. Meta regression results with bandwidth as moderator. [Colour ﬁgure can be viewed at wileyonlinelibrary.com]
+
+© 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
 
 ![Figure 2](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-2.png)
 
@@ -173,23 +168,30 @@ _Figure 2._ Baseline results for all case studies. [Colour figure can be viewed 
 
 > © 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
 
-<!-- Start of picture text -->
-Meta-analytic results<br>a. Three-level model b. Three-level robust model<br>Politicians ——-——-. St<br>Police. ————+———_—_ 2<br>Parliament SL >)<br>Legal System ——_——_—_ +<br>Index —_>+—__. +<br>-0.25 0.00 0.25 -0.25 0.00 0.25 0.50<br>Summary effect size Summary effect size<br><!-- End of picture text -->
-
 ![Figure 3](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-3.png)
 
 _Figure 3._ Results from multilevel meta-analysis. Panel a presents the summary effects estimated using the threelevel mixed effects meta-analytical model. Panel b presents the summary effects using the CHE with robust variance estimator model. [Colour figure can be viewed at wileyonlinelibrary.com] 
 
 > © 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
 
-<!-- Start of picture text -->
-Meta-regression results<br>a. Three-level robust model a. Three-level model<br>Politicians —¢<_—_—— —<br>Police ——+—__ ot<br>Parliament —_ OO<br>Legal System }$=_——+—-—_ oe ee ee ee ee<br>Index + ——_<br>-0.04 0.00 0.04 -0.04 0.00 0.04 0.08<br>Bandwidth effect size Bandwidth effect size<br><!-- End of picture text -->
+14756765, 2024, 2, Downloaded from https://ejpr.onlinelibrary.wiley.com/doi/10.1111/1475-6765.12612 by Cochrane Israel, Wiley Online Library on [05/04/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License 
 
-![Figure 4](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-4.png)
-
-_Figure 4._ Meta regression results with bandwidth as moderator. [Colour figure can be viewed at wileyonlinelibrary.com] 
-
-> © 2023 The Authors. _European Journal of Political Research_ published by John Wiley & Sons Ltd on behalf of European Consortium for Political Research. 
+|at|arch.|
+|---|---|
+|viewed|olitical Rese|
+|be|m for P|
+|i<br>can|onsortiu|
+|figure|uropean C|
+|[Colour|n behalf of E|
+|moderator.|Wiley & Sons Ltd o|
+|as|ohn|
+|bandwidth|_h_published by J|
+|with|_al Researc_|
+|results|_nal of Politic_|
+|regression<br>.com]|. _European Jour_|
+|Meta<br>ibrary|Authors|
+|_4._ <br>nlinel|023 The|
+|_Figure_<br>wileyo|© 2|
 
 ## _Post hoc assumption checks_ 
 

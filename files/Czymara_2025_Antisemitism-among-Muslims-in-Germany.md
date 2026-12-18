@@ -119,7 +119,7 @@ Our study focuses on classical antisemitism. We follow a common operationalizati
 
 ## **Method** 
 
-We model the probability that an individual holds a strongly antisemitic attitude as a function of religious denomination and the other explanatory variables, accounting for the control variables listed above, employing linear probability models (see robustness checks for other modelling choices). We estimated the main effects of religious denomination and region of origin on strong antisemitism to test Hypotheses 1a and 1b. Subsequently, we model the interaction effects of religious denomination with individual religiosity and with education to test our Hypotheses 2 and 3. To test Hypothesis 4, we interact religious denomination and years since migration based on the sample of immigrants. We utilized the programming language R, version 4.4.0 (R Core Team, 2024), for data cleaning and 
+We model the probability that an individual holds a strongly antisemitic attitude as a function of religious denomination and the other explanatory variables, accounting for the control variables listed above, employing linear probability models (see robustness checks for other modelling choices). We estimated the main effects of religious denomination and region of origin on strong antisemitism to test Hypotheses 1a and 1b. Subsequently, we model the interaction effects of religious denomination with individual religiosity and with education to test our Hypotheses 2 and 3. To test Hypothesis 4, we interact religious denomination and years since migration based on the sample of immigrants. We utilized the programming language R, version 4.4.0 (R Core Team, 2024), for data cleaning and statistical analysis, and the sjPlot package (Lüdecke, 2024) for visualization. 
 
 **Table 1** Descriptive statistics 
 
@@ -162,8 +162,6 @@ We model the probability that an individual holds a strongly antisemitic attitud
 |Age|50.578|16.715|15|96|
 |Female (male as reference)|48%|0.5|0|1|
 
-statistical analysis, and the sjPlot package (Lüdecke, 2024) for visualization. 
-
 ## **Results** 
 
 ### Descriptive overview 
@@ -184,15 +182,9 @@ immigrants from the MENA region (29.2 per cent), they were very high among Turki
 
 Table 2 presents the results of our multivariate analyses. Hypothesis 1a stated that antisemitism is higher among Muslims. Model M1 in Table 2 shows that the probability of holding strong antisemitic attitudes was indeed clearly higher for Muslims: Compared to unaffiliated respondents, the probability of Muslims being 
 
-<!-- Start of picture text -->
-0.3<br>0.2<br>0.1<br>0.0<br>Unaffiliated (n=3,529) Christian (n=4,671) Muslim (n=976)<br>Religious Denomination<br>Probability of Strong Antisemitism<br><!-- End of picture text -->
-
 ![Figure 1](figures/Czymara_2025_Antisemitism-among-Muslims-in-Germany/figure-1.png)
 
 **Figure 1** Probability of strong antisemitism by religious denomination Note: Mean and standard error of the mean; other religions (n = 112) omitted from the plot for clarity. 
-
-<!-- Start of picture text -->
-0.4<br>0.2<br>0.0<br>Region of Origin<br>German Natives(n=6,087) Europe (W&N)(n=264) Europe (E&S)(n=1,506) Turkey(n=371) MENA(n=271)<br>Probability of Strong Antisemitism<br><!-- End of picture text -->
 
 ![Figure 2](figures/Czymara_2025_Antisemitism-among-Muslims-in-Germany/figure-2.png)
 
@@ -294,15 +286,9 @@ not statistically significant (see model IA3 in [Table](http://academic.oup.com/
 
 We ran several robustness checks and plausibility tests for our findings to account for different operationalizations and potential social desirability. The results of these tests are summarized in Figure 6; the underlying [models are in Table A2 in the Supplementary Materials.](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) 
 
-<!-- Start of picture text -->
-0.5<br>0.4<br>religiosity<br>Very religious<br>0.3<br>Rather religious<br>Rather not religious<br>Not religious<br>0.2<br>0.1<br>Unaffiliated Christian Muslim<br>Religious Denomination<br>Probability of Strong Antisemitism<br><!-- End of picture text -->
-
 ![Figure 3](figures/Czymara_2025_Antisemitism-among-Muslims-in-Germany/figure-3.png)
 
 **Figure 3** Religious denomination and antisemitism by level of religiosity for hypothetical immigrants from the MENA region [Note: Based on model IA1 in Table A1 in the Supplementary Materials.](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) 
-
-<!-- Start of picture text -->
-0.4<br>bildung<br>0.3 Low<br>Medium<br>High<br>0.2<br>0.1<br>Unaffiliated Christian Muslim<br>Religious Denomination<br>Probability of Strong Antisemitism<br><!-- End of picture text -->
 
 ![Figure 4](figures/Czymara_2025_Antisemitism-among-Muslims-in-Germany/figure-4.png)
 
@@ -317,9 +303,6 @@ Second, we analysed both items separately in models R2 and R3. For comparison, w
 was four percentage points higher compared to the unaffiliated (95 per cent CI: 0.02 – 0.06), the difference amounted to 12.5 percentage points for maximum agreement with the statement that Jews have too much influence in the world (95 per cent CI: 0.10 – 0.15). One might explain this through social desirability bias: Publicly voicing that ‘Jews hold too much power’ is widely considered taboo in German society after the Shoah. Migrants from other, particularly non-European, societies might not have this strong social norm. Strikingly, however, agreement with the statement ‘Jews have too much influence in the world’ was _stronger_ than with the statement ‘Jews not entirely innocent of their persecution’. While 7.4 per cent of all respondents, on average, completely agreed with the former statement, only 3.2 per cent fully agreed with the latter. This is true within _all_ religious groups, as [Table A3 in the Supplementary Materials shows.](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) 
 
 Third, the results reported above reveal that immigrants from Turkey had a particularly high probability of holding strongly antisemitic attitudes. Importantly, 
-
-<!-- Start of picture text -->
-05<br>£04<br>3€<br>3<br><<br>Pos Religious Denomination<br>8 = Christian<br>bd +++ Muslim<br>2<br>3<br>Bo2<br>2<br><<br>oa<br>0 2 a é<br>Years since Migration (in 10)<br><!-- End of picture text -->
 
 ![Figure 5](figures/Czymara_2025_Antisemitism-among-Muslims-in-Germany/figure-5.png)
 
@@ -336,9 +319,6 @@ compared to the unaffiliated respondents (95 per cent CI: 0.10 – 0.18). While 
 Fifth, we estimated linear probability models for our binary outcome. Re-estimating our models with logistic regression leads to the same conclusions: The odds of high antisemitism were 3.2 times larger for Muslims compared to unaffiliated individuals (95 per cent CI: 2.31 – 4.31). R7 in Figure 6 presents the average marginal effects of this model. Thus, our conclusions do not depend on the link function. 
 
 Sixth, our data included about 12 per cent nonresponse to the antisemitism items. To address this, 
-
-<!-- Start of picture text -->
-R1: Continuous<br>antisemitism score<br>(standardized)<br>R2: Jews have too much<br>influence in the world<br>R3: vJews not entirely<br>innocent of their<br>persecution<br>R4: Excluding immigrants<br>from Turkey<br>Religion<br>R5: Excluding German<br>natives w/o migration Muslim<br>background<br>Christian<br>R6:Only German natives<br>w/o migration background<br>R7: Logistic regression<br>(AME)<br>R8: Multiple imputation<br>R9: Nonresponse<br>0.0 0.1 0.2 0.3<br>Difference in Antisemitism Compared to the Religiously Unaffiliated<br>Robustness Check<br><!-- End of picture text -->
 
 ![Figure 6](figures/Czymara_2025_Antisemitism-among-Muslims-in-Germany/figure-6.png)
 

@@ -73,13 +73,11 @@ _Refugee-Proposition_ : The Berlin attack primarily decreased Germans’ support
 
 ## **3 Mass media and attitudes toward ethnic minorities** 
 
-In a subsequent step, we aim to shed more light on the mechanism underlying the impact of the attack on individual attitudes. In particular, we incorporate an aspect that previous literature on terror effects vividly discussed but hardly tested empirically: mass media reporting. The recent intake of refugees was intensely discussed in the European media (Greussing/Boomgaarden 2017; Kluknavská/Bernhard/Boomgaarden 2019). The Berlin attack thus happened during a time when the refugee 
+In a subsequent step, we aim to shed more light on the mechanism underlying the impact of the attack on individual attitudes. In particular, we incorporate an aspect that previous literature on terror effects vividly discussed but hardly tested empirically: mass media reporting. The recent intake of refugees was intensely discussed in the European media (Greussing/Boomgaarden 2017; Kluknavská/Bernhard/Boomgaarden 2019). The Berlin attack thus happened during a time when the refugee https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
 > 1 Note that the attacker did not originate from the most popular sending countries of refugees (Syria, Iraq, Afghanistan), but from Tunisia. However, the relevant point for this paper is that he entered Germany as an asylum applicant. 
 
 > 2 https://www.spiegel.de/politik/deutschland/angela-merkel-zu-berlin-tat-durch-fluechtlingwaere-a-1126709.html. All translations by the authors. 
-
-https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
 issue was generally very salient in public debates. We expect that the terrorist attack received much attention in the media due to its dramatic nature: 
 
@@ -95,11 +93,9 @@ Several studies report an effect of media reporting on individual attitudes towa
 
 To measure attitudes toward immigration in general and toward refugees in particular, we use the German data from the eighth wave of the European Social Survey (ESS8), edition ESS8e02. The fieldwork period of the ESS8 for Germany (23 August 2016 to 26 March 2017) coincides with the Berlin attack (19 December 2016), allowing us to analyze the consequences of the tragic event within the framework of a natural experiment. 
 
-To capture general attitudes toward immigration, one of our two dependent variables, we use three established items from the core module of the ESS: (1.) “ _Is Germany made a worse or a better place to live by people coming to live here from other_ 
+To capture general attitudes toward immigration, one of our two dependent variables, we use three established items from the core module of the ESS: (1.) “ _Is Germany made a worse or a better place to live by people coming to live here from other_ https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
 > 3 R code and Stata do-files for replication are available at: https://dx.doi.org/10.17605/OSF.IO/ Y5U84. 
-
-https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
 _countries?_ ”; (2.) “ _Would you say that it is generally bad or good for Germany’s economy that people come to live here from other countries?”_ ; (3.) “ _Would you say that Germany’s cultural life is generally undermined or enriched by people coming to live here from other countries?_ ”. Responses to these items are measured on 11-point scales ranging from negative [0] to positive [10] views on migration. We employed confirmatory factor analysis to identify the latent factor underlying these three items. Specifically, we estimated a multi-group model that tests for scalar measurement invariance between those interviewed before the event and those interviewed after the event. A one-factor model assuming scalar measurement invariance, i.e. comparability of the latent factor’s levels, fitted the data very well (Chi<sup>2</sup> = 2.93 (p = 0.71), RMSEA = 0.00) and we predicted the latent factor from this model (full model in Table A1 in the appendix). 
 
@@ -107,11 +103,9 @@ To measure specific attitudes toward refugees, our second dependent variable, we
 
 The two dependent variables—general attitudes toward migration and specific attitudes toward refugees—are measured on different response scales. We therefore _z_ - standardized both variables for the regression analysis, which allows a comparison of the effect sizes of the independent variables between the models. The factor score of general attitudes toward migration has also been reversed to align its direction with the item on refugees. Thus, for both dependent variables higher values indicate more critical attitudes toward migration respectively refugees. 
 
-To investigate the causal effect of the Berlin terror attack, we employ two different experimental designs. First, a standard experimental specification, in which we compare responses in their levels before and after the event. Second, a regression discontinuity alike design, which assumes that the trend in attitudes changed after the event. The former is implemented via a simple dummy variable, which is zero until (and including) the 19 December 2016 and one from the day after the attack.<sup>4</sup> The latter is implemented via linear spline regressions, where the knot (i.e., the point at which the slopes are allowed to change) is the day after the attack. With this model, we want to test whether a change in attitudes happens gradually over time, as the media revealed the details of the attack. In contrast to a classical regres- 
+To investigate the causal effect of the Berlin terror attack, we employ two different experimental designs. First, a standard experimental specification, in which we compare responses in their levels before and after the event. Second, a regression discontinuity alike design, which assumes that the trend in attitudes changed after the event. The former is implemented via a simple dummy variable, which is zero until (and including) the 19 December 2016 and one from the day after the attack.<sup>4</sup> The latter is implemented via linear spline regressions, where the knot (i.e., the point at which the slopes are allowed to change) is the day after the attack. With this model, we want to test whether a change in attitudes happens gradually over time, as the media revealed the details of the attack. In contrast to a classical regres-https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
 > 4 Note that the attack took place in the evening of the 19 December, at about 8pm. With one exception, all interviews conducted on that day were concluded before 8pm. The last interview on the 19 December started at 8:24 pm and it is unlikely that the respondent has learned about the attack at that point in time. We therefore assume that the interviews conducted on the 19 December happened before the event. 
-
-https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
 sion discontinuity design, our model assumes that there are no immediate effects of the attack; this is, there is no difference in levels right around the attack.<sup>5</sup> Both designs were implemented with OLS regressions, which allowed us to also adjust for unbalanced covariates between the group of the treated and the non-treated.<sup>6</sup> 
 
@@ -170,11 +164,9 @@ _Source:_ ESS8e02, LexisNexis
 
 ### 4.2 Media data 
 
-We draw upon data from three of the largest online news websites in Germany, all with dozens of millions of visitors per month.<sup>7</sup> These are _Spiegel Online_ , _Welt Online_ , and _Zeit Online_ . Together these websites reach a very large audience and, in combination, are assumed to have a balanced ideological position. Hence, we use their output to proxy the media environment at large. Our goal is to capture preand post-attack media reporting about refugees. To this end, we used LexisNexis to download all articles about refugees that were published between 14 November 2016 and 23 January 2017; this is, from five weeks before the attack to five weeks 
+We draw upon data from three of the largest online news websites in Germany, all with dozens of millions of visitors per month.<sup>7</sup> These are _Spiegel Online_ , _Welt Online_ , and _Zeit Online_ . Together these websites reach a very large audience and, in combination, are assumed to have a balanced ideological position. Hence, we use their output to proxy the media environment at large. Our goal is to capture preand post-attack media reporting about refugees. To this end, we used LexisNexis to download all articles about refugees that were published between 14 November 2016 and 23 January 2017; this is, from five weeks before the attack to five weeks https://doi.org/10.5771/0038-6073-2020-1-2-201 
 
 > 7 https://de.statista.com/statistik/daten/studie/547728/umfrage/anzahl-unique-visitors-von-nach richten-websites-in-deutschland/. 
-
-https://doi.org/10.5771/0038-6073-2020-1-2-201 
 
 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
@@ -186,11 +178,9 @@ We used the R packages from Gruber (2019) and Benoit et al. (2018) for the data 
 
 ### Topic Modelling 
 
-We employ Latent Dirichlet Allocation (LDA) on our DTM (Blei/Ng/Jordan 2003). LDA is a machine learning approach that identifies dominant clusters in the data without a priori restrictions and in an explorative manner. Topics, in this sense, are patterns of terms that cluster together. Put differently, some terms are more likely to be in one topic than in another. LDA relies on the bag-of-words assumption that each term in a text contributes to its meaning independent of its position therein (Boumans/Trilling 2016). It estimates models, which determine how a predefined number of topics are distributed across the collection of articles. For the present analysis, we chose ten topics. In an iterative process, LDA yields two posterior probability distributions: the distribution of terms within each topic and the distribution of topics within each article. In other words, there is one probability measure which indicates the likelihood for each term to be in a topic, theoretically ranging from zero (term certainly does not belong to the topic) to one (term certainly belongs to the topic). Similarly, the probabilities of the presence of each topic are calculated per article, also potentially ranging from zero (topic does not appear in the article at all) to one (article consists only of this topic). The probabilities of all terms to belong to a topic sum up to one and so do the probabilities of all topics to belong to an article. This means that if one topic has a higher value in a certain 
+We employ Latent Dirichlet Allocation (LDA) on our DTM (Blei/Ng/Jordan 2003). LDA is a machine learning approach that identifies dominant clusters in the data without a priori restrictions and in an explorative manner. Topics, in this sense, are patterns of terms that cluster together. Put differently, some terms are more likely to be in one topic than in another. LDA relies on the bag-of-words assumption that each term in a text contributes to its meaning independent of its position therein (Boumans/Trilling 2016). It estimates models, which determine how a predefined number of topics are distributed across the collection of articles. For the present analysis, we chose ten topics. In an iterative process, LDA yields two posterior probability distributions: the distribution of terms within each topic and the distribution of topics within each article. In other words, there is one probability measure which indicates the likelihood for each term to be in a topic, theoretically ranging from zero (term certainly does not belong to the topic) to one (term certainly belongs to the topic). Similarly, the probabilities of the presence of each topic are calculated per article, also potentially ranging from zero (topic does not appear in the article at all) to one (article consists only of this topic). The probabilities of all terms to belong to a topic sum up to one and so do the probabilities of all topics to belong to an article. This means that if one topic has a higher value in a certain https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
 > 8 We used the following search string (! are wildcards): ATLEAST2(!flüchtling!). Results are similar when the string, in addition, includes “Geflüchteter” (synonym for refugee) or “Asylbewerber” (asylum applicant). We did not include search terms more broadly connected to immigration in order to minimize articles that are more broadly dealing with migration related issues but not refugees. 
-
-https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
 article, this article has to score lower on at least one other topic (Blei/Ng/Jordan 2003; Grimmer/Stewart 2013). 
 
@@ -214,31 +204,64 @@ test). Since the presented coefficients are semi-standardized, the adjusted effe
 
 **Figure 1:** Trend in attitude toward a liberal refugee policy in Germany 
 
-<!-- Start of picture text -->
-50 Berlinja<br>45<br>$40<br>2<br>co<br>B35<br>5<br>30<br>25<br>Sep Oct Nov Dec Jan Feb Mar<br>date (2016/17)<br><!-- End of picture text -->
-
 _Note_ : The black line indicates weekly means of a negative attitude toward refugee intake, the grey area the 95% confidence intervals. The vertical black line is the attack and vertical grey line separates spares data. The histogram at the bottom presents the number of interviews. _Source:_ ESS8e02. 
 
 https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
-|wards migration (factor)|M7<br>M8|||-0.001<br>-0.001|(0.001)<br>(0.001)|0.003<br>0.003|(0.002)<br>(0.002)<br>0.010|-0.000<br>0.266|0.264|-0.411 *|-0.053|-0.196|-0.354 *||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|ent variable<br>General attitudes to|M5<br>M6|-0.001<br>0.004|(0.058)<br>(0.055)||||0.009|-0.000<br>0.261|0.257|-0.416 *|-0.057|-0.201|-0.359 *||
-|Depend|M4|||0.000|(0.001)|0.004 *|(0.002)<br>0.022 **|-0.000 **<br>0.146|0.238|-0.200|0.166|0.006|-0.187||
-|m for refugees|M3|||0.000|(0.001)|0.005 *|(0.002)||||||||
-|Restrict asylu|M2|0.117 *|(0.056)||||0.021 **|-0.000 **<br>0.151|0.241|-0.194|0.171|0.011|-0.183||
-||M1|0.142 *|(0.058)||||||||||||
-||Variable|_Treatment variables_<br>Simple experimental design<br>Treatment (0 before<br>event, 1 after event)<br>Generiert du<br>Das Erst|rch<br>ellen|Regression discontinuity<br>design<br>Linear spline before tre-<br>atment (days)<br>https://doi.org/1<br>Goethe-Univers<br>und Weitergeb|0.57<br>ität<br>en v|Linear spline after treat-<br>ment (days)<br>71/003<br>Frankfu<br>on Kop|_Covariate adjustment_<br>Age<br>8-6073-2020-1<br>rt am Main, am<br>ien dieses PD|Age2<br>Education (ref.: ES-ISCED I)<br>ES-ISCED II<br>-2-201<br>03.08.2020,<br>Fs ist nicht zul|ES-ISCED IIIa<br>09:4<br>ässig|ES-ISCED IIIb<br>7:31.<br>.|ES-ISCED IV|ES-ISCED V1|ES-ISCED V2|Gender (ref.: Male)|
+Table 2: Regression of attitudes toward migration and refugees on treatment variables 
 
-|factor)|M8|0.034<br>0.127|0.376 ***<br>0.295 ***<br>0.242<br>-0.194<br>0.541 ***|0.216|0.355 *<br>0.109<br>-0.028<br>-0.124<br>-0.165 **|-0.424<br>6398.917|6537.065|0.112<br>2336||
-|---|---|---|---|---|---|---|---|---|---|
-|wards migration (|M7|||||0.036<br>6631.689|6648.958|0.001<br>2336||
-|dent variable<br>General attitudes to|M5<br>M6|0.034<br>0.132|0.379 ***<br>0.296 ***<br>0.240<br>-0.203 *<br>0.543 ***|0.214|0.351 *<br>0.107<br>-0.033<br>-0.131<br>-0.166 **|0.000<br>-0.457 *<br> <br>6632.280<br>6399.548|6643.793<br>6531.941|0.000<br>0.111<br>2336<br>2336|variables in brackets.|
-|Depen|M4|0.080<br>-0.02|0.216 ***<br>0.208 **<br>0.055<br>-0.198<br>-0.064|-0.703 **|0.072<br>0.010<br>-0.128<br>-0.09<br>-0.070|-0.639 **<br>6519.972|6658.121|0.065<br>2336|s of treatment|
-|Restrict asylum for refugees|M2<br>M3|0.080<br>-0.016|0.223 ***<br>0.210 **<br>0.057<br>-0.206 *<br>-0.059|-0.707 **|0.061<br>0.007<br>-0.132<br>-0.096<br>-0.071|-0.643 **<br>-0.039<br>6518.702<br>6625.632|6651.095<br>6642.900|0.064<br>0.004<br>2336<br>2336|(two-sided tests). Standard error|
-||Variable<br>M1|Female<br>Residence (ref.: Big city)<br>Suburbs|Town or small city<br>Country village<br>Farm or countryside<br>Main activity (ref.:<br>Employed)<br>Education<br>Unemployed, looking for<br>job|Unemployed, not loo-<br>king for job|Permanently disabled<br>Retired<br>Housework<br>Other<br>Migration background (ref.:<br>no)|Constant<br>-0.022<br>_Statistics_<br>AIC<br>6626.170|BIC<br>6637.682|R2<br>0.003<br>N<br>2336|_Note_: * p < 0.05; ** p< 0.01; *** p < 0.001|
+|||||Depende|nt variable<br>||||
+|---|---|---|---|---|---|---|---|---|
+|||Restrict asylu<br>|m for refugees<br>||Ge<br>|neral attitudes tow<br>|ards migration (f<br>|actor)<br>|
+|Variable|M1|M2|M3|M4|M5|M6|M7|M8|
+|_Treatment variables_|||||||||
+|Simple experimental design|||||||||
+|Treatment (0 before<br>event, 1 after event)|0.142 *|0.117 *|||-0.001|0.004|||
+||(0.058)|(0.056)|||(0.058)|(0.055)|||
+|Regression discontinuity<br>design<br>https://d|||||||||
+|Linear spline before tre-<br>atment (days)<br>oi.org/1|||0.000|0.000|||-0.001|-0.001|
+|0.57|||(0.001)|(0.001)|||(0.001)|(0.001)|
+|Linear spline after treat-<br>ment (days)<br>71/003|||0.005 *|0.004 *|||0.003|0.003|
+|8-60|||(0.002)|(0.002)|||(0.002)|(0.002)|
+|_Covariate adjustment_<br>73-2|||||||||
+|Age<br>020-1||0.021 **||0.022 **||0.009||0.010|
+|Age<sup>2</sup><br>-2-2||-0.000 **||-0.000 **||-0.000||-0.000|
+|Education (ref.: ES-ISCED I)<br>01|||||||||
+|ES-ISCED II||0.151||0.146||0.261||0.266|
+|ES-ISCED IIIa||0.241||0.238||0.257||0.264|
+|ES-ISCED IIIb||-0.194||-0.200||-0.416 *||-0.411 *|
+|ES-ISCED IV||0.171||0.166||-0.057||-0.053|
+|ES-ISCED V1||0.011||0.006||-0.201||-0.196|
+|ES-ISCED V2||-0.183||-0.187||-0.359 *||-0.354 *|
+|Gender (ref.: Male)|||||||||
 
-https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
+|||Restrict asylu<br>|m for refugees<br>|Depende<br>|nt variable<br>Ge<br>|neral attitudes tow<br>|ards migration (f<br>|actor)<br>|
+|---|---|---|---|---|---|---|---|---|
+|Variable|M1|M2|M3|M4|M5|M6|M7|M8|
+|Female||0.080||0.080||0.034||0.034|
+|Residence (ref.: Big city)|||||||||
+|Suburbs||-0.016||-0.02||0.132||0.127|
+|Town or small city||0.223 ***||0.216 ***||0.379 ***||0.376 ***|
+|Country village||0.210 **||0.208 **||0.296 ***||0.295 ***|
+|Farm or countryside<br>h||0.057||0.055||0.240||0.242|
+|Main activity (ref.:<br>ttps:|||||||||
+|Employed)<br>//do|||||||||
+|Education<br>i.org||-0.206 *||-0.198||-0.203 *||-0.194|
+|Unemployed, looking for<br>job<br>/10.577||-0.059||-0.064||0.543 ***||0.541 ***|
+|Unemployed, not loo-<br>king for job<br>1/0038-||-0.707 **||-0.703 **||0.214||0.216|
+|Permanently disabled<br>607||0.061||0.072||0.351 *||0.355 *|
+|Retired<br>3-202||0.007||0.010||0.107||0.109|
+|Housework<br>0-1-||-0.132||-0.128||-0.033||-0.028|
+|Other<br>2-20||-0.096||-0.09||-0.131||-0.124|
+|Migration background (ref.:<br>no)<br>1||-0.071||-0.070||-0.166 **||-0.165 **|
+|Constant|-0.022|-0.643 **|-0.039|-0.639 **|0.000|-0.457 *|0.036|-0.424|
+|_Statistics_|||||||||
+|AIC|6626.170|6518.702|6625.632|6519.972|6632.280|6399.548|6631.689|6398.917|
+|BIC|6637.682|6651.095|6642.900|6658.121|6643.793|6531.941|6648.958|6537.065|
+|R<sup>2</sup>|0.003|0.064|0.004|0.065|0.000|0.111|0.001|0.112|
+|N|2336|2336|2336|2336|2336|2336|2336|2336|
+
+_Note_ : * p < 0.05; ** p< 0.01; *** p < 0.001 (two-sided tests). Standard errors of treatment variables in brackets. 
 
 One explanation for the small effect size could be that the impact is not an immediate effect on the levels of the dependent variable but a change in the time trend, which is caused by the event and, as we argue here, build up by the media reports following in the aftermath of a terror attack. Therefore, models M3 and M4 use linear spline regressions to test whether the effect of the event is not on levels but on the time trend. Model M3 does indeed find that there is a significant upwards trend after the event (coefficient = 0.005, p = 0.017, two-sided test) but no trend before the attack (coefficient = 0.000). Model M4 adjusts the estimates for unbalanced covariates and yields the same conclusion. The effect of the event decreases slightly but remains significant at the 5%-level (coefficient = 0.004, p = 0.043, twosided test). The measurement units of the linear splines are days, which means that the predicted increase in the dependent variable over a time period of, say, four weeks from the attack is about 0.112 (0.004*7*4). Overall, we thus find supporting evidence for our _Refugee-Proposition_ . However, the effect on specifically refugee-related attitudes appears to be limited in size. 
 
@@ -256,9 +279,6 @@ hed articles about refugees clearly decreases in the week after the attack for a
 
 **Figure 2:** Trends of online news reporting 
 
-<!-- Start of picture text -->
-@ 75 7 i ,<br>2H‘<br>2fon i — Spiegel ontine<br>8 i . i a “= Welt Online<br>=2‘5 50 i i : i 4 i 77 Zeit Online<br>25 } = : .<br>0 i<br>Nov 15 Dec 01 Dec 15 Jan 01 Jan 15<br><!-- End of picture text -->
-
 _Source:_ LexisNexis. 
 
 Figure 3 shows the most frequent terms throughout the whole vocabulary in our corpus of online news articles. One can see that, generally speaking, politics seem to dominate the refugee issue, as the most frequent terms are _Merkel_ (German chancellor), _CDU_ (Merkel’s party), _Europa_ , _EU_ (European Union) etc. However, the 
@@ -271,16 +291,11 @@ Berlin attack already shines through with terms like _anschlag_ (attack) or _amr
 
 **Figure 3:** Most frequent terms in German online media reporting on refugees 
 
-<!-- Start of picture text -->
-fordert offluchtlingskrismilion Oy ;ea<br>fluchtlingspolit fq) sieht abschieb<br>on —Se “g monat Oe karkanzlerintig "i.<br>ow<br>201Dati2 92 2 wahlDHCSU O= ayo+ trump=2.5®, &<br>iti 32 lebus 5 OM © &o2<br>ee LOY, SH = he<br>meistN ¢ -gniin ild tc 9 Be =<br>schwer2u's semerkelFad= k | Oo§ 2 soppe<br>Jahrig )2<br>rah © 8<br>In<br>iat & = CCU prozent "2<br>enischeidfreiburg3osglass Kindaltstadt berlin| polizeiSP angelaPetsN2zahlwoch@2staatfamili canBerklart\eiss § 5<br>£prasident Slag klarasylbewerb<br>=  gefahriT s oehentm hamburg<br>osterreich nanistan sprech<br><!-- End of picture text -->
-
 ### 5.3 Topic definition and salience 
 
-The ten topics LDA yields are shown in Table A5 in the appendix, which includes the 20 (stemmed) terms with the highest probability to be in each topic. Our main interest is in topic 1, which clearly and unambiguously captures the Berlin attacks. For example, the article where this topic is most prominent<sup>10</sup> has the headline “Polish truck driver was shot dead“( _Polnischer Beifahrer im Sattelschlepper wurde_ 
+The ten topics LDA yields are shown in Table A5 in the appendix, which includes the 20 (stemmed) terms with the highest probability to be in each topic. Our main interest is in topic 1, which clearly and unambiguously captures the Berlin attacks. For example, the article where this topic is most prominent<sup>10</sup> has the headline “Polish truck driver was shot dead“( _Polnischer Beifahrer im Sattelschlepper wurde_ https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
 > 10 _Prominence_ here refers to the topic’s posterior probability. We also refer to this probability as _salience_ in this paper. 
-
-https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
 _erschossen_ ) and refers to the progression of the event. This article was published by _Welt Online_ at 20 December and includes the attack topic with a probability of almost 80 percent.<sup>11</sup> The top terms of the topic are _berlin_ , _anschlag_ (attack), _amri_ (surname of the attacker), _polizei_ (police), _weihnachtsmarkt_ (Christmas market), and _tunesi_ (referring to Tunisia, the attacker’s country of origin). Most of these terms are directly connected to the attack itself. Moreover, while the origin ( _tunesi_ ) and the Islamist motivation ( _islamist_ ) was part of the narrative, it did not as prominently cover the fact that the attacker entered in Germany to apply for asylum since none of the top 20 terms in this topic relates to asylum or refugees. 
 
@@ -304,9 +319,6 @@ percent might not seem very large, mind that it is the prominence of the topic _
 
 **Figure 4:** Topic salience over time 
 
-<!-- Start of picture text -->
-4.00 o<br>g<br>=<br>c=2o3<br>8<br>z<br>075<br>topic<br>| | 01 Berlin<br>BB attack oe Feeus<br>BB murder csagun<br>5 Bl oscuttre<br>2$0.50 TB 05 Economy<br>g Bh os syria<br>Hil or remiy<br>| 08 Global<br>B8.Setman<br>[iy politicspolitics<br>10 EU<br>politics<br>0.25<br>0.00<br>Nov 15 Dezot bez 15 yang van 5<br><!-- End of picture text -->
-
 _Source:_ LexisNexis. 
 
 https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
@@ -314,9 +326,6 @@ https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universit�
 ![Figure 5](figures/Schmidt-Catran-Czymara_2020_Did-you-read-about-Berlin/figure-5.png)
 
 **Figure 5:** Covariation of media reporting on Berlin attack and attitude toward refugee intake 
-
-<!-- Start of picture text -->
-Berlinjattack<br>38<br>»<br>0.24 # 37<br>i<br>i 8<br>: 3<br>i 3<br>8 i 385<br>2 i bo<br>&g ii 5<br>ey i F a<br>g<br>3<br>0.179 7 3.So<br>: 8<br>Nov14 Nov21 Nov28 Dec05 Deci2 Dec19 Dec26 Jan02 Jan09 Jan16<br>media... refugee<br>reporting “attitude<br><!-- End of picture text -->
 
 _Source:_ ESS8e02, LexisNexis. 
 
@@ -472,14 +481,12 @@ https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universit�
 
 #### Appendix 
 
-Table A1: Multi-group confirmatory factor analysis testing for scalar measurement invariance 
+Table A1: Multi-group confirmatory factor analysis testing for scalar measurement invariance https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
 ||Before|attack|After|attack|
 |---|---|---|---|---|
 ||Loading|Constant|Loading|Constant|
 |Country worse or better|2.027|-5.160|2.027|-5.160|
-
-https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
 |Bad or good for economy|1.675<br>-5.815|1.675<br>-5.815|
 |---|---|---|
@@ -585,7 +592,7 @@ Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. 
 
 https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
-Table A4: Robustness Test via Placebo 
+Table A4: Robustness Test via Placebo https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
 |Variable|M9|M10|M11|M12|
 |---|---|---|---|---|
@@ -625,8 +632,6 @@ Table A4: Robustness Test via Placebo
 |Migration background (ref.: no)||-0.121||-0.120|
 |Constant|-0.003|0.369|0.053|0.415|
 
-https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
-
 |Statistics|||||
 |---|---|---|---|---|
 |AIC|7424.059|7302.438|7423.518|7301.921|
@@ -640,14 +645,27 @@ _Source_ : ESS7e2_2
 
 https://doi.org/10.5771/0038-6073-2020-1-2-201 Generiert durch Goethe-Universität Frankfurt am Main, am 03.08.2020, 09:47:31. Das Erstellen und Weitergeben von Kopien dieses PDFs ist nicht zulässig. 
 
-|EU politics|europa|eu|turkei|regier|staat|itali|grenz|erdogan|gemeinsam|turkisch|frankreich|brussel|griechenland|europas|osterreich|prasident|fluchtlingskris|union|parlament<br>welt|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|German politics|merkel|cdu|csu|partei|afd|spd|grun|kanzlerin|angela|seehof|fluchtlingspolit|union|link|wahl|parteitag|vorsitz|obergrenz|rot|chef<br>bundeskanzlerin|
-|Global politics|trump|wahl|usa|prasident|us|donald|russland|osterreich|amerikan|trumps|nato|wichtig|dpa|kandidat|and|the|partei|kunftig|hof<br>alt|
-|Family|frau|kind|jung|leb|frag|hamburg|alt|weiss|paar|famili|geschicht|wort|erzahlt|kirch|leut|gehort|lass|angst|haus<br>schweig|
-|Syria|syri|stadt|lag|kampf|leb|syrisch|migrant|krieg|nah|irak|helf|ort|famili|verlass|strass|is|al|flucht|grenz<br>ost|
-|Economy|prozent|euro|hoh|zahl|million|arbeit|geld|milliard|schul|deutlich|integration|stell|monat|stark|projekt|insgesamt|kost|liegt|wichtig<br>laut|
-|Culture|welt|gesellschaft|burg|onlin|angst|frag|demokrati|sozial|seh|stark|muslim|glaub|find|leb|problem|falsch|staat|entscheid|wert<br>lass|
-|Asylum|asylbewerb|abschieb|zahl|afghanistan|abgelehnt|monat|bundesregier|fall|afghan|bamf|maizièr|person|asylantrag|strobl|asyl|papi|staat|freiwill|schutz<br>fordert|
-|Freiburg murder|fall|polizei|freiburg|jung|jahrig|koln|frau|grupp|facebook|opf|mord|alt|straftat|tatverdacht|verdacht|bild|medi|vorwurf|studentin<br>ermittl|
-|Berlin attack|berlin|anschlag|amri|polizei<br>Ge|weihnachtsmarkt<br>neri<br>Das|tunesi<br>ert d<br>Ers|terrorist<br>urch<br>telle|behord<br>htt<br>Go<br>n un|gefahrd<br>ps://<br>ethe<br>d W|islamist<br>doi.<br>-Un<br>eite|attentat<br>org/1<br>ivers<br>rgeb|anis<br>0.57<br>ität<br>en v|lkw<br>71/0<br>Fran<br>on|information<br>038<br>kfur<br>Kopi|verdacht<br>-60<br>t am<br>en d|ermittl<br>73-2<br>Ma<br>iese|offenbar<br>020-<br>in, a<br>s PD|verletzt<br>1-2-<br>m 03<br>Fs i|terror<br>mutmass<br>201<br>.08.2020, 09:47:31.<br>st nicht zulässig.|
+Table A5: Top terms per topic 
+
+|Berlin attack|Freiburg murder|Asylum|Culture|Economy|Syria|Family|Global politics|German politics|EU politics|
+|---|---|---|---|---|---|---|---|---|---|
+|berlin|fall|asylbewerb|welt|prozent|syri|frau|trump|merkel|europa|
+|anschlag|polizei|abschieb|gesellschaft|euro|stadt|kind|wahl|cdu|eu|
+|amri|freiburg|zahl|burg|hoh|lag|jung|usa|csu|turkei|
+|polizei|jung|afghanistan|onlin|zahl|kampf|leb|prasident|partei|regier|
+|weihnachtsmarkt|jahrig|abgelehnt|angst|million|leb|frag|us|afd|staat|
+|tunesi|koln|monat|frag|arbeit|syrisch|hamburg|donald|spd|itali|
+|terrorist|frau|bundesregier|demokrati|geld|migrant|alt|russland|grun|grenz|
+|behord<br>htt|grupp|fall|sozial|milliard|krieg|weiss|osterreich|kanzlerin|erdogan|
+|gefahrd<br>ps://|facebook|afghan|seh|schul|nah|paar|amerikan|angela|gemeinsam|
+|islamist<br>doi.o|opf|bamf|stark|deutlich|irak|famili|trumps|seehof|turkisch|
+|attentat<br>rg/1|mord|maizièr|muslim|integration|helf|geschicht|nato|fluchtlingspolit|frankreich|
+|anis<br>0.57|alt|person|glaub|stell|ort|wort|wichtig|union|brussel|
+|lkw<br>71/|straftat|asylantrag|find|monat|famili|erzahlt|dpa|link|griechenland|
+|information<br>0038|tatverdacht|strobl|leb|stark|verlass|kirch|kandidat|wahl|europas|
+|verdacht<br>-60|verdacht|asyl|problem|projekt|strass|leut|and|parteitag|osterreich|
+|ermittl<br>73-2|bild|papi|falsch|insgesamt|is|gehort|the|vorsitz|prasident|
+|offenbar<br>020|medi|staat|staat|kost|al|lass|partei|obergrenz|fluchtlingskris|
+|verletzt<br>-1-2-|vorwurf|freiwill|entscheid|liegt|flucht|angst|kunftig|rot|union|
+|terror<br>201|studentin|schutz|wert|wichtig|grenz|haus|hof|chef|parlament|
+|mutmass|ermittl|fordert|lass|laut|ost|schweig|alt|bundeskanzlerin|welt|

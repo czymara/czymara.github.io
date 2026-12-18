@@ -11,13 +11,7 @@ Czymara, C. S., Langenkamp, A., & Cano, T. (2021). *European Societies*.
 
 **European Societies** 
 
-<!-- Start of picture text -->
-S|<br>FUROPEAN<br>soeuenyes<br>= Rew<br><!-- End of picture text -->
-
 **[ISSN: (Print) (Online) Journal homepage: https://www.tandfonline.com/loi/reus20](https://www.tandfonline.com/loi/reus20)** 
-
-<!-- Start of picture text -->
-R Routledge<br><!-- End of picture text -->
 
 # **Cause for concerns: gender inequality in experiencing the COVID-19 lockdown in Germany** 
 
@@ -26,21 +20,6 @@ R Routledge<br><!-- End of picture text -->
 **To cite this article:** Christian S. Czymara, Alexander Langenkamp & Tomás Cano (2021) Cause for concerns: gender inequality in experiencing the COVID-19 lockdown in Germany, European [Societies, 23:sup1, S68-S81, DOI: 10.1080/14616696.2020.1808692](https://www.tandfonline.com/action/showCitFormats?doi=10.1080/14616696.2020.1808692) 
 
 **To link to this article:** <u>https://doi.org/10.1080/14616696.2020.1808692</u> 
-
-<!-- Start of picture text -->
-we<br><!-- End of picture text -->
-
-<!-- Start of picture text -->
-[ail<br><!-- End of picture text -->
-
-<!-- Start of picture text -->
-Q]<br><!-- End of picture text -->
-
-<!-- Start of picture text -->
-®<br><!-- End of picture text -->
-
-<!-- Start of picture text -->
-wl<br><!-- End of picture text -->
 
 Published online: 27 Aug 2020. [Submit your article to this journal](https://www.tandfonline.com/action/authorSubmission?journalCode=reus20&show=instructions) Article views: 6692 [View related articles](https://www.tandfonline.com/doi/mlt/10.1080/14616696.2020.1808692) a [View Crossmark data](http://crossmark.crossref.org/dialog/?doi=10.1080/14616696.2020.1808692&domain=pdf&date_stamp=2020-08-27) a [Citing articles: 4 View citing articles](https://www.tandfonline.com/doi/citedby/10.1080/14616696.2020.1808692#tabModule) 
 
@@ -114,7 +93,7 @@ We used R for the analysis. We organized the open-end survey responses in a docu
 
 > 2We follow the ‘structural sampling model’ (Ibáñez 1979). Therefore, the sampling was done ad hoc and intended to collect information on the experiences and meanings given to the COVID-19 lockdown by women and men. Our intention, as in Barbeta and Cano (2017: 16), ‘was not to investigate any aggregate of individual discourses, nor a population universe. The sample developed was structural in nature and aimed to represent a discursive universe linked to macro social groups.’ In our case, the social groups were women and men living in Germany during the lockdown to study gender variations in perceptions of the Corona crisis. 
 
-EUROPEAN SOCIETIES S73 
+EUROPEAN SOCIETIES S73 counting the occurrence of each term in an answer. To reduce dimensionality, we deleted stop words, terms occurring in more than a fifth or less than 0.1 percent of all answers, non-letter characters and we stemmed terms. For these pre-processing steps, we used the quanteda package of Benoit et al. (2018). The cleaned data resulted in a DTM with 1,119 rows (usable answers) and 3,135 columns (relevant terms). 
 
 Table 1. Descriptive statistics. 
 
@@ -142,8 +121,6 @@ Table 1. Descriptive statistics.
 |Rather unsatisfied|15.15%|12.87%|
 |Rather satisfied|58.01%|56.32%|
 |Satisfied|26.41%|27.01%|
-
-counting the occurrence of each term in an answer. To reduce dimensionality, we deleted stop words, terms occurring in more than a fifth or less than 0.1 percent of all answers, non-letter characters and we stemmed terms. For these pre-processing steps, we used the quanteda package of Benoit et al. (2018). The cleaned data resulted in a DTM with 1,119 rows (usable answers) and 3,135 columns (relevant terms). 
 
 To identify the main topics respondents addressed in their answers, we draw upon Structural Topic Modelling (STM) using the stm package of Roberts et al. (2014). STM identifies which words in the data cluster together, defining each word cluster as a topic. STM is a machine-based approach, where the only a-priori decision is the number of topics one wants to identify. We opted for a model with eight topics. In particular, STM yields two posterior probability distributions. First, the distribution of each term’s probability to be in each topic (i.e. the clustering of words, Table 2 below). Every topic consists of all terms, but with a varying probability, theoretically ranging from zero (term certainly does not belong to the topic) to one (term certainly belongs to the topic). Second, the eight topics distribute over each individual answer, depending on the words a respondent used. Again, every answer consists of all topics, but with a varying probability. Theoretically, the probability of each topic in an answer ranges from zero (topic does not appear in the answer at all) to one (answer consists only of this topic). We 
 
@@ -175,9 +152,6 @@ Table 2. Most <u>probable terms</u> of each topic.
 
 EUROPEAN SOCIETIES S75 
 
-<!-- Start of picture text -->
-Social contacts<br>Childcare<br>Family<br>Individual worries<br>Everyday life<br>Society<br>Paid work<br>Economy<br>0.00 0.05 0.10 0.15<br>Topic probability<br><!-- End of picture text -->
-
 ![Figure 1](figures/Czymara_2021_Cause-for-concerns/figure-1.png)
 
 Figure 1. Overall probabilities of topics. 
@@ -207,9 +181,6 @@ Gender inequality in experiences and concerns during the lockdown
 Figure 2 shows the effects on the probability of each topic, where we see clear gender differences. Men talk significantly more often about Paid Work and Economy, while women address Social Contacts and Childcare more often. Differences in topic importance, thus, reflect the social situation of both genders: One where the division of paid and unpaid work follows the traditional male breadwinner model – even among those relatively well educated. 
 
 That women are more worried about childcare and men about paid work is coming with no surprise and is in tune with our theoretical expectations. We can also consider such gender differences in concerns as part of ‘cognitive labor’, which is another key dimension of gender 
-
-<!-- Start of picture text -->
-Social contacts<br>Childcare<br>Family<br>Individual worries<br>Everyday life<br>Society<br>Paid work<br>Economy<br>−0.04 0.00 0.04<br>Men                                                                Women<br><!-- End of picture text -->
 
 ![Figure 2](figures/Czymara_2021_Cause-for-concerns/figure-2.png)
 

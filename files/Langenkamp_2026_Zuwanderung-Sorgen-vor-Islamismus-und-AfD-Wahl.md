@@ -83,9 +83,6 @@ Wie zuvor hergeleitet, ergibt sich aus den Hypothesen H1 und H2 ein Mediationsmo
 
 Der gerichtete azyklische Graph in Abb. 1 bildet das theoretische Modell ab, welches unserer Analyse unterliegt. Hierbei ist die Zuwanderung die zentrale erklärende Variable (Treatment), welche sowohl einen direkten Effekt auf die AfD-Wahl (Outcome) hat, als auch einen indirekten, über den Mediator „Bedrohungswahrnehmungen“ mediierten. Die Variablen in den schwarzen Kästen stellen Konfundierer dar, die statistisch kontrolliert werden müssen (Elwert, 2013). 
 
-<!-- Start of picture text -->
-cajeac<br>=a<br>es<br><!-- End of picture text -->
-
 ![Figure 1](figures/Langenkamp_2026_Zuwanderung-Sorgen-vor-Islamismus-und-AfD-Wahl/figure-1.png)
 
 **Abb.1** Theoretisches Modell (Gerichteter azyklischer Graph, DAG) 
@@ -94,11 +91,9 @@ cajeac<br>=a<br>es<br><!-- End of picture text -->
 
 Unsere Studie basiert auf den Daten der vom Sächsischen Institut für Polizei und Sicherheitsforschung (SIPS) durchgeführten Studie „Sicherheit und Kriminalität in Sachsen“ (Melcher et al., 2024).<sup>2</sup> Sachsens politische und demografische Entwicklungen seit der Wiedervereinigung und die gesellschaftlichen Dynamiken dort bieten einen einzigartigen Rahmen, um die Wechselwirkungen zwischen individuellen Sicherheitswahrnehmungen, lokalen Migrationsbewegungen und Wahlverhalten eingehend zu untersuchen. Insbesondere hat Sachsen eine nennenswerte Zuwanderung aus dem Ausland erlebt und hat einen hohen Anteil an Wähler:innen, welche die AfD unterstützen. Da die Daten auf Postleitzahlenebene erhoben und zwecks Anonymisierung zu Gemeindeclustern von mindestens 10.000 Personen vergröbert wurden, erlaubt der Datensatz zudem eine räumlich feinkörnige Analyse der Fragestellung. Damit bietet die Studie für die hier bearbeitete Forschungsfrage eine gute empirische Basis. 
 
-Darüber hinaus ist das Bundesland Sachsen ein besonders geeigneter Anwendungsfall, um die Gruppenkontakt- und Gruppenkonflikttheorie zu testen. Sachsen ist bis heute durch eine hohe Abwanderung aus dem ländlichen Raum und ein 
+Darüber hinaus ist das Bundesland Sachsen ein besonders geeigneter Anwendungsfall, um die Gruppenkontakt- und Gruppenkonflikttheorie zu testen. Sachsen ist bis heute durch eine hohe Abwanderung aus dem ländlichen Raum und ein spätestens seit den 2000er Jahren stetiges Bevölkerungswachstum in Großstädten Leipzig und Dresden charakterisiert. Zeitgleich erlebte Sachsen geringere Zuwanderungsraten als viele andere Bundesländer (Heiland, 2004), weil die Arbeitsmigration aus Ländern wie der Türkei in den 1960er Jahren in den ostdeutschen Bundesländern, anders als in Westdeutschland, ausblieb. Womöglich auch deshalb ist die Einstellung zu Migration in ostdeutschen Bundesländern negativer als in westdeutschen (Bertelsmann Stiftung, 2015). 
 
 > 2 Siehe die Einleitung der Herausgeber in diesem Band. 
-
-spätestens seit den 2000er Jahren stetiges Bevölkerungswachstum in Großstädten Leipzig und Dresden charakterisiert. Zeitgleich erlebte Sachsen geringere Zuwanderungsraten als viele andere Bundesländer (Heiland, 2004), weil die Arbeitsmigration aus Ländern wie der Türkei in den 1960er Jahren in den ostdeutschen Bundesländern, anders als in Westdeutschland, ausblieb. Womöglich auch deshalb ist die Einstellung zu Migration in ostdeutschen Bundesländern negativer als in westdeutschen (Bertelsmann Stiftung, 2015). 
 
 Der Migrationsanteil der regionalen Cluster wurde aus der absoluten Anzahl an Personen im Gemeindecluster und der absoluten Anzahl an Personen mit Migrationshintergrund im Jahr 2011 und 2021 innerhalb des Gemeindeclusters berechnet. Der finale Indikator der Migrationsentwicklung wurde aus der Entwicklung des Migrationsanteils im Zeitraum von 2011 bis 2021 berechnet. Dieser repräsentiert das Wachstum des Migrationsanteils in diesem Zeitraum in Prozent und reicht von -0,3 bis rund 6,7 %. 
 
@@ -129,9 +124,6 @@ Dennoch fehlen Angaben zur Migrationsentwicklung in 27 der 57 Gemeindecluster, w
 Zudem weisen auch die Variablen zur Wahlentscheidung und zur RechtsLinks-Selbsteinschätzung eine hohe Zahl fehlender Werte auf (1185 bzw. 690). Nach der Datenbereinigung umfasst der für die Analyse verwendete Datensatz 1559 Personen in 22 Gemeindeclustern. Weitere Details zu den Variablen unseres Samples sind in der Tab. 1 zusammengefasst. 
 
 Die Analyse wird mehrstufig durchgeführt. Aufgrund der hierarchisch strukturierten Daten werden wir im ersten Teil Mehrebenenmodelle schätzen (SchmidtCatran et al., 2019). Hier untersuchen wir zunächst den Zusammenhang zwischen Migrationszuwachs im Gemeindecluster mit islamistischen Bedrohungswahrnehmungen auf der Individualebene. Im Anschluss untersuchen wir, inwieweit diese 
-
-<!-- Start of picture text -->
-Erzgebirgskreis_20Zwickau_9Vogtlandkreis_3Landkreis Leipzig_14Bautzen_1Zwickau_1Sächs. Schweiz-Osterzgebirge_6Meißen_9Zwickau_13Landkreis Leipzig_8Vogtlandkreis_4Bautzen_4Mittelsachsen_15Zwickau_10Erzgebirgskreis_19Erzgebirgskreis_11Landkreis Leipzig_7Dresden_1 Meißen_10Leipzig_1Chemnitz_1Mittelsachsen_13<br>8<br>6<br>4<br>2<br>Änderung Migrationanteil in %<br>0<br><!-- End of picture text -->
 
 ![Figure 2](figures/Langenkamp_2026_Zuwanderung-Sorgen-vor-Islamismus-und-AfD-Wahl/figure-2.png)
 

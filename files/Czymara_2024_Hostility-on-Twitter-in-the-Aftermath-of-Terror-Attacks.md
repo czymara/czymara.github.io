@@ -153,9 +153,6 @@ Generally, Tweets about migrants, refugees, and Muslims increased strongly after
 
 <mark>1312</mark> 
 
-<!-- Start of picture text -->
-1<br>f<br>1<br>'<br>750: '<br>:<br>'<br>'<br>'<br>'<br>a'<br>P<br>2'<br>& 4<br>5500<br>a<br>2<br>3<br>ra<br>3<br>5<br>3<br>€<br>5<br>2<br>250<br>°<br>Hl<br>10000 5000 0 ‘5000 10600<br>Difference to attack in minutes<br><!-- End of picture text -->
-
 ![Figure 1](figures/Czymara_2024_Hostility-on-Twitter-in-the-Aftermath-of-Terror-Attacks/figure-1.png)
 
 **Fig. 1** Global distribution of Tweets 
@@ -202,15 +199,9 @@ probabilities as 0 ( < = 90%) and 1 (> 90%) and calculated F1 scores.<sup>6</sup
 
 We employ Ordinary Least Squares to compare the average value of ethno-religious hostility in the week before and after an attack, as captured by a dummy variable ( _attack_ ). This is a straightforward test of our first hypothesis. However, a simple before/after comparison would not take into account different trends in hostility in the two periods. To test for differences in trends, we add a running variable ( _time_ since_attack_ ) counting the minutes until and after an attack—roughly ranging from − 10,000 min (7 days before) to + 10,000 min (7 days after). We use this variable and interaction term between the _attack_ dummy variable and _time_since_attack_ variable to perform an interrupted time series analysis. This way, we can test the effect directly after attacks for our first hypothesis and the trend afterward for our second hypothesis. In particular, the underlying equation is: 
 
-<!-- Start of picture text -->
-p  ( hostility ) = β 0 +  β 1 attack  +  β 2 time _ since _ attack<br>+  β 3( attack × time _ since _ attack ) +  β 4 case  +  ε<br><!-- End of picture text -->
-
 Where _β_ 1 is the immediate attack effect on hostility (i.e., at time point 0), _β_ 2 captures potential time trends in hostility before an attack (i.e., conditional on attack = 0), _β_ 3 models the trend after the attack, and _β_ 4 captures differences across the ten cases. For Hypotheses 3a and 3b, we re-estimate this model for the subset of Tweets that does not mention Muslims or Islam at all. 
 
 To examine the generalizability of Hypotheses 1 and 2, we employ models that allow both the attack effect and the trends to vary across cases. This implies a threeway interaction model between the attack dummy, the time variable, and the case variable. The equation of this model is the following (note that the required two-way interaction terms are excluded from the equation for simplicity, but included in the estimated models): 
-
-<!-- Start of picture text -->
-p  ( hostility ) = β 0 +  β 1 attack  +  β 2 time _ since _ attack  +  β 3 case<br>+  · · ·  [ twowayinteractionterms ]  · · ·<br>+  β 4( attack × time _ since _ attack × case )<br>+  β 5 case  +  ϵ<br><!-- End of picture text -->
 
 > 6 The F1 score is the harmonic mean of precision (the proportion of true positive predictions from all positive predictions) and recall (the proportion of true positive predictions from all actual positive observations). 
 
@@ -256,9 +247,6 @@ _Note_ M1 compares the average probability that a Tweet is hostile before and af
 to the attack is expected to have leveled off about seven days after an attack. These findings are in line with both Hypotheses 1 and 2. 
 
 Next, we examine how these findings differ across cases by adding a three-way interaction between the attack dummy, the time variable, and the cases (full model shown in Table A1 in the supplementary material). Results of this model reveal some variation in both the effect of the attack itself and the trends. Fig 2 shows that the attack effect ranges from 15.3 points in the case of the Barcelona attack to 6.91 for the Strasbourg attack—the most recent attack in our data. All cases have a negative trend in the after period (from − 0.08 points per hour for the Manchester attacks to -0.04 for the Strasbourg attack). This signals that the impact of an attack is relatively short-lived and, in all cases, returns to its initial value a few days after an attack. Differences across cases notwithstanding, the results support Hypotheses 1 and 2. 
-
-<!-- Start of picture text -->
-FR15_CH FR15_BATA BEt6 FRIG<br>=F<br>2eck ren ‘<br>= 50<br>z= 23<br>° a ae<br>-10000 =~ 10000-10000 -=«9~=—«10000-10000 «9 ~=—«(10000-10000 «9 ~=—S«*10000<br>Minutes before/after attack<br>ee<br>100[ete UK17_west UK17_man| UK17_lon<br>Sr<br>B 50<br>z<br>& 25<br>Seas:<br>° eee<br>-10000 «9 +~—~—«10000-10000 «0 ~=—=—«10000-10000 «9 ey~=——«*10000-10000 «9 ~=—«10000<br>Minutes before/after attack<br>ES17 FRI8<br>75S5so . P<br>z= 3<br>° aan<br>10000 0 10000-10000 -«6~=—(10000<br>Minutes before/after attack<br>ey pe<br><!-- End of picture text -->
 
 ![Figure 2](figures/Czymara_2024_Hostility-on-Twitter-in-the-Aftermath-of-Terror-Attacks/figure-2.png)
 
@@ -308,16 +296,11 @@ Second, we estimated linear trends in the models above, but this may hide some c
 ```
 ```
 
-<mark>1319</mark> 
-
-<!-- Start of picture text -->
-100 1 n 1 '<br>: ' ' ‘<br>75 ‘ ' H H<br>‘ ‘ ' ‘<br>50 ‘ ' ' ‘<br>: ' ' ‘<br>25<br>° H ' H H<br>‘H<br>100 [ee:' ' H<br>= ‘ ' ' ‘<br>S NL H ' H<br>3 0f/\——™ ' ' ‘<br>z= H ' ! '<br>25 ' ~~ An nw<br>°::<br>a<br>100 i H<br>8 ' '<br>50) | |<br>: ‘<br>25 orn '<br>—~ —_ ~~.<br>5 '<br>——_—_—_+——__<br>10000 ° 10000 -10000 O 10000<br>Minutes before/after attack<br><!-- End of picture text -->
+<mark>1319</mark> tion of trends, it appears to capture the underlying structure of our data sufficiently well. 
 
 ![Figure 3](figures/Czymara_2024_Hostility-on-Twitter-in-the-Aftermath-of-Terror-Attacks/figure-3.png)
 
 **Fig. 3** Nonparametric modeling of trends by case. _Note_ The Fig is analogous to Fig. 2, but the trends are estimated nonparametrically as generalized additive models with integrated smoothness estimation, separately for the before and after periods 
-
-tion of trends, it appears to capture the underlying structure of our data sufficiently well. 
 
 Another major concern with Twitter lies in bots. While unambiguously identifying bots is notoriously difficult, users with a large number of posts have higher rates of bot-like behavior [22 (p. 4)]. To minimize the possibility that our results were mainly caused by bots, we re-ran the analysis but dropped the top 1% of active users in terms of Tweeting.<sup>7</sup> This removes 12,349 highly active users, leaving us with 1,189,935 individual users. Again, the results are highly similar to the ones reported in the main analysis. There is no trend in the before period ( _p_ = 0.766), a 9.9% points jump during the attacks, and a significant negative trend of -1.45 points per day in the time after the attacks (see Table A4 in the supplementary material). 
 

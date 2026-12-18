@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2025.2.6)  1 DEC 2026 13:52
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2025.2.6)  15 DEC 2026 13:25
  restricted system commands enabled.
 **cczymara_cv.tex
 (./cczymara_cv.tex
@@ -482,20 +482,20 @@ Package marginnote Info: right page because not two side mode on input line 313
 .
 Package marginnote Info: xpos seems to be 76.60689pt on input line 313.
 Package marginnote Info: Margin note 4.5 is on absolute page 4 on input line 31
-8.
-Package marginnote Info: right page because not two side mode on input line 318
+5.
+Package marginnote Info: right page because not two side mode on input line 315
 .
-Package marginnote Info: xpos seems to be 76.60689pt on input line 318.
+Package marginnote Info: xpos seems to be 76.60689pt on input line 315.
 Package marginnote Info: Margin note 4.6 is on absolute page 4 on input line 32
 0.
 Package marginnote Info: right page because not two side mode on input line 320
 .
 Package marginnote Info: xpos seems to be 76.60689pt on input line 320.
 Package marginnote Info: Margin note 4.7 is on absolute page 4 on input line 32
-5.
-Package marginnote Info: right page because not two side mode on input line 325
+2.
+Package marginnote Info: right page because not two side mode on input line 322
 .
-Package marginnote Info: xpos seems to be 76.60689pt on input line 325.
+Package marginnote Info: xpos seems to be 76.60689pt on input line 322.
 Package marginnote Info: Margin note 4.8 is on absolute page 4 on input line 32
 7.
 Package marginnote Info: right page because not two side mode on input line 327
@@ -512,20 +512,20 @@ Package marginnote Info: right page because not two side mode on input line 331
 .
 Package marginnote Info: xpos seems to be 76.60689pt on input line 331.
 Package marginnote Info: Margin note 4.11 is on absolute page 4 on input line 3
-36.
-Package marginnote Info: right page because not two side mode on input line 336
+33.
+Package marginnote Info: right page because not two side mode on input line 333
 .
-Package marginnote Info: xpos seems to be 76.60689pt on input line 336.
+Package marginnote Info: xpos seems to be 76.60689pt on input line 333.
 Package marginnote Info: Margin note 4.12 is on absolute page 4 on input line 3
 38.
 Package marginnote Info: right page because not two side mode on input line 338
 .
 Package marginnote Info: xpos seems to be 76.60689pt on input line 338.
 Package marginnote Info: Margin note 4.13 is on absolute page 4 on input line 3
-41.
-Package marginnote Info: right page because not two side mode on input line 341
+40.
+Package marginnote Info: right page because not two side mode on input line 340
 .
-Package marginnote Info: xpos seems to be 76.60689pt on input line 341.
+Package marginnote Info: xpos seems to be 76.60689pt on input line 340.
 Package marginnote Info: Margin note 4.14 is on absolute page 4 on input line 3
 43.
 Package marginnote Info: right page because not two side mode on input line 343
@@ -542,10 +542,10 @@ Package marginnote Info: right page because not two side mode on input line 347
 .
 Package marginnote Info: xpos seems to be 76.60689pt on input line 347.
 Package marginnote Info: Margin note 4.17 is on absolute page 5 on input line 3
-51.
-Package marginnote Info: right page because not two side mode on input line 351
+49.
+Package marginnote Info: right page because not two side mode on input line 349
 .
-Package marginnote Info: xpos seems to be 76.60689pt on input line 351.
+Package marginnote Info: xpos seems to be 76.60689pt on input line 349.
  [4]
 Package marginnote Info: Margin note 5.1 is on absolute page 5 on input line 35
 3.
@@ -557,26 +557,26 @@ Package marginnote Info: Margin note 5.2 is on absolute page 5 on input line 35
 Package marginnote Info: right page because not two side mode on input line 355
 .
 Package marginnote Info: xpos seems to be 76.60689pt on input line 355.
-Package marginnote Info: Margin note 5.3 is on absolute page 5 on input line 36
-0.
-Package marginnote Info: right page because not two side mode on input line 360
+Package marginnote Info: Margin note 5.3 is on absolute page 5 on input line 35
+7.
+Package marginnote Info: right page because not two side mode on input line 357
 .
-Package marginnote Info: xpos seems to be 76.60689pt on input line 360.
+Package marginnote Info: xpos seems to be 76.60689pt on input line 357.
 Package marginnote Info: Margin note 5.4 is on absolute page 5 on input line 36
 2.
 Package marginnote Info: right page because not two side mode on input line 362
 .
 Package marginnote Info: xpos seems to be 76.60689pt on input line 362.
 Package marginnote Info: Margin note 5.5 is on absolute page 5 on input line 36
-8.
-Package marginnote Info: right page because not two side mode on input line 368
+4.
+Package marginnote Info: right page because not two side mode on input line 364
 .
-Package marginnote Info: xpos seems to be 76.60689pt on input line 368.
-Package marginnote Info: Margin note 5.6 is on absolute page 5 on input line 38
-7.
-Package marginnote Info: right page because not two side mode on input line 387
+Package marginnote Info: xpos seems to be 76.60689pt on input line 364.
+Package marginnote Info: Margin note 5.6 is on absolute page 5 on input line 37
+0.
+Package marginnote Info: right page because not two side mode on input line 370
 .
-Package marginnote Info: xpos seems to be 76.60689pt on input line 387.
+Package marginnote Info: xpos seems to be 76.60689pt on input line 370.
 Package marginnote Info: Margin note 5.7 is on absolute page 5 on input line 38
 9.
 Package marginnote Info: right page because not two side mode on input line 389
@@ -587,35 +587,42 @@ Package marginnote Info: Margin note 5.8 is on absolute page 5 on input line 39
 Package marginnote Info: right page because not two side mode on input line 391
 .
 Package marginnote Info: xpos seems to be 76.60689pt on input line 391.
- [5]
-Package marginnote Info: Margin note 6.1 is on absolute page 6 on input line 39
-3.
 Package marginnote Info: right page because not two side mode on input line 393
 .
-Package marginnote Info: xpos seems to be 76.60689pt on input line 393.
-Package marginnote Info: Margin note 6.2 is on absolute page 6 on input line 39
+Package marginnote Info: xpos seems to be \@mn@currxpos  on input line 393.
+ [5]
+Package marginnote Info: Margin note 6.1 is on absolute page 6 on input line 39
 5.
 Package marginnote Info: right page because not two side mode on input line 395
 .
 Package marginnote Info: xpos seems to be 76.60689pt on input line 395.
+Package marginnote Info: Margin note 6.2 is on absolute page 6 on input line 39
+7.
+Package marginnote Info: right page because not two side mode on input line 397
+.
+Package marginnote Info: xpos seems to be 76.60689pt on input line 397.
  [6] [7] [8] [9] [10] [11] [12] (./cczymara_cv.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-02-20>
  ***********
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
 Package rerunfilecheck Info: File `cczymara_cv.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
 )
 
 Here is how much of LuaTeX's memory you used:
- 13757 strings out of 476447
+ 13758 strings out of 476447
  125027,1977958 words of node,token memory allocated
  776 words of node memory still in use:
    3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 38 attribute, 54 glue_spec
 , 38 attribute_list, 1 write, 34 pdf_action nodes
-   avail lists: 1:1,2:1043,3:455,4:208,5:865,6:140,7:8889,8:35,9:717,10:12,11:69
-7
- 35659 multiletter control sequences out of 65536+600000
+   avail lists: 1:1,2:1043,3:455,4:210,5:873,6:135,7:8921,8:35,9:732,10:12,11:70
+1
+ 35660 multiletter control sequences out of 65536+600000
  37 fonts using 2619607 bytes
  74i,9n,77p,782b,1120s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2024/texmf-dist/fonts/opentype/public/lm/lmromanslant10-regu
@@ -631,7 +638,7 @@ id-900.otf></usr/local/texlive/2024/texmf-dist/fonts/opentype/public/lm/lmromanc
 aps10-regular.otf></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfont
 s/cm/cmsy10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/eurosym/f
 eymr10.pfb>
-Output written on cczymara_cv.pdf (12 pages, 108703 bytes).
+Output written on cczymara_cv.pdf (12 pages, 108946 bytes).
 
 PDF statistics: 289 PDF objects out of 1000 (max. 8388607)
  243 compressed objects within 3 object streams

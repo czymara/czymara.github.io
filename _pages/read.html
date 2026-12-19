@@ -69,7 +69,7 @@ sticky_headings: false
 
   var load = window.PAPER_MD !== undefined ? Promise.resolve(window.PAPER_MD)
     : fetch(src).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); });
-  /* the paper's entry on the publications page supplies the abstract, authors, materials and Altmetric DOI;
+  /* the paper's entry on the publications page supplies the abstract, authors, appendix, materials and Altmetric DOI;
      if it cannot be found, the header is built from the Markdown file alone */
   var entry = fetch('/publications/').then(function (r) { return r.ok ? r.text() : ''; }).then(function (html) {
     if (!html) return null;
@@ -107,7 +107,7 @@ sticky_headings: false
     var doiUrl = (md.match(/^- Published version: (\S+)/m) || [])[1];
 
     /* extras from the publications page */
-    var authorsHtml = '', abstract = '', materials = '', altDoi = '', altId = '';
+    var authorsHtml = '', abstract = '', materials = '', appendix = '', altDoi = '', altId = '';
     if (pub) {
       var pa = pub.querySelector('.pub-authors');
       if (pa) authorsHtml = DOMPurify.sanitize(pa.innerHTML, { ALLOWED_TAGS: ['u', 'em', 'i', 'strong', 'b'] });
@@ -115,6 +115,7 @@ sticky_headings: false
       if (ab) abstract = ab.textContent.trim();
       [].slice.call(pub.querySelectorAll('.pub-links a')).forEach(function (l) {
         if (/materials/i.test(l.textContent)) materials = l.getAttribute('href');
+        if (/appendix|supplement/i.test(l.textContent)) appendix = l.getAttribute('href');
       });
       var alt = pub.querySelector('.altmetric-embed');
       if (alt) { altDoi = alt.getAttribute('data-doi') || ''; altId = alt.getAttribute('data-altmetric-id') || ''; }
@@ -137,6 +138,7 @@ sticky_headings: false
     h += '<div class="paper-actions">';
     if (doiUrl) h += '<a class="paper-btn paper-btn--main" href="' + esc(doiUrl) + '" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>';
     if (pdf) h += '<a class="paper-btn" href="' + esc(pdf) + '" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>';
+    if (appendix) h += '<a class="paper-btn" href="' + esc(appendix) + '" target="_blank" rel="noopener"><i class="fas fa-paperclip"></i> Appendix</a>';
     if (materials) h += '<a class="paper-btn" href="' + esc(materials) + '" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>';
     if (authors && year) h += '<button type="button" class="paper-btn" id="paper-cite"><i class="fas fa-quote-right"></i> <span>Cite</span></button>';
     if (altDoi || altId) h += '<span class="paper-alt"><span class="altmetric-embed" data-badge-type="donut" data-badge-popover="bottom" data-hide-no-mentions="true"'

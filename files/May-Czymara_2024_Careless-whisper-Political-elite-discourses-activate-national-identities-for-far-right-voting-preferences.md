@@ -114,11 +114,8 @@ To capture an exclusionary political elite discourse, we use data from the Compa
 
 TABLE 1 Item availability across study waves. 
 
-|Some people say that the following things are important f<br>important.|or being truly|[NATIONA|LITY]. Other|s say they ar|e not|
+|_Some people say that the following things are important for being truly [NATIONALITY]. Others say they are not important. How important do you think each of the following is…_|ISSP 1995|ISSP 2003|ISSP 2013|EVS 2008|EVS 2017|
 |---|---|---|---|---|---|
-|How important do you think each of the following is…||||||
-||ISSP|ISSP|ISSP|EVS|EVS|
-||1995|2003|2013|2008|2017|
 |to have been born in [COUNTRY]|X|X|X|X|X|
 |to have [COUNTRY NATIONALITY] citizenship|X|X|X|||
 |to have lived in [COUNTRY] for most of one's life|X|X|X|X||
@@ -131,7 +128,7 @@ TABLE 1 Item availability across study waves.
 
 ![Figure 1](figures/May-Czymara_2024_Careless-whisper-Political-elite-discourses-activate-national-identities-for-far-right-voting-preferences/figure-1.png)
 
-FIGURE 1 Representations of national identity by survey wave. [Colour figure can be viewed at [wileyonlinelibrary.com]](http://wileyonlinelibrary.com) 
+FIGURE 1 Representations of national identity by survey wave. 
 
 particularly suited to capturing the political stances of parties because manifestos represent parties as a whole, cover long time periods, allow comparisons within and between parties and countries and are replicable (see Dancygier & Margalit, 2020, p. 743). In particular, coders of the CMP quantify how much of a manifesto is devoted to certain predefined topics (Klingemann et al., 2006), theoretically ranging from 0% (issue not mentioned in a manifesto) to 100% (no other issues mentioned in a manifesto). These measures are based on the same coding instructions for all countries and are thus particularly well suited for cross-national comparative research (Bohman, 2011; Careja, 2015; Schmidt & Spies, 2014). We use the statements of party manifestos to proxy for the positions of political elites belonging to each party, whose arguments often have high visibility (Helbling et al., 2016, p. 752). Our measure reflects the prominence of exclusionary issues on the agenda (Arzheimer, 2009, p. 265). Research on the crossvalidation of the CMP data and expert surveys conclude that both approaches measure party positions similarly (Marks et al., 2007; Netjes & Binnema, 2007). Moreover, using CMP has the advantage of bypassing endogeneity bias due to party signals reacting to other parties' positions (Arzheimer, 2009, p. 265). 
 

@@ -94,7 +94,7 @@ Figure 2. Distribution of dependent variable (in per cent)
 
 Note: Vertical lines indicate mean values in the first and second wave. 
 
-SoSci-Panel.<sup>4</sup> Initially, 4,991 individuals were invited of which 1,352 participated in the first wave and 738 again in Wave 2. The dropout rate hence amounts to 45.41 per cent. We tested for selection into the second wave by using a logistic regression, where dropout after Wave 1 was regressed on the mean rating of each respondent across all immigrant profiles in Wave 1<sup>5</sup> as well as on a large number of covariates.<sup>6</sup> Neither a single variable nor the complete model was significant [Likelihood-Ratio-test (LR-test): v<sup>2</sup> (df = 12)¼18.45, P = 0.103]. Thus, there is no evidence indicating that unit non-response was selective. 
+SoSci-Panel.<sup>4</sup> Initially, 4,991 individuals were invited of which 1,352 participated in the first wave and 738 again in Wave 2. The dropout rate hence amounts to 45.41 per cent. We tested for selection into the second wave by using a logistic regression, where dropout after Wave 1 was regressed on the mean rating of each respondent across all immigrant profiles in Wave 1<sup>5</sup> as well as on a large number of covariates.<sup>6</sup> Neither a single variable nor the complete model was significant [Likelihood-Ratio-test (LR-test): χ<sup>2</sup> (df = 12)=18.45, P = 0.103]. Thus, there is no evidence indicating that unit non-response was selective. 
 
 #### Outcome: Acceptance of Immigrants 
 
@@ -145,33 +145,9 @@ Table A3 presents the results from a series of four models. Model M0 is an empty
 
 Model M1 adds the immigrant characteristics and the wave dummy. Because both are uncorrelated by design, the coefficient of t indicates that the average acceptance of immigrants has significantly declined in the second wave (−0.241, P < 0.001), supporting H1. This effect represents the general negative effect of the events between both waves and may thus be understood as an equivalent to the event effects of the studies discussed above. This negative effect is about as large as the discrimination against Muslims compared with nonreligious immigrants. Since the effects of the immigrant characteristics in Model M1 are averaged over both waves, and we are primarily interested in the changes between waves, Model M1 is not our main interest. Nevertheless, we briefly review the estimated parameters. Most interestingly, immigrants fleeing persecution are more likely to be accepted than those who come for economic reasons but have a prospective job, which is by far the strongest effect in the model, while those who come for a better living without having a job opportunity are consigned to the lowest rank. This already indicates a strong general willingness to help refugees in our sample. Moreover, male immigrants are more accepted than females, and all other effects are in the direction one would assume: immigrants from Kenya or Lebanon are less accepted than immigrants from France, immigrants with high qualifications and good language skills are more accepted than immigrants with low ones, and Muslim immigrants are less accepted than non-religious or Christians (for a more detailed discussion of similar results, see Czymara and Schmidt-Catran, 2016).
 
-Model M2 adds interaction effects between t and all immigrant characteristics, plotted in Figure 3. These interactions test how the effects of immigrant profile characteristics have changed between both waves. They can thus be understood as a test for the universality of the t effect estimated in M1 (mind that the main effect of t in M2 is now conditional for a female, non-religious migrant from France coming for a better life with low qualification and low language skills). An LR-test comparing Models M1 and M2 indicates that, overall, the effects of immigrant characteristics have indeed changed between waves (v<sup>2</sup> = 19.09, P < 0.05). However, looking at the single coefficients of the interactions in M2, we see that only the changes in the effects of country of origin and reason for immigration are statistically significant at the 5 per cent level. 
+Model M2 adds interaction effects between t and all immigrant characteristics, plotted in Figure 3. These interactions test how the effects of immigrant profile characteristics have changed between both waves. They can thus be understood as a test for the universality of the t effect estimated in M1 (mind that the main effect of t in M2 is now conditional for a female, non-religious migrant from France coming for a better life with low qualification and low language skills). An LR-test comparing Models M1 and M2 indicates that, overall, the effects of immigrant characteristics have indeed changed between waves (χ<sup>2</sup> = 19.09, P < 0.05). However, looking at the single coefficients of the interactions in M2, we see that only the changes in the effects of country of origin and reason for immigration are statistically significant at the 5 per cent level. 
 
 The most outstanding effect relates to immigrants fleeing political prosecution—who were strongly favoured over those who come for a better living in Wave 1 already (1.542, P < 0.001). They are favoured even more in Wave 2 (effect at t = 2: 1.705, P < 0.001). This indicates that humanitarian needs can, at least in this 
-
-||t=1<br>_Wave (ref.: t=0)_||||
-|---|---|---|---|---|
-||man<br>_Gender (ref.: woman)_||||
-||_Origin (ref.: France)_||||
-|**ts**|Libanon||||
-|**ec**|Kenia||||
-|**ff**|_Reason (ref.: better life)_||||
-|**E**|persecution||||
-|**in**|work||||
-|**Ma**|high<br>_Qualification (ref.: low)_||||
-||good<br>_Language skills (ref.: low)_||||
-||Christ<br>Muslim<br>_Religion (ref.: none)_||||
-||man<br>_Gender (ref.: woman)_||||
-||_Origin (ref.: France)_||||
-|**)**|Libanon||||
-|**t**|Kenia||||
-|**(X** _Reason (ref.: better life)_|||||
-|**ns**|persecution||||
-|**o**|work||||
-|**acti**|high<br>_Qualification (ref.: low)_||||
-|**nter**|good<br>_Language skills (ref.: low)_||||
-|**I**|Christ<br>Muslim<br>_Religion (ref.: none)_||||
-||-|.5|0|.5<br>1<br>1.5|
 
 ![Figure 3](figures/Czymara_2017_Refugees-Unwelcome/figure-3.png)
 
@@ -318,33 +294,33 @@ Table A1. Descriptive statistics of all variables
 |Variable|N|Mean|Standard deviation|Minimum|Maximum|
 |---|---|---|---|---|---|
 |Immigrant profile characteristics||||||
-|Gender (male¼1, female¼0)|18,032|0.50|0.50|0|1|
-|Country of origin (reference¼France)||||||
+|Gender (male=1, female=0)|18,032|0.50|0.50|0|1|
+|Country of origin (reference=France)||||||
 |Lebanon|18,032|0.29|0.45|0|1|
 |Kenya|18,032|0.43|0.49|0|1|
-|Reason for immigration (reference¼better life)||||||
+|Reason for immigration (reference=better life)||||||
 |Political persecution|18,032|0.29|0.45|0|1|
 |Prospective job|18,032|0.43|0.49|0|1|
-|Qualification (high¼1, low¼0)|18,032|0.50|0.50|0|1|
-|Language skills (high¼1, low¼0)|18,032|0.50|0.50|0|1|
-|Religion (reference¼none)||||||
+|Qualification (high=1, low=0)|18,032|0.50|0.50|0|1|
+|Language skills (high=1, low=0)|18,032|0.50|0.50|0|1|
+|Religion (reference=none)||||||
 |Christ|18,032|0.29|0.45|0|1|
 |Muslim|18,032|0.43|0.49|0|1|
-|Respondent characteristics att¼0||||||
-|Gender (male¼1, female¼0)|644|0.49|0.50|0|1|
-|Employment status (reference¼not in labour force)||||||
+|Respondent characteristics att=0||||||
+|Gender (male=1, female=0)|644|0.49|0.50|0|1|
+|Employment status (reference=not in labour force)||||||
 |Full-time employed|644|0.43|0.50|0|1|
 |Part-time employed|644|0.23|0.42|0|1|
 |Unemployed|644|0.11|0.32|0|1|
-|Education (reference¼low)||||||
+|Education (reference=low)||||||
 |Medium|644|0.51|0.50|0|1|
 |High|644|0.43|0.50|0|1|
-|Religion (reference¼none)||||||
+|Religion (reference=none)||||||
 |Christ|644|0.51|0.50|0|1|
 |Other|644|0.05|0.21|0|1|
 |Age|644|45.95|15.22|17|80|
-|Region (East¼1, West¼0)|644|0.25|0.43|0|1|
-|Migrant friends (reference¼none)||||||
+|Region (East=1, West=0)|644|0.25|0.43|0|1|
+|Migrant friends (reference=none)||||||
 |Many|644|0.08|0.28|0|1|
 |Some|644|0.31|0.46|0|1|
 |Few|644|0.32|0.47|0|1|
@@ -376,9 +352,9 @@ Notes: Population is defined as persons of 16 years of age and older who are liv
 
 |Variable|M0|M1|M2|M3|M4|
 |---|---|---|---|---|---|
-|t¼1 (referencet¼0)||−0.2409***|−0.1560*|−0.1097*|−0.2770**|
+|t=1 (referencet=0)||−0.2409***|−0.1560*|−0.1097*|−0.2770**|
 |Immigrant profile characteristics||||||
-|Male (reference¼female)||0.0634**|0.0885**|0.0885**|0.1267**|
+|Male (reference=female)||0.0634**|0.0885**|0.0885**|0.1267**|
 |Country of origin||||||
 |Lebanon||−0.2996***|−0.2299***|−0.2299***|−0.0811|
 |France<br>||Reference<br>|Reference<br>|||
@@ -387,14 +363,14 @@ Notes: Population is defined as persons of 16 years of age and older who are liv
 |Better live, no prospective job||Reference|Reference|||
 |Political persecution||1.6235***|1.5424***|1.5424***|1.5369***|
 |Prospective job||1.0619***|1.0503***|1.0503***|1.1671***|
-|Qualification high (reference¼low)||0.4441***|0.4146***|0.4146***|0.3797***|
-|Language skills high (reference¼low)||0.4430***|0.4643***|0.4643***|0.4712***|
+|Qualification high (reference=low)||0.4441***|0.4146***|0.4146***|0.3797***|
+|Language skills high (reference=low)||0.4430***|0.4643***|0.4643***|0.4712***|
 |Religion||||||
 |Not religious<br>||Reference|Reference|Reference|Reference|
 |Christ<br>||−0.0087|−0.0109|−0.0109|−0.0198|
 |Muslim<br>i||−0.2739***|−0.2470***|−0.2470***|−0.2326***|
 |Immigrant profile characteristics×t||||||
-|Male (reference¼female)|||−0.0503|−0.0503|−0.1091*|
+|Male (reference=female)|||−0.0503|−0.0503|−0.1091*|
 |Country of origin||||||
 |Lebanon|||−0.1393*|−0.1393*|−0.0328|
 |France|||Reference|Reference|Reference|
@@ -403,27 +379,27 @@ Notes: Population is defined as persons of 16 years of age and older who are liv
 |Better live, no prospective job|||Reference|||
 |Political persecution|||0.1622**|0.1622**|0.1803*|
 |Prospective job|||0.0234|0.0234|0.0312|
-|Qualification high (reference¼low)|||0.0589|0.0589|0.0657|
-|Language skills high (reference¼low)|||−0.0425|−0.0425|−0.0308|
+|Qualification high (reference=low)|||0.0589|0.0589|0.0657|
+|Language skills high (reference=low)|||−0.0425|−0.0425|−0.0308|
 |Religion||||||
 |None|||Reference|Reference|Reference|
 |Christ|||0.0043|0.0043|0.0663|
 |Muslim|||−0.0538|−0.0538|−0.0242|
 |Respondent characteristics||||||
-|Male (reference¼female)||||0.0082|0.2627|
+|Male (reference=female)||||0.0082|0.2627|
 |Employment status (reference not in labour force)||||||
 |Full-time employed||||0.0204|0.0204|
 |Part-time employed||||0.1333|0.1292|
 |Unemployed||||0.1386|0.1339|
-|Education (reference¼low)||||||
+|Education (reference=low)||||||
 |Medium||||0.3806|0.3802|
 |High||||0.8739***|0.8748***|
-|Religion (reference¼none)||||||
+|Religion (reference=none)||||||
 |Christ||||−0.2208*|−0.2210*|
 |Other||||−0.0101|−0.0087|
 |Age||||−0.0108**|−0.0108**|
 |East Germany||||−0.1055|−0.1065|
-|Migrant friends (reference¼none)||||||
+|Migrant friends (reference=none)||||||
 |Many||||0.6420***|0.6339***|
 |Some||||0.4323***|0.4305***|
 |Few||||0.1671|0.1644|
@@ -434,7 +410,7 @@ Notes: Population is defined as persons of 16 years of age and older who are liv
 |---|---|---|---|---|---|
 |Variable|M0|M1|M2|M3|M4|
 |Immigrant profile characteristic×male respondent||||||
-|Male (reference¼female)|||||−0.0778|
+|Male (reference=female)|||||−0.0778|
 |Country of origin||||||
 |Lebanon|||||−0.3033**|
 |France|||||Reference|
@@ -443,16 +419,16 @@ Notes: Population is defined as persons of 16 years of age and older who are liv
 |Better live, no prospective job|||||Reference|
 |Political persecution|||||0.0113|
 |Prospective job|||||−0.2381***|
-|Qualification high (reference¼low)|||||0.0710|
-|Language skills high (reference¼low)|||||−0.0141|
+|Qualification high (reference=low)|||||0.0710|
+|Language skills high (reference=low)|||||−0.0141|
 |Religion||||||
 |Not religious|||||Reference|
 |Christ|||||0.0182|
 |Muslim|||||−0.0294|
 |Respondent’s gender×t||||||
-|<br>Male (reference¼female)|||||0.3403*|
+|<br>Male (reference=female)|||||0.3403*|
 |Immigrant profile characteristics×t×male respondent||||||
-|Male (reference¼female)|||||0.1199|
+|Male (reference=female)|||||0.1199|
 |Country of origin||||||
 |Lebanon|||||−0.2171|
 |France|||||Reference|
@@ -461,8 +437,8 @@ Notes: Population is defined as persons of 16 years of age and older who are liv
 |Better live, no prospective job|||||Reference|
 |Political persecution|||||−0.0368|
 |Prospective job|||||−0.0160|
-|Qualification high (reference¼low)|||||−0.0138|
-|Language skills high (reference¼low)|||||−0.0238|
+|Qualification high (reference=low)|||||−0.0138|
+|Language skills high (reference=low)|||||−0.0238|
 |Religion||||||
 |Not religious|||||Reference|
 |Christ|||||−0.1264|
@@ -479,6 +455,6 @@ Notes: Population is defined as persons of 16 years of age and older who are liv
 |i<br>Log-likelihood|−34,153.82|−31,882.27|−31,872.73|−31829.14|−31761.38|
 |LR-tests<br>||M1 vs, M0|M2 vs, M1|M3 vs, M2|M4 vs. M3|
 |LRv<sup>2 </sup>(df)||4,543.1 (10)|19.09 (9)|87.18 (13)|135.52 (19)|
-|Probability>v<sup>2</sup>||<0.0001|0.0245|<0.0001|<0.0001|
+|Probability>χ<sup>2</sup>||<0.0001|0.0245|<0.0001|<0.0001|
 
 Notes: *P < 0.05; **P < 0.01; ***P < 0.001 (two-sided tests).

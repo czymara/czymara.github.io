@@ -191,8 +191,6 @@ Figure 3 shows time trends by plotting each frame’s salience as a smooth funct
 
 As the number of those trying to cross the Mediterranean Sea began to rise in the summer of 2015 (Eurostat, 2016), the focus of media reporting quickly shifted from the _extreme-right_ frame to the _refugee crossing_, and to the _route_ frame somewhat later. Regarding _refugee crossing_, online news peaks much more strongly in the early summer of 2015. Yet as the issue ‘normalizes’, the reporting on this frame converges and both outlets follow largely similar trends after fall 2015. The _route_ frame is more visible in online news, but only in the summer of 2015 and spring 2016 (panel 3). The _asylum_ frame gets considerable attention in 2017, which holds true for online and print. Similar to the findings of Greussing and Boomgaarden (2017), there is a rise in the _crime_ frame, but this is again more the case for online media than for print. In contrast, the _terrorism_ frame rises mostly during the sexual assaults of New Year’s Eve 2015/16, and during the Berlin Christmas attack 2016. The peaks of _terrorism_ occur similarly in online and print media. 
 
-| 
-
 ![Figure 3](figures/Czymara_2022_New-perspective/figure-3.png)
 
 **Figure 3:** Trends of frame salience online and print. _Note:_ Black: online, red: print (plus 95 % confidence intervals). 

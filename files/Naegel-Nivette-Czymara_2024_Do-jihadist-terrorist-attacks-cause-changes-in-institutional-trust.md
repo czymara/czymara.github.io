@@ -130,7 +130,7 @@ The upper panel in Figure 1 shows the results of an imbalance analysis (Ferrín 
 
 ![Figure 1](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-1.png)
 
-_Figure 1._ Lower pattern shows number of respondents before and after each terrorist strike for each case study. Upper panel provides an imbalance analysis of before/after covariate differences for each case study. [Colour figure can be viewed at wileyonlinelibrary.com] 
+_Figure 1._ Lower pattern shows number of respondents before and after each terrorist strike for each case study. Upper panel provides an imbalance analysis of before/after covariate differences for each case study. 
 
 values. These could be due to reachability issues, reduced sample size (e.g., Case study 1), or random processes. Controlling for these covariates thus increases confidence in the assumption that the design can be considered (quasi-) experimental and that the assignment to pre- or postintervention groups is essentially exogenous. 
 
@@ -152,19 +152,19 @@ Since effects can be positive or negative, we used the absolute value of the eff
 
 ![Figure 4](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-4.png)
 
-Figure 4. Meta regression results with bandwidth as moderator. [Colour figure can be viewed at wileyonlinelibrary.com]
+Figure 4. Meta regression results with bandwidth as moderator.
 
  
 
 ![Figure 2](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-2.png)
 
-_Figure 2._ Baseline results for all case studies. [Colour figure can be viewed at wileyonlinelibrary.com] 
+_Figure 2._ Baseline results for all case studies. 
 
 > 
 
 ![Figure 3](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-3.png)
 
-_Figure 3._ Results from multilevel meta-analysis. Panel a presents the summary effects estimated using the threelevel mixed effects meta-analytical model. Panel b presents the summary effects using the CHE with robust variance estimator model. [Colour figure can be viewed at wileyonlinelibrary.com] 
+_Figure 3._ Results from multilevel meta-analysis. Panel a presents the summary effects estimated using the threelevel mixed effects meta-analytical model. Panel b presents the summary effects using the CHE with robust variance estimator model. 
 
 > 
 

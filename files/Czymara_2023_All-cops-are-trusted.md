@@ -19,15 +19,15 @@ The relationship between police and ethnic minorities has been the subject of in
 
 KEYWORDS Immigration; police; trust; Europe; discrimination; integration 
 
-#### Introduction 
+## Introduction
 
-The killing of George Floyd by a police officer in the US in May 2020 led to nationwide protests and debates about police violence against ethnic minorities, which quickly spilled over into various other Western countries. Research from the US reports that minorities’ trust in police is relatively low (Tyler 2005; Weitzer and Tuch 2005). In the European context, immigrants and their children have been the focal interest of research into legitimacy of and trust in the police amongst minority groups.<sup>1</sup> However, Röder and Mühlau (2012) show that trust in the police among first-generation immigrants is actually higher than trust levels of natives, but this is not true for second-generation immigrants. It thus appears that, first, explaining immigrants’ trust in the police in Europe is not identical to explaining racial differences in police trust in the US. Second, immigrants’ trust in the police in European societies seems to erode over generations. However, to what degree this is true over an immigrant’s individual life course is an open question. Moreover, we know little about the drivers of this loss of trust of immigrants over time.
+The killing of George Floyd by a police officer in the US in May 2020 led to nationwide protests and debates about police violence against ethnic minorities, which quickly spilled over into various other Western countries. Research from the US reports that minorities’ trust in police is relatively low (Tyler 2005; Weitzer and Tuch 2005). In the European context, immigrants and their children have been the focal interest of research into legitimacy of and trust in the police amongst minority groups.[^1] However, Röder and Mühlau (2012) show that trust in the police among first-generation immigrants is actually higher than trust levels of natives, but this is not true for second-generation immigrants. It thus appears that, first, explaining immigrants’ trust in the police in Europe is not identical to explaining racial differences in police trust in the US. Second, immigrants’ trust in the police in European societies seems to erode over generations. However, to what degree this is true over an immigrant’s individual life course is an open question. Moreover, we know little about the drivers of this loss of trust of immigrants over time.
 
 To better understand the dynamic of trust in the police amongst immigrants, we focus on actual, i.e. first-generation, immigrants in Europe. We argue that there are two mechanisms that explain immigrants’ trust in the police: (1) discrimination experiences in policing in the host country and (2) references to the police in the country of origin. Both should be stronger for immigrants from non-Western countries. However, while the former should have a negative effect on trust, the effect of the latter should be positive. Following Superti and Gidron (2021) in their analysis of immigrants’ attitudes in Israel, we synthesize both mechanisms in a cross-national analysis and argue that time is an important moderator: reference to the origin country should mainly be important for recent immigrants, and the importance of this reference should vanish as immigrants spend more time in the host country. At the same time, encounters with the police and the justice system, many of which might be the product of (perceived) discrimination, can accumulate over time. Such encounters are more likely the larger the size of the police force in the destination country. Both mechanisms point toward the same direction: a weakening positive effect of reference and an intensifying negative effect of discrimination experiences, both lead to eroding trust over time. However, these should vary with immigrant characteristics on the individual- and the country-level. 
 
 We test these considerations based on cross-national survey data over 13 years, contained in the third to the ninth waves of the European Social Survey, combined with data from Eurostat and other sources. On the individual level, we show that recent immigrants indeed tend to exhibit relatively high levels of trust in the police in the country of destination. This is especially the case if they originated from a country with lower adherence to the rule of law and immigrated to a country with higher adherence to the rule of law. However, this association is practically zero for immigrants who changed their country of residence a long time ago (20 years or more), indicating that reference frames diminish over the life course. Simultaneously to this process, our results show that the relationship between perceived discrimination and trust in the police is stronger for those who immigrated a long time ago compared to those who immigrated recently. We interpret this evidence as an indicator of the cumulative nature of discrimination experiences the more time an immigrant has spent in a destination country. Results on the country level reveal that immigrants’ trust is lower in countries with larger police forces. However, as national police force size hardly changes over time, we do not observe a significant within effect of police numbers based on country-fixed effects models.
 
-#### Drivers of immigrants’ trust in the police: institutional improvement and discrimination experiences 
+## Drivers of immigrants’ trust in the police: institutional improvement and discrimination experiences
 
 Public trust in institutions, including in the police, is often linked to the quality of government, as the expectation of institutions to be capable and to act in the public interest is key to trust in institutions (Kääriäinen 2007). Applied to immigrants, previous research into the predictors of trust in police points to two important factors: institutional differences between their origin and destination countries, and experiences of discrimination after arrival in their host country (Röder and Mühlau 2012). 
 
@@ -43,7 +43,7 @@ The cultural explanation argues that trust is learned during the socialization p
 
 - . Hypothesis 3: The effect of discrimination on trust in the host country’s police should become stronger with the length of stay in the host country. (Discrimination Accumulation-Hypothesis) 
 
-#### Police force size and immigrants’ trust in the police in Europe 
+## Police force size and immigrants’ trust in the police in Europe
 
 Cross-national differences in institutional trust are often explained by the quality of the institutions themselves (Mewes et al. 2021; Mishler and Rose 2001; Rothstein and Stolle 2008; Schnaudt, Hahn, and Heppner 2021), which includes both instiutitional capacity and levels of adherence to the rule of law. The importance of (perceived) procedural justice in people’s evaluations of the police is shown by a decrease in trust in the police in France after an incident of excessive use of force against a black man that led to riots in 2017 (Nägel and Lutter 2021). One way to measure institutional capacity cross-nationally is to use the size of the police force. Somewhat paradoxically, research indicates a negative correlation, where countries with high levels of police per capita on average display lower levels of trust in the police (Nägel and Vera 2021; Kääriäinen 2016). One explanation for this is that having more police does not seem to lead to lower crime rates (Lee, Eck, and Corsaro 2016) or changes in perceptions of police effectiveness (Schaap 2018). Moreover, the police force tends to be larger in countries that are more corrupt (Nägel and Vera 2021). Such countries violate justice norms and undermine legitimacy in the institution of the police (Schaap 2020). These aspects should also shape immigrants’ trust in the police in European host societies:
 
@@ -55,9 +55,9 @@ We argued above that immigrants’ discrimination experiences are likely to erod
 
 Note that Hypothesis 5 relies on the assumption that there is negative contact with police. Ultimately, we cannot test this directly, as there is no reliable measure of negative contact with the police across countries. Given prior evidence (Bradford and Jackson 2018; Tyler 2005), however, it seems reasonable that policing implies some negative contact and, consequently, that more time with more police implies more negative contact than less time with fewer police. The larger the share of negative contact in all contact with police, the larger the interaction effect postulated in Hypothesis 5 should be. We will address the plausibility of this assumption further in the discussion. 
 
-#### Data 
+## Data
 
-We pool data from waves three to nine<sup>2</sup> of the European Social Survey (ESS), ranging from 2005/06 to 2018/19.<sup>3</sup> We focus on immigrants, who we define as individuals who were not born in their current country of residence. 
+We pool data from waves three to nine[^2] of the European Social Survey (ESS), ranging from 2005/06 to 2018/19.[^3] We focus on immigrants, who we define as individuals who were not born in their current country of residence. 
 
 We use the following item to measure trust in police: 
 
@@ -65,7 +65,7 @@ Using this card, please tell me on a score of 0–10 how much you personally tru
 
 Followed by “The police”. 
 
-First, we are interested in institutional improvement, defined as the contrast between institutions of each immigrant’s origin country and the ones in their host country. To this end, we draw upon the data from the Freedom House Rule of Law measure, obtained through the Quality of Government Institute. This Rule of Law measure consists of (1) existence of an independent judiciary, (2) due process prevailing in civil and criminal matters, (3) protection from the illegitimate use of physical force, and (4) the guarantee of equal treatment of various segments of the population.<sup>4</sup> The variable has a theoretical range from 0 (worst) to 16 (best).<sup>5</sup> We used information on the Rule of Law for immigrants’ origin and destination countries. Based on both country values, we calculate the difference between origin and destination country for each person. Thus, positive values imply institutional improvement, negative values imply institutional deterioration, and 0 would imply migrating between two countries with exactly the same level of Rule of Law. 
+First, we are interested in institutional improvement, defined as the contrast between institutions of each immigrant’s origin country and the ones in their host country. To this end, we draw upon the data from the Freedom House Rule of Law measure, obtained through the Quality of Government Institute. This Rule of Law measure consists of (1) existence of an independent judiciary, (2) due process prevailing in civil and criminal matters, (3) protection from the illegitimate use of physical force, and (4) the guarantee of equal treatment of various segments of the population.[^4] The variable has a theoretical range from 0 (worst) to 16 (best).[^5] We used information on the Rule of Law for immigrants’ origin and destination countries. Based on both country values, we calculate the difference between origin and destination country for each person. Thus, positive values imply institutional improvement, negative values imply institutional deterioration, and 0 would imply migrating between two countries with exactly the same level of Rule of Law. 
 
 Second, we want to test effects of discrimination. To measure perceived discrimination, we draw upon the following binary item: “Would you describe yourself as being a member of a group that is discriminated against in this country?” As an alternative approach, we use the item “Do you belong to a minority ethnic group in [country]?”. 
 
@@ -73,25 +73,25 @@ To test whether effects of institutional improvement and discrimination experien
 
 Because socio-economic variables potentially confound our relationships of interest, we control for education, income satisfaction, gender, and a quadratic age effect. While income satisfaction and time since migration have categorical character, models show almost perfectly linear effects of both variables. Thus, we add them as continuous predictors, which does not influence our conclusions. We use the APIs provided by Cimentada (2019), Kainu (2020), and Lahti et al. (2017) for data import. 
 
-Regarding cross-national differences, our main interest lies in the national size of the police force. We draw upon data from Eurostat to measure the total number of police officers per 100,000 inhabitants in a country each year. There are several national characteristics that may confound our effect of interest. First, governments may increase police force size in response to high crime rates, and higher crime is likely associated with lower trust in the police. Measuring crime across countries and across time is notoriously difficult, however, as countries differ in legislation and reporting. Similar to previous research (e.g. Nägel and Vera 2021), we use homicides per 100,000 inhabitants as a proxy for a country’s overall level of crime. While homicide is a very severe crime, it is clearly defined and reported to the police in almost all instances. Second, Nägel and Vera (2021) argue that the negative correlation between national police force size and trust in police is actually caused by corrupt and malfunctioning institutions. To account for this possibility, we control the host country’s Freedom House Rule of Law score described above. Third, police force size and trust might be influenced by a country’s wealth, which we control for using GDP per 100,000 inhabitants. Finally, the presence of immigrants might also influence trust levels and police force size. Thus, we also control for the number of immigrants in a country at a given point in time relative to the overall population. We take information on homicides, GDP, and immigration from Eurostat.<sup>6</sup> 
+Regarding cross-national differences, our main interest lies in the national size of the police force. We draw upon data from Eurostat to measure the total number of police officers per 100,000 inhabitants in a country each year. There are several national characteristics that may confound our effect of interest. First, governments may increase police force size in response to high crime rates, and higher crime is likely associated with lower trust in the police. Measuring crime across countries and across time is notoriously difficult, however, as countries differ in legislation and reporting. Similar to previous research (e.g. Nägel and Vera 2021), we use homicides per 100,000 inhabitants as a proxy for a country’s overall level of crime. While homicide is a very severe crime, it is clearly defined and reported to the police in almost all instances. Second, Nägel and Vera (2021) argue that the negative correlation between national police force size and trust in police is actually caused by corrupt and malfunctioning institutions. To account for this possibility, we control the host country’s Freedom House Rule of Law score described above. Third, police force size and trust might be influenced by a country’s wealth, which we control for using GDP per 100,000 inhabitants. Finally, the presence of immigrants might also influence trust levels and police force size. Thus, we also control for the number of immigrants in a country at a given point in time relative to the overall population. We take information on homicides, GDP, and immigration from Eurostat.[^6] 
 
-#### Method 
+## Method
 
 We use random effects modeling to decompose the variance of trust in the police into three parts: between respondents, within countries over time, and between countries (Fairbrother 2014). We estimate three-level hierarchical linear models to account for this data structure where individuals are nested in country-waves, which are nested in countries (Schmidt-Catran and Fairbrother 2016). For each time-varying country variable, we include a demeaned version and its mean, obtained through Lüdecke et al. (2020). The demeaned variables result in within effects (WE), which are based purely on variance within countries over time. WE thereby offer the huge benefit of controlling for all national characteristics that are practically time-constant, such as regime types or histories. The mean variables yield between effects (BE), which are based only on time-stable differences across countries (Fairbrother 2014). To get interpretable estimates for the WE, we do not add wave dummies to our model (Kropko and Kubinec 2020). We use the R lmer command from Bates et al. (2015) to estimate our models and the packages of Lüdecke (2019) to plot the results. 
 
 For the cross-level interaction between national police numbers and individual time since migration, we employ the estimator developed by Giesselmann and Schmidt-Catran (2019). That is, we add two ancillary interaction terms: the interaction of demeaned police numbers with mean time since migration, and the interaction of mean police numbers with time since migration. These additional interaction terms absorb all potential between country variance that could plague the WE interaction. In this way, the main interaction of interest (demeaned police numbers and time since migration) provides a genuine within estimator. For all cross-level interactions, we add random slopes for the individual-level moderator (Heisig and Schaeffer 2019).
 
-#### Sample of analysis 
+### Sample of analysis
 
 Our analysis includes all members of the European Union or the European Free Trade Association that were part of the European Social Survey between waves 3 to 9. Since the ESS does not oversample immigrants, some countries include rather small numbers of respondents. This means that only a few individuals drive the average trust values in these cases. For example, there are only nine immigrants in Poland in the eighth ESS wave after list-wise deletion. One might doubt whether such a small number of individuals can capture national levels in immigrant trust in the police well. To lower the impact of single, potentially idiosyncratic, individuals, we drop country-waves that exhibit fewer than 50 interviews (after list-wise deletion). This results in 19,147 immigrants observed in 110 country-waves from 22 different countries. However, keeping those respondents in the data or removing country-waves with less than 100 observations does not change our conclusions. For the final list of respondents and countries, see Table 1. Table 2 shows descriptive statistics averaged over countries and waves. 
 
-#### Results 
+## Results
 
-#### Descriptive overview on immigrants’ trust and police force size 
+### Descriptive overview on immigrants’ trust and police force size
 
 Immigrants’ trust levels in the police in Europe vary considerably by country, as Figure 1 shows. On average, immigrants trust the police most in Finland, with a mean of 7.8 out of 10, and least in Lithuania, with a mean of merely 4.7. As a general pattern, immigrants in countries in Northern or Central Europe, such as Finland, Denmark, or Switzerland, tend to have more trust in police, while immigrants in countries in Southern or Eastern Europe, for example Lithuania, Latvia, or Greece, tend to have lower trust in police. This correlates strongly negatively with the national size of the police (r = −0.69). As an example, Finland, where immigrants trust the police most, has the smallest police force in our data, with about 147 officers per 100,000 inhabitants. This mirrors findings based on the overall populations in Europe (Nägel and Vera 2021) and indicates that, on average, immigrants residing in countries with fewer police have higher levels of trust in the police. 
 
-Table 1. Number of observations <u>per</u> country and wave. 
+**Table 1.** Number of observations per country and wave.
 
 |||||Ess wave||||
 |---|---|---|---|---|---|---|---|
@@ -125,7 +125,7 @@ Interestingly, this does not reflect the trends in police numbers over time, whi
 
 In short, descriptive findings suggest that, on the one hand, more police strongly correlates with low levels of trust among immigrants. On the other hand, police force size is rather time-invariant for most countries in the period of investigation, while trust in the police tends to have grown over time. Next, we try to explain these descriptive findings using random effects models. 
 
-Table 2. Global descriptives. 
+**Table 2.** Global descriptives.
 
 ||Mean|Standard<br>deviation|Min|Max|
 |---|---|---|---|---|
@@ -166,33 +166,33 @@ Table 2. Global descriptives.
 |Gender|1.54|0.5|1|2|
 |Age|47.01|16.97|15|114|
 
-#### Random effects models 
+### Random effects models
 
 The null model reveals that, while most variation is on the individual level, there is also some cross-national variation in immigrants’ trust in the police. About ten percent of the total variance of police trust lies between countries, while about 88 percent is on the individual level. In comparison, immigrants’ average trust in the police in a country is rather stable over time, with just over two percent of the total variance of trust being on the country-year level. While such patterns are not uncommon in longitudinal cross-national studies on public attitudes (Czymara 2021), this is particularly interesting as we cover a time span over 17 years, including several external shocks, such as the global financial crisis of 2008 or the refugee influx in 2015. Moreover, it is worth noting that even little changes in trust over time can have an impact on public opinion (Mitchell 2021). 
 
 ![Figure 1](figures/Czymara_2023_All-cops-are-trusted/figure-1.png)
 
-Figure 1. Cross-sectional correlation between immigrants’ trust in police and police size. 
+**Figure 1.** Cross-sectional correlation between immigrants’ trust in police and police size.
 
 We argued that experiences in migrants’ origin countries are important as frames of reference and the larger the differences between institutions in origin and destination countries are, the stronger the effect on trust should be. However, as such reference frames tend to fade with time, this effect should be particularly strong for those who migrated recently. Figure 4 shows exactly that (also see the second column of Table 3). Recent immigrants (black line) who experienced strong institutional improvement though their migration have a predicted trust value of above 8. In contrast, those who recently migrated to a country that is performing worse regarding rule of law than the origin country hold predicted values of less than 7. Predicted trust levels of those who migrated a long time ago, though, are independent of institutional improvement (flat grey line). The difference in slopes between both lines is clearly statistically significant (p < 0.001). The empirical results strongly support both the Institutional Improvement-Hypothesis as well as the Fading Reference-Hypothesis. Strikingly, predicted trust values of those who migrated long ago are even lower than the trust values of those who moved to a country with less rule of law than the origin country. To explain this finding, we turn to the effects of discrimination. 
 
 ![Figure 2](figures/Czymara_2023_All-cops-are-trusted/figure-2.png)
 
-Figure 2. Time trends in immigrants’ trust in the police in Europe. 
+**Figure 2.** Time trends in immigrants’ trust in the police in Europe.
 
-As we see in Figure 5, immigrants who report belonging to a discriminated-against group in their host country generally trust the police less (also see the third column of Table 3). While this does not unambiguously follow from the analysis, it seems that those who are generally more likely to be discriminated against are also more likely to be discriminated against by the police (Tyler 2005; Weitzer and Tuch 2005). However, Figure 5 also shows that the effect of discrimination on trust is stronger for those who immigrated a long time ago (grey) than for those who have migrated recently (black). For those who have immigrated within the last year, the effect of discrimination is −0.5 (p < 0.001). For those who immigrated more than 20 years ago, the effect of discrimination amounts to −0.9 (p < 0.001). This difference is statistically significant (p = 0.013). Put differently, those who have lived in a country for a long time and report belonging to a discriminatedagainst group trust the police least. A possible explanation of this result is that those who have stayed for a long time in a country have had more time to accumulate negative experiences with the police. As a result, they might show particularly low levels of trust. As an alternative test of this idea, we estimated the effect of being an ethnic minority member conditional on time since migration (see the last column of Table 3). One might think that belonging to an ethnic minority and belonging to a discriminated-against group should largely overlap. Interestingly, however, the correlation between both variables is only modest (r = 0.28). This being said, we see a similar picture regarding police trust: ethnic minority members trust the police less when they have stayed in the host country longer (notably even though recently migrated ethnic minority members trust the police more than non-minority members, as the main effect of the minority variable in Table 3 shows). The interaction of time since migration and being discriminated against is just as large as the interaction of time since migration and being a minority member (about −0.10).<sup>7</sup> This is in line with our Discrimination Accumulation-Hypothesis. 
+As we see in Figure 5, immigrants who report belonging to a discriminated-against group in their host country generally trust the police less (also see the third column of Table 3). While this does not unambiguously follow from the analysis, it seems that those who are generally more likely to be discriminated against are also more likely to be discriminated against by the police (Tyler 2005; Weitzer and Tuch 2005). However, Figure 5 also shows that the effect of discrimination on trust is stronger for those who immigrated a long time ago (grey) than for those who have migrated recently (black). For those who have immigrated within the last year, the effect of discrimination is −0.5 (p < 0.001). For those who immigrated more than 20 years ago, the effect of discrimination amounts to −0.9 (p < 0.001). This difference is statistically significant (p = 0.013). Put differently, those who have lived in a country for a long time and report belonging to a discriminatedagainst group trust the police least. A possible explanation of this result is that those who have stayed for a long time in a country have had more time to accumulate negative experiences with the police. As a result, they might show particularly low levels of trust. As an alternative test of this idea, we estimated the effect of being an ethnic minority member conditional on time since migration (see the last column of Table 3). One might think that belonging to an ethnic minority and belonging to a discriminated-against group should largely overlap. Interestingly, however, the correlation between both variables is only modest (r = 0.28). This being said, we see a similar picture regarding police trust: ethnic minority members trust the police less when they have stayed in the host country longer (notably even though recently migrated ethnic minority members trust the police more than non-minority members, as the main effect of the minority variable in Table 3 shows). The interaction of time since migration and being discriminated against is just as large as the interaction of time since migration and being a minority member (about −0.10).[^7] This is in line with our Discrimination Accumulation-Hypothesis. 
 
 ![Figure 3](figures/Czymara_2023_All-cops-are-trusted/figure-3.png)
 
-Figure 3. Time trends in police size in Europe. 
+**Figure 3.** Time trends in police size in Europe.
 
 ![Figure 4](figures/Czymara_2023_All-cops-are-trusted/figure-4.png)
 
-Figure 4. Effect of institutional improvement conditional on time since migration. 
+**Figure 4.** Effect of institutional improvement conditional on time since migration.
 
 The evidence so far points to two processes that shape immigrants’ trust: references to conditions in origin countries and potential discrimination experiences. The former leads new immigrants to hold a very positive view of the police of their new host country, especially if they have experienced institutional improvement. However, this positive effect fades over time, as the origin reference becomes less relevant. Simultaneously, the more time immigrants have spent in a country, the more discrimination experiences they can have accumulated. Hence, the effects of discrimination become stronger for long-term immigrants. A potential explanation for this finding is that opportunities for negative encounters with police become more likely with time since migration. To test this idea, we now turn to the effects on the country level. 
 
-Table 3. Individual-level predictors of immigrants’ trust in the police conditional on time since migration. 
+**Table 3.** Individual-level predictors of immigrants’ trust in the police conditional on time since migration.
 
 |Variables|Institutional<br>Improvement<br>Estimates|Discrimination<br>experience<br>Estimates|Being ethnic<br>minority<br>Estimates|
 |---|---|---|---|
@@ -226,11 +226,11 @@ The second model of Table 4 adds the country-level control variables rule of law
 
 ![Figure 5](figures/Czymara_2023_All-cops-are-trusted/figure-5.png)
 
-Figure 5. Discrimination effect conditional on time since migration. 
+**Figure 5.** Discrimination effect conditional on time since migration.
 
 Finally, we hypothesized that the size of the national police force has a stronger effect on immigrants who came to a country a long time ago because negative contact with the police in the host country is more likely. However, the results are ambiguous. As the left panel of Figure 6 shows, the WE of the police force size effect is slightly negative for those who migrated recently (negative slope of the black line), whereas it is almost zero for those who migrated a long time ago (flat light grey line). This is 
 
-Table 4. Police force size and immigrants’ trust in the <u>police.</u> 
+**Table 4.** Police force size and immigrants’ trust in the police.
 
 |Variables|Police size<br>Estimates|Country<br>controls<br>Estimates|Individual<br>controls<br>Estimates|Interaction<br>Estimates|
 |---|---|---|---|---|
@@ -258,13 +258,13 @@ Table 4. Police force size and immigrants’ trust in the <u>police.</u>
 
 *p < 0.05; **p < 0.01; *** p < 0.001. 
 
-the opposite of what we theoretically predicted, but the difference in the slopes between the two lines is not statistically significant (p = 0.384).<sup>8</sup> Since our results indicate that long-term differences are more important than short-term changes, the right panel of Figure 6 plots the interaction of the BE of police force size and time since migration. Here we see that the association of police size and trust is negative for those who have migrated recently as well as for those who migrated more than 20 years ago. However, the size of the BE again does not depend on the time since migration, as the two lines are practically parallel. Put differently, the BE interaction is not statistically significant (p = 0.308). Thus, the results refute our Police Force Size Interaction Effect-Hypothesis. Yet, the model predicts the lowest level of trust in the police for immigrants who have stayed in a country with a large police force for a long time. A hypothetical immigrant, who came over 20 years ago to a country with 600 police officers per 100,000 inhabitants (which roughly corresponds to Cyprus), holds a predicted trust value of less than 5 out of 10. In contrast, an immigrant who came to a country with 150 police officers per 100,000 (corresponding to Finland) in the past year, but who is otherwise identical, has a predicted value of more than 8. This is a remarkable difference, corresponding to more than one standard deviation of the outcome. However, it is not significantly higher than the sum of the time since migration effect and the police size BE. 
+the opposite of what we theoretically predicted, but the difference in the slopes between the two lines is not statistically significant (p = 0.384).[^8] Since our results indicate that long-term differences are more important than short-term changes, the right panel of Figure 6 plots the interaction of the BE of police force size and time since migration. Here we see that the association of police size and trust is negative for those who have migrated recently as well as for those who migrated more than 20 years ago. However, the size of the BE again does not depend on the time since migration, as the two lines are practically parallel. Put differently, the BE interaction is not statistically significant (p = 0.308). Thus, the results refute our Police Force Size Interaction Effect-Hypothesis. Yet, the model predicts the lowest level of trust in the police for immigrants who have stayed in a country with a large police force for a long time. A hypothetical immigrant, who came over 20 years ago to a country with 600 police officers per 100,000 inhabitants (which roughly corresponds to Cyprus), holds a predicted trust value of less than 5 out of 10. In contrast, an immigrant who came to a country with 150 police officers per 100,000 (corresponding to Finland) in the past year, but who is otherwise identical, has a predicted value of more than 8. This is a remarkable difference, corresponding to more than one standard deviation of the outcome. However, it is not significantly higher than the sum of the time since migration effect and the police size BE. 
 
 ![Figure 6](figures/Czymara_2023_All-cops-are-trusted/figure-6.png)
 
-Figure 6. WE and BE of police size conditional on time since migration. 
+**Figure 6.** WE and BE of police size conditional on time since migration.
 
-#### Conclusion 
+## Conclusion
 
 Our results provide support for both the cultural and experiential explanations of trust in the police. First, the analysis suggests immigration initially leads immigrants to trust the police in host countries more. This is especially true if they have experienced institutional improvement (i.e. came from a country where rule of law was lower). References to a more malfunctioning justice system seem, in many cases, to be the reason for more positive attitudes of immigrants compared to those of natives (Röder and Mühlau 
 
@@ -276,61 +276,43 @@ The fact that the police force size BE does not depend on individual migration s
 
 Since trust is a valuable thing that can assist the police in their jobs and prompt vulnerable groups to seek help when they have been the victims of crime, we see the results of our analysis as a missed opportunity. Recent research by Schnaudt, Hahn, and Heppner (2021) suggests that individuals’ institutional trust is directed at the parts of the state that are charged with enacting regulations (i.e. the police). In a similar vein, our findings suggest that if countries wish to increase trust in the police, it would appear that the strategy of increasing institutional capacity by hiring more police might serve to have the opposite effect. In contrast, high levels of trust in the police should instead be preserved among new immigrants and restored amongst those who have lived in their host countries for a long time. One way to reduce the discrimination experiences of immigrants should be to refine procedural justice practices.
 
-#### Notes 
-
-1. This is likely because many immigrants, especially those who have recently migrated and those from non-Western countries, are members of ethnic minority groups. However, there are of course non-immigrant ethnic minority groups in Europe, for example the Roma, whose trust in the police is important. 
-
-2. We dropped the first two ESS waves because the Rule of Law index is only available from 2005 on. 
-
-3. We use the following editions: round 3: 3.7; round 4: 4.5; round 5: 3.4; round 6: 2.4; round 7: 2.2; round 8: 2.2; round 9: 3.1 
-
-4. [https://freedomhouse.org/reports/freedom-world/freedom-world-research-methodology](https://freedomhouse.org/reports/freedom-world/freedom-world-research-methodology) 
-
-5. An alternative would be the Corruption Perception Index (CPI), which is used by, for example, Nägel and Vera (2021). However, we explicitly chose the Rule of Law measure because, in contrast to the CPI, it is quite close to the concept of procedural justice, as its four components are directly connected to policing and the justice system. 
-
-6. Code is available at [https://doi.org/10.17605/OSF.IO/BWXEA](https://doi.org/10.17605/OSF.IO/BWXEA) 
-
-7. Note that estimating the effects of discrimination and minority status in the same model might lead to overcontrol bias. As the correlation between both variables is not very large, results are very similar when we exclude the respective other variable from the model (discrimination interaction = −0.1, p = 0.012; minority interaction = −0.12, p = 0.001). 
-
-8. As an alternative test, we re-ran the models including natives as well as firstand second-generation immigrants. These results replicate Röder and Mühlau (2012): first-generation immigrants trust the police more than natives, second-generation immigrants trust the police less than natives (both with p < 0.01). However, there is no statistically significant interaction between immigrant status and national police force size. 
-
-#### Acknowledgements 
+## Acknowledgements
 
 Earlier versions of the paper were presented at the 2021 meeting of the European Consortium for Sociological Research, the IAB-ECSR Interdisciplinary Conference “Refugee Migration and Integration Revisited: Lessons from the Recent Past”, the Research Seminar at Umeå University, and the Colloquium Empirical Social Research at the University of Konstanz. We thank all discussants and the anonymous reviewers for their very helpful comments and feedback, and Subin Chang for proofreading. 
 
-#### Disclosure statement 
+## Conflict of interest
 
 No potential conflict of interest was reported by the author(s). 
 
-#### References 
+## References
 
-- Bates, Douglas, Martin Mächler, Ben Bolker, and Steve Walker. 2015. “Fitting Linear Mixed-Effects Models Using {lme4}.” Journal of Statistical Software 67 (1): 1–48. [doi:10.18637/jss.v067.i01.](https://doi.org/10.18637/jss.v067.i01) 
+- Bates, Douglas, Martin Mächler, Ben Bolker, and Steve Walker. 2015. “Fitting Linear Mixed-Effects Models Using {lme4}.” Journal of Statistical Software 67 (1): 1–48. [doi:10.18637/jss.v067.i01](https://doi.org/10.18637/jss.v067.i01). 
 
-- Bell, Andrew, Malcolm Fairbrother, and Kelvyn Jones. 2019. “Fixed and Random Effects Models: Making an Informed Choice.” Quality and Quantity 53 (2): 1051–1074. [doi:10.1007/s11135-018-0802-x.](https://doi.org/10.1007/s11135-018-0802-x) 
+- Bell, Andrew, Malcolm Fairbrother, and Kelvyn Jones. 2019. “Fixed and Random Effects Models: Making an Informed Choice.” Quality and Quantity 53 (2): 1051–1074. [doi:10.1007/s11135-018-0802-x](https://doi.org/10.1007/s11135-018-0802-x). 
 
 - Bradford, Ben, and Jonathan Jackson. 2018. “Police Legitimacy among Immigrants in Europe: Institutional Frames and Group Position.” European Journal of Criminology 15 (5): 567–588. 
 
 - Cimentada, Jorge. 2019. Download Data from the European Social Survey on the Fly. 
 
-- Czymara, Christian S. 2021. “Attitudes Toward Refugees in Contemporary Europe: A Longitudinal Perspective on Cross-National Differences.” Social Forces 99 (3): [1306–1333. doi:10.1093/sf/soaa055.](https://doi.org/10.1093/sf/soaa055) 
+- Czymara, Christian S. 2021. “Attitudes Toward Refugees in Contemporary Europe: A Longitudinal Perspective on Cross-National Differences.” Social Forces 99 (3): 1306–1333. [doi:10.1093/sf/soaa055](https://doi.org/10.1093/sf/soaa055). 
 
-- Czymara, Christian S., and Marcus Eisentraut. 2020. “A Threat to the Occident ? Comparing Human Values of Muslim Immigrants, Christian, and Non-Religious Natives in Western Europe.” Frontiers in Sociology 5: 1–15. [doi:10.3389/fsoc.2020. 538926.](https://doi.org/10.3389/fsoc.2020.538926) 
+- Czymara, Christian S., and Marcus Eisentraut. 2020. “A Threat to the Occident ? Comparing Human Values of Muslim Immigrants, Christian, and Non-Religious Natives in Western Europe.” Frontiers in Sociology 5: 1–15. [doi:10.3389/fsoc.2020.538926](https://doi.org/10.3389/fsoc.2020.538926). 
 
-- Dahlberg, Stefan, and Jonas Linde. 2018. “Socialization or Experience? Institutional Trust and Satisfaction with Democracy among Emigrants in Different Institutional Settings.” Journal of Politics 80 (4): [1389–1393. doi:10.1086/698661.](https://doi.org/10.1086/698661) 
+- Dahlberg, Stefan, and Jonas Linde. 2018. “Socialization or Experience? Institutional Trust and Satisfaction with Democracy among Emigrants in Different Institutional Settings.” Journal of Politics 80 (4): 1389–1393. [doi:10.1086/698661](https://doi.org/10.1086/698661). 
 
-- Diehl, Claudia, Elisabeth Liebau, and Peter Mühlau. 2021. “How Often Have You Felt Disadvantaged? Explaining Perceived Discrimination.” KZfSS Kölner Zeitschrift Für Soziologie Und Sozialpsychologie 73 [(1): 1–24. doi:10.1007/s11577-021-00738-y.](https://doi.org/10.1007/s11577-021-00738-y) 
+- Diehl, Claudia, Elisabeth Liebau, and Peter Mühlau. 2021. “How Often Have You Felt Disadvantaged? Explaining Perceived Discrimination.” KZfSS Kölner Zeitschrift Für Soziologie Und Sozialpsychologie 73 (1): 1–24. [doi:10.1007/s11577-021-00738-y](https://doi.org/10.1007/s11577-021-00738-y). 
 
 - Dinesen, Peter Thisted. 2012. “Does Generalized (Dis)Trust Travel? Examining the Impact of Cultural Heritage and Destination-Country Environment on Trust of Immigrants.” Psychology 33 (4): 495–511. 
 
-- Fairbrother, Malcolm. 2014. “Two Multilevel Modeling Techniques for Analyzing Comparative Longitudinal Survey Datasets.” Political Science Research and Methods 2 (1): 119–140. [doi:10.1017/psrm.2013.24.](https://doi.org/10.1017/psrm.2013.24) 
+- Fairbrother, Malcolm. 2014. “Two Multilevel Modeling Techniques for Analyzing Comparative Longitudinal Survey Datasets.” Political Science Research and Methods 2 (1): 119–140. [doi:10.1017/psrm.2013.24](https://doi.org/10.1017/psrm.2013.24). 
 
-- Giesselmann, Marco, and Alexander W. Schmidt-Catran. 2019. “Getting the within Estimator of Cross-Level Interactions in Multilevel Models with Pooled CrossSections: Why Country Dummies (Sometimes) Do Not Do the Job.” Sociological Methodology 49 (1): 190–219. [doi:10.1177/0081175018809150.](https://doi.org/10.1177/0081175018809150) 
+- Giesselmann, Marco, and Alexander W. Schmidt-Catran. 2019. “Getting the within Estimator of Cross-Level Interactions in Multilevel Models with Pooled CrossSections: Why Country Dummies (Sometimes) Do Not Do the Job.” Sociological Methodology 49 (1): 190–219. [doi:10.1177/0081175018809150](https://doi.org/10.1177/0081175018809150). 
 
-- Heisig, Jan Paul, and Merlin Schaeffer. 2019. “Why You Should Always Include a Random Slope for the Lower-Level Variable Involved in a Cross-Level Interaction.” European Sociological Review 52 (2): 258–279. [doi:10.1093/esr/jcy053.](https://doi.org/10.1093/esr/jcy053) 
+- Heisig, Jan Paul, and Merlin Schaeffer. 2019. “Why You Should Always Include a Random Slope for the Lower-Level Variable Involved in a Cross-Level Interaction.” European Sociological Review 52 (2): 258–279. [doi:10.1093/esr/jcy053](https://doi.org/10.1093/esr/jcy053). 
 
 - Just, Aida, and Christopher J. Anderson. 2015. “Dual Allegiances? Immigrants’ Attitudes Toward Immigration.” The Journal of Politics 77 (1): 188–201. 
 
-- Kääriäinen, Juha Tapio. 2007. “Trust in the Police in 16 European Countries: A Multilevel Analysis.” European Journal of Criminology 4 (4): 409–435. [doi:10.1177/ 1477370807080720.](https://doi.org/10.1177/1477370807080720) 
+- Kääriäinen, Juha Tapio. 2007. “Trust in the Police in 16 European Countries: A Multilevel Analysis.” European Journal of Criminology 4 (4): 409–435. [doi:10.1177/1477370807080720](https://doi.org/10.1177/1477370807080720). 
 
 - Kääriäinen, J. 2016. “Why Trust in the Police Varies Between European Countries.” European Law Enforcement Research Bulletin 1: 91–100. 
 
@@ -340,27 +322,27 @@ No potential conflict of interest was reported by the author(s).
 
 - Lahti, Leo, Janne Huovari, Markus Kainu, and Przemyslaw Biecek. 2017. Eurostat R Package. Vol. 9. 
 
-- Lee, Yong Jei, John E. Eck, and Nicholas Corsaro. 2016. “Conclusions from the History of Research into the Effects of Police Force Size on Crime—1968 through 2013: A Historical Systematic Review.” Journal of Experimental Criminology 12: 431–451. [doi:10.1007/s11292-016-9269-8.](https://doi.org/10.1007/s11292-016-9269-8) 
+- Lee, Yong Jei, John E. Eck, and Nicholas Corsaro. 2016. “Conclusions from the History of Research into the Effects of Police Force Size on Crime—1968 through 2013: A Historical Systematic Review.” Journal of Experimental Criminology 12: 431–451. [doi:10.1007/s11292-016-9269-8](https://doi.org/10.1007/s11292-016-9269-8). 
 
 - Lüdecke, Daniel. 2019. SjPlot: Data Visualization for Statistics in Social Science. 
 
-- Lüdecke, Daniel, Mattan S. Ben-Shachar, Indrajeet Patil, and Dominique Makowski. 2020. “Parameters: Extracting, Computing and Exploring the Parameters of Statistical Models Using R.” Journal of Open Source Software 5 (53): 2445. [doi:10. 21105/joss.02445.](https://doi.org/10.21105/joss.02445) 
+- Lüdecke, Daniel, Mattan S. Ben-Shachar, Indrajeet Patil, and Dominique Makowski. 2020. “Parameters: Extracting, Computing and Exploring the Parameters of Statistical Models Using R.” Journal of Open Source Software 5 (53): 2445. [doi:10.21105/joss.02445](https://doi.org/10.21105/joss.02445). 
 
-- Mewes, Jan, Malcolm Fairbrother, Giuseppe Nicola Giordano, Cary Wu, and Rima Wilkes. 2021. “Experiences Matter: A Longitudinal Study of Individual-Level Sources of Declining Social Trust in the United States.” Social Science Research 95: [1–14. doi:10.1016/j.ssresearch.2021.102537.](https://doi.org/doi:10.1016/j.ssresearch.2021.102537) 
+- Mewes, Jan, Malcolm Fairbrother, Giuseppe Nicola Giordano, Cary Wu, and Rima Wilkes. 2021. “Experiences Matter: A Longitudinal Study of Individual-Level Sources of Declining Social Trust in the United States.” Social Science Research 95: 1–14. [doi:10.1016/j.ssresearch.2021.102537](https://doi.org/10.1016/j.ssresearch.2021.102537). 
 
-- Mishler, William, and Richard Rose. 2001. “What Are the Origins of Political Trust? Testing Institutional and Cultural Theories in Post-Communist Societies.” Comparative Political Studies 34 [(1): 30–62. doi:10.1177/0010414001034001002.](https://doi.org/10.1177/0010414001034001002) 
+- Mishler, William, and Richard Rose. 2001. “What Are the Origins of Political Trust? Testing Institutional and Cultural Theories in Post-Communist Societies.” Comparative Political Studies 34 (1): 30–62. [doi:10.1177/0010414001034001002](https://doi.org/10.1177/0010414001034001002). 
 
-- Mitchell, Jeffrey. 2021. “Social Trust and Anti-Immigrant Attitudes in Europe: A Longitudinal Multi-Level Analysis.” Frontiers in Sociology 6: 1–11. [doi:10.3389/fsoc. 2021.604884.](https://doi.org/doi:10.3389/fsoc.2021.604884) 
+- Mitchell, Jeffrey. 2021. “Social Trust and Anti-Immigrant Attitudes in Europe: A Longitudinal Multi-Level Analysis.” Frontiers in Sociology 6: 1–11. [doi:10.3389/fsoc.2021.604884](https://doi.org/10.3389/fsoc.2021.604884). 
 
 - Nägel, Christof, and Mark Lutter. 2021. “The 2017 French Riots and Trust in the Police: A Quasi-Experimental Approach.” European Journal of Criminology, 1–22. 
 
-- Nägel, Christof, and Antonio Vera. 2021. “More Cops, Less Trust? Disentangling the Relationship Between Police Numbers and Trust in the Police in the European Union.” Policing: A Journal of Policy and Practice 15 (2): 939–949. [doi:10.1093/ police/paaa098.](https://doi.org/10.1093/police/paaa098) 
+- Nägel, Christof, and Antonio Vera. 2021. “More Cops, Less Trust? Disentangling the Relationship Between Police Numbers and Trust in the Police in the European Union.” Policing: A Journal of Policy and Practice 15 (2): 939–949. [doi:10.1093/police/paaa098](https://doi.org/10.1093/police/paaa098). 
 
-- Pierson, Emma, Camelia Simoiu, Jan Overgoor, Sam Corbett-Davies, Daniel Jenson, Amy Shoemaker, Vignesh Ramachandran, et al. 2020. “A Large-Scale Analysis of Racial Disparities in Police Stops Across the United States.” Nature Human [Behaviour 4 (7): 736–745. doi:10.1038/s41562-020-0858-1.](https://doi.org/10.1038/s41562-020-0858-1) 
+- Pierson, Emma, Camelia Simoiu, Jan Overgoor, Sam Corbett-Davies, Daniel Jenson, Amy Shoemaker, Vignesh Ramachandran, et al. 2020. “A Large-Scale Analysis of Racial Disparities in Police Stops Across the United States.” Nature Human Behaviour 4 (7): 736–745. [doi:10.1038/s41562-020-0858-1](https://doi.org/10.1038/s41562-020-0858-1). 
 
-- Resh, Nura. 2018. “Sense of Justice in School and Social and Institutional Trust.” Comparative Sociology 17 (3-4): 369–385. Brill Academic Publishers. [doi:10.1163/ 15691330-12341465.](https://doi.org/10.1163/15691330-12341465) 
+- Resh, Nura. 2018. “Sense of Justice in School and Social and Institutional Trust.” Comparative Sociology 17 (3-4): 369–385. Brill Academic Publishers. [doi:10.1163/15691330-12341465](https://doi.org/10.1163/15691330-12341465). 
 
-- Röder, Antje, and Peter Mühlau. 2012. “What Determines the Trust of Immigrants in Criminal Justice Institutions in Europe?” European Journal of Criminology 9 (4): 370–387. [doi:10.1177/1477370812447265.](https://doi.org/10.1177/1477370812447265) 
+- Röder, Antje, and Peter Mühlau. 2012. “What Determines the Trust of Immigrants in Criminal Justice Institutions in Europe?” European Journal of Criminology 9 (4): 370–387. [doi:10.1177/1477370812447265](https://doi.org/10.1177/1477370812447265). 
 
 - Rothstein, Bo, and Dietlind Stolle. 2008. “The State and Social Capital: An Institutional Theory of Generalized Trust.” Comparative Politics 40 (4): 441–459. 
 
@@ -368,20 +350,36 @@ No potential conflict of interest was reported by the author(s).
 
 - Schaap, D. 2020. “Citizens’ Trust in the Police and Police Trust-Building Strategies.” European Law Enforcement Research Bulletin 19: 27–37. 
 
-- Schmidt-Catran, Alexander W., and Malcolm Fairbrother. 2016. “The Random Effects in Multilevel Models: Getting Them Wrong and Getting Them Right.” European Sociological Review 32 [(1): 23–38. doi:10.1093/esr/jcv090.](https://doi.org/10.1093/esr/jcv090) 
+- Schmidt-Catran, Alexander W., and Malcolm Fairbrother. 2016. “The Random Effects in Multilevel Models: Getting Them Wrong and Getting Them Right.” European Sociological Review 32 (1): 23–38. [doi:10.1093/esr/jcv090](https://doi.org/10.1093/esr/jcv090). 
 
-- Schnaudt, Christian, Caroline Hahn, and Elias Heppner. 2021. “Distributive and Procedural Justice and Political Trust in Europe.” Frontiers in Political Science 3: 1– [18. doi:10.3389/fpos.2021.642232.](https://doi.org/doi:10.3389/fpos.2021.642232) 
+- Schnaudt, Christian, Caroline Hahn, and Elias Heppner. 2021. “Distributive and Procedural Justice and Political Trust in Europe.” Frontiers in Political Science 3: 1– 18. [doi:10.3389/fpos.2021.642232](https://doi.org/10.3389/fpos.2021.642232). 
 
 - Superti, Chiara, and Noam Gidron. 2021. “Too Old to Forget: The Dynamics of Political Trust among Immigrants.” Political Studies. 
 
-- Tyler, Tom R. 2005. “Policing in Black and White: Ethnic Group Differences in Trust and Confidence in the Police.” Police Quarterly 8 (3): 322–342. [doi:10.1177/ 1098611104271105.](https://doi.org/10.1177/1098611104271105) 
+- Tyler, Tom R. 2005. “Policing in Black and White: Ethnic Group Differences in Trust and Confidence in the Police.” Police Quarterly 8 (3): 322–342. [doi:10.1177/1098611104271105](https://doi.org/10.1177/1098611104271105). 
 
 - Van Mol, C., and H. de Valk. 2016. “Migration and Immigrants in Europe: A Historical and Demographic Perspective.” In Integration Processes and Policies in Europe. IMISCOE Research Series, edited by B. Garcés-Mascareñas, and R. Penninx, 31–66. Cham: Springer. 
 
-- Weitzer, Ronald, and Steven A. Tuch. 2005. “Determinants of Public Satisfaction with the Police.” Police Quarterly [8 (3): 279–297. doi:10.1177/1098611104271106.](https://doi.org/10.1177/1098611104271106) 
+- Weitzer, Ronald, and Steven A. Tuch. 2005. “Determinants of Public Satisfaction with the Police.” Police Quarterly 8 (3): 279–297. [doi:10.1177/1098611104271106](https://doi.org/10.1177/1098611104271106). 
 
-- Yeager, David S, Valerie Purdie-Vaughns, Sophia Yang Hooper, and Geoffrey L Cohen. 2017. “Loss of Institutional Trust Among Racial and Ethnic Minority Adolescents: A Consequence of Procedural Injustice and a Cause of Life-Span Outcomes.” Child Development 88 [(2): 658–676. doi:10.1111/cdev.12697.](https://doi.org/10.1111/cdev.12697) 
+- Yeager, David S, Valerie Purdie-Vaughns, Sophia Yang Hooper, and Geoffrey L Cohen. 2017. “Loss of Institutional Trust Among Racial and Ethnic Minority Adolescents: A Consequence of Procedural Injustice and a Cause of Life-Span Outcomes.” Child Development 88 (2): 658–676. [doi:10.1111/cdev.12697](https://doi.org/10.1111/cdev.12697). 
 
-- Ziller, Conrad. 2017. “Equal Treatment Regulations and Ethnic Minority Social Trust.” European Sociological Review 33 (4): 563–575. [doi:10.1093/esr/jcx059.](https://doi.org/10.1093/esr/jcx059) 
+- Ziller, Conrad. 2017. “Equal Treatment Regulations and Ethnic Minority Social Trust.” European Sociological Review 33 (4): 563–575. [doi:10.1093/esr/jcx059](https://doi.org/10.1093/esr/jcx059). 
 
-- Ziller, Conrad, and Christoph Spörlein. 2020. “Residential Segregation and Social Trust of Immigrants and Natives: Evidence from the Netherlands.” Frontiers in Sociology 5: [1–13. doi:10.3389/fsoc.2020.00045.](https://doi.org/doi:10.3389/fsoc.2020.00045)
+- Ziller, Conrad, and Christoph Spörlein. 2020. “Residential Segregation and Social Trust of Immigrants and Natives: Evidence from the Netherlands.” Frontiers in Sociology 5: 1–13. [doi:10.3389/fsoc.2020.00045](https://doi.org/10.3389/fsoc.2020.00045).
+
+[^1]: This is likely because many immigrants, especially those who have recently migrated and those from non-Western countries, are members of ethnic minority groups. However, there are of course non-immigrant ethnic minority groups in Europe, for example the Roma, whose trust in the police is important.
+
+[^2]: We dropped the first two ESS waves because the Rule of Law index is only available from 2005 on.
+
+[^3]: We use the following editions: round 3: 3.7; round 4: 4.5; round 5: 3.4; round 6: 2.4; round 7: 2.2; round 8: 2.2; round 9: 3.1
+
+[^4]: [https://freedomhouse.org/reports/freedom-world/freedom-world-research-methodology](https://freedomhouse.org/reports/freedom-world/freedom-world-research-methodology)
+
+[^5]: An alternative would be the Corruption Perception Index (CPI), which is used by, for example, Nägel and Vera (2021). However, we explicitly chose the Rule of Law measure because, in contrast to the CPI, it is quite close to the concept of procedural justice, as its four components are directly connected to policing and the justice system.
+
+[^6]: Code is available at [https://doi.org/10.17605/OSF.IO/BWXEA](https://doi.org/10.17605/OSF.IO/BWXEA)
+
+[^7]: Note that estimating the effects of discrimination and minority status in the same model might lead to overcontrol bias. As the correlation between both variables is not very large, results are very similar when we exclude the respective other variable from the model (discrimination interaction = −0.1, p = 0.012; minority interaction = −0.12, p = 0.001).
+
+[^8]: As an alternative test, we re-ran the models including natives as well as firstand second-generation immigrants. These results replicate Röder and Mühlau (2012): first-generation immigrants trust the police more than natives, second-generation immigrants trust the police less than natives (both with p < 0.01). However, there is no statistically significant interaction between immigrant status and national police force size.

@@ -9,7 +9,6 @@ Czymara, C. S., Langenkamp, A., & Cano, T. (2021). *European Societies*, 23(S1),
 
 ---
 
-
 #### EUROPEAN SOCIETIES IN THE TIME OF THE CORONAVIRUS CRISIS 
 
 Cause for concerns: gender inequality in experiencing the COVID-19 lockdown in Germany 
@@ -22,7 +21,7 @@ COVID-19 is having a tremendous impact on gender relations, as care needs have b
 
 KEYWORDS Corona; cognitive labor; pandemic; gender; Germany; topic models 
 
-### Introduction 
+## Introduction
 
 The COVID-19 pandemic has dramatically affected Germans’ social and economic lives. To control the virus, many countries, including Germany, took severe measures like curfews, school and border closures or lockdowns. Beginning in March 2020, the German government introduced universal counter measures to slow down the spread of COVID-19, which reduced most activities and services outside the household to a minimum. There is no doubt that such measures have increased time at home with family and children while declining time in paid work for many people. But the main question is whether the transition to home-office, home-schooling and selfisolation is hurting women more than men. 
 
@@ -48,21 +47,15 @@ deciding among the options, and (4) monitoring the results’. In this study, we
 
 A key theory to explain why men tend to spend more time – thinking and doing – paid work and women unpaid work is the doing gender theory (West and Zimmerman 1987). This perspective considers that worrying and being concerned about specific activities and actions, e.g. ‘care’ or ‘money’ linked ones, is another channel through which individuals do gender in their everyday interactions, thoughts, and actions. This is because gender is constituted by ‘sex-class-specific ways of appearing, acting and feeling’ (Goffman 1977: 303) that serve to accomplish gender or to reaffirm membership into a categorical identity (i.e. sex-typed behaviors that align members to each other in social situations) (Berk 1985). The accomplishment of gender is put into practice on every-day interactions by doing specific activities, acting in directions, or feeling in ways, that are culturally scripted as feminine or masculine. Thus, by being particularly concerned about childcare women do gender, while men do gender by being particularly concerned about paid work or the economy. Therefore, we expect women to be particularly concerned about topics like childcare and social contacts, while men be more concerned about topics like paid work and the economy. 
 
-### Data 
+## Data
 
-We investigate gender differences<sup>1</sup> in personal experiences and concerns using an online survey fielded between 27 March and 26 April 2020 in Germany (i.e. the first weeks of the lockdown). The data are registered at: \[[https://doi.org/10.7802/2034](https://doi.org/10.7802/2034)\]; the underlying code is available at: \[[https://doi.org/10.17605/OSF.IO/6S7RP](https://doi.org/10.17605/OSF.IO/6S7RP)\]. The survey was advertised through a press release of the University of Frankfurt shared on the website Psychologie Heute and on official Facebook pages of German cities. Respondents were asked to report their personal situation during the lockdown in an open question introduced with: ‘Social life of many people has changed as the corona virus spreads. Here you get the opportunity to report your personal situation, your family life or your experience of being together in general.’ This resulted in 1,119 analyzable responses<sup>2</sup> with an average response length of 562 characters. As Table 1 shows, women dominate our sample with 78 percent. Importantly for our comparison, however, the relative distribution of sociodemographic characteristics is similar between genders (see Table 1). For both genders, we oversampled young and highly educated individuals: about 63 percent hold at least a university degree, and 58 percent are younger than 45. Assuming gender equality is higher among younger and more educated people, our findings should be understood as the lower bounds of potential gender differences in Germany. Moreover, we are likely to underreport, for example, financial struggles, which correlate with socioeconomic status. However, if we find a gendered impact where we would least expect it (i.e. among the younger and highly educated), effects should be even more severe among the economically deprived. 
+We investigate gender differences[^1] in personal experiences and concerns using an online survey fielded between 27 March and 26 April 2020 in Germany (i.e. the first weeks of the lockdown). The data are registered at: \[[https://doi.org/10.7802/2034](https://doi.org/10.7802/2034)\]; the underlying code is available at: \[[https://doi.org/10.17605/OSF.IO/6S7RP](https://doi.org/10.17605/OSF.IO/6S7RP)\]. The survey was advertised through a press release of the University of Frankfurt shared on the website Psychologie Heute and on official Facebook pages of German cities. Respondents were asked to report their personal situation during the lockdown in an open question introduced with: ‘Social life of many people has changed as the corona virus spreads. Here you get the opportunity to report your personal situation, your family life or your experience of being together in general.’ This resulted in 1,119 analyzable responses[^2] with an average response length of 562 characters. As Table 1 shows, women dominate our sample with 78 percent. Importantly for our comparison, however, the relative distribution of sociodemographic characteristics is similar between genders (see Table 1). For both genders, we oversampled young and highly educated individuals: about 63 percent hold at least a university degree, and 58 percent are younger than 45. Assuming gender equality is higher among younger and more educated people, our findings should be understood as the lower bounds of potential gender differences in Germany. Moreover, we are likely to underreport, for example, financial struggles, which correlate with socioeconomic status. However, if we find a gendered impact where we would least expect it (i.e. among the younger and highly educated), effects should be even more severe among the economically deprived. 
 
-### Analytic strategy 
+## Analytic strategy
 
-We used R for the analysis. We organized the open-end survey responses in a document term matrix (DTM), where each row corresponds to a respondent’s answer and each column to a term (word), with each cell 
+We used R for the analysis. We organized the open-end survey responses in a document term matrix (DTM), where each row corresponds to a respondent’s answer and each column to a term (word), with each cell counting the occurrence of each term in an answer. To reduce dimensionality, we deleted stop words, terms occurring in more than a fifth or less than 0.1 percent of all answers, non-letter characters and we stemmed terms. For these pre-processing steps, we used the quanteda package of Benoit et al. (2018). The cleaned data resulted in a DTM with 1,119 rows (usable answers) and 3,135 columns (relevant terms).
 
-> 1 We focus on differences between respondents who are male and female. 15 respondents in the overall data reported a diverse gender identity, but none of them answered the open question. 
-
-> 2 We follow the ‘structural sampling model’ (Ibáñez 1979). Therefore, the sampling was done ad hoc and intended to collect information on the experiences and meanings given to the COVID-19 lockdown by women and men. Our intention, as in Barbeta and Cano (2017: 16), ‘was not to investigate any aggregate of individual discourses, nor a population universe. The sample developed was structural in nature and aimed to represent a discursive universe linked to macro social groups.’ In our case, the social groups were women and men living in Germany during the lockdown to study gender variations in perceptions of the Corona crisis. 
-
-counting the occurrence of each term in an answer. To reduce dimensionality, we deleted stop words, terms occurring in more than a fifth or less than 0.1 percent of all answers, non-letter characters and we stemmed terms. For these pre-processing steps, we used the quanteda package of Benoit et al. (2018). The cleaned data resulted in a DTM with 1,119 rows (usable answers) and 3,135 columns (relevant terms).
-
-Table 1. Descriptive statistics. 
+**Table 1.** Descriptive statistics.
 
 |Variable|Men (n = 235)|Women (n = 884)|
 |---|---|---|
@@ -97,13 +90,13 @@ Table 2 shows the terms that are most probable within each topic. One can see th
 
 As Figure 1 shows, the most salient topic overall was Social Contact, which is perhaps not too surprising, given the nature of the lockdown. This topic has an overall probability of about 14.9 percent to occur in a comment. The topic is mainly concerned with the rapid lack of direct social contacts and the substitution with digital communication. The most probable comment of this topic, coming from a childless woman in her twenties, illustrates this well: 
 
-Other than [seeing my boyfriend], I reduced my social life to social media […] because my family and friends mostly live in another federal state, I do feel quite lonely and miss the direct contact.<sup>3</sup> 
+Other than [seeing my boyfriend], I reduced my social life to social media […] because my family and friends mostly live in another federal state, I do feel quite lonely and miss the direct contact.[^3] 
 
 Another female participant in a similar situation elaborates this point further: 
 
 It makes me sad that I cannot see my relatives. Telephone and skype is better than nothing, but it cannot replace a hug and personal contact. 
 
-Table 2. Most <u>probable terms</u> of each topic. 
+**Table 2.** Most probable terms of each topic.
 
 |Social<br>contacts|Childcare|Family|Individual<br>worries|Everyday<br>life|Society|Paid Work|Economy|
 |---|---|---|---|---|---|---|---|
@@ -111,11 +104,9 @@ Table 2. Most <u>probable terms</u> of each topic.
 |miss|together|daughter|positive|find|old|social|strong|
 |alone|social|parents|spend|son|corona|suffering|social|
 
-3 All translations by the authors. 
-
 ![Figure 1](figures/Czymara_2021_Cause-for-concerns/figure-1.png)
 
-Figure 1. Overall probabilities of topics. 
+**Figure 1.** Overall probabilities of topics.
 
 Most respondents report similar struggles and the theme of missing social contacts is central in most narratives. However, some highlight positive changes in their social life as well. For instance, a young woman living with her partner states: ‘[…] At home I spend much more time with my partner, which is very nice!’ and a young female student states: ‘Since the crisis, I enjoy going for a walk with my boyfriend on a daily basis’. This illustrates that positive contacts within the household can be valuable resources for some and help dealing with the rapid reduction in social contacts with friends and families. Nevertheless, the lion’s share of respondents reports severe struggles and worries related to social distancing. Noticeably, none of the most probable comments in this topic come from respondents with children. 
 
@@ -139,27 +130,27 @@ That women are more worried about childcare and men about paid work is coming wi
 
 ![Figure 2](figures/Czymara_2021_Cause-for-concerns/figure-2.png)
 
-Figure 2. Gender differences in topic probabilities. 
+**Figure 2.** Gender differences in topic probabilities.
 
 Currently I have to take care of three children, one at school age, one at kindergarten age, and one baby. It is a juggling act. One has to be home-schooled, the kindergarten child wants to play, the baby still needs a lot of care. That is stress. Added to that the limitations of social contacts, which is particularly difficult for the children to deal with. The prospect that the measures will continue for a long time causes me anxiety. 
 
 The topics where we do not find gender differences are interesting, too. Women and men seem to be similarly worried about the impact of the lockdown on Society and about the Family in general. There are also no gender differences in topics Everyday Life and Individual Concerns. 
 
-### Discussion and conclusion 
+## Discussion and conclusion
 
 We analyzed the main experiences during the first weeks of the lockdown due to the COVID-19 pandemic in Germany and how these experiences differed by gender. Our results show that main concerns were social ones about contacts, childcare and family. Respondents in our study were rather optimistic about the situation during the first weeks of the lockdown, which is in line with research carried out in France, and which labeled this unexpected rise in well-being as the ‘Eye of the hurricane’ padarox (Recchi et al. 2020). Most importantly, handling childcare during the lockdown was not only highly relevant for our respondents but also more often addressed by women. In contrast, men talked more often about paid work and the economy. We interpret these results as a critical indicator of the reproduction of gender inequality in the cognitive dimension of labor during the COVID-19 pandemic in Germany, which is in tune with studies focusing on gender inequality in the physical dimension of work during the pandemic (Möhring et al. 2020; Kreyenfeld and Zinn 2020; Hank and Steinbach 2020; Alon et al. 2020a; Alon et al. 2020b; Collins et al. 2020; Andrew et al. 2020; Zhou et al. 2020). Thus, it seems that the COVID19 pandemic affects women more heavily than men at the physical level of work (e.g. women are reducing more paid work hours than men) (Collins et al. 2020). In addition, the pandemic seems to boost existing differences at the cognitive level of work further (e.g. women are more worried about childcare work while men about paid work). Both processes may lead to a widening of the gender wage gap during the recovery process (Alon et al. 2020b; Grunow and Baur 2014; Leopold et al. 2018; Pfau-Effinger and Smidt 2011). 
 
 While we believe to offer important insights, our study only shows a fraction of the overall social situation in Germany. Since our analysis mainly includes young and highly educated respondents, the differences we find should be significantly stronger among the elderly or less educated, who both tend to hold more traditional values. We also do not capture some important problems the lockdown may cause, such as increasing domestic violence, child abuse, or mental health issues. Some of these problems relate to gender (e. g. domestic violence), other might not. Finally, we are only covering the first four weeks of the lockdown, but gender inequality and social tensions linked to self-isolation might have increased in subsequent weeks. 
 
-### Acknowledgements 
+## Acknowledgements
 
 We thank Theodora Benesch for proofreading. 
 
-### Disclosure statement 
+## Conflict of interest
 
 No potential conflict of interest was reported by the author(s). 
 
-### Notes on contributors 
+## About the authors
 
 Christian S. Czymara is a postdoctoral researcher at the Department of Social Sciences, Goethe University Frankfurt. His research interests include immigration, social conflict, political communication, and political attitudes. He recently published in Social Forces, International Migration Review, and European Sociological Review. More info: www.czymara.com. 
 
@@ -167,7 +158,7 @@ Alexander Langenkamp is a PhD candidate at the Goethe University Frankfurt. His 
 
 Tomás Cano is currently postdoctoral researcher at the University of Frankfurt (Germany), affiliated to the Life Course Centre (The University of Queensland, Australia) and did his PhD at Pompeu Fabra University (Barcelona, Spain). His research focuses on the study of social stratification, gender inequality, and child development. His work has appeared in journals like Journal of Marriage and Family or European Sociological Review. More info: www.tomascano.eu. 
 
-### References 
+## References
 
 - Alon, T. M., Doepke, M., Olmstead-Rumsey, J. and Tertilt, M. (2020a) The Impact of COVID-19 on Gender Equality. Cambridge: National Bureau of Economic Research, Working Paper No. 26947. 
 
@@ -187,9 +178,9 @@ Tomás Cano is currently postdoctoral researcher at the University of Frankfurt 
 
 - Carlson, D. L., Petts, R. and Pepin, J. (2020) US’ Couples Divisions of Housework and Childcare during COVID-19 Pandemic, SocArXiv. doi:10.31235/osf.io/jy8fn. 
 
-- Craig, L. and Churchill, B. (2020) ‘Dual-earner parent couples’ work and care during COVID-19’, Gender, Work & Organization, [doi:10.1111/gwao.12497.](https://doi.org/10.1111/gwao.12497) 
+- Craig, L. and Churchill, B. (2020) ‘Dual-earner parent couples’ work and care during COVID-19’, Gender, Work & Organization, [doi:10.1111/gwao.12497](https://doi.org/10.1111/gwao.12497). 
 
-- Collins, C., Landivar, L. C., Ruppanner, L. and Scarborough, W. J. (2020) ‘COVID-19 and the gender gap in work hours’, Gender, Work & Organization, [doi:10.1111/ gwao.12506.](https://doi.org/10.1111/gwao.12506) 
+- Collins, C., Landivar, L. C., Ruppanner, L. and Scarborough, W. J. (2020) ‘COVID-19 and the gender gap in work hours’, Gender, Work & Organization, [doi:10.1111/gwao.12506](https://doi.org/10.1111/gwao.12506). 
 
 - Daminger, A. (2019) The cognitive dimension of household labor. American Sociological Review 84(4): 609–633. 
 
@@ -221,7 +212,7 @@ Tomás Cano is currently postdoctoral researcher at the University of Frankfurt 
 
 - Roberts, M. E., Stewart, B. M., Tingley, D., Lucas, C., Leder-Luis, J., Gadarian, K., Albertson, S., and Rand, B. and G, D. (2014) ‘Structural topic models for openended survey Responses’, American Journal of Political Science 58(4): 1064–82. 
 
-- Shafer, K., Milkie, M. and Scheibling, C. (2020) The Division of Labour Before & During the COVID-19 Pandemic in Canada. SocArXiv. [doi:10.31235/osf.io/24j87.](https://doi.org/10.31235/osf.io/24j87) 
+- Shafer, K., Milkie, M. and Scheibling, C. (2020) The Division of Labour Before & During the COVID-19 Pandemic in Canada. SocArXiv. [doi:10.31235/osf.io/24j87](https://doi.org/10.31235/osf.io/24j87). 
 
 - Specht, F. (2020) ‘Zu früh für die Entwarnung: Insolvenzen und Arbeitslosigkeit werden stark steigen’, Handelsblatt, 09 July. Available from: [https://www.handelsblatt.com/meinung/kommentare/kommentar-zu-frueh-fuer-die-entwarnung-insolvenzen-und-arbeitslosigkeit-werden-stark-steigen/25986710.htm](https://www.handelsblatt.com/meinung/kommentare/kommentar-zu-frueh-fuer-die-entwarnung-insolvenzen-und-arbeitslosigkeit-werden-stark-steigen/25986710.htm). 
 
@@ -231,4 +222,10 @@ Tomás Cano is currently postdoctoral researcher at the University of Frankfurt 
 
 - West, C. and Zimmerman, D. H. (1987) Doing gender. Gender & society 1(2): 125– 151. 
 
-- Zhou, M., Hertog, E., Kolpashnikova, K. and Kan, M.-Y. (2020) Gender inequalities: Changes in income, time use and well-being before and during the UK COVID-19 lockdown, SocArXiv. [doi:10.31235/osf.io/u8ytc.10.31235/osf.io/u8ytc.](https://doi.org/10.31235/osf.io/u8ytc.10.31235/osf.io/u8ytc)
+- Zhou, M., Hertog, E., Kolpashnikova, K. and Kan, M.-Y. (2020) Gender inequalities: Changes in income, time use and well-being before and during the UK COVID-19 lockdown, SocArXiv. [doi:10.31235/osf.io/u8ytc](https://doi.org/10.31235/osf.io/u8ytc).
+
+[^1]: We focus on differences between respondents who are male and female. 15 respondents in the overall data reported a diverse gender identity, but none of them answered the open question.
+
+[^2]: We follow the ‘structural sampling model’ (Ibáñez 1979). Therefore, the sampling was done ad hoc and intended to collect information on the experiences and meanings given to the COVID-19 lockdown by women and men. Our intention, as in Barbeta and Cano (2017: 16), ‘was not to investigate any aggregate of individual discourses, nor a population universe. The sample developed was structural in nature and aimed to represent a discursive universe linked to macro social groups.’ In our case, the social groups were women and men living in Germany during the lockdown to study gender variations in perceptions of the Corona crisis.
+
+[^3]: All translations by the authors.

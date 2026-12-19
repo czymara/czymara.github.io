@@ -9,8 +9,7 @@ Langenkamp, A., Cano, T., & Czymara, C. S. (2022). *Frontiers in Sociology*, 6, 
 
 ---
 
-
-# My Home is my [Castle?](https://www.frontiersin.org/articles/10.3389/fsoc.2021.785201/full) The Role of Living [Arrangements](https://www.frontiersin.org/articles/10.3389/fsoc.2021.785201/full) on Experiencing the COVID-19 [Pandemic:](https://www.frontiersin.org/articles/10.3389/fsoc.2021.785201/full) Evidence From [Germany](https://www.frontiersin.org/articles/10.3389/fsoc.2021.785201/full) 
+# My Home is my Castle? The Role of Living Arrangements on Experiencing the COVID-19 Pandemic: Evidence From Germany 
 
 Alexander Langenkamp<sup>1</sup> *<sup>†</sup> , Tomás Cano<sup>1,2†</sup> and Christian S. Czymara<sup>1†</sup> 
 
@@ -28,7 +27,7 @@ During the early months of the COVID-19 pandemic in Germany, social restrictions
 
 Keywords: loneliness, crisis, social inequality, living conditions, well-being, COVID-19, household structure 
 
-## INTRODUCTION 
+## Introduction
 
 At the outset of the COVID-19 crisis in Germany, living arrangements and household structure suddenly became of critical importance for individuals’ wellbeing due to stay-at-home orders. But some types of living arrangements or household structures might be less beneficial than others in helping individuals to cope with the negative effects of the pandemic. For example, those living alone or heading a single-parent family have been found to be at particular risk of social disadvantage, both before and during the COVID-19 pandemic (Burström and Tao, 2020; Gray et al., 2020). Therefore, documenting variations in how individuals have experienced the COVID-19 pandemic across different types of living arrangements provides new insights into how household structure influences individual experiences in times of crisis. 
 
@@ -40,7 +39,7 @@ The analysis is based on an online survey fielded at the beginning of the pandem
 
 The study is structured in four parts. First, we describe the situation in Germany in March and April 2020 and the implications of the pandemic for individuals living in the four considered household types. We do so to provide the reader with more contextual information about the case study and the investigated living arrangements. Secondly, we present the data and methods used in the empirical assessment. Third, we present the results of the analyses conducted on the data collected from the online survey. Finally, the discussion section summarizes the key insights, limitations, and how the study speaks to the current debate about how the pandemic relates to household structure, living arrangements, and social inequality. 
 
-## COVID-19, SOCIAL DISTANCING AND THE NEW ROLE OF THE HOUSEHOLD 
+## COVID-19, social distancing and the new role of the household
 
 In March 2020, rising numbers of COVID-19 infections were registered in Germany for the first time. As little was known about the virus at this time, Germany introduced a variety of policies to slow the spread of the virus. These included, among others, the closure of restaurants, schools, and childcare facilities, the prohibition of public events, and restrictions on gatherings of more than two people from different households (Bennhold and Eddy, 2020; Bundesgesetzesblatt, 2020; Donsimoni et al., 2020). Taken together, these restrictions were significant interventions in public and private life. For instance, these restrictions effectively forced a large part of the labor force to relocate their working space to their own home (Möhring et al., 2020). 
 
@@ -56,7 +55,7 @@ First, we discuss single households without children. After the social distancin
 |Risk of loneliness|Higher|Living alone|Single parents|
 ||Lower|Shared living without children|Couples with child(ren)|
 
-### TABLE 1 | Types of living arrangements. 
+**Table 1.** Types of living arrangements.
 
 Given that they are living alone, digital communication became especially important for single household occupants. However, research suggests that digital communication only partially compensates for the loss of face-to-face contacts (Helliwell and Huang, 2013; Verduyn et al., 2015). As digital communication seems insufficient to fully compensate for lack of face-to-face contact, it can be expected that individuals living alone suffer from social isolation and loneliness in particular, which is associated with a decline in mental health and an increase in symptoms of depression. Taken together, the laws that limited public gatherings to only two individuals from separate households as well as the closure of public places and events burdened single household occupants in particular. 
 
@@ -72,19 +71,15 @@ However, having more time for family during lockdown and providing each other wi
 
 In light of recent findings indicating that marriage has a very similar effect on subjective wellbeing as cohabitation (PerelliHarris et al., 2019), we do not further differentiate between both groups. All challenging aspects of the pandemic mentioned thus far, e.g., childcare, financial concerns, restrictions on social life, and loneliness, are amplified for single parents who have to combine work and childcare without the support of a partner. This is the fourth group of our analysis. While couples are potentially able to partially offset a partner’s lost earnings, single parents can face severe financial problems as the sole provider of their household. In addition, single parents may see their time squeezed to its limits, as they face a double inability to distribute unpaid work due to COVID-19 restrictions: they neither have a partner to contribute to necessary but unpaid work, nor can they leave children with other relatives (mainly grandparents, normally). Because time is constrained, single parents face important obstacles in combining employment and care. Furthermore, roughly 90 percent of singleparent families in Germany are female, a group that already held a disadvantaged position in the labor market before the outbreak of the pandemic (BIB, 2020; Dernberger and Pepin, 2020). Singlemothers’ disadvantages in the labor market compared to the time before the outbreak of COVID-19 seem to have widened, as the current crisis is impacting feminized occupations more than masculinized ones (Alon et al., 2020). Therefore, we expect narratives of single parents to be dominated by reports of financial struggles, issues related to childcare, and general distress. 
 
-## DATA AND METHODS 
+## Data and methods
 
-We draw upon an online survey fielded in Germany between March 27 and April 26, 2020, which were the first weeks of the COVID-19-related restrictions, to examine personal experiences with these policies for different living situations. The data are available at: [https://doi.org/10.7802/2034](https://doi.org/10.7802/2034); the underlying code is available at: ([https://dx.doi.org/10.17605/OSF.IO/MVA5W](https://dx.doi.org/10.17605/OSF.IO/MVA5W)). We created the online questionnaire using SoSciSurvey (Leiner, 2020). The survey was advertised in a press release by Goethe University Frankfurt and was shared on the Psychologie Heute website and on the official Facebook pages of German cities<sup>1</sup> . Participation in the survey was voluntary and no financial incentive was given. After a set of close-ended questions, the participants were asked to answer an open-ended question about their personal experience with the COVID-19-related restrictions. This item was introduced with the prompt: “The social lives of many people have changed as the coronavirus spreads. Here you get the opportunity to report your personal situation, your family life or your experience of being together in general.” The question was neutrally worded to avoid priming individuals to report only positive or negative narratives, and it does not hint at our expected topics. In total, 2,274 individuals participated in the survey. Of those, 1,119 participants provided answers to the open-ended question. After removing short, and thus unusable, answers, our analysis is based on 1,073 respondents. While couples with children wrote the shortest answers (mean: 533.66), those living alone wrote with an average length of 657.76 characters (see Table 2). For our analysis, we removed stop words and non-character symbols from these answers, and stemmed words using Silge and Robinson (2016) and Benoit et al. (2018). For topic models, we also removed words that occurred in more than 20 or less than 0.1 percent of all answers to reduce dimensionality. 
+We draw upon an online survey fielded in Germany between March 27 and April 26, 2020, which were the first weeks of the COVID-19-related restrictions, to examine personal experiences with these policies for different living situations. The data are available at: [https://doi.org/10.7802/2034](https://doi.org/10.7802/2034); the underlying code is available at: ([https://dx.doi.org/10.17605/OSF.IO/MVA5W](https://dx.doi.org/10.17605/OSF.IO/MVA5W)). We created the online questionnaire using SoSciSurvey (Leiner, 2020). The survey was advertised in a press release by Goethe University Frankfurt and was shared on the Psychologie Heute website and on the official Facebook pages of German cities[^1] . Participation in the survey was voluntary and no financial incentive was given. After a set of close-ended questions, the participants were asked to answer an open-ended question about their personal experience with the COVID-19-related restrictions. This item was introduced with the prompt: “The social lives of many people have changed as the coronavirus spreads. Here you get the opportunity to report your personal situation, your family life or your experience of being together in general.” The question was neutrally worded to avoid priming individuals to report only positive or negative narratives, and it does not hint at our expected topics. In total, 2,274 individuals participated in the survey. Of those, 1,119 participants provided answers to the open-ended question. After removing short, and thus unusable, answers, our analysis is based on 1,073 respondents. While couples with children wrote the shortest answers (mean: 533.66), those living alone wrote with an average length of 657.76 characters (see Table 2). For our analysis, we removed stop words and non-character symbols from these answers, and stemmed words using Silge and Robinson (2016) and Benoit et al. (2018). For topic models, we also removed words that occurred in more than 20 or less than 0.1 percent of all answers to reduce dimensionality. 
 
-> 1 For more information on the sample and data collection, see: [https://doi.org/10.7802/2034](https://doi.org/10.7802/2034). 
-
-We are interested in differences in worries based on peoples’ living arrangements. Our survey asked respondents, “Which of the following best fits your living situation?”, with six possible answers: “Living with partner and children” (hereafter: couples with child(ren)); “Living with partner”; “Living alone”; “Living without partner, but with children” (hereafter: single parents); “Living in another kind of shared apartment”; “None of the above options”. Our analysis does not include those in the last category (52 observations) or those with missing values (3 observations). In line with our conceptual model shown in Table 1, we combined couples without children and those who share their apartment in another way into the category, Shared living without children. Table 2 breaks down the descriptive statistics for each of the four groups<sup>2</sup> . 
+We are interested in differences in worries based on peoples’ living arrangements. Our survey asked respondents, “Which of the following best fits your living situation?”, with six possible answers: “Living with partner and children” (hereafter: couples with child(ren)); “Living with partner”; “Living alone”; “Living without partner, but with children” (hereafter: single parents); “Living in another kind of shared apartment”; “None of the above options”. Our analysis does not include those in the last category (52 observations) or those with missing values (3 observations). In line with our conceptual model shown in Table 1, we combined couples without children and those who share their apartment in another way into the category, Shared living without children. Table 2 breaks down the descriptive statistics for each of the four groups[^2] . 
 
 It is important to note that the convenience sample, similar to most explorative studies, is not representative for the German general population. As Table 2 shows, our survey oversampled women with higher education. In total, about 80 percent of our final sample were women: 70 percent were between 30 and 59 years old and almost two thirds had completed tertiary education. However, this was not a problem because our main interest lies in comparing different types of living arrangements. Important for the comparison of narratives by household type, the distributions between the four types of living arrangements are mostly similar, with roughly 75 to 80 percent being women, and 62 to 68 percent having tertiary education. That an even greater share of single parents are women (over 90 percent) is in line with findings from previous research, as women usually take care of children after partnership dissolution in Germany and other Western countries (Geisler and Kreyenfeld, 2019; Cano and 
 
-> 2 Note that the total numbers differ by a few cases from the n of the variables in Table 2. This is because some variables that are not part of our statistical model (e.g., education or age) have missing values for a few respondents. To draw upon as much information as possible, we decided against listwise deletion for those variables we show to describe our sample. 
-
-TABLE 2 | Descriptive statistics. 
+**Table 2.** Descriptive statistics.
 
 |Variable|N|Single parents<br>(n = 53)|Couples with<br>child(ren) (n = 328)|Living alone<br>(n = 199)|Shared living<br>without children<br>(n = 493)|
 |---|---|---|---|---|---|
@@ -111,23 +106,23 @@ TABLE 2 | Descriptive statistics.
 
 Gracia, 2020). The fact that basic sociodemographics distribute largely similarly across living arrangements is beneficial for our analysis because we do not have to apply weights to account for different sociodemographic compositions between household types. However, this study likely underreports e.g., financial struggles, which correlate with socio-economic status. Moreover, note that the number of observations for each group differs, but that it is large enough for meaningful results in every case. The number of observations ranges from 53 for single parents to 493 for people not living alone but living with children (see Table 1). 
 
-## Analytical Strategies 
+### Analytical Strategies
 
 Our quantitative content analysis of the responses to the openended survey question is based on two approaches: Word correlation networks and topic models. These tools allow us to identify the most common topics and word configurations present in the narratives. Subsequently, we illustrate important topics reported by household type using quotes form the narratives. 
 
-## Word Networks 
+### Word Networks
 
 Word networks yield information about the connection of narratives by showing how word clusters relate to one another. They are based on the correlations of words within each household. To this end, we calculated the pairwise correlations of words that occurred at least 20 times in total. Below we show networks of words based on these pairwise correlations (Silge and Robinson, 2017). Figures 1,3,5,7 show the correlations between words, with each line indicating a correlation larger than 0.25 (and larger than 0.5 for single parents) and darker lines indicating stronger correlations (i.e., no line represents a correlation below 0.25 or 0.5 respectively). 
 
-## Topic Models 
+### Topic Models
 
 We are also interested in the salience of different topics in the four household groups. Topic models are ideally suited for this purpose (Roberts et al., 2014; Boumans and Trilling, 2016). We use the structural topic model (stm) package of Roberts et al. (2014), which defines topics as words that are more probable to appear together in a given text (Boumans and Trilling, 2016). STM calculates probability models to estimate how a pre-defined number of topics (in this study, eight) distribute across the data. This results in two posterior probability distributions: the distribution of terms within each topic (1) and the distribution of topics within each survey answer (2). The former (1) indicates the likelihood that each term appears in a certain topic, theoretically ranging from zero (certainly does not belong to this topic) to one (certainly belongs to this topic). The latter (2) shows the probabilities of each topic in a given survey answer article, also potentially ranging from zero (does not appear in this answer at all) to one (this answer consists only of this topic). The probabilities of all terms to belong to a survey answer add up to a sum of one and so do the probabilities of all topics to belong to an article (Roberts et al., 2014; Boumans and Trilling, 2016). The data were cleaned and analyzed separately for each group to get a clearer picture of how narratives generally differ depending on one’s living arrangement. 
 
-## Content Analysis 
+### Content Analysis
 
 Our data offer a rich qualitative component in form of narratives. We take advantage of these data to show exemplary answers of relevant topics to illuminate the topics’ content, separating by type of living arrangement. These answers are taken from the most probable answers for each topic, defined by the second probability distribution mentioned above. In other words, the 
 
-TABLE 3 | Topics of single parents (n = 53). 
+**Table 3.** Topics of single parents (n = 53).
 
 |Topic 1|Topic 2|Topic 3|Topic 4|Topic 5|Topic 6|Topic 7|Topic 8|
 |---|---|---|---|---|---|---|---|
@@ -141,33 +136,29 @@ TABLE 3 | Topics of single parents (n = 53).
 
 answers we show below were the most representative of each topic. This type of analysis allows us to describe in a deeper way the most representative experiences associated with each of the four analyzed household structures. 
 
-## RESULTS 
+## Results
 
-## Single Parents 
+### Single Parents
 
 The word correlations in Figure 1 show that single parents—which mainly means single mothers here—have several separate thematic clusters. These clusters relate to caring for a child and worrying about health or employment. The results of the topic models, which are shown in Table 3, confirm the importance of these issues for single parents. Most importantly, the fourth topic of the model clearly relates to financial struggles with terms such as restrict, financial, worries, and difficulty. As Figure 2 shows, this topic dominates the single parent narratives, with a probability of 23.2 percent. Noticeably, none of the other three living arrangement groups has one topic that stands out this strongly (see below). 
 
 ![Figure 1](figures/Langenkamp_2022_My-Home-is-my-Castle/figure-1.png)
 
-FIGURE 1 | Word network for single parents (correlations >0.5). 
+**Figure 1.** Word network for single parents (correlations >0.5).
 
 The most probable answer for the fourth topic illuminates its content. The answer with the highest topic probability comes from a single mother who is between 45 and 59 years old and has a medium level of education (i.e. secondary level). She feared an existential crisis due to the COVID-19 restrictions, relating to her life as well as the lives of those for whom she cares: 
 
 - “I work full time. I recently lost my second 450 Euro job because the (. . .) is closed. Now I am scared that I won’t be able to keep my house without this side job. That would be a disaster. And I am really scared about the future because my son-in-law and my son could also become unemployed thanks to the Corona crisis. 
 
-- The longer it lasts, the sooner I will lose my house, and my children won’t be able to build a future. Shocking. And I am very afraid for my old parents (91 and 85 years). We can only talk when one of us is on the balcony and the other is in the courtyard. It’s absolutely terrible for all of us.”<sup>3</sup> 
+- The longer it lasts, the sooner I will lose my house, and my children won’t be able to build a future. Shocking. And I am very afraid for my old parents (91 and 85 years). We can only talk when one of us is on the balcony and the other is in the courtyard. It’s absolutely terrible for all of us.”[^3] 
 
 Single parents were also concerned about a lack of social interactions, as indicated by the eighth topic in Table 3, which consists of terms such as together, meet, missing. This topic was the second most prevalent topic for single parents, with a share of 14.9 percent (Figure 2). Single parents seem to struggle with lack of social contact, as the two comments with the highest probability for this topic indicate. The answers below come from two mothers who are both between 30 and 44 years old and have completed higher education. The first single mother was a full-time employee and stated that: 
 
 - “I cannot leave the house together with my children and partner, who does not live with us . . . For single parents, this 24 h care work for weeks on end is an extreme burden, because all of us (single parents) lack a social life.” 
 
-3 All translations were done with the free version of the neural machine translation <u>—</u> 
-
-> 3 All translations were done with the free version of the neural machine translation service DeepL: [www.DeepL.com/Translator](http://www.deepl.com/Translator), with manual corrections in some cases to improve readability and to remove information that could potentially reveal identities from the quoted answers. 
-
 ![Figure 2](figures/Langenkamp_2022_My-Home-is-my-Castle/figure-2.png)
 
-FIGURE 2 | Predicted topic probabilities for single parents. 
+**Figure 2.** Predicted topic probabilities for single parents.
 
 The second single mother, who was employed part-time at the time of the survey, says: 
 
@@ -191,15 +182,15 @@ These worries are shared by a student in her twenties, also a single mother, who
 
 These results show the clear dominance of financial worries and lack of social interaction for single parents. This is in line with our theoretical expectations, that the responsibility for children in combination with a high risk of loneliness (see Table 1) made single parents a particularly vulnerable group during the pandemic related lockdowns. 
 
-## Couples With Child(ren) 
+### Couples With Child(ren)
 
 In contrast to single parents, households in which at least one child lives together with both parents (i.e., couples with children) have one larger word cluster, as Figure 3 shows. This cluster corresponds to organizing everyday life with a child 
 
 ![Figure 3](figures/Langenkamp_2022_My-Home-is-my-Castle/figure-3.png)
 
-FIGURE 3 | Word network for couples with child(ren) (correlations >0.25). 
+**Figure 3.** Word network for couples with child(ren) (correlations >0.25).
 
-TABLE 4 | Topics of couples with child(ren) (n = 328). 
+**Table 4.** Topics of couples with child(ren) (n = 328).
 
 |Topic 1|Topic 2|Topic 3|Topic 4|Topic 5|Topic 6|Topic 7|Topic 8|
 |---|---|---|---|---|---|---|---|
@@ -213,15 +204,13 @@ TABLE 4 | Topics of couples with child(ren) (n = 328).
 
 ![Figure 4](figures/Langenkamp_2022_My-Home-is-my-Castle/figure-4.png)
 
-FIGURE 4 | Predicted topic probabilities for couples with child(ren). 
+**Figure 4.** Predicted topic probabilities for couples with child(ren).
 
 (playing together, going shopping, and meeting as well as missing friends). However, they also reported financial worries and about problems related to working from home. 
 
 The topic models, shown in Table 4 and Figure 4, confirm that couples with child(ren) mostly addressed childcare and family-related issues. In contrast to single parents, the distribution of topics for couples with child(ren) is more equal, with every topic occurring with a probability of around 10 to 15 percent, while the three most prevalent topics (topics 3, 4 and 5) all have a probability of about 15 percent (see Figure 4). Topic 4 of Table 4 relates more to the general handling of familyrelated duties, including negative (crisis, worry, burden) as well as more neutral to positive (together, spending time) aspects of childcare. Examining the answers with the highest probabilities of this topic tends to show a rather positive picture within this group. One mother, aged 30 to 44 and with a university degree, replied: 
 
-“The crisis became an opportunity to restructure family life. My husband’s employer expanded their work from 
-
-home options so that we could set up a joint plan to care for of our children together. Now that the kids aren’t going to school, which forced us to wake up early in the morning, we have been able to find our own daily routine. The children sleep in and eat breakfast in peace and quiet before starting on their homework. We can support them and answer their questions, while they get a new perspective on their assignments. We eat every meal together, talk and discuss things in peace. In the evening, the children are allowed to play together for a while (according to their rhythm). This has brought us closer together as a family because many external factors have disappeared and we cannot escape from real life by going on vacation. We personally would welcome working from home on a permanent basis.” A father from the same age group reports a similar situation: 
+“The crisis became an opportunity to restructure family life. My husband’s employer expanded their work from home options so that we could set up a joint plan to care for of our children together. Now that the kids aren’t going to school, which forced us to wake up early in the morning, we have been able to find our own daily routine. The children sleep in and eat breakfast in peace and quiet before starting on their homework. We can support them and answer their questions, while they get a new perspective on their assignments. We eat every meal together, talk and discuss things in peace. In the evening, the children are allowed to play together for a while (according to their rhythm). This has brought us closer together as a family because many external factors have disappeared and we cannot escape from real life by going on vacation. We personally would welcome working from home on a permanent basis.” A father from the same age group reports a similar situation: 
 
 “Losing my job resulted, so to speak, in a kind of “forced vacation,” so to speak, which has been positive, though. I have more time for family (i.e. wife and child), housework, gardening, relaxation, walks, and for visiting one family friend (exclusive arrangement to meet privately only with one another and otherwise to keep the contact ban).” 
 
@@ -235,7 +224,7 @@ However, the situation was not exclusively positive for couples with children. T
 
 ![Figure 5](figures/Langenkamp_2022_My-Home-is-my-Castle/figure-5.png)
 
-FIGURE 5 | Word network for those living alone (correlations >0.25). 
+**Figure 5.** Word network for those living alone (correlations >0.25).
 
 digitally educated for the first time and who has to be forced to get fresh air, and simultaneously worrying about my old and sometimes very sick parents. I’m almost certain that my 88-year-old father with dementia will not recognize me if I’m allowed to visit him in the nursing home again at some point. Apart from work and emotional processing, I feel like I am mainly occupied with food: planning who wants to eat what and when, when to go shopping (also for the needy elderly with special preferences), unpacking the groceries from my bulk purchase, answering the question of what we’ll be eating, preparing meals, eating, clearing up and washing up ... it’s a bit like the Stone Age.” 
 
@@ -243,7 +232,7 @@ In contrast to single parents, however, couples with children seem less worried 
 
 While couples with children thusly also have childcare responsibilities, they did not face the same risk of loneliness than single parents did due to the (potential) presence of their partner (see Table 1). As a result, individuals who have both children and a partner tend to be somewhat less worried about social isolation. This is only true, of course, when the partners were actually physically and emotionally available. 
 
-## Living Alone 
+### Living Alone
 
 Respondents living alone have one big word network that deals primarily with social contacts (keeping distance, missing contacts, calling and/or visiting friends and/or family), as shown in Figure 5. This indicates the importance of social isolation and loneliness for this group.
 
@@ -261,7 +250,7 @@ However, it is not just the elderly who face these problems. A man in his twenti
 
 A young student, who just started her bachelor’s degree, puts it rather bluntly: 
 
-TABLE 5 | Topics of those living alone (n = 199). 
+**Table 5.** Topics of those living alone (n = 199).
 
 |Topic 1|Topic 2|Topic 3|Topic 4|Topic 5|Topic 6|Topic 7|Topic 8|
 |---|---|---|---|---|---|---|---|
@@ -275,23 +264,23 @@ TABLE 5 | Topics of those living alone (n = 199).
 
 ![Figure 6](figures/Langenkamp_2022_My-Home-is-my-Castle/figure-6.png)
 
-FIGURE 6 | Predicted topic probabilities for those living alone. 
+**Figure 6.** Predicted topic probabilities for those living alone.
 
 “I’m super bored and I’d like to do something with friends, since it’s my first real semester break. Plus, I’m afraid I won’t be able to start my semester abroad in Australia, which is supposed to start in July.” 
 
 Those who live alone faced the highest risk of loneliness during lockdown conditions. At the same time, they did not have to take care of children (Table 1), which allowed them to dispose more freely of their time. We find that this combination can also be problematic, as the free time often cannot be used in a meaningful way. In the worst case, this can cause depressive symptoms or increase levels of anxiety. 
 
-## Shared Living Without Children 
+### Shared Living Without Children
 
 Similarly to single parents, those in shared living situations without children also addressed several distinct issues, as Figure 7 shows. These issues include the use of online media and the telephone as a substitute for social contacts, or going out for shopping or a walk. 
 
-FIGURE 7 | Word network for shared living without children (correlations >0.25). 
+**Figure 7.** Word network for shared living without children (correlations >0.25).
 
 The topic models, shown in Table 6 and Figure 8, reveal that those who share a living space without children were most concerned about mundane issues such as missing sports or other free time activities (see Table 6). This is indicated by the dominance of topic 5, which contains leisure related words such as sport or call. With a probability of 18.1 percent, this topic stands out for those who share living without children (see Figure 8). It is the dominating topic of 93 of the 493 respondents who were in shared living conditions, but without children. The response of a woman in her twenties, who was living with her parents, exemplifies this well: 
 
 - “Personally, I really miss my regular hobby appointments. I play an instrument in two orchestras and exercise twice a week. I also recently started lessons to get my motorcycle driver’s license together with my brother. I really miss the regular schedule of activities. And there is so much free time on weekends. This is completely unfamiliar. Of course, you’re happy when your weekend is completely free, but normally I am also 
 
-TABLE 6 | Topics of those in shared living without children (n = 493). 
+**Table 6.** Topics of those in shared living without children (n = 493).
 
 |Topic 1|Topic 2|Topic 3|Topic 4|Topic 5|Topic 6|Topic 7|Topic 8|
 |---|---|---|---|---|---|---|---|
@@ -305,7 +294,7 @@ TABLE 6 | Topics of those in shared living without children (n = 493).
 
 ![Figure 8](figures/Langenkamp_2022_My-Home-is-my-Castle/figure-8.png)
 
-FIGURE 8 | Predicted topic probabilities for shared living without children. 
+**Figure 8.** Predicted topic probabilities for shared living without children.
 
 happy to have something to do. I also miss getting together with my friends. Instead, we talk a lot on Skype. Still, I would like to go out to a restaurant, a bar, a cinema, a club etc. again. I really hope that this is over soon. Plus, it’s exhausting that there is nothing else to talk about.” 
 
@@ -317,7 +306,7 @@ While not all topics for those without children are positive, unsurprisingly, th
 
 Those who share their home with other people but who do not have childcare responsibilities should have the lowest risk of loneliness and, ceteris paribus, stress (see Table 1). Our results seem to be in line with this reasoning: respondents in this group were primarily concerned about issues related to leisure activities and worry significantly less about financial problems. 
 
-## DISCUSSION AND CONCLUSION 
+## Discussion and conclusion
 
 The central goal of this study was to illuminate how individuals living in different living arrangements experienced the first weeks of the COVID-19 pandemic in Germany. To that end, we used topic modeling on narratives collected through an open question in an online survey and content analysis. This is a topic of key relevance for social stratification research because it is well known that different types of living arrangements, such as single-parent or two-parent families, are associated with penalties and premiums, respectively, across several life outcomes. Yet, how living arrangements are associated with subjective experiences of the COVID-19 pandemic is still an under-researched topic. Therefore, this study contributes to the current academic debate on the relationship between household structure and resilience during the pandemic (Grasso et al., 2021). 
 
@@ -335,23 +324,23 @@ In the broader picture, our study adds to the growing body of studies that highl
 
 The narrative analysis provides empirical evidence that private living arrangements are an important factor in how respondents cope with the crisis and what central concerns they experience. Given that the pandemic seems to burden already vulnerable social groups (i.e., the mostly female single parents), our study provides additional evidence that social policies have to support these social groups in need even more. 
 
-## DATA AVAILABILITY STATEMENT 
+## Data availability
 
 The datasets presented in this study can be found in online repositories. The names of the repository/repositories and accession number(s) can be found below: [https://data.gesis.org/sharing/#!Detail/10.7802/2034](https://data.gesis.org/sharing/#!Detail/10.7802/2034). 
 
-## ETHICS STATEMENT 
+## Ethics statement
 
 Ethical review and approval was not required for the study on human participants in accordance with the local legislation and institutional requirements. The patients/participants provided their written informed consent to participate in this study. Written informed consent was obtained from the individual(s) for the publication of any potentially identifiable images or data included in this article. 
 
-## AUTHOR CONTRIBUTIONS 
+## Author contributions
 
 AL organized the data collection and wrote the first draft of the study. CC performed the quantitative data text analysis. TC contributed to theory. All three authors contributed to the qualitative data analysis. In addition to their main contribution, all three authors contributed to all parts of the paper and approved the submitted version. 
 
-## ACKNOWLEDGMENTS 
+## Acknowledgements
 
 TC thanks the Spanish Ministry of Science and Innovation, Spanish Research Agency, for providing funding within the project “Socio-economic inequalities in family behaviour and wellbeing: the role of economic security, role compatibility and gender relations” (Ref: PID2020-117980GBI00). We thank Theodora Benesch for assisting the translation of tables and figures. 
 
-## REFERENCES 
+## References
 
 - Alon, T., Doepke, M., Olmstead-Rumsey, J., and Tertilt, M. (2020). This Time It’s Different: The Role of Women’s Employment in a Pandemic Recession. NBER Work. Pap. Ser. No, 27660. [doi:10.3386/w27660](https://doi.org/10.3386/w27660) 
 
@@ -363,13 +352,13 @@ TC thanks the Spanish Ministry of Science and Innovation, Spanish Research Agenc
 
 - Bavel, J. J. V., Baicker, K., Boggio, P. S., Capraro, V., Cichocka, A., Cikara, M., et al. (2020). Using Social and Behavioural Science to Support COVID-19 Pandemic Response. Nat. Hum. Behav. 4, 460–471. [doi:10.1038/s41562-020-0884-z](https://doi.org/10.1038/s41562-020-0884-z) 
 
-- Benke, C., Autenrieth, L. K., Asselmann, E., and Pané-Farré, C. A. (2020). Lockdown, Quarantine Measures, and Social Distancing: Associations with Depression, Anxiety and Distress at the Beginning of the COVID-19 Pandemic Among Adults from Germany. Psychiatry Res. 293, 113462. [doi:10.1016/ j.psychres.2020.113462](https://doi.org/10.1016/j.psychres.2020.113462) 
+- Benke, C., Autenrieth, L. K., Asselmann, E., and Pané-Farré, C. A. (2020). Lockdown, Quarantine Measures, and Social Distancing: Associations with Depression, Anxiety and Distress at the Beginning of the COVID-19 Pandemic Among Adults from Germany. Psychiatry Res. 293, 113462. [doi:10.1016/j.psychres.2020.113462](https://doi.org/10.1016/j.psychres.2020.113462) 
 
 - Bennhold, Katrin., and Eddy, M. (2020). Germany Bans Groups of More Than 2 to Stop Coronavirus as Merkel Self-Isolates. New York Times. Available at: [https://www.nytimes.com/2020/03/22/world/europe/germany-coronavirus-budget.html](https://www.nytimes.com/2020/03/22/world/europe/germany-coronavirus-budget.html). 
 
 - Benoit, K., Watanabe, K., Wang, H., Nulty, P., Obeng, A., Müller, S., et al. (2018). Quanteda: An R Package for the Quantitative Analysis of Textual Data. Joss 3, 774. [doi:10.21105/joss.00774](https://doi.org/10.21105/joss.00774) 
 
-- Benzies, K., and Mychasiuk, R. (2009). Fostering Family Resiliency: A Review of the [Key Protective Factors. Child. Fam. Soc. Work. 14, 103–114. doi:10.1111/j.1365-2206.2008.00586.x](https://doi.org/10.1111/j.1365-2206.2008.00586.x) 
+- Benzies, K., and Mychasiuk, R. (2009). Fostering Family Resiliency: A Review of the Key Protective Factors. Child. Fam. Soc. Work. 14, 103–114. [doi:10.1111/j.1365-2206.2008.00586.x](https://doi.org/10.1111/j.1365-2206.2008.00586.x) 
 
 - BIB (2020). Alleinerziehende mit minderjährigen Kindern nach Geschlecht und ihr Anteil an den Familien insgesamt in Deutschland (1996-2018). Available at: [https://www.bib.bund.de/Permalink.html?id=10308622](https://www.bib.bund.de/Permalink.html?id=10308622). 
 
@@ -377,7 +366,7 @@ TC thanks the Spanish Ministry of Science and Innovation, Spanish Research Agenc
 
 - Bundesgesetzesblatt (2020). Gesetz zum Schutz der Bevölkerung bei einer epidemischen Lage von nationaler Tragweite. Bundesanzeiger Verlag Teil 1 Nr1. Available at: [https://dejure.org/BGBl/2020/BGBl._I_S._587](https://dejure.org/BGBl/2020/BGBl._I_S._587). 
 
-- Burström, B., and Tao, W. (2020). Social Determinants of Health and Inequalities in COVID-19. Eur. J. Public Health [30, 617–618. doi:10.1093/eurpub/ckaa095](https://doi.org/10.1093/eurpub/ckaa095) 
+- Burström, B., and Tao, W. (2020). Social Determinants of Health and Inequalities in COVID-19. Eur. J. Public Health 30, 617–618. [doi:10.1093/eurpub/ckaa095](https://doi.org/10.1093/eurpub/ckaa095) 
 
 - Buspavanich, P., Lech, S., Lermer, E., Fischer, M., Berger, M., Vilsmaier, T., et al. (2021). Well-being during COVID-19 Pandemic: A Comparison of Individuals with Minoritized Sexual and Gender Identities and Cis-Heterosexual Individuals. PLoS One 16, e0252356. [doi:10.1371/journal.pone.0252356](https://doi.org/10.1371/journal.pone.0252356) 
 
@@ -391,7 +380,7 @@ TC thanks the Spanish Ministry of Science and Innovation, Spanish Research Agenc
 
 - Czymara, C. S., Langenkamp, A., and Cano, T. (2020). Cause for Concerns: Gender Inequality in Experiencing the COVID-19 Lockdown in Germany. Eur. Societies 23, S68–S81. [doi:10.1080/14616696.2020.1808692](https://doi.org/10.1080/14616696.2020.1808692) 
 
-- Dernberger, B., and Pepin, J. (2020). Gender Flexibility, but Not Equality: Young [Adults’ Division of Labor Preferences. SocScience 7, 36–56. doi:10.15195/v7.a2](https://doi.org/10.15195/v7.a2) 
+- Dernberger, B., and Pepin, J. (2020). Gender Flexibility, but Not Equality: Young Adults’ Division of Labor Preferences. SocScience 7, 36–56. [doi:10.15195/v7.a2](https://doi.org/10.15195/v7.a2) 
 
 - Donsimoni, J. R., Glawion, R., Hartl, T., Plachter, B., Timmer, J., Wälde, K., et al. (2020). Covid-19 in Deutschland - Erklärung, Prognose und Einfluss gesundheitspolitischer Maßnahmen. Perspekt. der Wirtschaftspolitik 21, 250–262. [doi:10.1515/pwp-2020-0019](https://doi.org/10.1515/pwp-2020-0019) 
 
@@ -405,7 +394,7 @@ TC thanks the Spanish Ministry of Science and Innovation, Spanish Research Agenc
 
 - Geisler, E., and Kreyenfeld, M. (2019). Why Do Lone Mothers Fare Worse Than Lone Fathers? Lone Parenthood and Welfare Benefit Receipt in Germany. Comp. Popul. Stud. [doi:10.12765/CPoS-2019-09en](https://doi.org/10.12765/CPoS-2019-09en) 
 
-- Grasso, M., Klicperová-Baker, M., Koos, S., Kosyakova, Y., Petrillo, A., and Vlase, I. (2021). The Impact of the Coronavirus Crisis on European Societies. What Have We Learnt and where Do We Go from Here? - Introduction to the COVID Volume. Eur. Societies 23, S2–S32. [doi:10.1080/ 14616696.2020.1869283](https://doi.org/10.1080/14616696.2020.1869283) 
+- Grasso, M., Klicperová-Baker, M., Koos, S., Kosyakova, Y., Petrillo, A., and Vlase, I. (2021). The Impact of the Coronavirus Crisis on European Societies. What Have We Learnt and where Do We Go from Here? - Introduction to the COVID Volume. Eur. Societies 23, S2–S32. [doi:10.1080/14616696.2020.1869283](https://doi.org/10.1080/14616696.2020.1869283) 
 
 - Gray, D. M., Anyane-Yeboa, A., Balzora, S., Issaka, R. B., and May, F. P. (2020). COVID-19 and the Other Pandemic: Populations Made Vulnerable by Systemic Inequity. Nat. Rev. Gastroenterol. Hepatol. 17, 520–522. [doi:10.1038/s41575-020-0330-8](https://doi.org/10.1038/s41575-020-0330-8) 
 
@@ -435,7 +424,7 @@ TC thanks the Spanish Ministry of Science and Innovation, Spanish Research Agenc
 
 - Möhring, K., Weiland, A., Reifenscheid, M., and Naumann, E. (2021). Inequality in Employment Trajectories and Their Socio-Economic Consequences during the Early Phase of the COVID-19 Pandemic in Germany. SocArXiv, 1–39. Available at: [https://osf.io/preprints/socarxiv/m95df/](https://osf.io/preprints/socarxiv/m95df/). 
 
-- Naumann, E., Möhring, K., Reifenscheid, M., Wenz, A., Rettig, T., Lehrer, R., et al. (2020). COVID-19 Policies in Germany and Their Social, Political, and Psychological Consequences. Eur. Pol. Anal 6, [191–202. doi:10.1002/ epa2.1091](https://doi.org/10.1002/epa2.1091) 
+- Naumann, E., Möhring, K., Reifenscheid, M., Wenz, A., Rettig, T., Lehrer, R., et al. (2020). COVID-19 Policies in Germany and Their Social, Political, and Psychological Consequences. Eur. Pol. Anal 6, 191–202. [doi:10.1002/epa2.1091](https://doi.org/10.1002/epa2.1091) 
 
 - Nitt-Drießelmann, D., Lagemann, A., Nau, K., and Wolf, A. (2020). Arbeitslosigkeit bei Gering- und Mittelqualifizierten im Zuge der COVID-19-Pandemie: Eine Analyse für ausgewählte Berufsgruppen. Hamburg: HWWI Policy Pap, 129. 
 
@@ -447,7 +436,7 @@ TC thanks the Spanish Ministry of Science and Innovation, Spanish Research Agenc
 
 - Roberts, M. E., Stewart, B. M., Tingley, D., Lucas, C., Leder-Luis, J., Gadarian, S. K., et al. (2014). Structural Topic Models for Open-Ended Survey Responses. Am. J. Polit. Sci. 58, 1064–1082. [doi:10.1111/ajps.12103](https://doi.org/10.1111/ajps.12103) 
 
-- Schneider, D., Harknett, K., and McLanahan, S. (2016). Intimate Partner Violence in the Great Recession. Demography 53, [471–505. doi:10.1007/s13524-016-0462-1](https://doi.org/10.1007/s13524-016-0462-1) 
+- Schneider, D., Harknett, K., and McLanahan, S. (2016). Intimate Partner Violence in the Great Recession. Demography 53, 471–505. [doi:10.1007/s13524-016-0462-1](https://doi.org/10.1007/s13524-016-0462-1) 
 
 - Sibley, C. G., Greaves, L. M., Satherley, N., Wilson, M. S., Overall, N. C., Lee, C. H. J., et al. (2020). Effects of the COVID-19 Pandemic and Nationwide Lockdown on Trust, Attitudes toward Government, and Well-Being. Am. Psychol. 75, 618–630. [doi:10.1037/amp0000662](https://doi.org/10.1037/amp0000662) 
 
@@ -459,7 +448,7 @@ TC thanks the Spanish Ministry of Science and Innovation, Spanish Research Agenc
 
 - Van Tilburg, T. G. (1990). “The Size of the Supportive Network in Association with the Degree of Loneliness,” in Social Network Research: Substantive Issues and Methodological Questions. Editors C. P. M. Knipscheer and T. C. Antonucci (Lisse: Swets and Zeitlinger). 
 
-- Verduyn, P., Lee, D. S., Park, J., Shablack, H., Orvell, A., Bayer, J., et al. (2015). Passive Facebook Usage Undermines Affective Well-Being: Experimental and Longitudinal Evidence. J. Exp. Psychol. Gen. 144, 480–488. [doi:10.1037/ xge0000057](https://doi.org/10.1037/xge0000057) 
+- Verduyn, P., Lee, D. S., Park, J., Shablack, H., Orvell, A., Bayer, J., et al. (2015). Passive Facebook Usage Undermines Affective Well-Being: Experimental and Longitudinal Evidence. J. Exp. Psychol. Gen. 144, 480–488. [doi:10.1037/xge0000057](https://doi.org/10.1037/xge0000057) 
 
 - Williams, W. C., Morelli, S. A., Ong, D. C., and Zaki, J. (2018). Interpersonal Emotion Regulation: Implications for Affiliation, Perceived Support, Relationships, and Well-Being. J. Personal. Soc. Psychol. 115, 224–254. [doi:10.1037/pspi0000132](https://doi.org/10.1037/pspi0000132) 
 
@@ -471,4 +460,8 @@ TC thanks the Spanish Ministry of Science and Innovation, Spanish Research Agenc
 
 Conflict of Interest: The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. 
 
-Publisher’s Note: All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher. 
+[^1]: For more information on the sample and data collection, see: [https://doi.org/10.7802/2034](https://doi.org/10.7802/2034).
+
+[^2]: Note that the total numbers differ by a few cases from the n of the variables in Table 2. This is because some variables that are not part of our statistical model (e.g., education or age) have missing values for a few respondents. To draw upon as much information as possible, we decided against listwise deletion for those variables we show to describe our sample.
+
+[^3]: All translations were done with the free version of the neural machine translation service DeepL: [www.DeepL.com/Translator](http://www.deepl.com/Translator), with manual corrections in some cases to improve readability and to remove information that could potentially reveal identities from the quoted answers.

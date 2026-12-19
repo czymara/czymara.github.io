@@ -9,7 +9,6 @@ Czymara, C. S., Eisentraut, M., Kolkwitz-Anstötz, P., Davidov, E., & Schmidt, P
 
 ---
 
-
 # **Antisemitism among Muslims in Germany** 
 
 ## **Christian S. Czymara**<sup>**1,*,**</sup> **, Marcus Eisentraut**<sup>**2,**</sup> **, Pascal Kolkwitz-Anstötz**<sup>**3,**</sup> **, Eldad Davidov**<sup>**4,**</sup> **and Peter Schmidt**<sup>**5,**</sup> 
@@ -22,7 +21,7 @@ Czymara, C. S., Eisentraut, M., Kolkwitz-Anstötz, P., Davidov, E., & Schmidt, P
 
 Antisemitism is a long-standing, yet recently escalating threat to Jews and social cohesion in general. While there are intense public debates on Muslim antisemitism, there is very little systematic research based on large-scale, representative data. We fill this gap by analysing approximately 8,500 respondents included in the German Integrationsbarometer 2020 survey. Our results demonstrate that antisemitism is significantly higher among Muslims compared to Christian or religiously unaffiliated respondents, and among immigrants from Turkey and the Middle East & North Africa compared to other groups. About 35 per cent of Muslims strongly agreed with classical antisemitic statements. Deeper analyses reveal that antisemitism is particularly high among Muslims who are very religious or less educated. On the other hand, antisemitism is much lower among Muslims who are less religious or highly educated. We find only limited support for the impact of the time since migration on the antisemitism levels of Muslims. The findings are robust to various operationalizations of classical antisemitism and modelling choices. We discuss the theoretical as well as political implications of our findings. 
 
-## **Introduction** 
+## Introduction
 
 Antisemitism continues to manifest in various forms, perpetuating prejudice and hostility toward Jews. Recently, the Hamas attack on Israel on October 7, 2023, and the resulting war against Hamas in Gaza were accompanied by skyrocketing levels of antisemitic incidents around the globe. However, antisemitism was prevalent before October 7 and has deeply entrenched historical roots, particularly in Germany, the country of the Holocaust (Voigtländer and Voth, 2012; Longerich, 2021). In Germany, antisemitism is underscored not only by the alarming frequency of anti-Jewish hate crimes but also by the conflation of antisemitic attitudes and assaults (Zick et al., 2017; Bundesverband RIAS e.V., 2023). 
 
@@ -36,25 +35,25 @@ Friedrichs and Storz, 2022), intermingle nonresponse and non-antisemitic answers
 
 In this paper, we focus on classical antisemitism, which has led to violence for many centuries. Moreover, our interest is strong manifestations of antisemitism, as they are most likely to translate into antisemitic behaviour like insulting, physical violence, and other types of hate crimes. We begin by defining antisemitism and developing hypotheses based on its roots in Germany as well as the Islamic world. Our findings suggest that strong classical antisemitism is significantly higher among Muslims compared to Christian or religiously unaffiliated respondents, particularly among very religious or less educated Muslims. We conclude by discussing the theoretical as well as political implications. 
 
-## **Defining antisemitism** 
+## Defining antisemitism
 
 Adorno, (1969) described antisemitism as the ‘rumour about the Jews’, consisting of stereotypes and myths that attribute sinister qualities to Jews, reinforcing their portrayal as a fundamental threat to societal and personal identities, and resulting in bullying, discrimination, expulsion, murder, and genocide. Bergmann et al. (2024) provide some examples of the image of the ultimate Jew as the murderer of Jesus or the Jewish world conspiracy as religious and secular myths, respectively. Other definitions of antisemitism range from ‘a certain perception of Jews, which may be expressed as hatred toward Jews […]’ (International Holocaust Remembrance Alliance) to ‘discrimination, prejudice, hostility or violence against Jews as Jews’ (Jerusalem Declaration). Scholarly debate on the correct definition of antisemitism notwithstanding (Ullrich et al., 2024), classical antisemitism, which we analyse in this paper, is agreed upon and operationalized similarly almost universally (Jikeli, 2015a; Friedrichs and Storz, 2022; Bergmann et al., 2024; Fischer and Wetzels, 2024).
 
 Antisemitism occupies a unique position compared to other forms of resentment, such as racism or anti-immigration attitudes. The latter two describe the phenomenon that racialized minorities and migrants are viewed as threatening because they are foreign and inferior. For example, migrants may be imagined as lazy and a burden to the welfare state (Eger and Breznau, 2017), as threatening cultural homogeneity (Davidov et al., 2019), or as undermining public security (Czymara and Schmidt-Catran, 2017). Jews, on the other hand, are imagined as a more fundamental threat to one’s own identity. Not in the racist sense of social inferiority, but as superior, as the ultimate ‘other’ and evil—a notion that was also strongly integrated into National-Socialist ideology (Weiss, 2019). Thus, classical antisemitism is captured by the belief that Jews have too much influence in the world, that Jews are attributed with an ominous power to control the world, and that they are perceived as never being able to belong to the collective. It is a specific resentment, a kind of dark resource for coping with a fundamental sense of threat (Decker et al., 2022). There are other types of antisemitism, such as secondary, post-holocaust, Israel-related, or guilt-deflection antisemitism (e.g. see Bergmann and Erb, 1986; Bergmann, 2021). As we examine classical antisemitism, however, discussing these other forms in more depth is beyond the scope of this paper. 
 
-## **Christian and modern Western European antisemitism** 
+## Christian and modern Western European antisemitism
 
 Antisemitism in Western Europe has historically been shaped by a combination of religious and nonreligious elements. While traditional Christian anti-Judaism played a role in the formation of antisemitic beliefs over the centuries, the emergence of modern antisemitism in the 19th and 20th centuries was largely driven by secular, nationalist, and economic narratives rather than direct religious doctrine. Many leading antisemitic figures in 19th-century Germany were not devout Christians but justified their hostility toward Jews on racial, economic, and political grounds. However, the distinction between racial and religious antisemitism was often porous and adaptable, with overlaps that blurred the boundaries between these two forms (Heschel, 2011). 
 
 During the National-Socialist era, antisemitic propaganda drew on a variety of sources, including longstanding stereotypes that had been perpetuated in Christian contexts. Christian clergy frequently echoed narratives propagated by the Nazis, including depictions of Jews as ‘parasitic’ capitalists or as a communist threat—or, at the very least, often refrained from publicly condemning the regime (Ericksen and Heschel, 2004) The Nazis, in turn, appropriated traditional Christian motifs, such as the demonization of Jews as the murderers of Christ and the dichotomy between ‘materialistic’ Judaism and ‘spiritual’ Christianity (Munson, 2018). However, antisemitism at that time was not primarily a religious phenomenon but rather a racialized and conspiracy-theoretical ideology propagated by the Nazi regime.
 
-## **Antisemitism in postwar Germany** 
+## Antisemitism in postwar Germany
 
 After the Holocaust, Germany’s official relationship with Jews involved significant efforts to confront its Nazi past and address antisemitism, including reparations and Holocaust education. Despite these continuing efforts, Bergmann et al. (2024) recently showed that antisemitism is still prevalent in both East and West Germany. Accordingly, most Jews in Germany have experienced discrimination and devaluation (Zick et al., 2017; Feldman, 2018). Unsurprisingly, native Germans adhering to far-right ideology have been highly inclined to hold antisemitic attitudes (Schmidt, Iser and Heyder, 2011; Decker et al., 2022; Zick, Küpper and Mokros, 2023). 
 
 However, antisemitism is a widespread phenomenon across diverse social, religious, and economic groups. Recent research has shown that antisemitism is on the rise among the German population in general (Zick _et al._, 2023). The urgency of addressing the growing antisemitism emerging from the very core of society has led to several recent studies that examined the relationship between antisemitic attitudes and various sociodemographic characteristics (e. g. Bergmann, 2021; Öztürk and Pickel, 2021; Hinz et al., 2024). 
 
-## **Muslim antisemitism** 
+## Muslim antisemitism
 
 There are three roots to Muslim antisemitism: the first is religious, the second is connected to the European antisemitism of the 19th century, and the third is related to the ongoing Israeli-Palestinian conflict. The religious aspect is rooted in Islamic anti-Judaism. Under the rule of Islam, Jews were historically considered Dhimmis, which implied fewer rights and additional taxes but also legal protection. Such religious roots can still have relevance for practicing Muslims today (Scholz, 2024). Moreover, religious antisemitism is connected to a dogmatic and fundamentalist interpretation of religion (Koopmans, 2015). Although the rigid interpretation of one’s religion exists in other religious communities as well, fundamentalist views are more prevalent among Muslims than Christians according to Koopmans (2015). 
 
@@ -82,29 +81,29 @@ We have argued above that there is also a migration-specific component to Muslim
 
 - H4: Antisemitism among Muslim and non- Muslim immigrants decreases with increasing time since migration. 
 
-## **Data** 
+## Data
 
-For the empirical analysis, we use data from the Expert Council of German Foundations on Integration and Migration’s (SVR) Integrationsbarometer wave 2020 (Sachverständigenrat deutscher Stiftungen für Integration und Migration [SVR], 2021), a representative survey of individuals with and without a migration background in Germany conducted between November 2019 and August 2020 using computer-assisted telephone interviews.<sup>1</sup> The surveys were administered in German, English, Russian, Turkish, Arabic, and Farsi. While there are no official data on the distribution of Muslims in Germany, the 2020 Integrationsbarometer used a robust analysis of the 2018 Microcensus for their sampling, offering high-quality data, which is comparable to similar studies (e. g., Pupeter _et al._, 2015, 2019). Comparing the data to the most recent projection on Muslims in Germany by Stichs (2016) demonstrates a distribution that closely aligns, lending support to the representativeness of the sample (see [Figure A1 in the Supplementary Materials). Moderate differences, such](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) as a slightly lower proportion of Turks and a higher share of Muslims from the MENA region, reflect the growing diversity within the Muslim community in Germany, significantly influenced by the large influx of asylum seekers from 2015 onwards.
+For the empirical analysis, we use data from the Expert Council of German Foundations on Integration and Migration’s (SVR) Integrationsbarometer wave 2020 (Sachverständigenrat deutscher Stiftungen für Integration und Migration [SVR], 2021), a representative survey of individuals with and without a migration background in Germany conducted between November 2019 and August 2020 using computer-assisted telephone interviews.[^1] The surveys were administered in German, English, Russian, Turkish, Arabic, and Farsi. While there are no official data on the distribution of Muslims in Germany, the 2020 Integrationsbarometer used a robust analysis of the 2018 Microcensus for their sampling, offering high-quality data, which is comparable to similar studies (e. g., Pupeter _et al._, 2015, 2019). Comparing the data to the most recent projection on Muslims in Germany by Stichs (2016) demonstrates a distribution that closely aligns, lending support to the representativeness of the sample (see Figure A1 in the Supplementary Materials). Moderate differences, such as a slightly lower proportion of Turks and a higher share of Muslims from the MENA region, reflect the growing diversity within the Muslim community in Germany, significantly influenced by the large influx of asylum seekers from 2015 onwards.
 
-The sampling universe included Germans and non-Germans aged 15 and older. A disproportionate stratified random sample of 15,095 respondents was drawn using the 2019 ADM (Arbeitskreis Deutscher Markt- und Sozialforschungsinstitute e.V.) dual-frame framework, with four subsamples (fixed-line, mobile, standard and international tariffs, and onomastic criteria) designed to ensure random-based interviews, minimum cases for key migrant groups, and even distribution across the field period and federal states. The response rate was 10.4 per cent, influenced by screening for origin groups (positive rate: 24.5 per cent) at the start of interviews (see Wittlif et al., 2020). After excluding Jewish respondents and cases with missing values, our final analysis sample includes 8,486 respondents.<sup>2</sup> 
+The sampling universe included Germans and non-Germans aged 15 and older. A disproportionate stratified random sample of 15,095 respondents was drawn using the 2019 ADM (Arbeitskreis Deutscher Markt- und Sozialforschungsinstitute e.V.) dual-frame framework, with four subsamples (fixed-line, mobile, standard and international tariffs, and onomastic criteria) designed to ensure random-based interviews, minimum cases for key migrant groups, and even distribution across the field period and federal states. The response rate was 10.4 per cent, influenced by screening for origin groups (positive rate: 24.5 per cent) at the start of interviews (see Wittlif et al., 2020). After excluding Jewish respondents and cases with missing values, our final analysis sample includes 8,486 respondents.[^2] 
 
-### Classical antisemitism 
+### Classical antisemitism
 
 Our study focuses on classical antisemitism. We follow a common operationalization of this type of antisemitism (Friedrichs and Storz, 2022; Liebig, 2023; Bergmann et al., 2024) assessed by the following two items: ‘Jews have too much influence in the world’ and ‘Jews are not entirely innocent of their persecution’. Both items were measured on 4-point scales ranging from 0 (_do not agree_) to 3 (_fully agree_). Our main interest is _strong_ antisemitism, as this form is most likely to translate into antisemitic behaviour like insulting, violence, and other types of hate crimes. Thus, we generated a binary variable measuring _strong antisemitism_, defined as full agreement to either of the two items (i.e. the highest category of either variable). We examine potential differences across other operationalizations in our robustness checks. 
 
-### Explanatory variables 
+### Explanatory variables
 
 Our key predictor is _religious denomination_, measured by four categories: Unaffiliated (reference), Christian, Muslim, and Other. We measured the individual _level of religiosity_ with the item ‘Regardless of whether you belong to a religious community, how religious would you consider yourself to be?’, with response options ranging from 1 (_not at all religious_) to 4 (_very religious_). Note that this question was presented independently of religious denomination, acknowledging that individuals can be religious without formally belonging to a specific denomination. We grouped respondents’ country of _origin_ into six regions: Germany (reference), Europe (North & West), Europe (South & East), Turkey, Middle East and North Africa (MENA), and Other. We kept Turkey as a separate category due to its ambivalent status between Asia and Europe, and since a sufficiently large number of respondents originated from Turkey. We calculated the years since migration as the difference between the date of the survey and the year of migration in increments of 10 years. Finally, we categorized the variable education into low (up to lower secondary), medium (intermediate secondary), and high (upper secondary and higher) education as provided by the SVR (Wittlif et al., 2020, pp. 28–29), dropping respondents who were still attending school. 
 
-### Control variables 
+### Control variables
 
-We follow Fischer and Wetzels (2024), who use gender and age as control variables, and Koopmans (2015), who controls for employment status. In addition, we control for total household monthly net income (transformed using the natural logarithm) and German citizenship.<sup>3</sup> We add control variables in a stepwise procedure to ensure that our results are not driven by suppression effects. 
+We follow Fischer and Wetzels (2024), who use gender and age as control variables, and Koopmans (2015), who controls for employment status. In addition, we control for total household monthly net income (transformed using the natural logarithm) and German citizenship.[^3] We add control variables in a stepwise procedure to ensure that our results are not driven by suppression effects. 
 
-## **Method** 
+## Method
 
 We model the probability that an individual holds a strongly antisemitic attitude as a function of religious denomination and the other explanatory variables, accounting for the control variables listed above, employing linear probability models (see robustness checks for other modelling choices). We estimated the main effects of religious denomination and region of origin on strong antisemitism to test Hypotheses 1a and 1b. Subsequently, we model the interaction effects of religious denomination with individual religiosity and with education to test our Hypotheses 2 and 3. To test Hypothesis 4, we interact religious denomination and years since migration based on the sample of immigrants. We utilized the programming language R, version 4.4.0 (R Core Team, 2024), for data cleaning and statistical analysis, and the sjPlot package (Lüdecke, 2024) for visualization. 
 
-**Table 1** Descriptive statistics 
+**Table 1.** Descriptive statistics
 
 ||**Mean (share)**|**Standard deviation**|**Minimum value**|**Maximum value**|
 |---|---|---|---|---|
@@ -145,9 +144,9 @@ We model the probability that an individual holds a strongly antisemitic attitud
 |Age|50.578|16.715|15|96|
 |Female (male as reference)|48%|0.5|0|1|
 
-## **Results** 
+## Results
 
-### Descriptive overview 
+### Descriptive overview
 
 As Table 1 shows, about half of the participants in our sample were Christian, 10.5 per cent were Muslim, and 38 per cent reported no religious denomination. The 
 
@@ -155,29 +154,33 @@ As Table 1 shows, about half of the participants in our sample were Christian, 1
 
 Overall, about 9.5 per cent of respondents harboured strongly antisemitic attitudes according to our operationalization, as Table 1 demonstrates. Such strong levels of antisemitism were clearly most present among Muslims in our sample. Specifically, the average probability of holding such attitudes was as high as 35.4 per cent among Muslims (see Figure 1). Religiously unaffiliated individuals were least likely to hold antisemitic attitudes (6.1 per cent). Relatively high values of strong antisemitism (19.6 per cent) were found for the group of respondents who indicated a different religious denomination than Christianity or Islam (‘other’). However, given that this group was small and consisted of various denominations, we are cautious in interpreting this finding and omitting this category from the figures. 
 
-Turning to the immigrant group in our sample, strongly agreeing to antisemitic statements also varied considerably by the geographic region of origin. Whereas such attitudes were prevalent among immigrants from the MENA region (29.2 per cent), they were very high among Turkish immigrants, with about half of all Turkish respondents strongly agreeing to either of the two items (see Figure 2). Although considerably lower, strong antisemitism was nonetheless reported relatively frequently by immigrants from Eastern and Southern Europe (14.4 per cent). 5.3 per cent of the native Germans in the sample strongly agreed with at least one antisemitic item. Finally, strong antisemitism was the weakest among immigrants from Western and Northern Europe, with only 3.2 per cent strongly agreeing with either item. We do not interpret the ‘other’ category due to its heterogeneous composition. Figures 1 and 2 look similar when examining the sample before listwise deletion (see [Figure A2 in the Supplementary Materials).](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data)
+Turning to the immigrant group in our sample, strongly agreeing to antisemitic statements also varied considerably by the geographic region of origin. Whereas such attitudes were prevalent among immigrants from the MENA region (29.2 per cent), they were very high among Turkish immigrants, with about half of all Turkish respondents strongly agreeing to either of the two items (see Figure 2). Although considerably lower, strong antisemitism was nonetheless reported relatively frequently by immigrants from Eastern and Southern Europe (14.4 per cent). 5.3 per cent of the native Germans in the sample strongly agreed with at least one antisemitic item. Finally, strong antisemitism was the weakest among immigrants from Western and Northern Europe, with only 3.2 per cent strongly agreeing with either item. We do not interpret the ‘other’ category due to its heterogeneous composition. Figures 1 and 2 look similar when examining the sample before listwise deletion (see Figure A2 in the Supplementary Materials).
 
 ![Figure 1](figures/Czymara_2025_Antisemitism-among-Muslims-in-Germany/figure-1.png)
 
-**Figure 1** Probability of strong antisemitism by religious denomination Note: Mean and standard error of the mean; other religions (n = 112) omitted from the plot for clarity. 
+**Figure 1.** Probability of strong antisemitism by religious denomination
 
-### Regression models 
+_Note:_ Mean and standard error of the mean; other religions (n = 112) omitted from the plot for clarity.
+
+### Regression models
 
 Table 2 presents the results of our multivariate analyses. Hypothesis 1a stated that antisemitism is higher among Muslims. Model M1 in Table 2 shows that the probability of holding strong antisemitic attitudes was indeed clearly higher for Muslims: Compared to unaffiliated respondents, the probability of Muslims being 
 
 ![Figure 2](figures/Czymara_2025_Antisemitism-among-Muslims-in-Germany/figure-2.png)
 
-**Figure 2** Probability of strong antisemitism by region of birth Note: Mean and standard error of the mean; Europe (W&N) = Western and Northern Europe; Europe (E&S) = Eastern and Southern Europe; MENA = Middle East and North Africa. Other origins (n = 789) omitted from the plot for clarity. 
+**Figure 2.** Probability of strong antisemitism by region of birth
+
+_Note:_ Mean and standard error of the mean; Europe (W&N) = Western and Northern Europe; Europe (E&S) = Eastern and Southern Europe; MENA = Middle East and North Africa. Other origins (n = 789) omitted from the plot for clarity.
 
 antisemitic was 29.3 percentage points higher (95 per cent confidence interval [CI]: 0.27-0.31). There is no statistically significant difference between Christians and unaffiliated individuals in our sample. 
 
 In model M2, we add the other theoretically relevant predictors. We are particularly interested in the effect of region of origin, as our Hypothesis 1b assumes that antisemitism is higher among immigrants from the MENA region. M2 shows that this is the case: Compared to native Germans, immigrants from MENA were about 12 percentage points more likely to hold strongly antisemitic attitudes, net of the other variables in the model (95 per cent CI: 0.08 – 0.16). However, we see that the largest difference relates to the group of Turkish immigrants. Strikingly, compared to native Germans, the effect of originating from Turkey is more than twice as large (95 per cent CI: 0.23 – 0.31) as the effect of originating from the MENA region. Compared to M1, the difference between Muslims and the religiously unaffiliated is halved (95 per cent CI: 0.11 – 0.17) in M2. Deeper analyses, not shown here, reveal that this is primarily caused by the strong impact of the region of origin variable. 
 
-This picture remains largely stable when adding the socioeconomic and demographic control variables in model M3.<sup>4</sup> As the coefficient of being Muslim in Table 2 reduces from 0.29 in M1 to 0.15 in M3, about half of the difference in antisemitism between Muslims and unaffiliated individuals is explained by compositional differences between these two groups. This also implies, however, that about half of the difference seems robust to these confounding factors. Furthermore, even net of control variables, the difference between Muslims and the unaffiliated remained substantively large and statistically significant, with a 95 per cent confidence interval ranging between 12 and 18 per cent. For Christians, the difference to unaffiliated respondents was small and not statistically significant in any of our models. Model M4 replicates model M3 for immigrants only, adding the years since migration variable. The overall pattern remains consistent also when looking at immigrants only, while the time since migration significantly reduced the probability of antisemitism on average. 
+This picture remains largely stable when adding the socioeconomic and demographic control variables in model M3.[^4] As the coefficient of being Muslim in Table 2 reduces from 0.29 in M1 to 0.15 in M3, about half of the difference in antisemitism between Muslims and unaffiliated individuals is explained by compositional differences between these two groups. This also implies, however, that about half of the difference seems robust to these confounding factors. Furthermore, even net of control variables, the difference between Muslims and the unaffiliated remained substantively large and statistically significant, with a 95 per cent confidence interval ranging between 12 and 18 per cent. For Christians, the difference to unaffiliated respondents was small and not statistically significant in any of our models. Model M4 replicates model M3 for immigrants only, adding the years since migration variable. The overall pattern remains consistent also when looking at immigrants only, while the time since migration significantly reduced the probability of antisemitism on average. 
 
 To illustrate our results, we predict the probability of two hypothetical respondents based on model M3. A native-born Christian man of average age, who is 
 
-**Table 2** Linear probability models predicting strong classical antisemitism 
+**Table 2.** Linear probability models predicting strong classical antisemitism
 
 ||**M1: Religious**<br>**denomination**|**M3: Explanatory**<br>**variables**|**M3: Control**<br>**variables**|**M4: Immigrants**<br>**only**|
 |---|---|---|---|---|
@@ -227,7 +230,7 @@ To illustrate our results, we predict the probability of two hypothetical respon
 |Employed|||0.026|0.066|
 ||||(0.018)|(0.040)|
 
-**Table 2.** Continued 
+**Table 2.** Continued
 
 ||**M1: Religious**<br>**denomination**|**M3: Explanatory**<br>**variables**|**M3: Control**<br>**variables**|**M4: Immigrants**<br>**only**|
 |---|---|---|---|---|
@@ -251,37 +254,37 @@ These findings provide clear support for Hypotheses 1a and 1b: Antisemitism is s
 
 Thus far, we tested for average differences in antisemitism between denomination and origin groups. Hypotheses 2 to 4 postulated that these differences vary by the level of religiosity, education, and years since migration, respectively. In the following, we will inspect these moderation effects. For illustration, we will predict the probabilities for hypothetical respondents who are very religious and from the MENA region, holding other variables constant or at the reference category (unless stated otherwise). 
 
-Hypothesis 2 stated that antisemitism among Muslims increases with the _level of religiosity_. Interacting religious denomination and individual religiosity while holding all other variables of the model constant confirms this hypothesis while showing some interesting heterogeneity across the religious groups, as Figure 3 demonstrates (the full model IA1 can be found [in Table A1 in the Supplementary Materials). A](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) hypothetical Muslim immigrant from the MENA region, who is very religious, has a predicted probability of strong antisemitism of 44 per cent according to the model (circle markers in Figure 3). If the same person were Christian, the predicted probability reduces to 18 per cent. If the same hypothetical Muslim immigrant profile would be rather religious or not religious, the model predicts a 30 per cent probability of holding a strongly antisemitic attitude (triangle and plus markers in Figure 3). Interestingly, however, the role of religiosity for Muslims is not linear: If the same Muslim immigrant is rather not religious, the predicted probability significantly reduces to merely 18 per cent (square marker), which is about the same level this hypothetical person would have if they were Christian or unaffiliated. In sum, these findings provide support for our second hypothesis, with the rather non-religious Muslims as an outlier group.
+Hypothesis 2 stated that antisemitism among Muslims increases with the _level of religiosity_. Interacting religious denomination and individual religiosity while holding all other variables of the model constant confirms this hypothesis while showing some interesting heterogeneity across the religious groups, as Figure 3 demonstrates (the full model IA1 can be found in Table A1 in the Supplementary Materials). A hypothetical Muslim immigrant from the MENA region, who is very religious, has a predicted probability of strong antisemitism of 44 per cent according to the model (circle markers in Figure 3). If the same person were Christian, the predicted probability reduces to 18 per cent. If the same hypothetical Muslim immigrant profile would be rather religious or not religious, the model predicts a 30 per cent probability of holding a strongly antisemitic attitude (triangle and plus markers in Figure 3). Interestingly, however, the role of religiosity for Muslims is not linear: If the same Muslim immigrant is rather not religious, the predicted probability significantly reduces to merely 18 per cent (square marker), which is about the same level this hypothetical person would have if they were Christian or unaffiliated. In sum, these findings provide support for our second hypothesis, with the rather non-religious Muslims as an outlier group.
 
-Our third hypothesis posited that antisemitism among Muslims decreased with _higher education._ Interacting the level of education with the religious denomination shows that education indeed plays a key moderating role, as shown in Figure 4 (based on model IA2 in [Table A1 in the Supplementary Materials).](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) Hypothetically, a very religious Muslim immigrant from the MENA region has a predicted probability of strong antisemitism of 36 and 41 percent when holding low or medium education, respectively (circles and triangles in Figure 4). In contrast, if the same immigrant had higher education, the level of antisemitism drops to 27 per cent (square marker). Interestingly, education only plays a marginal role for unaffiliated and Christian respondents, with each level reducing the probability of being strongly antisemitic by roughly one to four percentage points. The fact that highly educated Muslims were significantly less antisemitic supports our third hypothesis. 
+Our third hypothesis posited that antisemitism among Muslims decreased with _higher education._ Interacting the level of education with the religious denomination shows that education indeed plays a key moderating role, as shown in Figure 4 (based on model IA2 in Table A1 in the Supplementary Materials). Hypothetically, a very religious Muslim immigrant from the MENA region has a predicted probability of strong antisemitism of 36 and 41 percent when holding low or medium education, respectively (circles and triangles in Figure 4). In contrast, if the same immigrant had higher education, the level of antisemitism drops to 27 per cent (square marker). Interestingly, education only plays a marginal role for unaffiliated and Christian respondents, with each level reducing the probability of being strongly antisemitic by roughly one to four percentage points. The fact that highly educated Muslims were significantly less antisemitic supports our third hypothesis. 
 
-Finally, our fourth hypothesis stated that spending more time in Germany reduces antisemitic attitudes among Muslim immigrants. To test this, we interact the number of years since migration and the religious [denomination of immigrants (see model IA3 in Table A1 in the Supplementary Materials). Note that this](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) implies that this model analyses immigrants only. We observe a statistically significant but substantively rather small main effect of years since migration for Christian immigrants, with each decade lowering the probability of strong antisemitism by approximately two percentage points (95 per cent CI: -0.04 to -0.01, _p_ = 0.002). For Muslim immigrants, however, the main effect of years since migration is not statistically significant (95 per cent CI: -0.03 – 0.01, p = 0.430). At the same time, the interaction terms of years since migration and religious denomination are themselves not statistically significant (see model IA3 in [Table A1 in the Supplementary Materials). Figure](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) Figure 5 illustrates this: The slope for Christian immigrants is statistically significantly different from zero (black line), while the slope for Muslims is not (dashed line). Yet, the two slopes are not significantly different from each other. Thus, while time since migration slightly reduces antisemitism for some immigrant groups, this does not seem to be the case for Muslims, which largely refutes H4.
+Finally, our fourth hypothesis stated that spending more time in Germany reduces antisemitic attitudes among Muslim immigrants. To test this, we interact the number of years since migration and the religious denomination of immigrants (see model IA3 in Table A1 in the Supplementary Materials). Note that this implies that this model analyses immigrants only. We observe a statistically significant but substantively rather small main effect of years since migration for Christian immigrants, with each decade lowering the probability of strong antisemitism by approximately two percentage points (95 per cent CI: -0.04 to -0.01, _p_ = 0.002). For Muslim immigrants, however, the main effect of years since migration is not statistically significant (95 per cent CI: -0.03 – 0.01, p = 0.430). At the same time, the interaction terms of years since migration and religious denomination are themselves not statistically significant (see model IA3 in Table A1 in the Supplementary Materials). Figure Figure 5 illustrates this: The slope for Christian immigrants is statistically significantly different from zero (black line), while the slope for Muslims is not (dashed line). Yet, the two slopes are not significantly different from each other. Thus, while time since migration slightly reduces antisemitism for some immigrant groups, this does not seem to be the case for Muslims, which largely refutes H4.
 
 ![Figure 3](figures/Czymara_2025_Antisemitism-among-Muslims-in-Germany/figure-3.png)
 
-**Figure 3** Religious denomination and antisemitism by level of religiosity for hypothetical immigrants from the MENA region [Note: Based on model IA1 in Table A1 in the Supplementary Materials.](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) 
+**Figure 3.** Religious denomination and antisemitism by level of religiosity for hypothetical immigrants from the MENA region Note: Based on model IA1 in Table A1 in the Supplementary Materials.
 
-### Robustness checks 
+### Robustness checks
 
-We ran several robustness checks and plausibility tests for our findings to account for different operationalizations and potential social desirability. The results of these tests are summarized in Figure 6; the underlying [models are in Table A2 in the Supplementary Materials.](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) 
+We ran several robustness checks and plausibility tests for our findings to account for different operationalizations and potential social desirability. The results of these tests are summarized in Figure 6; the underlying models are in Table A2 in the Supplementary Materials. 
 
 ![Figure 4](figures/Czymara_2025_Antisemitism-among-Muslims-in-Germany/figure-4.png)
 
-**Figure 4** Religious denomination and antisemitism by education for hypothetical immigrants from the MENA region who are very religious 
+**Figure 4.** Religious denomination and antisemitism by education for hypothetical immigrants from the MENA region who are very religious
 
-[Note: Based on model IA2 in Table A1 in the Supplementary Materials.](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) 
+Note: Based on model IA2 in Table A1 in the Supplementary Materials. 
 
 First, we argued that strong antisemitism has the highest social and political relevance. Therefore, we created a dummy variable indicating if respondents were strongly antisemitic or not. Yet, one might be interested in the linear effects on the continuous 7-point antisemitism scale. To examine whether our choice affected the results, we calculated a sum score of the two antisemitism items and standardized it to range from 0 to 1. Model R1 confirms that this alternative operationalization leads to the same conclusion: After including our control variables, antisemitism was approximately 11.7 per cent higher for Muslims compared to unaffiliated respondents (95 per cent CI: 0.09 – 0.14). 
 
-Second, we analysed both items separately in models R2 and R3. For comparison, we again estimated the probability that respondents strongly agreed with the respective item. Interestingly, the effect was stronger for the item ‘Jews have too much influence in the world’ than for ‘Jews not entirely innocent of their persecution’. While the probability of Muslims fully agreeing that Jews are not entirely innocent of their persecution was four percentage points higher compared to the unaffiliated (95 per cent CI: 0.02 – 0.06), the difference amounted to 12.5 percentage points for maximum agreement with the statement that Jews have too much influence in the world (95 per cent CI: 0.10 – 0.15). One might explain this through social desirability bias: Publicly voicing that ‘Jews hold too much power’ is widely considered taboo in German society after the Shoah. Migrants from other, particularly non-European, societies might not have this strong social norm. Strikingly, however, agreement with the statement ‘Jews have too much influence in the world’ was _stronger_ than with the statement ‘Jews not entirely innocent of their persecution’. While 7.4 per cent of all respondents, on average, completely agreed with the former statement, only 3.2 per cent fully agreed with the latter. This is true within _all_ religious groups, as [Table A3 in the Supplementary Materials shows.](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data)
+Second, we analysed both items separately in models R2 and R3. For comparison, we again estimated the probability that respondents strongly agreed with the respective item. Interestingly, the effect was stronger for the item ‘Jews have too much influence in the world’ than for ‘Jews not entirely innocent of their persecution’. While the probability of Muslims fully agreeing that Jews are not entirely innocent of their persecution was four percentage points higher compared to the unaffiliated (95 per cent CI: 0.02 – 0.06), the difference amounted to 12.5 percentage points for maximum agreement with the statement that Jews have too much influence in the world (95 per cent CI: 0.10 – 0.15). One might explain this through social desirability bias: Publicly voicing that ‘Jews hold too much power’ is widely considered taboo in German society after the Shoah. Migrants from other, particularly non-European, societies might not have this strong social norm. Strikingly, however, agreement with the statement ‘Jews have too much influence in the world’ was _stronger_ than with the statement ‘Jews not entirely innocent of their persecution’. While 7.4 per cent of all respondents, on average, completely agreed with the former statement, only 3.2 per cent fully agreed with the latter. This is true within _all_ religious groups, as Table A3 in the Supplementary Materials shows.
 
 Third, the results reported above reveal that immigrants from Turkey had a particularly high probability of holding strongly antisemitic attitudes. Importantly, 
 
 ![Figure 5](figures/Czymara_2025_Antisemitism-among-Muslims-in-Germany/figure-5.png)
 
-**Figure 5** Religious denomination and antisemitism by years since migration for hypothetical immigrants from MENA region who are very religious 
+**Figure 5.** Religious denomination and antisemitism by years since migration for hypothetical immigrants from MENA region who are very religious
 
-[Note: Based on model IA3 in Table A1 in the Supplementary Materials.](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) 
+Note: Based on model IA3 in Table A1 in the Supplementary Materials. 
 
 85.2 per cent of the immigrants from Turkey were also Muslim. To ensure that the effect of religious denomination was not purely driven by Turkish immigrants, we re-estimated the model excluding respondents from Turkey in model R4. Figure 6 indicates that this hardly influenced our results: Without Turkish immigrants, the probability of Muslims holding strong antisemitic attitudes was 15.5 percentage points higher compared to unaffiliated individuals (95 per cent CI: 0.13 – 0.18). This was almost identical to the effect we reported in our main analysis in model M3 of Table 2. 
 
@@ -293,11 +296,11 @@ Sixth, our data included about 12 per cent nonresponse to the antisemitism items
 
 ![Figure 6](figures/Czymara_2025_Antisemitism-among-Muslims-in-Germany/figure-6.png)
 
-**Figure 6** Robustness checks 
+**Figure 6.** Robustness checks
 
-[Note: See Table A2 in the Supplementary Materials for the full models; other religions omitted from the plot for clarity.](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) 
+Note: See Table A2 in the Supplementary Materials for the full models; other religions omitted from the plot for clarity. 
 
-we employed the bootstrap expectation–maximization algorithm for multiple imputation, provided by Honaker et al. (2011), instead of using listwise deletion for these variables. This procedure led to highly similar results, as indicated by model R8 (results of all five rounds of imputation are shown in [Figure A3 in the Supplementary Materials). Similarly, omitting income,](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) the variable with most nonresponse, from the model does not change any of the conclusions. 
+we employed the bootstrap expectation–maximization algorithm for multiple imputation, provided by Honaker et al. (2011), instead of using listwise deletion for these variables. This procedure led to highly similar results, as indicated by model R8 (results of all five rounds of imputation are shown in Figure A3 in the Supplementary Materials). Similarly, omitting income, the variable with most nonresponse, from the model does not change any of the conclusions. 
 
 Finally, nonresponse could be a subtle indicator of antisemitism, assuming that antisemitic respondents were less inclined to share their opinions with the interviewer. Although this remains speculation, we modelled the probability of not responding to either of the two antisemitism items. Analyzing this probability of nonresponse, R9 reveals that Muslims were 4.1 percentage points more likely to _not_ respond to one of these items compared to unaffiliated respondents (95 per cent CI: 0.01 – 0.07). 
 
@@ -305,7 +308,7 @@ We do not find a sizable or statistically significant difference between Christi
 
 In sum, the robustness checks boost our confidence that the findings we reported in our main analysis were not primarily driven by individual outlier groups, the operationalization of the dependent variable, the link function, or social desirability. 
 
-## **Summary and discussion** 
+## Summary and discussion
 
 Recently, and especially after October 7, 2023, and the related protests in many Western countries, the public vividly debated the issues of antisemitism, particularly among Muslims and immigrants (Wernicke, 2023; Siggelkow, 2024). In contrast to the strong public interest in the topic, there have been only very few empirical studies based on representative data to examine whether and to what extent immigrants in Germany in general and Muslims in particular are indeed more antisemitic than other residents. We filled this gap utilizing data from a large sample of about 8,500 respondents from the Integrationsbarometer 2020, a representative population survey of people with and without a migration background in Germany, provided by the Sachverständigenrat deutscher Stiftungen für Integration und Migration (SVR) (2021).
 
@@ -319,29 +322,19 @@ Our study is not without limitations. First, we identified three explanations fo
 
 Notwithstanding these limitations, our study systematically examined differences in antisemitic sentiments among Muslim and non-Muslim immigrant and native groups in Germany. Indeed, a religious and centuries-old devaluation of Jews exists in both Christianity and Islam (Arnold _et al._, 2024). These religious traditions pose a danger to Jews. Our study shows that, whereas antisemitism among Christians, religiously unaffiliated individuals, and natives in Germany should not be neglected (Voigtländer and Voth, 2015; Zick _et al._, 2023), it is particularly prevalent among Muslims and immigrants from the Middle East and North Africa and Turkey. Like any kind of group hostility, such antisemitic attitudes endanger peaceful coexistence in diverse, pluralistic societies. In this respect, we second Fischer and Wetzels’ (2024) conclusion that promoting the visibility of liberal reform movements within the Muslim community and their participation in the public discourse seems relevant. Similarly, national education programs addressing antisemitism critically (Nyhan _et al._, 2024) and combating antisemitic propaganda in origin countries can play a key role in reducing antisemitism. 
 
-> 1 The data are available from the Research Data Center Ruhr ([https://www.rwi-essen.de/en/research-advice/further/research-data-center-ruhr-fdz](https://www.rwi-essen.de/en/research-advice/further/research-data-center-ruhr-fdz)). 
-
-> 2 To ensure that listwise deletion did not bias the results, we also used multiple imputation via the bootstrap expectation–maximization algorithm of Honaker and colleagues (2011). Our robustness checks show that this procedure yielded similar results, with mean score deviations below 3.6 per cent. 
-
-> 3 Migrants with less pronounced antisemitic attitudes are more likely to naturalize, but including or excluding this variable does not affect our conclusions. 
-
-> 4 Note that the results are similar also when controlling for the variable indicating whether respondents have parents who were not born in Germany. 
-
-## **Notes** 
-
-## **Supplementary Data** 
+## Supplementary material
 
 Supplementary data are available at _ESR_ online. 
 
-## **Acknowledgements** 
+## Acknowledgements
 
 We presented prior versions of the study at the 2024 meeting of the American Sociological Association, the GESIS Research Day 2024, and the Fachtagung ‘Antisemitismus in der postmigrantischen Gesellschaft’ at DeZim Berlin. We thank all the discussants there as well as Lisa Trierweiler for proofreading. Eldad Davidov would like to thank the University of Zurich Research Priority Program Social Networks for their support during work on this study.
 
-## **Data Availability** 
+## Data availability
 
-The data underlying this study are available from the Forschungsdatenzentrum Ruhr (FDZ) of the RWI - Leibniz Institute for Economic Research by permission at [https://doi.org/10.7807/SVR_INT.v3](https://doi.org/10.7807/SVR_INT.v3). [Supplemental materials and code to reproduce the analysis are avail-](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) able on the Open Science Framework at [https://doi.org/10.17605/OSF.IO/EQNW4](https://doi.org/10.17605/OSF.IO/EQNW4). 
+The data underlying this study are available from the Forschungsdatenzentrum Ruhr (FDZ) of the RWI - Leibniz Institute for Economic Research by permission at [https://doi.org/10.7807/SVR_INT.v3](https://doi.org/10.7807/SVR_INT.v3). Supplemental materials and code to reproduce the analysis are avail- able on the Open Science Framework at [https://doi.org/10.17605/OSF.IO/EQNW4](https://doi.org/10.17605/OSF.IO/EQNW4). 
 
-## **References** 
+## References
 
 - Adorno, T. W. (1969). Minima moralia: Reflexionen aus dem beschädigten Leben. Frankfurt am Main: Suhrkamp Verlag. 
 
@@ -491,9 +484,7 @@ The data underlying this study are available from the Forschungsdatenzentrum Ruh
 
 - Zick, A. _et al._ (2023). _Die distanzierte Mitte: Rechtsextreme und demokratiegefährdende Einstellungen in Deutschland 2022/23_. Friedrich-Ebert-Stiftung, available from: [https://www.fes.de/index.php?eID=dumpFile&t=f&f=91776&token=3821fe2a05aff649791e9e7ebdb18eabdae3e0fd](https://www.fes.de/index.php?eID=dumpFile&t=f&f=91776&token=3821fe2a05aff649791e9e7ebdb18eabdae3e0fd) [accessed 1 April 2025]. 
 
-**Christian S. Czymara** is a Senior Researcher at the Netherlands Interdisciplinary Demographic Institute. Previously, he worked at Goethe University Frankfurt and Tel Aviv University. His research focuses on migration, attitudes, ethnic conflict, and immigrant integration, employing quantitative and computational methods. His work has been published in journals like Social Forces, European Sociological Review, European Journal of Political Research, Journal of Ethnic and Migration Studies, and Journal of Computational Social 
-
-#### Science. 
+**Christian S. Czymara** is a Senior Researcher at the Netherlands Interdisciplinary Demographic Institute. Previously, he worked at Goethe University Frankfurt and Tel Aviv University. His research focuses on migration, attitudes, ethnic conflict, and immigrant integration, employing quantitative and computational methods. His work has been published in journals like Social Forces, European Sociological Review, European Journal of Political Research, Journal of Ethnic and Migration Studies, and Journal of Computational Social Science.
 
 **Marcus Eisentraut** is a postdoctoral researcher at the Chair of Methods in the Institute of Sociology and Social Psychology at the University of Cologne. His research interests include attitudes towards minorities, ideological beliefs and values, and methodological inquiries. 
 
@@ -502,3 +493,11 @@ The data underlying this study are available from the Forschungsdatenzentrum Ruh
 **Eldad Davidov** is Professor at the Institute for Sociology and Social Psychology at the University of Cologne, Germany, and the Department of Sociology at the University of Zurich, Switzerland, and co-director of the University of Zurich Research Priority Program ‘Social Networks’. He was president of the European Survey Research Association (ESRA) between 2015 and 2017. He uses structural equation modelling to measure, explain and compare values and attitudes in different social groups and domains. 
 
 **Peter Schmidt** is Professor Emeritus at the Institute of Political Science at the University of Giessen and Research Fellow at the Department of Psychosomatic Medicine at the University of Mainz, Germany. His research interests are values, theories of reasoned action, interethnic relations and non-standard applications of latent variable models. Recent publications include a new book ‘Thirty years after the wall’. Transformation Research in Germany. London 2024 and papers in Survey Research Methods, Social Science Research, Social Science and Medicine and Structural Equation modelling.
+
+[^1]: The data are available from the Research Data Center Ruhr ([https://www.rwi-essen.de/en/research-advice/further/research-data-center-ruhr-fdz](https://www.rwi-essen.de/en/research-advice/further/research-data-center-ruhr-fdz)).
+
+[^2]: To ensure that listwise deletion did not bias the results, we also used multiple imputation via the bootstrap expectation–maximization algorithm of Honaker and colleagues (2011). Our robustness checks show that this procedure yielded similar results, with mean score deviations below 3.6 per cent.
+
+[^3]: Migrants with less pronounced antisemitic attitudes are more likely to naturalize, but including or excluding this variable does not affect our conclusions.
+
+[^4]: Note that the results are similar also when controlling for the variable indicating whether respondents have parents who were not born in Germany.

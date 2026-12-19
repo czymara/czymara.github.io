@@ -17,7 +17,7 @@ Communications 2022; 47(1): 136–162
 
 **Keywords:** immigration, mass media, online, print, framing, Germany, migrant crisis, refugees 
 
-## **1 Introduction** 
+## Introduction
 
 In the last two decades, news media have transformed, giving rise to online news content provided by online-only sources as well as online versions of print outlets. News content nowadays comes from a much wider range of sources through news aggregators and via social media compared to times of dominant print and television news (Lee and Chyi, 2015). Yet, has news content also become more diverse in an age of increased availability via online news or not? 
 
@@ -33,7 +33,7 @@ Greussing and Boomgaarden (2017) studied the developments of frames in Austrian 
 
 We compare the content of articles on the immigration crisis of the online and print versions of three major German newspapers and news magazines, namely, _Die Zeit_, _Der Spiegel_, and _Die Welt_. All three outlets have autonomous online output, making them an ideal most-similar-cases design. The selection of different publishing formats of the same news outlets yields a systematic but also conservative comparison. After discussing theoretical expectations and introducing the German case and our six outlets, we _identify the frames that were present during the period of investigation_. We use topic modeling, an inductive machine-learning approach, for our content analysis. Subsequently, we examine whether there are _structural differences in the presence and variety of the frames between online and print media_. This relates to differences in the frames’ overall salience but also to differences in their development over time as well as the diversity of frame usage. 
 
-### **Immigration discourses in mass media** 
+### Immigration discourses in mass media
 
 Framing literature provides many definitions of the concept. With the application of automated content analysis, discussion arises on whether frames can be measured automatically (see, e. **!** g., van der Meer, Verhoeven, Beentjes, and Vliegenthart, 2016). Automated content analyses usually do not capture aspects like nuance, irony, pictures, or references. However, one can establish the ‘sauce’ that is poured onto an issue. The definition applied in this study therefore interprets frames as a certain angle, formed by means of selection and choice of words, or by zooming in on a specific part of an issue (Tewksbury and Scheufele, 2007). 
 
@@ -43,7 +43,7 @@ Crises are interesting times regarding frame formation, as they mostly happen un
 
 _RQ1: Which frames appeared during the German immigration crisis, and how did they develop?_ 
 
-### **Different frame occurrence in print and online news media** 
+### Different frame occurrence in print and online news media
 
 One might assume that the general content of print news and their online counterparts is highly similar, as they influence one another (Welbers, van Atteveldt, Kleinnijenhuis, Ruigrok, and Schaper, 2016). However, their content may also differ because of the differences in functionalities and possibilities. The news market has become increasingly competitive through the widespread availability of news. This has triggered a move from craft norms towards a serving of the marketplace (McManus, 1995). Online media make it particularly easy to observe audience behavior. In craving people’s attention, analytics of clicks and views play a central role in daily journalism (Welbers et al., 2016), affecting editorial decisions with regard to newsworthiness and article position (Lee, Lewis, and Powers, 2014). Consequently, online news is often seen as more flexible and responsive than traditional news. 
 
@@ -55,7 +55,7 @@ Because news is increasingly tailored to what sells, we argue – given the oppo
 
 _H1a) Online news applies sensationalist frames more often than their print counterparts, H1b) whereas we expect no differences regarding other kinds of frames._ 
 
-### **Diversity of frame-usage** 
+### Diversity of frame-usage
 
 _Convergence_ means that journalists are not confined to words and pictures printed on paper since they can connect a story to videos, audio, and livestreams (Greer and Mensing, 2006). Moreover, online audiences tend to want their information fast and are easily distracted by other news or online activities (Neuberger, Nuernbergk, and Rischke, 2007). This means that stories might be shorter, and the message needs to be clear and concise. Consequentially, there should be less space for elaborate framing in _online_ news articles. 
 
@@ -71,69 +71,45 @@ _H3a: Key-events_ generally _spark greater diversity in frame usage, and this is
 
 _H3b: Key-events spark greater diversity in frame usage in print news compared to online news articles, thereby increasing differences between both._ 
 
-## **2 Data and methodology** 
+## Data and methodology
 
-### **The case** 
+### The case
 
 Germany fulfilled a leading role within Europe during the crisis but held a somewhat ambiguous position towards the admittance of refugees as the crisis developed (Holmes and Castañeda, 2016). During the refugee peak in 2015, Germany received more refugees in absolute terms than any other country in Europe (Czymara, 2020; Heizmann and Ziller, 2020). The increase in asylum rates was also accompanied by a sharp increase in anti-immigrant violence (Jäckle and König, 2017), which led to political discussions over how to process and allocate the growing number of refugees entering Germany. This clash of the country’s moral heritage combined with modern-day anti-immigrant sentiment is reflected in its everyday discourse and contemporary policies, making it ever more relevant to see how media deals with this issue. 
 
-### **Design** 
+### Design
 
 We employ a most-similar-cases design, comparing online and print versions _of the same outlets_ (but with independent editorials, see below). Since this design allows us to hold other outlet-specific characteristics such as ideologies or political leanings constant, differences we find are more likely caused by the online/ print characteristic. However, one should keep in mind that this leads to a conservative estimate of potential online/print differences. 
 
-We draw upon articles of the largest weekly news magazine in Germany, _Der Spiegel_ ,¹ and the largest weekly newspaper, _Die Zeit_, as well as of Germany’s 
+We draw upon articles of the largest weekly news magazine in Germany, _Der Spiegel_ ,[^1] and the largest weekly newspaper, _Die Zeit_, as well as of Germany’s fourth largest daily newspaper, _Die Welt_.[^2] While _Die Welt_ is often considered more conservative, _Die Zeit_ and _Der Spiegel_ are typically regarded center-liberal. In combination, they represent a relatively wide spectrum of German quality news. Crucial for our study is that all three outlets maintain websites with autonomous online editorial boards (Zeit Online and Spiegel Online) or an autonomous online editorial board editor-in-chief (Welt Online).[^3] We, thus, assume that workflows and practices are (sufficiently) autonomous from their print editorial, rendering comparisons meaningful. Furthermore, all websites have many millions of visitors per month.[^4] Yet, the outlets’ websites also publish selected articles from the respective print version, which we address below. For a more specific description of the data, see Table A1 in Appendix A.
 
-> **1** [https://de.statista.com/statistik/daten/studie/164386/umfrage/verkaufte-auflagen-von-spiegel-stern-und-focus/](https://de.statista.com/statistik/daten/studie/164386/umfrage/verkaufte-auflagen-von-spiegel-stern-und-focus) 
+### Data collection, preparation, and analysis[^5]
 
-fourth largest daily newspaper, _Die Welt_ .% While _Die Welt_ is often considered more conservative, _Die Zeit_ and _Der Spiegel_ are typically regarded center-liberal. In combination, they represent a relatively wide spectrum of German quality news. Crucial for our study is that all three outlets maintain websites with autonomous online editorial boards (Zeit Online and Spiegel Online) or an autonomous online editorial board editor-in-chief (Welt Online).³ We, thus, assume that workflows and practices are (sufficiently) autonomous from their print editorial, rendering comparisons meaningful. Furthermore, all websites have many millions of visitors per month.⁴ Yet, the outlets’ websites also publish selected articles from the respective print version, which we address below. For a more specific description of the data, see Table A1 in Appendix A.
-
-### **Data collection, preparation, and analysis⁵** 
-
-We collected articles published between 1, January 2015 and December 31, 2017 from LexisNexis, which included either terms related to refugees or asylum at least twice.(This results in an initial dataset of 32,597 articles. To remove articles that were published both online and in print, we identified duplicates that were highly similar (at least 95)% overlap), published in the same year.⁷ To remove articles only loosely related to the migrant crisis or not all at, we dropped those from sections that were evidently irrelevant, such as sports, cinema, or the US election. Moreover, we calculated the ratio of the number of search term occurrences to article length for each article and deleted those articles in the lowest ten percent 
-
-**2** [https://de.statista.com/statistik/daten/studie/73448/umfrage/auflage-der-ueberregionalen-tageszeitungen/](https://de.statista.com/statistik/daten/studie/73448/umfrage/auflage-der-ueberregionalen-tageszeitungen) 
-
-> **3** https://www.zeit.de/impressum/index http://www.spiegel.de/impressum/a-941280.html https://www.welt.de/services/article7893735/Impressum.html 
-
-**4** [https://de.statista.com/statistik/daten/studie/154154/umfrage/anzahl-der-visits-von-nachrichtenportalen/](https://de.statista.com/statistik/daten/studie/154154/umfrage/anzahl-der-visits-von-nachrichtenportalen) 
-
-**5** All code is available at [https://dx.doi.org/10.17605/OSF.IO/ETG5H](https://dx.doi.org/10.17605/OSF.IO/ETG5H) 
-
-**6** Search string: ATLEAST2(!flüchtling!) OR ATLEAST2(!asyl!) 
-
-**7** Using unique articles makes the comparison cleaner but could also lead to a distortion of the results. We used Gruber (2019) for the data import and for detecting duplicates. We always deleted the second occurrence of articles. The 2,440 duplicates are significantly more common online (19)% of all online articles) than print (0.5)% of all print articles). To ensure that selective deleting does not have an impact on our results, we re-estimated our models without deleting any duplicates. Not only were we able to identify the same frames (see Table B5 in appendix B), but the overall patterns in differences between print and online across frames were also largely the same (see Figure B3 in appendix B). 
-
-of this score. We reduced dimensionality by deleting stop words, terms occurring in more than a fifth or less than 0.1)% of all articles⁸, and non-letter characters and stemmed terms, using Benoit et al. (2018). This leaves us with a final dataset of 18,441 unique articles and 15,957 terms., 
+We collected articles published between 1, January 2015 and December 31, 2017 from LexisNexis, which included either terms related to refugees or asylum at least twice.[^6] This results in an initial dataset of 32,597 articles. To remove articles that were published both online and in print, we identified duplicates that were highly similar (at least 95% overlap), published in the same year.[^7] To remove articles only loosely related to the migrant crisis or not all at, we dropped those from sections that were evidently irrelevant, such as sports, cinema, or the US election. Moreover, we calculated the ratio of the number of search term occurrences to article length for each article and deleted those articles in the lowest ten percent of this score. We reduced dimensionality by deleting stop words, terms occurring in more than a fifth or less than 0.1% of all articles[^8], and non-letter characters and stemmed terms, using Benoit et al. (2018). This leaves us with a final dataset of 18,441 unique articles and 15,957 terms.[^9] 
 
 We use the Structural Topic Modelling (STM) approach of R’s stm-package by Roberts et al. (2014) to identify frames in our text data. STM is an unsupervised machine-learning method that identifies dominant word clusters (our frames) in the data without a-priori restrictions, relying on the bag-of-words assumption that each term in a text contributes to its meaning independent of its position (Boumans and Trilling, 2016). Thus, _we define a frame as a cluster of words that represents a latent theme_. STM determines how one set of frames is distributed across the articles. Articles in our data most likely consist of various frames, some of them directly related to migration and refugees (for example, on asylum numbers) and others not (for example, national elections). Topic modelling is especially suited for the analysis of newspaper articles, where texts typically include several frames (Grimmer and Stewart, 2013, p. 272). In an iterative process, STM yields a posterior probability distribution of the _salience_ (i. **!** e., proportion or presence) of each frame per article, which is our main interest. The probabilities of all frames to belong to an article sum up to one, meaning that frames are interdependent. A crucial benefit of the STM package for our purpose is the possibility to include covariates on the document level into the analysis (Roberts et al., 2014). We model frame salience as a function of an _online vs. print-dummy_, the _date of publication_ (as a spline) as well as the _interaction of both_. Hence, we allow frame salience to generally vary between online and print media, and also to follow different trends in online and print media over time. 
 
 We opted for a model with 20 frames because we are interested in differences in broader themes. From these 20 frames, we focus on 14 selected frames, as upon closer examination, some of the found frames were applied to other issues discussed in the articles (the full set of frames is shown in Table B2 in Appendix B). 
 
-> **8** Often or rarely used terms do not differentiate well between the different frames. Removing these terms enables better identification of meaningful structures or frames in the text. 
-
-> **9** For each outlet, we calculated the share of relevant articles (precision score) based on a 3)% random sample. We defined articles as relevant if they relate to the immigration crisis, its causes, or consequences. These scores are reasonably high, although not perfect for all cases, ranging from 0.76 to 0.91 (see Table 1). We have no reason to assume that the noise in our data is systematic. Hence, it should have little influence on our results. 
-
-### **Key events** 
+### Key events
 
 Key events relate to important situations in Germany and abroad that are linked to refugees (see Appendix A for the complete list). We use a dichotomous variable to distinguish the period up to a week after a key event from other periods. 
 
-## **3 Results** 
+## Results
 
-### **Descriptive results** 
+### Descriptive results
 
 Figure 1 displays the total number of articles for all outlets. Reporting on the issue sharply increased in fall 2015, which was when the number of arriving refugees increased and when the issue became salient (see Czymara and Dochow, 2018). The number of monthly articles increased fourfold from July to September 2015 (print: from about 100 to about 400; online: from 200 to over 800). Another peak in January 2016 relates to the sexual assaults in Cologne on New Year’s Eve, which many connected directly to the inflows of refugees (Frey 2020; Czymara and Schmidt-Catran, 2017). By spring 2016, media attention on the issue declined again, which suggests a normalization of the issue. 
 
 Although the issue was politicized, there were no major events that sparked an increase in media attention until December 2016, right after the Islamist terror attack in Germany with the highest number of casualties up to date (Fischer-Preßler, Schwemmer, and Fischbach, 2019; Schmidt-Catran and Czymara, 2020). A final peak in September 2017 relates to the German parliamentary elections, in which immigration and border policies were among the most dominant topics. Although the article numbers were always higher for online news for structural reasons (two of three print outlets are released weekly), similar trends show in online and print media. 
 
-### **Refugee and migration frames in German media** 
+### Refugee and migration frames in German media
 
-The relevant frames are presented in Table 1, which shows the terms with the highest probability of being in each frame in descending order. Various frames relate to problems associated with the intake of refugees: _crime_, _terrorism_, _religious conflict_, and _fear_ .¹- While crime or security frames are usually identified 
-
-**10** Correlations between frames are shown in Table B1 in Appendix B. 
+The relevant frames are presented in Table 1, which shows the terms with the highest probability of being in each frame in descending order. Various frames relate to problems associated with the intake of refugees: _crime_, _terrorism_, _religious conflict_, and _fear_.[^10] While crime or security frames are usually identified 
 
 ![Figure 1](figures/Czymara_2022_New-perspective/figure-1.png)
 
-**Figure 1:** Reporting on immigration in German media. 
+**Figure 1.** Reporting on immigration in German media.
 
 in prior content analyses of media articles about immigration (e. **!** g., Greussing and Boomgaarden, 2017; Kluknavská, Bernhard, and Boomgaarden, 2019; Ková., 2019), we distinguish a terrorism frame from a frame more broadly connected to crime. The _terrorism_ frame primarily deals with particular attacks, most prominently the assaults on New Year’s Eve 2015/16 in Cologne and the attack on a Christmas market in Berlin in 2016. In contrast, the _crime_ frame includes more general crime-related issues such as injury, arson, or murder. The _fear_ and the _religious conflict_ frames capture consequences and possible problems related to the refugee inflow on a more abstract level. _Fear_ captures emotional and negative terms such as _problem_, _crisis_, and _danger_, related mostly to larger social and political concepts such as _society_, _democracy_, or _freedom_. Among the articles with the highest probability to belong to the _fear_ frame are articles dealing with discomfort with globalization and immigration, fatalism, or moral issues. Thus, _fear_ can be regarded a _problematizing_ frame although it connects less to particular crimes or violence (Bennett et al., 2013; Goodman and Speer, 2007; Horsti, 2007). Moreover, _fear_ is the most dominant of our main frames, being the primary frame of about eight percent of articles. This points to the general uncertainty and “crisis character” in our analyzed media. 
 
@@ -145,7 +121,7 @@ Other frames cover different stages of the flight process. The _Middle East war_
 
 In line with previous research, we also find an _economy_ frame that addresses issues like the integration of arriving refugees into the labor market (see Madra and Adaman, 2014; Quinsaat, 2013). 
 
-**Table 1:** Migration frames in German media. 
+**Table 1.** Migration frames in German media.
 
 |**Fear**|**Economy**|**Route**|**Turkey**|**Right-wing**<br>**extremism**|**Crime**|**Refugee crossing**|
 |---|---|---|---|---|---|---|
@@ -171,53 +147,55 @@ In line with previous research, we also find an _economy_ frame that addresses i
 |attack|distributing|local community|federal Bureau|city|nation|point|
 |terrorist|Italy||asylum procedure|soldier|violence|citizen|
 
-_Note:_ Stemmed tokens translated with most likely meaning. 
+_Note:_ Stemmed tokens translated with most likely meaning.
 
 ![Figure 2](figures/Czymara_2022_New-perspective/figure-2.png)
 
-**Figure 2:** Differences in frame salience between online and print. 
+**Figure 2.** Differences in frame salience between online and print.
 
-### **Frame occurrence in online and print media** 
+### Frame occurrence in online and print media
 
 We have argued that sensationalist frames should be more visible online than in print (H1a). Literature states that some frames have an inherent valence and, often implicitly, carry negative aspects (De Vreese and Boomgaarden, 2003). The same holds for sensational elements, which tend to converge with negative aspects within a single frame. Based on their content and top terms, we distinguish _fear_, _right-wing extremism_, _crime_, _terrorism_, and _Middle East war_ as sensational. These are the frames most strongly connected to violence, safety, or threats to the social status quo. 
 
-Figure 2 displays the differences in frame salience between online and print media.¹¹ In line with our theoretical expectations, _right-wing extremism_ and _crime_ 
-
-> **11** As a robustness check, we also ran separate models that compare online and print within each outlet. The conclusions are largely similar, which can be seen in Figure B1 in Appendix B. 
+Figure 2 displays the differences in frame salience between online and print media.[^11] In line with our theoretical expectations, _right-wing extremism_ and _crime_ 
 
 frames are indeed significantly more present online. However, there are, on average, no statistically significant differences in the occurrence of the _terrorism_ and _Middle East war_ frame. Contrary to our theoretical reasoning, the _fear_ frame even occurs significantly more in print. Taken together, we find no systematic evidence in favor of Hypothesis 1a. Moreover, there are several differences we would not expect. For example, _economy_ is clearly more visible in print media while _route_ is more prominent online. These differences do not seem to follow a systematic theoretical pattern and can hardly be explained ad hoc. Interestingly, differences between online and print are more pronounced than differences across the three different outlets, as Figure B2 in Appendix B shows (see also Table B3). While this means that the differences between online and print media seem to capture more important patterns compared to differences between the three main outlets, these patterns are not in line with Hypothesis 1b. 
 
-Figure 3 shows time trends by plotting each frame’s salience as a smooth function of time, distinguishing between online (black) and print (red) outlets. The different panels indicate how salient each frame was at a specific point in time for both kinds of outlet, with the y-axes showing the predicted probability for each frame to occur at a specific date. By and large, online and print show similar temporal patterns of reporting. Yet, there are some notable new insights. At the very beginning of the period investigated, which is _before_ the major refugee intake but during the then popular anti-immigration PEGIDA protests, we see a dominance of the _right-wing extremism_ frame. With a predicted probability of over 25)% in early 2015, this dominance is much stronger for online media than print, where this probability is below 15)% (see fifth panel of Figure 3). During the inflow in summer 2015, there were dozens of attacks on refugees and asylum shelters, which are also captured by the _right-wing extremism_ frame. These developments were, again, considerably more prevalent in online media, as the peak of the black line in mid-2015 shows. From 2016 onwards, the salience of this frame converged for online and print, and thereafter remained at a lower level for both. 
+Figure 3 shows time trends by plotting each frame’s salience as a smooth function of time, distinguishing between online (black) and print (red) outlets. The different panels indicate how salient each frame was at a specific point in time for both kinds of outlet, with the y-axes showing the predicted probability for each frame to occur at a specific date. By and large, online and print show similar temporal patterns of reporting. Yet, there are some notable new insights. At the very beginning of the period investigated, which is _before_ the major refugee intake but during the then popular anti-immigration PEGIDA protests, we see a dominance of the _right-wing extremism_ frame. With a predicted probability of over 25% in early 2015, this dominance is much stronger for online media than print, where this probability is below 15% (see fifth panel of Figure 3). During the inflow in summer 2015, there were dozens of attacks on refugees and asylum shelters, which are also captured by the _right-wing extremism_ frame. These developments were, again, considerably more prevalent in online media, as the peak of the black line in mid-2015 shows. From 2016 onwards, the salience of this frame converged for online and print, and thereafter remained at a lower level for both. 
 
 As the number of those trying to cross the Mediterranean Sea began to rise in the summer of 2015 (Eurostat, 2016), the focus of media reporting quickly shifted from the _extreme-right_ frame to the _refugee crossing_, and to the _route_ frame somewhat later. Regarding _refugee crossing_, online news peaks much more strongly in the early summer of 2015. Yet as the issue ‘normalizes’, the reporting on this frame converges and both outlets follow largely similar trends after fall 2015. The _route_ frame is more visible in online news, but only in the summer of 2015 and spring 2016 (panel 3). The _asylum_ frame gets considerable attention in 2017, which holds true for online and print. Similar to the findings of Greussing and Boomgaarden (2017), there is a rise in the _crime_ frame, but this is again more the case for online media than for print. In contrast, the _terrorism_ frame rises mostly during the sexual assaults of New Year’s Eve 2015/16, and during the Berlin Christmas attack 2016. The peaks of _terrorism_ occur similarly in online and print media. 
 
 ![Figure 3](figures/Czymara_2022_New-perspective/figure-3.png)
 
-**Figure 3:** Trends of frame salience online and print. _Note:_ Black: online, red: print (plus 95 % confidence intervals). 
+**Figure 3.** Trends of frame salience online and print.
+
+_Note:_ Black: online, red: print (plus 95 % confidence intervals).
 
 Although these time trends do not follow our expected pattern, there are distinct differences between outlet types, and these differences sometimes change across time. This indicates that eventual frame exposure of outlet-divided audiences can differ substantially, making some aspects seem disproportionally more salient than others. 
 
 To see whether online and print frame usage follows the logic of key events, we ran a set of regressions, modeling the salience of each frame as a function of the online/print-dummy, the event dummy, and an interaction of both (full results in Table B4 in Appendix B). Figure 4 shows differences between online and print media in times of key events (event dummy held at 1, based on the _interaction_ column in Table B4). Results suggest that online and print media do not differ more during key events (with the exception of the _route_ frame). 
 
-### **Variability in media reporting in online and print** 
+### Variability in media reporting in online and print
 
 In order to test Hypotheses 2 and 3a/b, we generated a measure for the variety of frame usage in online and print media. To this end, we first calculated the distance of a frame’s probability from the overall probability for all frames in each article. Subsequently, we generated the standard deviations of these distances for each frame. Finally, we compared the standard deviations of online with print news averaged per week. We subtracted these scores from 1 so that this measure captures whether the overall spread of frames in a week is more (values closer to 0) or less (values closer to 1) equal. A higher score therefore indicates a more diverse range of frames used within articles during a week. 
 
 ![Figure 4](figures/Czymara_2022_New-perspective/figure-4.png)
 
-**Figure 4:** Differences in frame salience between online and print media during key events. _Note:_ Estimates based on models of Table B2 in Appendix B (plotted are interactions between online/print dummy and event dummy; the respective main effects are shown in Table B2). 
+**Figure 4.** Differences in frame salience between online and print media during key events.
 
-Figure 5 shows that, while frame variability fluctuates over time, it is almost always larger in print than in online media. This means print media exhibit a more diverse pattern, whereas online media are slightly but consistently more dominated by particular frames. Averaged over all weeks, this difference is statistically significant (p < 0.001), which is in line with our second hypothesis, stating that print news shows more frame diversity.¹% 
+_Note:_ Estimates based on models of Table B2 in Appendix B (plotted are interactions between online/print dummy and event dummy; the respective main effects are shown in Table B2).
 
-> **12** This difference remains statistically significant even when duplicates are not removed from the data (p < 0.001). 
+Figure 5 shows that, while frame variability fluctuates over time, it is almost always larger in print than in online media. This means print media exhibit a more diverse pattern, whereas online media are slightly but consistently more dominated by particular frames. Averaged over all weeks, this difference is statistically significant (p < 0.001), which is in line with our second hypothesis, stating that print news shows more frame diversity.[^12] 
 
 ![Figure 5](figures/Czymara_2022_New-perspective/figure-5.png)
 
-**Figure 5:** Variability of frame usage in online and print media over time. _Note:_ Vertical grey lines are key events (see Appendix A). 
+**Figure 5.** Variability of frame usage in online and print media over time.
+
+_Note:_ Vertical grey lines are key events (see Appendix A).
 
 To test the impact of key events on the differences in the diversity of frame usage (H3a/b), we first compare media coverage during key events (up to one week after) to periods outside of key events. Reporting after important events does not significantly differ from other times in terms of frame usage (p = 0.28), refuting H3a. In a final step, we tested whether the difference in frame variability between online and print media is more pronounced during key events. Similar to the results discussed above, frame usage is significantly larger for print than for online news at times outside of key events (p < 0.001). However, this difference is not significantly stronger during key events (p = 0.776). In sum, this indicates that key events neither affect frame diversity in general, nor do such events trigger greater diversity in print (than online) media, as hypothesized in H3b. 
 
-## **4 Conclusion** 
+## Conclusion
 
 News media play a key role in providing and interpreting the information related to phenomena that go beyond direct experiences, such as immigration. The impact of mass media on individual ethnic prejudice has been discussed for decades (see, e. **!** g., Allport, 1979, pp. 200 **!** ff.) and has more recently become a main subject in empirical-quantitative studies (Boomgaarden and Vliegenthart, 2007; Czymara and Dochow, 2018; van Klingeren et al., 2015; Meltzer et al., 2020). Since more people have started to read online media on a daily basis, examining differences between classical print versus online media is an important task to see what information people are actually exposed to. We addressed this question based on one of the most prominent topics of this decade: the so-called immigration crisis. 
 
@@ -227,15 +205,13 @@ Comparing print and online media pointed to some differences, with _fear_, _econ
 
 Perspectives may also narrow, as we found a steady difference in the diversity of frame usage between both types of outlets, with online media emphasizing particular frames more than their print versions. Despite some of these systematic differences in frame visibility and variability, we should note that both types of news outlets followed the same general trends in frame usage across time. In other words, relative issue or frame saliences are likely to be rather similar. Relating these findings to the terminology used by Karlsson and Strömbäck (2010) (_convergence_, _immediacy_, and _interactivity_), we found that, despite online news being more interactive and relying more on ‘click-bait’ captions and writing more in terms of ‘what sells’, this did not mean that they applied more sensationalist frames than print media. 
 
-## **5 Discussion** 
+## Discussion
 
 We investigated the reporting about immigration and refugees in German quality media during the times of the so-called immigration crisis. Comparing the online and print versions of three major outlets with distinct online output, we found several frames that were constantly prominent and others that peaked at specific points in time. Differences between print outlets and their online equivalents give us knowledge on whether inferring from one to the other is eligible or not. However, since the period analyzed is in many respects exceptional, scholars may examine whether our findings hold for other issues, more niche outlets, other countries, or less turbulent times. Although there is no reason to assume that our findings are unique to the immigration issue, only future research will be able to tell whether this is indeed the case. 
 
-While we can offer new and important insights for both communication and social sciences, there are also limitations to our study. The first relates to the selection of what is usually considered quality media. The online outlets we observe reach many millions of visitors per month.¹³ However, this does not necessarily represent the news spectrum at large. Moreover, our most-similar-cases design leads to differences that should be seen as the lower boundaries of potential differences between online and print news. Examining more niche news websites or blogs, which can still have considerable reach, is likely to yield larger differences. In contrast to our design, however, such a comparison of ‘print apples and online oranges’ would make it harder to attribute potential differences merely on the characteristic ‘online’ or ‘print’. 
+While we can offer new and important insights for both communication and social sciences, there are also limitations to our study. The first relates to the selection of what is usually considered quality media. The online outlets we observe reach many millions of visitors per month.[^13] However, this does not necessarily represent the news spectrum at large. Moreover, our most-similar-cases design leads to differences that should be seen as the lower boundaries of potential differences between online and print news. Examining more niche news websites or blogs, which can still have considerable reach, is likely to yield larger differences. In contrast to our design, however, such a comparison of ‘print apples and online oranges’ would make it harder to attribute potential differences merely on the characteristic ‘online’ or ‘print’. 
 
 Furthermore, we do not directly quantify the tone related to the different frames. Some frames are arguably inherently more positive and empathetic, 
-
-> **13** [https://de.statista.com/statistik/daten/studie/154154/umfrage/anzahl-der-visits-von-nach-richtenportalen/](https://de.statista.com/statistik/daten/studie/154154/umfrage/anzahl-der-visits-von-nachrichtenportalen) 
 
 while others deal with undeniably negative issues, such as inter-ethnic conflict or terrorism. However, it is by no means certain that such frames are _applied_ primarily positively or negatively. In fact, quality media are often difficult to classify in this respect (Lawlor, 2015). Developing more sophisticated sentiment analysis on these frames could be a promising endeavor for future research. 
 
@@ -243,7 +219,7 @@ Despite our expectation, we did not observe that online articles were systematic
 
 **Acknowledgements:** We presented an earlier version of the paper at the Etmaal van de Communicatiewetenschap 2019. We thank the discussants there as well as Damian Trilling and the anonymous reviewers for their helpful comments and Theodora Benesch for proofreading. Special thanks to Johannes Gruber for his assistance with data pre-processing. 
 
-## **References** 
+## References
 
 - Allport, G. W. (1979). _The nature of prejudice_. 25<sup>th</sup> anniv. New York: Basic Books. 
 
@@ -386,3 +362,29 @@ Despite our expectation, we did not observe that online articles were systematic
 - Zuiderveen Borgesius, F. J., Trilling, D., Möller, J., Bodó, B., de Vreese, C. H., & Helberger, N. (2016). Should we worry about filter bubbles? _Internet Policy Review_, _5_ (1). 
 
 **Supplemental Material:** The online version of this article offers supplementary material ([https://doi.org/10.1515/commun-2019-0188](https://doi.org/10.1515/commun-2019-0188)).
+
+[^1]: [https://de.statista.com/statistik/daten/studie/164386/umfrage/verkaufte-auflagen-von-spiegel-stern-und-focus/](https://de.statista.com/statistik/daten/studie/164386/umfrage/verkaufte-auflagen-von-spiegel-stern-und-focus)
+
+[^2]: [https://de.statista.com/statistik/daten/studie/73448/umfrage/auflage-der-ueberregionalen-tageszeitungen/](https://de.statista.com/statistik/daten/studie/73448/umfrage/auflage-der-ueberregionalen-tageszeitungen)
+
+[^3]: https://www.zeit.de/impressum/index http://www.spiegel.de/impressum/a-941280.html https://www.welt.de/services/article7893735/Impressum.html
+
+[^4]: [https://de.statista.com/statistik/daten/studie/154154/umfrage/anzahl-der-visits-von-nachrichtenportalen/](https://de.statista.com/statistik/daten/studie/154154/umfrage/anzahl-der-visits-von-nachrichtenportalen)
+
+[^5]: All code is available at [https://dx.doi.org/10.17605/OSF.IO/ETG5H](https://dx.doi.org/10.17605/OSF.IO/ETG5H)
+
+[^6]: Search string: ATLEAST2(!flüchtling!) OR ATLEAST2(!asyl!)
+
+[^7]: Using unique articles makes the comparison cleaner but could also lead to a distortion of the results. We used Gruber (2019) for the data import and for detecting duplicates. We always deleted the second occurrence of articles. The 2,440 duplicates are significantly more common online (19% of all online articles) than print (0.5% of all print articles). To ensure that selective deleting does not have an impact on our results, we re-estimated our models without deleting any duplicates. Not only were we able to identify the same frames (see Table B5 in appendix B), but the overall patterns in differences between print and online across frames were also largely the same (see Figure B3 in appendix B).
+
+[^8]: Often or rarely used terms do not differentiate well between the different frames. Removing these terms enables better identification of meaningful structures or frames in the text.
+
+[^9]: For each outlet, we calculated the share of relevant articles (precision score) based on a 3% random sample. We defined articles as relevant if they relate to the immigration crisis, its causes, or consequences. These scores are reasonably high, although not perfect for all cases, ranging from 0.76 to 0.91 (see Table 1). We have no reason to assume that the noise in our data is systematic. Hence, it should have little influence on our results.
+
+[^10]: Correlations between frames are shown in Table B1 in Appendix B.
+
+[^11]: As a robustness check, we also ran separate models that compare online and print within each outlet. The conclusions are largely similar, which can be seen in Figure B1 in Appendix B.
+
+[^12]: This difference remains statistically significant even when duplicates are not removed from the data (p < 0.001).
+
+[^13]: [https://de.statista.com/statistik/daten/studie/154154/umfrage/anzahl-der-visits-von-nach-richtenportalen/](https://de.statista.com/statistik/daten/studie/154154/umfrage/anzahl-der-visits-von-nachrichtenportalen)

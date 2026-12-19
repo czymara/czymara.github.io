@@ -33,7 +33,7 @@ University Mainz, Mainz, Germany and right parties strongly differ in their lang
 
 **Keywords** Migration · Sexuality · Parliament speeches · Political polarization · Linguistic polarization · Text-as-data · Political rhetoric · Minority politics 
 
-## **7.1 Introduction** 
+## Introduction
 
 Political polarization refers to the degree to which opinions on issues are increasingly opposed and how such opposition grows over time (DiMaggio et al. 1996; Rekker 2021). It is a process that is generated between two or more groups in contexts of interaction, whether real or imaginary (Kessler et al. 2020) and has attracted the attention of researchers because its effects are usually closely related to the aspects and actions of individuals and societies. Thus, the ability to assess and quantify shifts in political ideology and polarization holds paramount importance for researchers, stakeholders, and the broader public (Caravaca et al. 2022). An increase in political polarization also polarizes public opinion in the most politically committed groups with strong party identification (DiMaggio et al. 1996; Evans 2003; Abramowitz and Saunders 2008; Fiorina et al. 2008). Research on polarization is structured around the questions of whether polarized debates are a social phenomenon produced by elites (Hunter and Wolfe 2006) or also by the public (Abramowitz and Saunders 2008) and about the extent of polarization in the mass public (Baldassarri and Bearman 2007). 
 
@@ -45,19 +45,17 @@ Our study is based on all parliamentary debates in Germany and the UK. While pre
 
 We begin with a timeline of significant events in the history of minority rights, which is divided into two main areas of interest: migration and sexual minority rights, specifically in Germany and the United Kingdom. Subsequently, the theory and expectations section addresses the conceptual foundations and theoretical expectations. This is followed by the data and methods section, which explains how the data were collected and analyzed. Subsequently, we show the empirical results and discuss them in relation to our theoretical expectations in the discussion. Finally, we present the study’s limitations and suggestions for future research. 
 
-## **7.2 Timeline of Major Events in Minority Rights History** 
+## Timeline of Major Events in Minority Rights History
 
 Minorities are a group of people who are relatively marginalized and disadvantaged in society compared to members of a dominant social group. While there have always been minority groups in every society, the level of recognition and salience has been context-dependent and has changed over time. 
 
-## **7.3 Migration** 
+## Migration
 
 The end of World War II marked a period of significant labor shortages in many European countries, driven by the need to rebuild economies and infrastructure devastated by the war. Both the United Kingdom and Germany attempted to address this shortage by encouraging international migration for employment purposes. As a result, during the post-war period, there was a notable increase in the number of immigrants in both countries, significantly influencing their demographic compositions and labor markets. 
 
-## **_7.3.1 Germany_** 
+### Germany
 
-Immigration to West Germany increased during the 1960s following an agreement between the Federal Republic of Germany and Turkey, which brought in “guest workers” to address temporary labor shortages (Triadafilopoulos and Schönwälder 2006). Over time, this temporary arrangement led to long-term immigration (Ellermann 2015). From the early 1980s until approximately 1988, there was no considerable political interest in immigration and the social integration of immigrants in Germany (Münz 2003a, b). This has changed considerably since 1989. The political debate on the consequences of immigration was primarily a result of the major changes occurring in Central and Eastern Europe, the impact on large migration flows from these territories, the subsequent integration of these countries into the European Union, and the potential implications of this on East–West migration flows (Münz 2003a, b). Despite growing diversity in the country, Germany maintained an exclusionary national identity until the 1990s (Kurthen 1995). During the period 2000–2004, attempts to draft new immigration regulations have dominated the intellectual and political discourse on immigration and immigrant integration. Following four years of intense political debate, the Immigration Act<sup>1</sup> was approved in July 2004, which regulates aspects of asylum and refugee and immigration focused on the labor market (Kleiner 2004a, b). 
-
-> 1 The complete text of the law under the official title “Gesetz zur Steuerung und Begrenzung der Zuwanderung und zur Regelung des Aufenthalts und der Integration von Unionsbürgern und Ausländern” dated July 30, 2004, is available on the website of the Ministry of the Interior: [http://www.bmi.bund.de](http://www.bmi.bund.de) 
+Immigration to West Germany increased during the 1960s following an agreement between the Federal Republic of Germany and Turkey, which brought in “guest workers” to address temporary labor shortages (Triadafilopoulos and Schönwälder 2006). Over time, this temporary arrangement led to long-term immigration (Ellermann 2015). From the early 1980s until approximately 1988, there was no considerable political interest in immigration and the social integration of immigrants in Germany (Münz 2003a, b). This has changed considerably since 1989. The political debate on the consequences of immigration was primarily a result of the major changes occurring in Central and Eastern Europe, the impact on large migration flows from these territories, the subsequent integration of these countries into the European Union, and the potential implications of this on East–West migration flows (Münz 2003a, b). Despite growing diversity in the country, Germany maintained an exclusionary national identity until the 1990s (Kurthen 1995). During the period 2000–2004, attempts to draft new immigration regulations have dominated the intellectual and political discourse on immigration and immigrant integration. Following four years of intense political debate, the Immigration Act[^1] was approved in July 2004, which regulates aspects of asylum and refugee and immigration focused on the labor market (Kleiner 2004a, b). 
 
 Immigration again peaked in late 2015 when Germany received an unprecedented number of asylum applications, surpassing all other EU countries (Burmann and Valeyatheepillay 2017). Debates about Germany’s handling of the refugee influx intensified further after refugees were linked to sexual assaults in Germany on New Year’s Eve in 2015/16 (Czymara and Schmidt-Catran 2017). These events were also accompanied by an increase in anti-refugee violence (Jäckle and König 2019) and the Alternative für Deutschland (AfD), a right-wing party advocating for stricter immigration laws, emerged as the third-largest party in the 2017 federal election and has maintained a presence in the parliament since then (Arzheimer and Berning 2019; Mushaben 2020). 
 
@@ -65,11 +63,11 @@ In 2020, Germany was the second most significant international migration destina
 
 Simultaneously, Germany has actively recruited highly skilled workers to address labor and skill shortages within its economy. According to the German Federal Employment Agency, the country reported 1.73 million vacant jobs, prompting the implementation of the new Skilled Immigration Act aimed at simplifying the entry and integration of skilled workers from abroad (Romaniec 2024). This underscores Germany’s complex approach to managing both humanitarian responsibilities and economic necessities, marking it as a focal point of migration-related issues in Europe. 
 
-## **_7.3.2 United Kingdom_** 
+### United Kingdom
 
 The election of Margaret Thatcher as Prime Minister in 1979 marked the beginning of an era of severe immigration restrictions and measures against irregular migration (Layton-Henry and Wilpert 2003). From 1980 onwards, intense workplace raids were conducted to detect irregular workers, and they began to be excluded from social and medical benefits (Social Security Act, 1980; Couper and Santamaria 
 
-1984). Additionally, in 1981, with the passage of the British Nationality Act, rules for acquiring nationality were changed for children of foreigners born in the UK, and visas were established for nationals of countries exporting the highest number of irregular migrants and asylum seekers. In 1987, the Immigration (Carriers’ Liability) Act introduced fines for airlines transporting individuals without proper documentation. This law received considerable criticism as it significantly affected refugees’ right to seek asylum and allowed the UK to effectively restrict or evade its international obligations. In 1988, a new immigration law came into effect, which amended some parts of the 1971 law while still adhering to its overall framework. The Immigration Act of 1988 removed benefits that citizens of the New Commonwealth still retained.<sup>2</sup> 
+1984). Additionally, in 1981, with the passage of the British Nationality Act, rules for acquiring nationality were changed for children of foreigners born in the UK, and visas were established for nationals of countries exporting the highest number of irregular migrants and asylum seekers. In 1987, the Immigration (Carriers’ Liability) Act introduced fines for airlines transporting individuals without proper documentation. This law received considerable criticism as it significantly affected refugees’ right to seek asylum and allowed the UK to effectively restrict or evade its international obligations. In 1988, a new immigration law came into effect, which amended some parts of the 1971 law while still adhering to its overall framework. The Immigration Act of 1988 removed benefits that citizens of the New Commonwealth still retained.[^2] 
 
 In 1993, the Asylum and Immigration Appeals Act came into force, revising the asylum procedure and granting extensive powers to the government to administer it to prevent fraudulent applications and, therefore, irregular immigration by these individuals. For example, it reduced the government’s obligations to provide housing for asylum seekers and established transit visas. In 1996, the Asylum and Immigration Act established significant measures to control irregular migration. This legislation, for the first time, classified the employment of irregular workers and imposed severe punishment fines. It also facilitated the arrest without a court order of suspects of irregular migrants and increased penalties for irregular entry and assistance in remaining irregularly in the country. 
 
@@ -77,13 +75,11 @@ In 2004, nationals of the A8 countries (Poland, Lithuania, Estonia, Latvia, Slov
 
 Similar to Germany, the United Kingdom stands as one of the primary international immigration destinations. According to recent data from the IOM, in 2020, it held the fourth position among the main destination countries, hosting 9 million international migrants, accounting for 13.1% of its total population (McAuliffe and Triandafyllidou 2021). Notably, immigrant populations from India, Poland, and Pakistan are among the largest in the country. Additionally, in 2020, the United Kingdom ranked fourth among European countries with the highest total number of refugees and asylum seekers (McAuliffe and Triandafyllidou 2021). The issue of immigrants and refugees remains salient, with tens of thousands of refugees having crossed the English Channel in small boats. The situation has polarized the government on how to address the dangerous crossing and combat human trafficking effectively. 
 
-> 2 For example, the right to residency was exclusively granted to citizens of the United Kingdom and those from former colonies who had resided in the country for five or more years. All other foreigners were required to apply for special permits to live, work, or settle, which did not authorize permanent residency or family reunification. 
-
-## **7.4 Sexual Minorities** 
+## Sexual Minorities
 
 The majority of reforms about the decriminalization of homosexuality were enacted through legislative measures in Germany and the United Kingdom. An important moment occurred with the issuance of the Wolfenden Committee report in 1957, which led England and Wales to adopt its recommendations by amending the Sexual Offenses Act in 1967, thereby decriminalizing consensual homosexual practices between adults in private settings. On June 25, 1969, the West German parliament also took significant action by amending the penal code two years later to decriminalize homosexuality for adults aged 21 and above. It is important to note, however, that both countries maintained a higher age of consent for homosexual acts in comparison to heterosexual acts during this period. 
 
-## **_7.4.1 Germany_** 
+### Germany
 
 During the 1980s and 1990s, Germany witnessed notable advancements in legal recognition and rights for sexual minorities. In 1987, the East German Supreme Court declared that “homosexual individuals are not excluded from the socialist community, and their civil rights are guaranteed to them as to all others”. This ruling prompted a relaxation of the provisions outlined in the Penal Code and a harmonization of the age of consent for homosexual and heterosexual activities less than a year before the fall of the Berlin Wall. 
 
@@ -91,7 +87,7 @@ The reunification of East and West Germany on October 3, 1990, marked an importa
 
 Germany continued to progress in sexual minority rights with the introduction of registered partnerships for same-sex couples on August 1, 2001. This legal change granted same-sex couples some of the rights and obligations of marriage, including inheritance, alimony, and health insurance benefits. Further advancements occurred on January 1, 2005, when adoption rights were granted to same-sex couples, allowing them to become parents legally. On June 30 2017, same-sex couples were granted full marital and adoption rights. Just a few months later, on October 1, 2017, same-sex marriage was officially legalized, ensuring equal marriage rights for all. Finally, on May 7, 2020, Germany took steps to protect minors by initiating a ban on conversion therapy, a practice aimed at changing an individual’s sexual orientation or gender identity.
 
-## **_7.4.2 United Kingdom_** 
+### United Kingdom
 
 The pioneers of sexual minority rights in the United Kingdom were England and Wales, which legalized homosexuality in 1967 under the Sexual Offences Act 1967. Subsequently, in Scotland, homosexual acts were decriminalized by the Criminal Justice (Scotland) Act 1980, which took effect on February 1, 1981. A year later, Northern Ireland also legalized homosexuality. However, a setback in sexual minority rights occurred during the 1980s. Protests and campaigns were organized to advocate for more restrictive legislation, prompted by controversy surrounding a book available in public school libraries in London, which some argued promoted homosexuality among teenagers. Consequently, in 1988, the British Parliament introduced an amendment to Section 28 of the Local Government Act, prohibiting the deliberate promotion of homosexuality by any local government authority and the endorsement of homosexuality acceptance in any publicly funded school. 
 
@@ -99,7 +95,7 @@ In line with the German case, the onset of the twenty-first century saw the impl
 
 Although both Germany and the United Kingdom experienced developments in migration and sexual minority rights, key differences lie in their institutional and historical contexts. On the one hand, the institutional gap between Germany’s multi-party system and the UK’s (mainly) two-party structure. On the other hand, Germany’s history is strongly shaped by labor migration and post-war integration policies, while the UK’s colonial legacy influences how diversity, citizenship, and identity are discussed. Similarly, recent legal changes regarding sexual minority rights in Germany were influenced by the reunification and the repeal of Section 175 in 1994. Whereas in the UK, political debates continue to reflect the historical impact of Section 28 in 1988. These differences help contextualize how minority issues entered political agendas and set the stage for understanding country-specific dynamics in political discourse.
 
-## **7.5 Theory and Expectations** 
+## Theory and Expectations
 
 As demonstrated in the previous section, minority rights have been expanded gradually, often sparking major debates between majority and minority groups, as well as among political camps. In this section, we aim to place our study in the literature of minority rights and party politics, focusing on ideological differences in how leftand right-leaning parties frame these issues and how these differences intensify over time. 
 
@@ -107,7 +103,7 @@ Minority rights are closely tied to liberalism (Will Kymlicka and Rubio Marín 1
 
 - Expectation 1: Minority issues are addressed more frequently over time in parliamentary debates in both countries. 
 
-## **_7.5.1 Partisan Differences in Framing Minority Issues_** 
+### Partisan Differences in Framing Minority Issues
 
 As minority issues have become increasingly prominent in political debates, parties have had to engage with them more frequently. However, rather than fostering consensus, this growing salience has reinforced partisan divides in how these issues are framed. Political parties do not simply differ in how often they address minority rights; they also employ distinct rhetorical strategies, reflecting ideological divisions over issues of inclusion, national identity, and economic impact. These differences in framing are especially pronounced between left- and right-wing parties. Broadly, leftwing and liberal parties have historically been the primary advocates for expanding minority rights, aligning with ideological commitments to individual liberty, equality and diversity (Magni and Reynolds 2023). Accordingly, we expect left-wing parties to be more responsive to minority views and identities, framing them through normative appeals to inclusion and rights.
 
@@ -117,7 +113,7 @@ In contrast, right-wing parties are, by nature, more interested in preserving th
 
 - Expectation 2b: Parties on the left use more terms related to inclusion when discussing minorities. 
 
-## **_7.5.2 Differences Between Migration and Sexual Minority Issues_** 
+### Differences Between Migration and Sexual Minority Issues
 
 While both migrants and sexual minorities are framed as “minorities” in political discourse, their political potential differs due to their divergent access to electoral participation and institutional representation. They differ in two key aspects: (1) how their rights were dealt with in society and (2) their status as native citizens. These distinctions should also shape how political parties engage with the two groups and influence the degree of politicization and polarization surrounding each issue. 
 
@@ -131,7 +127,7 @@ Moreover, political parties in Europe have become increasingly responsive to pub
 
 - Expectation 3: Migration is a more salient issue than sexual minorities in parliamentary debates in both countries. 
 
-## **_7.5.3 The Dynamics of Language Use Over Time: Linguistic Polarization_** 
+### The Dynamics of Language Use Over Time: Linguistic Polarization
 
 However, the increased salience of these issues can also lead to increasingly different rhetoric between the political camps and their view of these issues. Given the ideological differences between left/liberal and right/conservative parties, it is likely that these two groups also differ in their language use, and that this difference in language gets stronger over time (Card et al. 2022). That is, left and right parties are likely to increasingly use different terms when talking about the same issues (Jensen et al. 2012). We refer to this tendency as _linguistic polarization_. Generally, linguistic polarization may stem from two mechanisms, which are different but not mutually exclusive. First, it can reflect increasing distance in political party positions, with language mirroring deeper divides along party lines. Second, language itself may become a strategic tool and, thus, language use can become more polarized over time as a strategic process reinforcing group boundaries and signaling differentiation, even when underlying positions remain stable, manifesting more in rhetorical style than in actual policy stances or actions. While we acknowledge that this relationship can be reciprocal, we emphasize salience as a primary driver that compels parties to respond and differentiate rhetorically. Moreover, linguistic polarization may not only be a consequence of issue salience but may also contribute to it: differences in how parties frame and discuss an issue can increase public attention and perceived controversy, thereby reinforcing its salience and potentially deepening polarization. In any case, the increasing importance of minority issues should likely be reflected in the terms left and right parties use when discussing these issues. This should be a pattern that generalizes across contexts and should thus be the case for both Germany and the UK.
 
@@ -143,27 +139,21 @@ In contrast, while sexual minority rights also provoke disagreement, they are le
 
 - Expectation 4b: Linguistic polarization between left and right parties is higher for migration than for sexual minorities issues. 
 
-## **7.6 Data and Methods** 
+## Data and Methods
 
-## **_7.6.1 Data_** 
+### Data
 
 We use a data set of all parliamentary speeches in Germany and the UK. For Germany, we draw upon data from the PolMine Project (version 2.0.0) provided by Blaette (2023). For the UK, the data comes from the Hansard Speeches (version 3.1.0) corpus provided by Odell (2021). Both sources provide all speeches given in the respective parliament, the _Bundestag_ and the _House of Commons_, from January 1980 to September 2021. We used the data from each parliament and used Python and R to perform the analysis. All code is available at [https://github.com/czymara/min-rep-parl-speech](https://github.com/czymara/min-rep-parl-speech). 
 
-To identify relevant speeches, we used four sets of keywords (one for each issue and country) taken from prior research, web searches, and ChatGPT. To have a meaningful comparison, we decided to keep the migration and sexual minorities keywords as similar as possible between Germany and the UK. The full list of keywords can be found in Appendix A. We ensured the reliability of these keyword sets through manual annotation of random samples. The manual validation also revealed that using full speeches as the unit of analysis is too broad. This issue was particularly pronounced with longer speeches,<sup>3</sup> where keywords were present but the overarching speech content diverged significantly from the targeted issues. To address this, we split each speech into tri-sentence segments, enabling a more granular analysis by examining keyword presence within these concise units. We refer to this unit of analysis as _speech parts_. This refined method allowed for the precise tuning of our keywords with minimal adjustments—for instance, isolating “gay” as a standalone term—resulting in a reduction of false positives to below 10 percent in each case. This keyword-driven strategy, thus, proved highly effective, consistently isolating relevant segments of speeches across both countries. This worked particularly well for the sexual minorities issues, where almost all selected texts were relevant in both countries.<sup>4</sup> For immigration-related issues, this approach resulted in 63,558 speech parts for Germany and 67,939 speech parts for the UK. For issues relating to sexual minorities, the keywords yielded 4,592 speech parts for Germany and 6,988 speech parts for the UK. These speech parts are the basis of all following analyses and treated as four data sets. Figures 7.5, 7.6, 7.7 and 7.8 in the appendix show the trends in the total number of speech parts about migration and sexual minorities by party in Germany and the UK, respectively. 
+To identify relevant speeches, we used four sets of keywords (one for each issue and country) taken from prior research, web searches, and ChatGPT. To have a meaningful comparison, we decided to keep the migration and sexual minorities keywords as similar as possible between Germany and the UK. The full list of keywords can be found in Appendix A. We ensured the reliability of these keyword sets through manual annotation of random samples. The manual validation also revealed that using full speeches as the unit of analysis is too broad. This issue was particularly pronounced with longer speeches,[^3] where keywords were present but the overarching speech content diverged significantly from the targeted issues. To address this, we split each speech into tri-sentence segments, enabling a more granular analysis by examining keyword presence within these concise units. We refer to this unit of analysis as _speech parts_. This refined method allowed for the precise tuning of our keywords with minimal adjustments—for instance, isolating “gay” as a standalone term—resulting in a reduction of false positives to below 10 percent in each case. This keyword-driven strategy, thus, proved highly effective, consistently isolating relevant segments of speeches across both countries. This worked particularly well for the sexual minorities issues, where almost all selected texts were relevant in both countries.[^4] For immigration-related issues, this approach resulted in 63,558 speech parts for Germany and 67,939 speech parts for the UK. For issues relating to sexual minorities, the keywords yielded 4,592 speech parts for Germany and 6,988 speech parts for the UK. These speech parts are the basis of all following analyses and treated as four data sets. Figures 7.5, 7.6, 7.7 and 7.8 in the appendix show the trends in the total number of speech parts about migration and sexual minorities by party in Germany and the UK, respectively. 
 
-> 3 The average speech length (in characters) of the random samples is: Migration Germany: 6,059, Migration UK: 3,238, Sexual minorities DE: 5,033, Sexual minorities UK: 3,018. 
+### Method
 
-## **_7.6.2 Method_** 
-
-The main goals of this research are to examine (1) the _salience_ of minority-related issues, (2), the _average linguistic differences_ in word use between parties, and (3) their _linguistic polarization_ over time. The salience is measured by the frequency of speech parts that contain issues-related keywords. The level of linguistic differences and of linguistic polarization are measured by applying relative frequency analysis. For the salience analysis, we present the frequency of the extracted trisentence segments about a specific issue per date and party.<sup>5</sup> The relative frequency analysis, in contrast, depicts words that are relatively more often used by one group compared to another group, in our case left- and right-leaning parties (see below). This analysis is conducted using the _quanteda R_ package (Benoit et al. 2018) and follows a bag-of-words approach. To explore how language use differs between political parties, we analyze the frequency of individual words across party groups. For each word, we calculate a Chi-squared statistics, also known as _keyness_, which indicates how strongly a word is associated with either political side. Words with higher values are used significantly more often by one group than would be expected by chance. This is calculated by comparing the observed frequency of each word in one party group to its expected frequency under the assumption of equal usage across groups. The greater the difference between observed and expected counts, the higher the keyness score. To capture how these linguistic patterns evolve over time, we conduct the relative frequency analysis separately for each year, allowing us to track changes in language use across the observed time span. We use the signed version of the Chi-squared statistic to indicate the direction of association. If a word is more frequent in the left-leaning group than overall expected, the score is positive; if it is relatively more frequent in the right-leaning group, the score is negative. Before performing the relative frequency analysis, we used the following pre-processing steps: lemmatization, removal of numbers, symbols, and stop-words. 
-
-> 4 The false positive rates are: Migration Germany: 9%, Migration UK: 8%, Sex minorities DE: 0%, Sex min UK: 2%. 
-
-> 5 Salience is measured as the frequency of speech parts (tri-sentence segments) on a given issue. While the share of speech parts on an issue relative to all speech parts would provide a more precise estimate of salience, we rely on raw counts due to the computational demands of segmenting the full corpus of all speeches into tri-sentence segments. 
+The main goals of this research are to examine (1) the _salience_ of minority-related issues, (2), the _average linguistic differences_ in word use between parties, and (3) their _linguistic polarization_ over time. The salience is measured by the frequency of speech parts that contain issues-related keywords. The level of linguistic differences and of linguistic polarization are measured by applying relative frequency analysis. For the salience analysis, we present the frequency of the extracted trisentence segments about a specific issue per date and party.[^5] The relative frequency analysis, in contrast, depicts words that are relatively more often used by one group compared to another group, in our case left- and right-leaning parties (see below). This analysis is conducted using the _quanteda R_ package (Benoit et al. 2018) and follows a bag-of-words approach. To explore how language use differs between political parties, we analyze the frequency of individual words across party groups. For each word, we calculate a Chi-squared statistics, also known as _keyness_, which indicates how strongly a word is associated with either political side. Words with higher values are used significantly more often by one group than would be expected by chance. This is calculated by comparing the observed frequency of each word in one party group to its expected frequency under the assumption of equal usage across groups. The greater the difference between observed and expected counts, the higher the keyness score. To capture how these linguistic patterns evolve over time, we conduct the relative frequency analysis separately for each year, allowing us to track changes in language use across the observed time span. We use the signed version of the Chi-squared statistic to indicate the direction of association. If a word is more frequent in the left-leaning group than overall expected, the score is positive; if it is relatively more frequent in the right-leaning group, the score is negative. Before performing the relative frequency analysis, we used the following pre-processing steps: lemmatization, removal of numbers, symbols, and stop-words. 
 
 In the German political landscape, the left group includes the Social Democratic Party (SPD), the Left (Die Linke), and the Greens (Bündnis 90/Die Grünen). On the right side, the spectrum comprises the Christian Democratic Union (CDU) along with its Bavarian sister party, the Christian Social Union (CSU), the Alternative for Germany (AfD), and the Free Democratic Party (FDP). In the UK political landscape, the left group includes the Labour Party, and the Scottish National Party (SNP). On the right side, the spectrum comprises the Conservative Party, and the Liberal Democrats. 
 
-## **7.7 Results** 
+## Results
 
 In the following, we first present a descriptive overview of the _total_ number of speech parts by party for each issue and country over time. We refer to this as _salience_. This allows us to assess our first expectation on the trends in the overall frequency of the two issues in the parliamentary debates in Germany and the UK. 
 
@@ -173,7 +163,7 @@ Finally, we explore the time _trends_ in these differences in word usage between
 
 We follow these three steps (salience, average linguistic difference, linguistic polarization), for each issue-country-combination, first presenting the results of the migration debate in Germany and the UK, followed by the discourse on sexual minorities in Germany and the UK. 
 
-### (1) **_Discourse on Migration in the German Parliament_** 
+### Discourse on Migration in the German Parliament
 
 As shown in the first plot of Fig. 7.1, migration has significantly increased as an issue in parliamentary speeches since the 2010s in Germany by all the major parties, with some considerable fluctuations. There was a minimal focus on migration before 1990, with three prominent surges in discourse occurring between 1992 and 1993, caused by the war in Yugoslavia and the related “Asylkompromiss”, between 2015 and 2016, caused by the war in Syria, and between 2018 and 2019. The upper panel of Fig. 7.1 further indicates that Germany’s two major parties, the centerconservative CDU/CSU and the social-democratic SPD, emerged as the primary drivers of migration discussions, with the AfD joining the conversation around 2018. Notably, parties maintained a relatively similar share of the overall number of speech parts on migration in Germany, except during the years 2015/16. The overall trend shows that immigration issues became more salient over time, with some peaks during the major events.
 
@@ -181,13 +171,13 @@ The second plot of Fig. 7.1 shows the terms that were used in these debates, wit
 
 ![Figure 7.1](figures/Lee_2026_Linguistic-Polarization-in-Minority-Representation/figure-7.1.png)
 
-**Fig. 7.1** Discourse on migration in political speeches in Germany 
+**Figure 7.1.** Discourse on migration in political speeches in Germany
 
 They also use language that suggests ingroup and outgroup dynamics, highlighting national identity and outsiders with terms like “Deutschland” (Germany), “Ausländer” (foreigner), and “Deutsch” (German). This language use may thus reinforce divisions between citizens and non-citizens. 
 
 The third plot of Fig. 7.1 shows that there is also fluctuation in the polarization in the usage of these words over time. The plot displays the Chi-squared (keyness) values for selected keywords related to migration, showing how strongly each word is associated with either left- or right-leaning parties over time. Positive values indicate that the term was used more frequently by left-leaning parties in a given year, while negative values reflect higher usage by right-leaning parties. We see that the difference in word usage occurs most often during the two peaks in refugee migration, in the early 1990s and after 2015. We also see that the left is more likely to address racism during times of high migration compared to the right. Interestingly, we also observe a shift in language use _within_ left parties over time. While they referred to refugees primarily as “Flüchtlinge” (refugees) before 2015, they changed to predominantly use the term “Geflüchtete” (persons who fled) after. While the term “Flüchtlinge” is the traditional word for refugees, “Geflüchtete” is meant to emphasize the action of fleeing and is often used to highlight the agency of the individuals. 
 
-### (2) **_Discourse on Migration in the UK Parliament_** 
+### Discourse on Migration in the UK Parliament
 
 Turning to the migration discourse in the UK, the first plot of Fig. 7.2 shows that, in contrast to Germany, migration issues have been consistently salient since the 1980s in the UK. Yet, we also observe an increase over time, which confirms our first expectation that the issue of immigration becomes more salient in both countries over time. This trend was predominantly led by the two major parties—the Conservative and the Labour Party, with prominent surges around the refugee inflow of 2015. However, if we look closely at the speeches by party, a clear shift is evident. Between 1999 and 2009, the Labour Party demonstrated a heightened focus on migration issues, surpassing the Conservative Party. This trend reversed since 2010, with the Conservative party taking a more prominent role in discussing migration, while Labour’s attention relatively decreased during this period (See Appendix). 
 
@@ -197,15 +187,17 @@ The third plot of Fig. 7.3 displays that the polarization in word usage was agai
 
 ![Figure 7.2](figures/Lee_2026_Linguistic-Polarization-in-Minority-Representation/figure-7.2.png)
 
-**Fig. 7.2** Discourse on migration in political speeches in the UK 
+**Figure 7.2.** Discourse on migration in political speeches in the UK
 
-### (3) **_Discourse on Sexual Minorities in the German Parliament_** 
+### Discourse on Sexual Minorities in the German Parliament
 
 In contrast to speeches on migration, issues relating to sexual minorities received comparatively less attention in political debates in Germany, marked by fluctuations in the number of speech parts in the first plot of Fig. 7.3. The issue gained limited attention until the early 2010s, with an exception at the beginning of the 2000s, when Germany introduced registered partnerships for same-sex couples. Notably, parties generally maintained a similar share of the overall number of speech parts on sexual minorities, except in 2017 when CDU/CSU placed a significantly higher focus on the issue compared to other major parties. This is when the CDU/CSU remained in the government (forming a coalition with the SPD) after federal elections, and same-sex couples were granted full marital and adoption rights shortly after. 
 
 ![Figure 7.3](figures/Lee_2026_Linguistic-Polarization-in-Minority-Representation/figure-7.3.png)
 
-**Fig. 7.3** Discourse on sexual minorities in political speeches in Germany. _Note_ The word “gleichgeschlechtlich” could not be plotted in the word cloud but is among the most frequently used. 
+**Figure 7.3.** Discourse on sexual minorities in political speeches in Germany.
+
+_Note:_ The word “gleichgeschlechtlich” could not be plotted in the word cloud but is among the most frequently used.
 
 The word cloud in the second plot of Fig. 7.3 shows remarkable differences in the terms used by left and right parties when addressing issues related to sexual minorities. Left parties were more likely to address the identities of sexual minorities, by using the terms “schwul” (gay) or “lesbisch” (lesbian), but also their “Diskriminierung” (discrimination). In contrast, right parties primarily talk about traditional values such as “Familie” (family), “Ehe” (marriage), “Partnerschaft” 
 
@@ -213,7 +205,7 @@ or “Lebenspartnerschaft” (both meaning partnership), and “Lebensgemeinscha
 
 The third plot in Fig. 7.3 shows that, somewhat similar to the migration discourse, polarization in word use is strongest when the issue is salient, i.e. in times of big events or policy reforms. This is true for both the left’s focus on identities and the right’s focus on family values and marriage. Although the spikes in the third plot of Fig. 7.3 are strongest in the 2010s, this pattern was already in place in the 1990s. 
 
-### (4) **_Discourse on Sexual Minorities in the UK Parliament_** 
+### Discourse on Sexual Minorities in the UK Parliament
 
 Finally, Fig. 7.4 displays the sexual minorities discourse in the UK. Comparing the first plots of Figs. 7.3 and 7.4, the UK and Germany both exhibited a gradual increase in discussions related to sexual minorities. However, the issue of sexual minorities was notably more salient in the UK than in Germany, but there is also somewhat more fluctuation. What is interesting in the UK is that the two major parties consistently held similar shares of speeches since the 1980s, with five distinct instances of heated debates: around the mid-1980s, 2000, mid-2000s, and before and after 2015. 
 
@@ -221,13 +213,13 @@ The word cloud in the second plot of Fig. 7.4 shows a remarkably similar pattern
 
 The trends of word use polarization in the third plot in Fig. 7.4 are somewhat less clear. While the spike in the use of words related to the Merchant Shipping Act among the right happened, as expected, in 2017, the polarization in other terms seems to fluctuate. It does appear, however, that word use became more polarized in recent years, during which issues related to sexual minorities were generally more salient in the parliament of the UK. 
 
-## **7.8 Discussion** 
+## Discussion
 
 Our frequency analysis of discourse on minority issues, specifically immigration and sexual minorities, in Germany and the UK have demonstrated a growing salience of these issues over time, aligning with our first expectation. Notably, the issue of immigration was discussed significantly more often than issues relating to sexual minorities, engaging a broader spectrum of political parties (Expectation 3). This suggests that immigration has been one of the most salient political issues in Europe (Givens and Luedtke 2005; Noury and Roland 2020). 
 
 ![Figure 7.4](figures/Lee_2026_Linguistic-Polarization-in-Minority-Representation/figure-7.4.png)
 
-**Fig. 7.4** Discourse on sexual minorities in political speeches in the UK 
+**Figure 7.4.** Discourse on sexual minorities in political speeches in the UK
 
 Our relative frequency analysis revealed an increasing linguistic polarization concerning these issues over time, with a notable rise in the average values of Chi-square for the four groups under study (Expectation 4a). This polarization suggests that as debates around immigration and sexual minorities become more frequent, the ideological divide in language choice between left- and right-wing parties also intensifies. Specifically, right-wing parties emphasize economic and security aspects, using terms like “provide,” “illegal,” “offender,” and “border” when discussing migration. Meanwhile, left-wing parties focus on normative and rightsbased terms such as “rights,” “asylum seekers,” “refugee,” and “child”. Regarding sexual minorities, left-wing rhetoric includes terms like “community,” “discrimination,” and “equality,” while right-wing discussions often revolve around “marriage,” “civil service,” “money,” and “public”.
 
@@ -237,7 +229,7 @@ Migration, being discussed more frequently than sexual minority issues in both c
 
 While our findings show similar trends in both countries, institutional and historical specificities may help explain variations in the intensity and framing of linguistic polarization. On one hand, the institutional gap between Germany’s multi-party system and the UK’s two-party structure may shape the dynamics of political polarization. Coalition governments in Germany often require compromise, which can encourage more moderated discourse. In contrast, the UK’s adversarial system tends to produce sharper rhetorical devices. On the other hand, national histories also influence how minorities are represented. Germany’s migration debates are rooted in labor migration and economic integration, while the UK’s colonial legacy shapes discourses of citizenship and diversity. A similar pattern emerges in the history of sexual minority rights. In Germany, the repeal of Section 175 in 1994 and reunification led to a more institutionalized focus on legal equality, with early inclusion of anti-discrimination clauses in regional constitutions. In the UK, however, the legacy of Section 28 in 1988, which banned the promotion of homosexuality in schools, still resonates in political discourse, especially among Conservative voices. These distinctions may help explain cross-national differences in language use and suggest that both institutional design and historical legacies are relevant factors in the evolution of linguistic polarization.
 
-## **7.9 Conclusion** 
+## Conclusion
 
 Based on all political speeches held in the parliaments of Germany and the United Kingdom in the period from 1980 to 2021, our study explored the differences in language use between left and right parties when debating issues related to immigration and sexual minorities. Using natural language processing, we show that both issues became much more salient over our investigated period. Deeper analyses reveal that left and right parties strongly differed in the terms they used when talking about the two issues. In parliamentary discussions on migration, right-leaning parties in both countries prioritize economic and security issues, while their left-leaning counterparts emphasize human rights and ethical considerations more often. Regarding sexual minorities, the discourse from the left often centered on issues of equality and discrimination, whereas the right was more concerned with moral and marital values. Importantly, the tendencies in the differences in language use clearly increased over time. Thus, linguistic polarization, which we defined as an increase in the differences in the usage of words over time between political parties, intensified over the years. 
 
@@ -245,9 +237,9 @@ This study also has some limitations. The method we employed to analyze the parl
 
 These limitations notwithstanding, our study shows that language use in political speeches has polarized between left and right parties when discussing minority representations in both Germany and the UK. Given that political rhetoric can have a significant impact on public opinion, understanding how political elites refer to issues of minority representation is particularly important. This is particularly true for both immigration and the rights of sexual minorities, which are likely to be highly salient and vividly discussed issues in the coming years. 
 
-## **Appendix** 
+## Appendix
 
-### (A) **Keywords** 
+### Keywords
 
 - Migration (German): “Einwander”, “Zuwander”, “Migrant”, “Migration”, “Ausländer”, “Flüchtling”, “Geflüchtete”, “Asyl”, “Visum”, “Abschieb”, “Einbürgerung”, “Aufenthaltsgenehmigung” 
 
@@ -257,27 +249,27 @@ These limitations notwithstanding, our study shows that language use in politica
 
 - Sexuality (English): r"\bgay\b”, “lesbian”, “homosexual”, “bisexual”, “men who have sex with men”, “transgender”, “transsex”, “queer”, “LGBT”, “homophob”, “same sex”. 
 
-### **Number of Speech Parts on Migration by Party** 
+### Number of Speech Parts on Migration by Party
 
 ![Figure 7.5](figures/Lee_2026_Linguistic-Polarization-in-Minority-Representation/figure-7.5.png)
 
-**Fig. 7.5** Migration (Germany) 
+**Figure 7.5.** Migration (Germany)
 
 ![Figure 7.6](figures/Lee_2026_Linguistic-Polarization-in-Minority-Representation/figure-7.6.png)
 
-**Fig. 7.6** Migration (UK) 
+**Figure 7.6.** Migration (UK)
 
 ![Figure 7.7](figures/Lee_2026_Linguistic-Polarization-in-Minority-Representation/figure-7.7.png)
 
-**Fig. 7.7** Sexual minorities (Germany) 
+**Figure 7.7.** Sexual minorities (Germany)
 
-### **Number of Speech Parts on Sexual Minorities by Party** 
+### Number of Speech Parts on Sexual Minorities by Party
 
 ![Figure 7.8](figures/Lee_2026_Linguistic-Polarization-in-Minority-Representation/figure-7.8.png)
 
-**Fig. 7.8** Sexual minorities (UK) 
+**Figure 7.8.** Sexual minorities (UK)
 
-## **References** 
+## References
 
 - A.I. Abramowitz, K.L. Saunders, Is polarization a myth? The J. Polit. **70** (2), 542–555 (2008). [https://doi.org/10.1017/S0022381608080493](https://doi.org/10.1017/S0022381608080493) 
 
@@ -406,3 +398,13 @@ These limitations notwithstanding, our study shows that language use in politica
 - M. Weber, D. Grunow, Y. Chen, S. Eger, Social solidarity with Ukrainian and Syrian refugees in the Twitter discourse. a comparison between 2015 and 2022. Europ. Societ. **0** (0), 1–28 (2023). https://doi.org/10.1080/14616696.2023.2275604 
 
 - D. Wippman, The evolution and implementation of minority rights. FORDHAM Law Rev. **66** (1997)
+
+[^1]: The complete text of the law under the official title “Gesetz zur Steuerung und Begrenzung der Zuwanderung und zur Regelung des Aufenthalts und der Integration von Unionsbürgern und Ausländern” dated July 30, 2004, is available on the website of the Ministry of the Interior: [http://www.bmi.bund.de](http://www.bmi.bund.de)
+
+[^2]: For example, the right to residency was exclusively granted to citizens of the United Kingdom and those from former colonies who had resided in the country for five or more years. All other foreigners were required to apply for special permits to live, work, or settle, which did not authorize permanent residency or family reunification.
+
+[^3]: The average speech length (in characters) of the random samples is: Migration Germany: 6,059, Migration UK: 3,238, Sexual minorities DE: 5,033, Sexual minorities UK: 3,018.
+
+[^4]: The false positive rates are: Migration Germany: 9%, Migration UK: 8%, Sex minorities DE: 0%, Sex min UK: 2%.
+
+[^5]: Salience is measured as the frequency of speech parts (tri-sentence segments) on a given issue. While the share of speech parts on an issue relative to all speech parts would provide a more precise estimate of salience, we rely on raw counts due to the computational demands of segmenting the full corpus of all speeches into tri-sentence segments.

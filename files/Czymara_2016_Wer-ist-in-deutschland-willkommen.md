@@ -9,7 +9,6 @@ Czymara, C. S. & Schmidt-Catran, A. W. (2016). *Kölner Zeitschrift für Soziolo
 
 ---
 
-
 ABHANDLUNGEN 
 
 **Wer ist in Deutschland willkommen? Eine Vignettenanalyse zur Akzeptanz von Einwanderern** 
@@ -34,21 +33,19 @@ A Vignette Study on the Acceptance of Immigrants
 
 **Keywords** Factorial survey · Vignette study · Migration · Immigrants · Refugees · Asylum seekers · Group threat · Group conflict · Cultural threat · Economic threat · Germany 
 
-## **1 Einleitung** 
+## Einleitung
 
-Die Frage nach dem Umgang mit Einwanderung wurde in den letzten Monaten zu einem der zentralen politischen Konflikte in Deutschland. Dies ist vor allem dem Umstand geschuldet, dass die Zahl der Einwanderer in Deutschland aktuell einen Höchststand erreicht hat (DeStatis 2015) und ein Rückgang in den nächsten Jahren kaum zu erwarten ist. Deutschland ist momentan nach den USA das zweitwichtigste Einwanderungsland unter den OECD-Mitgliedsstaaten (OECD 2014), zudem werden momentan in Deutschland weltweit die meisten Asylanträge gestellt (UNHCR 2014). In den letzten Monaten dominierte insbesondere der Zustrom von Geflüchteten die medialen und politischen Debatten. Die Nachrichten über steigende Migrationsraten werden zunehmend auch von fundamentalen Protesten gegen Einwanderung begleitet. Ausgehend von Diskussionen um sogenannte „Armutsmigration“ und „Islamisierung“ hat sich in Deutschland eine Gegenöffentlichkeit etabliert, welche die aktuelle Einwanderungspolitik grundsätzlich ablehnt. Prominentestes Beispiel hierfür sind die zahlreichen (PE)GIDA-Proteste, welche seit über einem Jahr wöchentlich bis zu 15.000 Teilnehmer anziehen. Nach eigener Darstellung ist das zentrale Anliegen dieser Proteste, klare Unterscheidungen zu treffen, welche Einwanderer in Deutschland willkommen sein sollten und welche nicht.<sup>1</sup> Dass die Ablehnung von Einwanderern auch reale Auswirkungen hat, zeigt sich am deutlichen Anstieg der physischen Gewalt gegen Geflüchtete und an Brandanschlägen auf deren Unterkünfte. Zeitgleich mit Aufkommen der (PE)GIDA-Bewegungen entstanden jedoch auch verschiedene Gruppierungen, deren Mitglieder für einen humanen Umgang mit Einwanderern und für ein generelles Bleiberecht protestie-ren. Die Frage, wie in Deutschland mit Einwanderern umgegangen werden sollte, gewinnt also zunehmend an Brisanz. 
-
-> 1 Siehe [http://www.i-finger.de/pegida-positionspapier.pdf](http://www.i-finger.de/pegida-positionspapier.pdf). 
+Die Frage nach dem Umgang mit Einwanderung wurde in den letzten Monaten zu einem der zentralen politischen Konflikte in Deutschland. Dies ist vor allem dem Umstand geschuldet, dass die Zahl der Einwanderer in Deutschland aktuell einen Höchststand erreicht hat (DeStatis 2015) und ein Rückgang in den nächsten Jahren kaum zu erwarten ist. Deutschland ist momentan nach den USA das zweitwichtigste Einwanderungsland unter den OECD-Mitgliedsstaaten (OECD 2014), zudem werden momentan in Deutschland weltweit die meisten Asylanträge gestellt (UNHCR 2014). In den letzten Monaten dominierte insbesondere der Zustrom von Geflüchteten die medialen und politischen Debatten. Die Nachrichten über steigende Migrationsraten werden zunehmend auch von fundamentalen Protesten gegen Einwanderung begleitet. Ausgehend von Diskussionen um sogenannte „Armutsmigration“ und „Islamisierung“ hat sich in Deutschland eine Gegenöffentlichkeit etabliert, welche die aktuelle Einwanderungspolitik grundsätzlich ablehnt. Prominentestes Beispiel hierfür sind die zahlreichen (PE)GIDA-Proteste, welche seit über einem Jahr wöchentlich bis zu 15.000 Teilnehmer anziehen. Nach eigener Darstellung ist das zentrale Anliegen dieser Proteste, klare Unterscheidungen zu treffen, welche Einwanderer in Deutschland willkommen sein sollten und welche nicht.[^1] Dass die Ablehnung von Einwanderern auch reale Auswirkungen hat, zeigt sich am deutlichen Anstieg der physischen Gewalt gegen Geflüchtete und an Brandanschlägen auf deren Unterkünfte. Zeitgleich mit Aufkommen der (PE)GIDA-Bewegungen entstanden jedoch auch verschiedene Gruppierungen, deren Mitglieder für einen humanen Umgang mit Einwanderern und für ein generelles Bleiberecht protestie-ren. Die Frage, wie in Deutschland mit Einwanderern umgegangen werden sollte, gewinnt also zunehmend an Brisanz. 
 
 In dieser Arbeit widmen wir uns dieser Frage mit Hilfe einer Vignettenstudie, bei der die Befragten fiktive Einwanderer auf Grundlage bestimmter Merkmale bewerten. Diese Methode erlaubt es, die Einflüsse, die verschiedene Merkmale von Einwanderern auf ihre Akzeptanz ausüben, gleichzeitig zu untersuchen und miteinander zu vergleichen. Dies ermöglicht, konkurrierende Hypothesen direkter zu testen, als es die Sekundärdaten der meisten großen Surveys erlauben, welche meist nicht primär zum Ziel der Untersuchung von Migrationseinstellungen erhoben wurden (vgl. Hainmueller und Hopkins 2014b, S. 15; Zick et al. 2011, S. 166), aber auch als es die meisten Experimente, bei denen typischerweise nur ein einzelner Stimulus variiert, erlauben (z. B. Hainmueller und Hiscox 2010; Hopkins 2015; Sniderman et al. 2004). Trotz ihrer Stärken sind Vignettenstudien in der Forschung zu Einstellungen gegenüber Einwanderern bisher relativ selten. So behandeln bisherige Studien entweder gänzlich andere Forschungsfragen (z. B. Mäs et al. 2005; Wright et al. 2014) oder beschränken sich auf andere Länder, vor allem den USamerikanischen Raum (z. B. Hainmueller und Hopkins 2014a; Iyengar et al. 2013; Jasso 1988). US-amerikanische Befunde sind aufgrund signifikanter Unterschiede in der historischen, kulturellen und politischen Bedeutung von Einwanderung jedoch kaum auf die deutsche Bevölkerung übertragbar. Diese Arbeit soll daher zur aktuellen Meinungsforschung im Bereich Migration und Integration beitragen, indem sie die Effekte verschiedener Eigenschaften von Einwanderern auf drei verschiedene Formen der Akzeptanz vergleicht (generelles Aufenthaltsrecht, Arbeitsrecht, Recht auf Sozialleistungen). Damit versuchen wir der Mehrdimensionalität, nicht nur der Determinanten, sondern auch der Akzeptanz an sich, gerecht zu werden. Durch die spezifische Auswahl der Einwanderermerkmale in unserer Studie versuchen wir außerdem, den aktuellen Diskurs in der Bundesrepublik adäquat einzufangen. 
 
 Die Arbeit ist wie folgt aufgebaut: Zunächst leiten wir anhand theoretischer Überlegungen und bisheriger Forschungsergebnisse unsere Hypothesen ab. In Abschn. 3 stellen wir das Design, die Datengrundlage und die Analysemethode vor. Anschließend präsentieren wir in Abschn. 4 die Ergebnisse der Analysen und beenden den Beitrag in Abschn. 5 mit einer Zusammenfassung und Diskussion der Ergebnisse. 
 
-## **2 Theorie der Gruppenkonflikte** 
+## Theorie der Gruppenkonflikte
 
 Die Ablehnung von Einwanderern wird in der Forschung meist auf zwei Komponenten zurückgeführt: _ökonomische_ Ängste und Bedenken über _kulturelle_ Differenzen. Beiden Komponenten liegt zugrunde, dass Einheimische Einwanderer als eine Bedrohung wahrnehmen. Diese Wahrnehmung kann auf wirtschaftlichen Ängsten beruhen, etwa der Konkurrenz um Arbeitsplätze, oder sie kann symbolischen Charakter haben und sich auf kollektive Normen und Werte beziehen. In diesem Abschnitt diskutieren wir, inwiefern bestimmte Merkmale von Einwanderern eher Akzeptanz oder Ablehnung bei der einheimischen Bevölkerung erzeugen. Wo nötig, gehen wir darauf ein, welche Eigenschaften der Einheimischen den Effekt dieser Einwanderercharakteristika auf die Akzeptanz moderieren. 
 
-### 2.1 Ökonomische Interessen und Humankapital 
+### Ökonomische Interessen und Humankapital
 
 Einheimische können Einwanderer als potenzielle Konkurrenz im Wettbewerb um knappe Güter wie beispielsweise Arbeitsplätze wahrnehmen. Der Wunsch, Einwanderung zu begrenzen, spiegelt nach dieser Sichtweise vor allem Erwägungen über die individuellen ökonomischen Vor- und Nachteile wider. Bezogen auf den Arbeitsmarkt bedeutet der Zuzug von Menschen bei einem gleichbleibendem Angebot an Arbeitsplätzen einen erhöhten Konkurrenzdruck (siehe Esses et al. 2001; Facchini et al. 2013; Mayda 2006; Scheve und Slaughter 2001). Allerdings betrifft die Konkurrenz nicht alle Teilnehmer auf dem Arbeitsmarkt in gleicher Weise. Einheimische sollten in erster Linie Einwanderer mit einem vergleichbaren (Qualifikations-)Profil ablehnen, da diese eine direkte berufliche Konkurrenz darstellen. Diese Idee findet in vielen Pionierstudien empirische Unterstützung (Facchini und Mayda 2012; Mayda 2006; Scheve und Slaughter 2001). Antizipierte Konkurrenz auf dem Arbeitsmarkt ist also eine der möglichen Determinanten von negativen Einstellungen gegenüber Einwanderern, insbesondere gegenüber solchen Einwanderern, die ein ähnliches Qualifikationsniveau aufweisen. Daher lautet unsere erste Hypothese: 
 
@@ -70,13 +67,9 @@ Nach Van Oorschot (2000) ist das wichtigste Kriterium dafür, ob jemandem staatl
 
 - _H 3:_ Einwanderer, die nach Deutschland einreisen möchten, aber keine Arbeitsstelle in Aussicht haben, werden nur gering akzeptiert, insbesondere bezüglich des Rechts auf wohlfahrtsstaatliche Leistungen (_Fiskalische-Bürde-Hypothese_). 
 
-### 2.2 Kulturelle Distanz 
-
 Die Wahrnehmung, dass von Einwanderern eine Bedrohung ausgeht, ist nicht nur auf rationale, ökonomische Überlegungen zurückzuführen, sondern beruht auch auf Bedenken über den Verlust von Werten oder der eigenen Kultur. Studien zum Einfluss kultureller Eigenschaften von Einwanderern sind daher in der Regel weniger egozentriert, sondern stärker auf Gruppenidentitäten fokussiert. Diese Identitäten beruhen auf wahrgenommenen Unterschieden in den kollektiven Werten und Lebensweisen. Je größer die kulturelle Distanz zu Einwanderern, desto deutlicher können diese von Einheimischen als eine spezifische Bedrohung für die Traditionen der Bevölkerung eines Landes wahrgenommen werden. 
 
-Der in empirischen Studien wohl meistgenutzte Indikator für kulturelle Distanz ist das Herkunftsland eines Einwanderers. Der Einfluss des Herkunftslandes auf die Akzeptanz von Einwanderern wird hierbei entweder auf Basis von einfachen Umfragen getestet, in denen mehrere Herkunftsländer nacheinander abgefragt werden (wie in Appelbaum 2002; Bratt 2005; Coenders et al. 2008; Dustmann und Preston 2007), oder indem Surveyexperimente durchgeführt werden, bei denen das Herkunftsland eines Einwanderers systematisch variiert (z. B. Hainmueller und Hopkins 2014a; Iyengar et al. 2013; Mäs et al. 2005). Weitestgehend unabhängig von der verwendeten Methode zeigt sich, dass das Herkunftsland ein bedeutsamer Faktor für die Akzeptanz von Einwanderern ist. Dass das Herkunftsland von Einwanderern auch praktische Auswirkungen auf ihre Chancen auf Einbürgerung haben kann, zeigen die Abstimmungsergebnisse der Schweiz, wo bis zum Jahr 2003 in manchen Gemeinden Urnenabstimmungen über die Einbürgerung von Einwanderern durchgeführt wurden. Eine nachträgliche Analyse dieser Daten zeigt, dass das Herkunftsland den stärksten Effekt auf die Wahrscheinlichkeit eines positiven Einbürgerungsentscheides hatte. Dies betraf insbesondere Einwanderer aus dem ehemaligen Jugoslawien und der Türkei (Hainmueller und Hangartner 2013). Andere Studien kommen zu dem Ergebnis, dass europäische und US-amerikanische Befragte vor allem Einwanderer aus den Ländern im Nahen und Mittleren Osten sowie aus Nordafrika ablehnen.<sup>2</sup> Unsere vierte Hypothese beinhaltet daher die Wichtigkeit nationaler Identitäten: 
-
-> 2 Für Niederländer wurde dies bei Türken und Marokkanern im Vergleich zu Surinamer und Menschen aus den Antillen nachgewiesen (Coenders et al. 2008), für US-Amerikaner für Iraker, Sudanesen und Somalier verglichen mit Deutschen (kein Effekt für Chinesen, Inder, Polen, Philippiner, Mexikaner und Franzosen; Hainmueller und Hopkins 2014a) und in Australien, Kanada, Japan, Südkorea, Norwegen, dem Vereinigten Königreich und den USA für Kuwaiter im Vergleich zu Menschen, die einer Migrantengruppe angehören, die einen höheren Anteil der Gesamtpopulation von Einwanderern in dem jeweiligen Land ausmacht (Iyengar et al. 2013). 
+Der in empirischen Studien wohl meistgenutzte Indikator für kulturelle Distanz ist das Herkunftsland eines Einwanderers. Der Einfluss des Herkunftslandes auf die Akzeptanz von Einwanderern wird hierbei entweder auf Basis von einfachen Umfragen getestet, in denen mehrere Herkunftsländer nacheinander abgefragt werden (wie in Appelbaum 2002; Bratt 2005; Coenders et al. 2008; Dustmann und Preston 2007), oder indem Surveyexperimente durchgeführt werden, bei denen das Herkunftsland eines Einwanderers systematisch variiert (z. B. Hainmueller und Hopkins 2014a; Iyengar et al. 2013; Mäs et al. 2005). Weitestgehend unabhängig von der verwendeten Methode zeigt sich, dass das Herkunftsland ein bedeutsamer Faktor für die Akzeptanz von Einwanderern ist. Dass das Herkunftsland von Einwanderern auch praktische Auswirkungen auf ihre Chancen auf Einbürgerung haben kann, zeigen die Abstimmungsergebnisse der Schweiz, wo bis zum Jahr 2003 in manchen Gemeinden Urnenabstimmungen über die Einbürgerung von Einwanderern durchgeführt wurden. Eine nachträgliche Analyse dieser Daten zeigt, dass das Herkunftsland den stärksten Effekt auf die Wahrscheinlichkeit eines positiven Einbürgerungsentscheides hatte. Dies betraf insbesondere Einwanderer aus dem ehemaligen Jugoslawien und der Türkei (Hainmueller und Hangartner 2013). Andere Studien kommen zu dem Ergebnis, dass europäische und US-amerikanische Befragte vor allem Einwanderer aus den Ländern im Nahen und Mittleren Osten sowie aus Nordafrika ablehnen.[^2] Unsere vierte Hypothese beinhaltet daher die Wichtigkeit nationaler Identitäten: 
 
 - _H 4:_ Einwanderer aus kulturell ähnlichen Ländern werden eher akzeptiert als Einwanderer aus kulturell entfernteren Ländern (_Kulturelle-Distanz-Hypothese_). 
 
@@ -86,23 +79,21 @@ Auffällig ist, dass in den bisherigen Studien die meisten der negativ bewertete
 
 Wir gehen davon aus, dass der in Hypothese _H 5_ postulierte Zusammenhang grundsätzlich für alle Befragten gilt. Darüber hinaus nehmen wir an, dass die Akzeptanz gegenüber religiösen Einwanderern je nach Religionszugehörigkeit der befragten Person unterschiedlich stark ausfällt. So sehen sich Christen möglicherweise im Konflikt mit Muslimen, da beide um symbolische Güter wie das Fördern der eigenen Werte konkurrieren. Dies kann wiederum zu negativen Meinungen gegenüber der religiösen Fremdgruppe führen (Jackson und Hunsberger 1999, S. 510; Rowatt et al. 2005). Der in Hypothese _H 5_ postulierte Zusammenhang sollte für Christen also besonders stark sein. 
 
-Ähnlich wie die Konfessionszugehörigkeit stellen auch die Sprachkenntnisse eines Einwanderers einen Indikator für kulturelle Differenzen dar, da die Fähigkeit, die Sprache eines Landes zu sprechen, als wichtiger Teil der nationalen Identität verstanden werden kann. Schlechte Sprachfähigkeiten können daher als Zeichen gescheiterter Assimilation gedeutet werden (Chandler und Tsai 2001; Hainmueller und Hopkins 2014b, S. 12; Hopkins 2015). Dieses Argument wurde zwar vor allem in Bezug auf die USA entwickelt und getestet, allerdings legt die Vignettenstudie von Mäs et al. (2005) nahe, dass diese These auch auf Deutschland übertragbar ist, da die Fähigkeit Deutsch zu sprechen einer der wichtigsten Faktoren dafür war, einen Menschen als „deutsch“ zu definieren. Gute Kenntnisse in der deutschen Sprache sollten sich daher auch positiv darauf auswirken, in Deutschland akzeptiert zu werden.<sup>3</sup> Dies ist die sechste Hypothese: 
-
-> 3 Sprachkenntnisse haben allerdings auch ökonomischen Wert, ermöglichen oder verhindern sie doch die direkte Kommunikation. Aus Perspektive der Wirtschaftlichkeit können Einwanderer mit guten Deutschkenntnissen also entweder im Sinne der Konkurrenzhypothese als potenzielle Konkurrenz auf dem Arbeitsmarkt oder im Sinne der Humankapitalhypothese als eine Bereicherung für die Wirtschaft und Gesellschaft insgesamt betrachtet werden. 
+Ähnlich wie die Konfessionszugehörigkeit stellen auch die Sprachkenntnisse eines Einwanderers einen Indikator für kulturelle Differenzen dar, da die Fähigkeit, die Sprache eines Landes zu sprechen, als wichtiger Teil der nationalen Identität verstanden werden kann. Schlechte Sprachfähigkeiten können daher als Zeichen gescheiterter Assimilation gedeutet werden (Chandler und Tsai 2001; Hainmueller und Hopkins 2014b, S. 12; Hopkins 2015). Dieses Argument wurde zwar vor allem in Bezug auf die USA entwickelt und getestet, allerdings legt die Vignettenstudie von Mäs et al. (2005) nahe, dass diese These auch auf Deutschland übertragbar ist, da die Fähigkeit Deutsch zu sprechen einer der wichtigsten Faktoren dafür war, einen Menschen als „deutsch“ zu definieren. Gute Kenntnisse in der deutschen Sprache sollten sich daher auch positiv darauf auswirken, in Deutschland akzeptiert zu werden.[^3] Dies ist die sechste Hypothese: 
 
 - _H 6:_ Einwanderer, die gut Deutsch sprechen, werden eher akzeptiert, als solche, die kaum Deutsch sprechen (_Sprachkenntnis-Hypothese_). 
 
-### 2.3 Verfolgung als Einwanderungsmotiv 
+### Verfolgung als Einwanderungsmotiv
 
 Neben wirtschaftlichen Bedenken und Ängsten vor kultureller Überfremdung spielt im aktuellen medialen und politischen Diskurs auch die Einwanderungsmotivation eine wichtige Rolle. Forschungsergebnisse aus den USA deuten darauf hin, dass religiös oder politisch Verfolgte eher willkommen geheißen werden als Menschen, die durch Migration eine bessere Arbeitsstelle suchen oder ihre Familie vereinen möchten (Hainmueller und Hopkins 2014a). Länderübergreifende Forschung in Europa hat gezeigt, dass Asylsuchende, zumindest vor der aktuellen sogenannten „Flüchtlingskrise“, auf weniger Widerstand in der europäischen Bevölkerung stießen als Immigranten, die aus anderen Motiven kommen (Coenders et al. 2013). Da Geflüchtete ein starkes Hilfsbedürfnis und gleichzeitig ein geringes Maß an Kontrolle über ihre Situation haben, sollten sie in Bezug auf das Recht auf wohlfahrtsstaatliche Leistungen besonders bevorzugt werden (vgl. Van Oorschot 2000). Hieraus ergibt sich unsere letzte Hypothese: 
 
 - _H 7:_ Einwanderer, die vor politischer Verfolgung fliehen, werden stärker akzeptiert als solche, die aus wirtschaftlichen Gründen migrieren. Dies gilt insbesondere für das Recht auf wohlfahrtsstaatliche Leistungen (_Geflüchteten-Hypothese_). 
 
-## **3 Design, Daten und Methode** 
+## Design, Daten und Methode
 
 In der vorliegenden Studie verwenden wir ein Vignettendesign, bei dem den Befragten 14 Vignetten mit der Beschreibung fiktiver Einwanderer vorgelegt wurden. Die Daten wurden in einer Online-Umfrage erhoben und werden mit der Hilfe von Mehrebenenmodellen (_mixed effects_ -Modelle) analysiert. Wir beginnen im Folgenden mit einer allgemeinen Beschreibung des Vignettendesigns. Im Anschluss stellen wir unser konkretes Design, die erhobenen Daten und die verwendete Analysemethode vor. 
 
-### 3.1 Das Vignettendesign 
+### Das Vignettendesign
 
 Bei dem sogenannten Vignettendesign (auch faktorielles Survey genannt) werden den Befragten Beschreibungen von Objekten zur Bewertung vorgelegt. Diese Objekte können Personen, Situationen oder auch Gegenstände sein. Ziel des Vignettendesigns ist es, durch eine systematische Variation der Eigenschaften der Objekte, den Einfluss dieser Eigenschaften auf die Einstellungen zu den Objekten zu identifizieren (Wallander 2009). Unterschieden wird zwischen den Faktoren einer Vignette, der Anzahl der variierenden Eigenschaften und den jeweiligen Faktorenstufen, d. h. der Zahl der Ausprägungen, die ein Faktor annimmt (Steiner und Atzmüller 2006). Die Gesamtpopulation der möglichen Vignetten (auch Universum genannt) ergibt sich dann aus der Anzahl der Kombinationsmöglichkeiten aller Faktorstufen. 
 
@@ -112,7 +103,7 @@ Da das Vignettenuniversum den Kombinationsmöglichkeiten entspricht, die sich au
 
 3.2 Ein Vignettendesign zur Akzeptanz von Einwanderern in Deutschland 
 
-Unsere Vignetten beschreiben potenzielle Einwanderer, die nach Deutschland kommen möchten, und von den Befragten im Hinblick auf drei Aspekte bewertet werden: (1) generelle Aufenthaltserlaubnis, (2) Arbeitserlaubnis und (3) Recht auf Sozialleistungen. Die Beschreibung der Einwanderer basiert auf insgesamt sechs Dimensionen: Geschlecht, Einwanderungsmotiv, Religionszugehörigkeit, Herkunftsland, Sprachkenntnisse und Bildung. Der Faktor Bildung signalisiert das Humankapital der potenziellen Einwanderer, während die Religionszugehörigkeit, das Herkunftsland und die Sprachkenntnisse<sup>4</sup> die kulturelle Distanz beschreiben. Um das Vignettenuniversum überschaubar zu halten, haben wir die Zahl der Stufen eines Faktors grundsätzlich so klein wie möglich gehalten.
+Unsere Vignetten beschreiben potenzielle Einwanderer, die nach Deutschland kommen möchten, und von den Befragten im Hinblick auf drei Aspekte bewertet werden: (1) generelle Aufenthaltserlaubnis, (2) Arbeitserlaubnis und (3) Recht auf Sozialleistungen. Die Beschreibung der Einwanderer basiert auf insgesamt sechs Dimensionen: Geschlecht, Einwanderungsmotiv, Religionszugehörigkeit, Herkunftsland, Sprachkenntnisse und Bildung. Der Faktor Bildung signalisiert das Humankapital der potenziellen Einwanderer, während die Religionszugehörigkeit, das Herkunftsland und die Sprachkenntnisse[^4] die kulturelle Distanz beschreiben. Um das Vignettenuniversum überschaubar zu halten, haben wir die Zahl der Stufen eines Faktors grundsätzlich so klein wie möglich gehalten.
 
 Der Faktor _Motivation für den Einwanderungswunsch_ setzt sich aus drei Stufen zusammen: (1) Wunsch nach besserem Leben, (2) Politische Verfolgung und (3) Arbeitsstelle in Aussicht. Diese drei Ausprägungen entsprechen drei Idealtypen von Einwanderern. Politisch Verfolgte sind asylberechtigt und verlassen ihre Heimat nicht freiwillig. Demgegenüber stehen Einwanderer, die freiwillig und aus ökonomischen Motiven nach Deutschland kommen wollen. Dabei unterscheiden wir zwischen solchen Einwanderern, die nach Deutschland kommen, weil sie bereits eine Arbeitsstelle in Aussicht haben, und solchen, die ohne Aussicht auf eine Arbeitsstelle kommen. Letzterer Typus entspricht dem, was im medialen Diskurs häufig als „Armutsmigration“ bezeichnet wird. Zur Vermeidung von suggestiven Effekten haben wir allerdings bewusst _nicht_ formuliert, dass die potenziellen Einwanderer „auf den Bezug von Sozialleistungen“ in Deutschland hoffen. 
 
@@ -122,11 +113,9 @@ Der Faktor Sprachkenntnisse signalisiert ebenfalls die kulturelle Distanz und wi
 
 [ _Geschlecht:_ Herr/Frau] [ _zufälliger Buchstabe_ ]. möchte aus [ _Herkunftsland:_ Libanon/Frankreich/Kenia] nach Deutschland einwandern, da [er/sie] [ _Einwanderungsmotiv:_ sich davon ein besseres Leben erhofft, hat allerdings noch keine Arbeitsstelle in Aussicht/in [ _Herkunftsland_ ] aus politischen Gründen verfolgt wird/hier eine Arbeitsstelle in Aussicht hat]. [Er/Sie] [hat einen Hochschul- 
 
-> 4 Es lässt sich offensichtlich argumentieren, dass Sprachkenntnisse ebenfalls eine ökonomische Komponente beinhalten. So ist der Erfolg auf dem Arbeitsmarkt auch von der Fähigkeit, die Landessprache zu sprechen, abhängig. Bei der Interpretation der Ergebnisse werden wir dies entsprechend berücksichtigen. 
-
 ![Figure 1](figures/Czymara_2016_Wer-ist-in-deutschland-willkommen/figure-1.png)
 
-**Abb. 1** Vignettenbeispiel 
+**Abb. 1.** Vignettenbeispiel
 
 abschluss/ist geringqualifiziert] spricht [ _Sprachkenntnisse:_ kaum/gut] Deutsch und ist [ _Religion:_ nicht gläubig/gläubige[r] Christ[in]/gläubige[r] Muslim[in]]. 
 
@@ -142,19 +131,15 @@ Abb. 1 zeigt eine der verwendeten Vignetten als Beispiel.
 
 Insgesamt enthalten unsere Vignetten drei Faktoren mit drei Stufen und drei Faktoren mit zwei Stufen. Es ergibt sich ein Universum von 3<sup>3</sup> × 2<sup>3</sup> = 216 Vignetten. Die Kombination von Merkmalen, die in der Realität nicht oder nur selten vorkommen, ist eine der großen Stärken des Vignettendesigns, da hierdurch die real existierenden Korrelationen aufgelöst werden und die statistische Identifikation unabhängiger Effekte ermöglicht wird. Bei der Konstruktion von Vignetten ist allerdings zu beachten, dass die Kombinationen von Merkmalen nicht übermäßig unrealistisch sind. Ansonsten ist mit negativen Effekten auf die Qualität des Antwortverhaltens zu rechnen (Auspurg et al. 2015, S. 140). Wie oben beschrieben, haben wir bei der Wahl der Faktorstufen darauf geachtet, dass sie realistische Kombinationen hervorbringen. Eine Ausnahme bildet die Kombination Herkunftsland „Frankreich“ und Einwanderungsmotiv „politische Verfolgung“. Diese Kombinationen wurden aus dem Vignettenuniversum ausgeschlossen. Damit ergibt sich ein Universum von 192 einzelnen 
 
-Vignetten.<sup>5</sup> Durch diese Reduktion des Vignettenuniversum ergibt sich ein Design, das nicht perfekt orthogonal und balanciert ist. 
+Vignetten.[^5] Durch diese Reduktion des Vignettenuniversum ergibt sich ein Design, das nicht perfekt orthogonal und balanciert ist. 
 
-Da den Befragten die Bewertung aller 192 Vignetten offensichtlich nicht zugemutet werden kann, haben wir die Zahl der zu beantwortenden Vignetten im nächsten Schritt reduziert. Über das Kriterium der D-Effizienz wurde hierfür eine Subpopulation der Vignetten identifiziert, die den Kriterien Faktororthogonalität und Balance möglichst nahekommt (Kuhfeld et al. 1994). Im vorliegenden Fall konnten wir aus unserem Vignettenuniversum eine Subpopulation von 14 Vignetten identifizieren, die eine D-Effizienz von 96,94 aufweist,<sup>6</sup> was sehr nahe an dem Idealwert 100 liegt. Mit 14 Vignetten sind wir in einem Bereich in dem nicht mit einer kognitiven Überlastung der Befragten oder Ermüdungseffekten gerechnet werden muss (Sauer et al. 2011). 
+Da den Befragten die Bewertung aller 192 Vignetten offensichtlich nicht zugemutet werden kann, haben wir die Zahl der zu beantwortenden Vignetten im nächsten Schritt reduziert. Über das Kriterium der D-Effizienz wurde hierfür eine Subpopulation der Vignetten identifiziert, die den Kriterien Faktororthogonalität und Balance möglichst nahekommt (Kuhfeld et al. 1994). Im vorliegenden Fall konnten wir aus unserem Vignettenuniversum eine Subpopulation von 14 Vignetten identifizieren, die eine D-Effizienz von 96,94 aufweist,[^6] was sehr nahe an dem Idealwert 100 liegt. Mit 14 Vignetten sind wir in einem Bereich in dem nicht mit einer kognitiven Überlastung der Befragten oder Ermüdungseffekten gerechnet werden muss (Sauer et al. 2011). 
 
 Tab. 1 zeigt die bivariaten Korrelationen aller Faktorstufen in unserem finalen Design. Hierbei ist zu beachten, dass durch den Ausschluss bestimmter Kombinationen aus dem Vignettenuniversum eine perfekte Orthogonalität bereits per Design ausgeschlossen wurde. Nichtsdestoweniger sind die Korrelationen zwischen den Faktoren überwiegend null oder zumindest sehr gering. Bei der Interpretation von Tab. 1 gilt es zu beachten, dass die Korrelationen zwischen den einzelnen Stufen innerhalb eines Faktors per Definition nicht null seien können (kursiv markiert), die Faktororthogonalität bleibt hiervon unberührt. Unter den übrigen Korrelationen haben wir diejenigen fett markiert, die >0,2 sind. Es handelt sich dabei ausnahmslos um Korrelationen zwischen dem Faktor Herkunftsland und dem Faktor Einwanderungsmotiv, was genau den im Design implementierten Restriktionen entspricht. Im Ergebnis bedeutet dies, dass wir die unverzerrten Effekte der beiden entsprechenden Faktoren nur unter Kontrolle des jeweils anderen Faktors schätzen können und dass diese Schätzer eine geringere Effizienz aufweisen als in einem perfekt orthogonalen Design. 
 
 Da unsere Hypothesen auch auf Interaktionen zwischen den Merkmalen der Einwanderer und den Merkmalen der Befragten abzielen, haben wir neben den Vignettenbewertungen auch Informationen über die Befragten erhoben. Diese besprechen wir im nächsten Abschnitt. 
 
-> 5 24 der 216 Vignetten weisen die Kombination „Frankreich“ und „politische Verfolgung auf“. Diese Zahl ergibt sich durch die möglichen Kombinationen der verbleibenden Faktorstufen, wenn das Herkunftsland und die Einwanderungsmotivation konstant gehalten werden (2<sup>3</sup> × 3 = 24). 
-
-> 6 Zur Identifikation der Vignetten haben wir das SAS-Makro %Mktex von Kuhfeld (2010) verwendet (Modified-Federov-Algorithmus, Startwert = 819179). 
-
-#### **Tab. 1** Balance und Korrelationen der Faktorstufen 
+**Tab. 1.** Balance und Korrelationen der Faktorstufen
 
 |||1|2|3|4|5|6|7|8|9|10|11|12|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -173,57 +158,45 @@ Da unsere Hypothesen auch auf Interaktionen zwischen den Merkmalen der Einwander
 
 Pearson Korrelationen, alle Variablen sind 0/1-skaliert Häufigkeit der einzelnen Ausprägungen (Balance) in den 14 Vignetten des Sets in Klammern Korrelationen zwischen zwei Stufen des gleichen Faktors sind kursiv; die übrigen Korrelationen >0,2 sind fett 
 
-### 3.3 Datenerhebung 
+### Datenerhebung
 
-Die Datenerhebung wurde online mit Hilfe des _SoSci Surveys_ und des _SoSci Panels_ im April 2015 durchgeführt.<sup>7</sup> Das SoSci Panel ist ein Online-Panel zur Unterstützung wissenschaftlicher, nicht-kommerzieller Forschung. Wie bei Online-Panels üblich, können mit dem SoSci Panel keine repräsentativen Bevölkerungsstichproben gezogen werden. Da es sich beim faktoriellen Survey um ein experimentelles Design handelt, wirkt sich die Nicht-Repräsentativität jedoch nicht negativ auf die interne Validität der Ergebnisse aus. Zudem erreicht die Verwendung eines diversen Online-Samples mit Sicherheit eine höhere externe Validität als die typischerweise für Experimente verwendeten Studierendensamples. Außerdem zeigt sich, dass bei Befragungen zu Einstellungen gegenüber Migranten Verzerrungen durch soziale Erwünschtheit beim Online-Interview im Vergleich zum klassischen _face-to-face_ - Interview deutlich geringer ausfallen (Loosveldt und Sonck 2008). Gerade unter Berücksichtigung der hohen Sensibilität unserer Fragestellung halten wir die gewählte Erhebungsform daher für ideal geeignet. 
+Die Datenerhebung wurde online mit Hilfe des _SoSci Surveys_ und des _SoSci Panels_ im April 2015 durchgeführt.[^7] Das SoSci Panel ist ein Online-Panel zur Unterstützung wissenschaftlicher, nicht-kommerzieller Forschung. Wie bei Online-Panels üblich, können mit dem SoSci Panel keine repräsentativen Bevölkerungsstichproben gezogen werden. Da es sich beim faktoriellen Survey um ein experimentelles Design handelt, wirkt sich die Nicht-Repräsentativität jedoch nicht negativ auf die interne Validität der Ergebnisse aus. Zudem erreicht die Verwendung eines diversen Online-Samples mit Sicherheit eine höhere externe Validität als die typischerweise für Experimente verwendeten Studierendensamples. Außerdem zeigt sich, dass bei Befragungen zu Einstellungen gegenüber Migranten Verzerrungen durch soziale Erwünschtheit beim Online-Interview im Vergleich zum klassischen _face-to-face_ - Interview deutlich geringer ausfallen (Loosveldt und Sonck 2008). Gerade unter Berücksichtigung der hohen Sensibilität unserer Fragestellung halten wir die gewählte Erhebungsform daher für ideal geeignet. 
 
-Zu Beginn der Befragung wurden den Teilnehmern einige einfache und motivierende Einführungsfragen gestellt. Im Anschluss wurde der Vignettenteil der Studie mit einer entsprechenden Aufgabenbeschreibung angekündigt.<sup>8</sup> Zur Vermeidung von Reihenfolgeeffekten wurden die Vignetten dann in randomisierter Reihung angezeigt. Im Gegensatz zu den restlichen Fragen war die Beantwortung der Vignetten obligatorisch. Dadurch kann sichergestellt werden, dass Balance und Orthogonalität des Designs in der Analyse erhalten bleiben. Im Anschluss an den Vignettenteil wurden sozio-demografische und andere Variablen erhoben. 
+Zu Beginn der Befragung wurden den Teilnehmern einige einfache und motivierende Einführungsfragen gestellt. Im Anschluss wurde der Vignettenteil der Studie mit einer entsprechenden Aufgabenbeschreibung angekündigt.[^8] Zur Vermeidung von Reihenfolgeeffekten wurden die Vignetten dann in randomisierter Reihung angezeigt. Im Gegensatz zu den restlichen Fragen war die Beantwortung der Vignetten obligatorisch. Dadurch kann sichergestellt werden, dass Balance und Orthogonalität des Designs in der Analyse erhalten bleiben. Im Anschluss an den Vignettenteil wurden sozio-demografische und andere Variablen erhoben. 
 
 Insgesamt wurden zu der Befragung 4991 Personen per Email eingeladen. Das Sample der potenziellen Befragten wurde nach Bildungsstand und Arbeitsmarktstatus geschichtet. Das Ziel dieser Schichtung war es, einen jeweils signifikanten Anteil von Personen mit niedriger Bildung und in Arbeitslosigkeit zu erreichen. Diese beiden Gruppen sind in Online-Panels häufig unterrepräsentiert, spielen für uns aber eine wichtige Rolle, da wir Interaktionen zwischen dem Bildungsniveau und dem Arbeitsmarktstatus der Befragten und dem Bildungsstatus der fiktiven Einwanderer schätzen. Von den eingeladenen 4991 Personen haben 1353 Personen den Fragebogen begonnen, wovon wiederum 1283 (94,8 %) alle 14 Vignetten beantwortet haben. Da der nachfolgende Teil des Fragebogens ohne Antwortzwang durchgeführt wurde, besteht unser Analysesample nach Ausschluss der Fälle mit ungültigen Werten auf einer der verwendeten Variablen (_listwise deletion_) aus 978 Personen und dementsprechend 13.692 Vignettenbewertungen. 
 
-> 7 [www.soscisurvey.de/panel](http://www.soscisurvey.de/panel). 
+Neben den Variablen Arbeitsmarkstatus, höchster Bildungsabschluss und Religionszugehörigkeit, die wir zur direkten Überprüfung der Hypothesen verwenden, haben wir weitere Kontrollvariablen erhoben: Alter, Geschlecht, Migrationshintergrund, Kontakt zu Migranten und West-/Ostdeutschland. Den Arbeitsmarktstatus haben wir in zwei Stufen erfasst. In einem ersten Schritt wurden die Befragten nach ihrer beruflichen Tätigkeit befragt (Vollzeit-erwerbstätig, Teilzeit-erwerbstätig, nicht erwerbstätig). Im Anschluss wurden diejenigen, die angegeben haben, keiner Erwerbstätigkeit nachzugehen, gefragt, ob sie sich momentan auf der Suche nach einem Arbeitsplatz befinden. Den höchsten Bildungsabschluss haben wir in insgesamt acht Kategorien abgefragt, die wir zur Analyse in drei Kategorien zusammenfassen: (1) Geringe Bildung (kein Abschluss, Volks- oder Hauptschulabschluss), (2) mittlere Bildung (Mittlere Reife/Realschule, abgeschlossene Lehre) und (3) hohe Bildung (Fachabitur/-hochschulreife, Abitur/Hochschulreife, Fach-/Hochschule, Promotion). Hinsichtlich der Religionszugehörigkeit unterscheiden wir zwischen (1) Christen, (2) Personen anderer Denomination und (3) Personen ohne Denomination. Einen Migrationshintergrund nehmen wir an, wenn entweder die Befragten selber oder ihre Eltern nicht in Deutschland geboren wurden oder die Befragten keine deutsche Staatsbürgerschaft besitzen. Die Variable Ost-West unterscheidet zwischen dem aktuellen Wohnort der Befragten.[^9] Zur Kontrolle der Robustheit unserer Analyse verwenden wir außerdem eine Variable, die den Kontakt zu Migranten misst, wobei wir im Sinne von Allport (1979) davon ausgehen, dass Kontakt zu Migranten negative (Vor-)Urteile reduziert und damit die Akzeptanz erhöht. Hierzu wurden die Befragten aufgefordert anzugeben, „wie viele Freunde sie haben, die aus einem anderen Land nach Deutschland zugewandert sind“ (Antwortmöglichkeiten: viele, ein paar, wenige, überhaupt keine). Tab. 2 im Anhang zeigt deskriptive Statistiken aller auf der Befragtenebene erhobenen Variablen, Tab. 3 deren bivariate Korrelationen. 
 
-> 8 „Wir sind daran interessiert, inwieweit Einwanderer Ihrer Meinung nach aufgenommen werden sollen und welche staatlichen Leistungen sie bekommen sollen. Dafür werden Ihnen im Folgenden 14 verschiedene fiktive Einwanderer vorgestellt. Wir würden gerne Ihre Meinung darüber erfahren, ob diese Einwanderer prinzipiell in Deutschland aufgenommen werden sollen, ob sie die Möglichkeit haben sollten, hier zu arbeiten und ob sie ein Recht auf wohlfahrtsstaatliche Leistungen haben sollten. Bitte beachten Sie, dass es bei diesen Bewertungen keine richtigen oder falschen Antworten gibt, sondern Ihre persönliche Meinung von Interesse ist, unabhängig von der aktuellen Gesetzeslage.“. 
-
-Neben den Variablen Arbeitsmarkstatus, höchster Bildungsabschluss und Religionszugehörigkeit, die wir zur direkten Überprüfung der Hypothesen verwenden, haben wir weitere Kontrollvariablen erhoben: Alter, Geschlecht, Migrationshintergrund, Kontakt zu Migranten und West-/Ostdeutschland. Den Arbeitsmarktstatus haben wir in zwei Stufen erfasst. In einem ersten Schritt wurden die Befragten nach ihrer beruflichen Tätigkeit befragt (Vollzeit-erwerbstätig, Teilzeit-erwerbstätig, nicht erwerbstätig). Im Anschluss wurden diejenigen, die angegeben haben, keiner Erwerbstätigkeit nachzugehen, gefragt, ob sie sich momentan auf der Suche nach einem Arbeitsplatz befinden. Den höchsten Bildungsabschluss haben wir in insgesamt acht Kategorien abgefragt, die wir zur Analyse in drei Kategorien zusammenfassen: (1) Geringe Bildung (kein Abschluss, Volks- oder Hauptschulabschluss), (2) mittlere Bildung (Mittlere Reife/Realschule, abgeschlossene Lehre) und (3) hohe Bildung (Fachabitur/-hochschulreife, Abitur/Hochschulreife, Fach-/Hochschule, Promotion). Hinsichtlich der Religionszugehörigkeit unterscheiden wir zwischen (1) Christen, (2) Personen anderer Denomination und (3) Personen ohne Denomination. Einen Migrationshintergrund nehmen wir an, wenn entweder die Befragten selber oder ihre Eltern nicht in Deutschland geboren wurden oder die Befragten keine deutsche Staatsbürgerschaft besitzen. Die Variable Ost-West unterscheidet zwischen dem aktuellen Wohnort der Befragten.<sup>9</sup> Zur Kontrolle der Robustheit unserer Analyse verwenden wir außerdem eine Variable, die den Kontakt zu Migranten misst, wobei wir im Sinne von Allport (1979) davon ausgehen, dass Kontakt zu Migranten negative (Vor-)Urteile reduziert und damit die Akzeptanz erhöht. Hierzu wurden die Befragten aufgefordert anzugeben, „wie viele Freunde sie haben, die aus einem anderen Land nach Deutschland zugewandert sind“ (Antwortmöglichkeiten: viele, ein paar, wenige, überhaupt keine). Tab. 2 im Anhang zeigt deskriptive Statistiken aller auf der Befragtenebene erhobenen Variablen, Tab. 3 deren bivariate Korrelationen. 
-
-### 3.4 Analyse der Daten 
+### Analyse der Daten
 
 Die abhängigen Variablen unserer Analyse sind die drei Bewertungen der einzelnen Vignetten. Da alle Befragten 14 Vignetten bewerten, erzeugt unser Design eine hierarchische Datenstruktur, in der Vignettenbewertungen in Befragten genestet sind. Um diese statistische Abhängigkeit zu berücksichtigen, analysieren wir die Daten mit hierarchischen _mixed effects_ -Modellen (Mehrebenenmodellen). Unser Modell hat die folgende Form: 
 
 _Xij_ ist ein Vektor mit den Vignettenmerkmalen und variiert daher zwischen den Befragten _j_ und den einzelnen Vignetten _i_. Der Vektor _Z_ j enthält die Befragtenmerkmale und variiert dementsprechend nur zwischen den Befragten _j. u_ j ist ein Fehlerterm auf der Ebene der Befragten, während _eij_ den idiosynkratischen Fehler auf der Vignettenebene darstellt. Eine notwendige Annahme bei der Verwendung von 
 
-> 9 Berlin ist hier als Ostdeutsch definiert. Eine Zuordnung von Berlin zu Westdeutschland hat keinen Einfluss auf die Ergebnisse. 
-
 ![Figure 2](figures/Czymara_2016_Wer-ist-in-deutschland-willkommen/figure-2.png)
 
-**Abb. 2** Verteilungen der drei abhängigen Variablen im Vergleich (die _senkrechten Linien_ geben den Mittelwert der jeweiligen Verteilung an) 
+**Abb. 2.** Verteilungen der drei abhängigen Variablen im Vergleich (die _senkrechten Linien_ geben den Mittelwert der jeweiligen Verteilung an)
 
 _mixed effects_ -Modellen ist, dass es zwischen dem Fehlerterm uj und den Variablen in den Vektoren X und Z keine Korrelationen gibt (sogenannte Exogenitätsannahme, Andreß et al. 2013, S. 152 f.). Während wir nicht ausschließen können, dass zwischen den beobachteten Befragtenmerkmalen _Z_ und den unbeobachteten Befragtenmerkmalen _u_ Korrelationen bestehen, stellt das verwendete Design sicher, dass die Vignettenmerkmale _X_ unkorreliert sind mit den beobachteten und unbeobachteten Eigenschaften der Befragten. 
 
-## **4 Ergebnisse** 
+## Ergebnisse
 
-In diesem Abschnitt präsentieren wir die Ergebnisse unserer Analysen. Für jede der drei abhängigen Variablen haben wir insgesamt neun Modelle geschätzt. Die kompletten Regressionstabellen sind in Tab. 4 und 5 im Anhang, sowie den Tab. AO1 und AO2 im Online-Anhang, zu finden.<sup>10</sup> In diesem Abschnitt präsentieren wir die Ergebnisse ausgewählter Modelle grafisch. Bevor wir Ergebnisse der Mehrebenenanalyse besprechen, lohnt sich jedoch ein kurzer Blick auf die univariaten Verteilungen der drei abhängigen Variablen (siehe Abb. 2). 
+In diesem Abschnitt präsentieren wir die Ergebnisse unserer Analysen. Für jede der drei abhängigen Variablen haben wir insgesamt neun Modelle geschätzt. Die kompletten Regressionstabellen sind in Tab. 4 und 5 im Anhang, sowie den Tab. AO1 und AO2 im Online-Anhang, zu finden.[^10] In diesem Abschnitt präsentieren wir die Ergebnisse ausgewählter Modelle grafisch. Bevor wir Ergebnisse der Mehrebenenanalyse besprechen, lohnt sich jedoch ein kurzer Blick auf die univariaten Verteilungen der drei abhängigen Variablen (siehe Abb. 2). 
 
-Abb. 2 zeigt deutlich, dass sich die Verteilungen der Vignettenbewertungen in Bezug auf die generelle Aufenthalts- und die Arbeitserlaubnis sehr stark ähneln, während sich die Verteilung hinsichtlich des Rechts auf Sozialhilfe deutlich von den anderen beiden unterscheidet. In Bezug auf das generelle Aufenthalts- und das Arbeitsrecht gibt es grundsätzlich eine starke Zustimmung zu den Items. Allein auf die höchste Kategorie („stimme voll und ganz zu“) entfallen in Bezug auf die Aufenthalts- 40 % und in Bezug auf die Arbeitserlaubnis sogar 49 % der Antworten. Die Mittelwerte der beiden Items liegen bei 5,15 (Aufenthalt) und 5,52 (Arbeit). Die Frage nach dem Recht auf Sozialleistungsbezug polarisiert dagegen deutlich stärker. Jeweils 24 % der Antworten entfallen auf die beiden Endpole der Skala, der Mittelwert liegt bei 3,94. Während wir also hinsichtlich der Aufenthalts- und Arbeitserlaubnis einen relativ starken Konsens und eine weitgehende Akzeptanz von Einwanderung beobachten, zeigen die Daten eine starke Polarisierung und deutlich geringere Akzeptanz hinsichtlich des Sozialleistungsbezuges von Einwanderern.<sup>11</sup> 
+Abb. 2 zeigt deutlich, dass sich die Verteilungen der Vignettenbewertungen in Bezug auf die generelle Aufenthalts- und die Arbeitserlaubnis sehr stark ähneln, während sich die Verteilung hinsichtlich des Rechts auf Sozialhilfe deutlich von den anderen beiden unterscheidet. In Bezug auf das generelle Aufenthalts- und das Arbeitsrecht gibt es grundsätzlich eine starke Zustimmung zu den Items. Allein auf die höchste Kategorie („stimme voll und ganz zu“) entfallen in Bezug auf die Aufenthalts- 40 % und in Bezug auf die Arbeitserlaubnis sogar 49 % der Antworten. Die Mittelwerte der beiden Items liegen bei 5,15 (Aufenthalt) und 5,52 (Arbeit). Die Frage nach dem Recht auf Sozialleistungsbezug polarisiert dagegen deutlich stärker. Jeweils 24 % der Antworten entfallen auf die beiden Endpole der Skala, der Mittelwert liegt bei 3,94. Während wir also hinsichtlich der Aufenthalts- und Arbeitserlaubnis einen relativ starken Konsens und eine weitgehende Akzeptanz von Einwanderung beobachten, zeigen die Daten eine starke Polarisierung und deutlich geringere Akzeptanz hinsichtlich des Sozialleistungsbezuges von Einwanderern.[^11] 
 
-### 4.1 Mehrebenenanalyse der Haupteffekte 
+### Mehrebenenanalyse der Haupteffekte
 
 Im nächsten Schritt wenden wir uns den Ergebnissen der Mehrebenenanalyse zu. Zuerst besprechen wir die Ergebnisse einer Analyse aller Haupteffekte. Im Anschluss gehen wir auf die Ergebnisse detaillierter Analysen von Interaktionseffekten ein. Die Varianzzerlegungen in leeren Modellen (Modelle M0 in Tab. 4) zeigen, dass wir für jede der drei abhängigen Variablen Varianz sowohl innerhalb als auch zwischen den Befragten beobachten. In Bezug auf das Aufenthaltsrecht lassen sich 47 % der Varianz auf der Vignettenebene beobachten, für die Arbeitserlaubnis sind es 41 % und für das das Recht auf Sozialhilfe sind es 31 %. Diese Zahlen legen nahe, dass die Befragten bezüglich der generellen Aufenthaltserlaubnis und der Arbeitserlaubnis stärker auf die Variation der Vignettenmerkmale reagieren, als dies für das Recht auf Sozialleistungen der Fall ist. Diese Beobachtung fügt sich in das obige Bild der Polarisierung ein: Während die Befragten in Bezug auf die Aufenthalts- und Arbeitserlaubnis relativ stark zwischen verschiedenen (fiktiven) Einwanderern dif- 
 
-> 10 Der Online-Anhang ist unter folgender Adresse verfügbar: [http://kzfss.uni-koeln.de/download/materialien/anhaenge/ks-68-2-czymara-et-al.pdf](http://kzfss.uni-koeln.de/download/materialien/anhaenge/ks-68-2-czymara-et-al.pdf). Der verwendete Datensatz und Stata Do-Files zur Replikation unserer Analysen werden ebenfalls online bereitgestellt unter: [http://www.schmidt-catran.de/kzfss.html](http://www.schmidt-catran.de/kzfss.html). 
-
-> 11 An dieser Stelle sei allerdings nochmals darauf hingewiesen, dass die verwendete Stichprobe nicht repräsentativ ist. 
-
 ![Figure 3](figures/Czymara_2016_Wer-ist-in-deutschland-willkommen/figure-3.png)
 
-**Abb. 3** Mehrebenenanalysen – Haupteffekte. **a** Effekte der Vignettenmerkmale, **b** Effekte der Befragtenmerkmale. Dargestellt werden die Punktschätzer/Koeffizienten (_Punkte in der Grafik_) und deren 95 %-Konfidenzintervalle (_Linien um die Punkte_) aus Modell M2 
-
-# K 
+**Abb. 3.** Mehrebenenanalysen – Haupteffekte. **a** Effekte der Vignettenmerkmale, **b** Effekte der Befragtenmerkmale. Dargestellt werden die Punktschätzer/Koeffizienten (_Punkte in der Grafik_) und deren 95 %-Konfidenzintervalle (_Linien um die Punkte_) aus Modell M2
 
 ferenzieren, fällt diese Differenzierung in Bezug auf die Sozialhilfe deutlich geringer aus. Vielmehr scheint es so, dass viele Befragte eine generell hohe oder generell geringe Akzeptanz hinsichtlich des Sozialleistungsbezuges von Einwanderern haben. 
 
-In den Modellen M1 fügen wir zunächst alle Vignettenmerkmale hinzu. In den Modellen M2 folgen dann die Merkmale der Befragten.<sup>12</sup> Da diese beiden Sets von Variablen nicht miteinander korreliert sind, bleiben die geschätzten Effekte der Vignettencharakteristika von der Hinzunahme der Befragteneigenschaften unberührt (vgl. M1 und M2 in Tab. 4). Abb. 3 stellt die Ergebnisse aus den Modellen M2 grafisch dar. Hinsichtlich der Vignettenmerkmale (Abb. 3a) zeigt sich zunächst, dass die Einwanderungsmotivation den stärksten Effekt hat. Wie erwartet ist die Akzeptanz gegenüber politisch Verfolgten Einwanderern am größten (_Geflüchteten-Hypothese_), gefolgt von solchen Einwanderern, die bereits einen Arbeitsplatz in Aussicht haben (_Fiskalische-Bürde-Hypothese_). Hinsichtlich der kulturellen Distanz zeigen sich ebenfalls die erwarteten Effekte. So gibt es eine negative Diskriminierung von Einwanderern aus Kenia oder dem Libanon gegenüber Einwanderern aus Frankreich (_Kulturelle-Distanz-Hypothese_). 
+In den Modellen M1 fügen wir zunächst alle Vignettenmerkmale hinzu. In den Modellen M2 folgen dann die Merkmale der Befragten.[^12] Da diese beiden Sets von Variablen nicht miteinander korreliert sind, bleiben die geschätzten Effekte der Vignettencharakteristika von der Hinzunahme der Befragteneigenschaften unberührt (vgl. M1 und M2 in Tab. 4). Abb. 3 stellt die Ergebnisse aus den Modellen M2 grafisch dar. Hinsichtlich der Vignettenmerkmale (Abb. 3a) zeigt sich zunächst, dass die Einwanderungsmotivation den stärksten Effekt hat. Wie erwartet ist die Akzeptanz gegenüber politisch Verfolgten Einwanderern am größten (_Geflüchteten-Hypothese_), gefolgt von solchen Einwanderern, die bereits einen Arbeitsplatz in Aussicht haben (_Fiskalische-Bürde-Hypothese_). Hinsichtlich der kulturellen Distanz zeigen sich ebenfalls die erwarteten Effekte. So gibt es eine negative Diskriminierung von Einwanderern aus Kenia oder dem Libanon gegenüber Einwanderern aus Frankreich (_Kulturelle-Distanz-Hypothese_). 
 
 Ebenso gibt es eine negative Diskriminierung von muslimischen Einwanderern im Vergleich zu christlichen oder nicht-religiösen. Die _Religiöse-Distanz-Hypothese_ wird daher nur im Hinblick auf die negative Diskriminierung von Muslimen, nicht aber im Hinblick auf die positive Diskriminierung von Christen bestätigt. Die Effektstärken des Herkunftslandes sind ungefähr gleich groß wie die Effektstärken der Religionszugehörigkeit. Einwanderer, die bereits gutes Deutsch sprechen, werden gegenüber solchen, die kaum Deutsch sprechen eindeutig bevorzugt (_Sprachkenntnis-Hypothese_). Die Effektstärke der Sprachkenntnisse übersteigt sogar die Effektstärken der Religionszugehörigkeit und des Herkunftslandes. Allerdings sollte bedacht werden, dass ein Teil des Effektes der Sprachkenntnisse, im Sinne der _Humankapital-Hypothese_, auch auf ökonomische Überlegungen zurückgeführt werden kann. 
 
@@ -231,13 +204,11 @@ In Bezug auf die ökonomischen Eigenschaften der fiktiven Einwanderer zeigen sic
 
 Für alle Vignettenmerkmale, außer dem Einwanderungsmotiv, ergibt sich eine deutliche Reihenfolge der Koeffizienten für die drei abhängigen Variablen. Die Effekte auf die generelle Aufenthaltserlaubnis sind grundsätzlich stärker als die Ef-fekte auf die Arbeitserlaubnis, diese wiederum sind stärker als die Effekte auf das Recht auf Sozialleistungen. Einerseits spiegeln diese unterschiedlichen Effektstärken die oben angesprochene stärkere Differenzierung hinsichtlich des Aufenthalts- und Arbeitsrechtes wider, andererseits ergibt sich aus dem auffällig anderen Muster im Falle des Einwanderungsmotives eine interessante Beobachtung: Die Akzeptanz von Personen, die politisch verfolgt werden, ist auf dem Arbeitsmarkt vergleichsweise schwach, die Zustimmung zu einem generellen Aufenthaltsrecht und dem Recht auf Sozialleistungen dagegen ist relativ stark. 
 
-> 12 Die R<sup>2</sup> -Werte in allen Mehrebenenregressionen wurden mit dem mlt-Package für Stata berechnet (Möhring und Schmidt 2013). 
-
 Die Variablen auf der Befragtenebene werden in Abb. 3b dargestellt. Im Gegensatz zu den Effekten auf der Vignettenebene lassen sich kaum Eigenschaften identifizieren, die einen signifikanten Effekt haben. So ergibt sich kein Unterschied im Antwortverhalten von Männern und Frauen oder zwischen Ost- und Westdeutschen. Tendenziell weisen ältere Befragte eine stärkere Ablehnung von Einwanderern auf als jüngere, die Effekte sind allerdings nur vereinzelt signifikant. Hinsichtlich des generellen Aufenthaltsrechts unterscheiden sich Befragte mit unterschiedlichem Arbeitsmarktstatus nicht signifikant voneinander. Auch für das Arbeitsrecht ergeben sich keine signifikanten Unterschiede zwischen den Befragten, allerdings zeigt sich tendenziell für Arbeitslose eine geringe Akzeptanz von Einwanderern (der Effekt ist jedoch gerade nicht signifikant, _p_ = 0,054). Diese Tendenz entspricht den Erwartungen aus der Theorie der antizipierten Arbeitsmarktkonkurrenz, da Arbeitslose am direktesten mit Einwanderern konkurrieren. Der Bezug von Sozialleistungen wird von Teilzeit-Erwerbstätigen und Arbeitslosen hingegen signifikant stärker akzeptiert als von Vollzeit- und Nicht-Erwerbstätigen. 
 
 Der Bildungsstand wirkt sich positiv auf die Akzeptanz von Einwanderung aus, unabhängig von der abgefragten Domäne. Allerdings ergeben sich keine signifikanten Unterschiede zwischen Befragten geringer und mittlerer Bildung. Signifikant positiver eingestellt sind lediglich Personen mit hoher Bildung. Befragte mit eigenem Migrationshintergrund sind grundsätzlich positiver gegenüber Einwanderern eingestellt als Befragte ohne Migrationshintergrund. Interessanterweise ergeben sich signifikante Unterschiede zwischen Personen mit und ohne Migrationshintergrund nur in Bezug auf das generelle Aufenthaltsrecht und das Recht auf Sozialleistungen, nicht aber in hinsichtlich des Arbeitsrechtes. Möglicherweise spiegelt dies ebenfalls Sorgen um die Konkurrenz auf dem Arbeitsmarkt wider. Letztlich ergeben sich signifikante Unterschiede zwischen Befragten unterschiedlicher Denominationen. Befragte ohne Religionszugehörigkeit und solche mit einer nicht-christlichen Religionszugehörigkeit (Kategorie „Andere“), unterscheiden sich nicht signifikant voneinander. Im Vergleich zu Nicht-Gläubigen zeigt sich von Seiten christlicher Befragter eine negative Diskriminierung von Einwanderern. Insbesondere der Bezug von Sozialleistungen scheint unter Christen auf Ablehnung zu stoßen. 
 
-### 4.2 Mehrebenenanalyse von Interaktionseffekten 
+### Mehrebenenanalyse von Interaktionseffekten
 
 Unsere Hypothesen gehen davon aus, dass sich die Ablehnung von Einwanderung mit zunehmender kultureller Distanz zwischen den Befragten und den Einwanderern verstärkt (_Kulturelle- und Religiöse-Distanz-Hypothese_). Außerdem gehen wir davon aus, dass die Ablehnung von Einwanderung wächst, je stärker die direkte ökonomische Konkurrenz zwischen Einwanderern und den Befragten ist (_Ökonomische-Konkurrenz-Hypothese_). Wir haben eine Reihe von Analysen durchgeführt, um diese Hypothesen einzeln und mit verschiedenen Variablen zu testen. Innerhalb der beiden Blöcke (ökonomische und kulturelle Bedrohungen) haben wir dann die aussagekräftigsten Modelle identifiziert und in ein Gesamtmodell integriert (siehe M8 in Tab. 5). Aus Platzgründen präsentieren wir die Zwischenschritte von Modell M2 zu M8 nicht im Artikel selbst, sondern in einem Online-Anhang. Zur Überprüfung der _Distanz-Hypothesen_ haben wir die Religionszugehörigkeit der Befragten mit der Religion (M3) und dem Herkunftsland (M4) der Vignetten interagiert.
 
@@ -251,7 +222,7 @@ In Modell M7 fügen wir eine dreifache Interaktion zwischen dem Arbeitsmarktstat
 
 ![Figure 4](figures/Czymara_2016_Wer-ist-in-deutschland-willkommen/figure-4.png)
 
-**Abb. 4** Konditionale Effekte der Vignettenreligion (marginale Effekte basieren auf den Modellen M9) 
+**Abb. 4.** Konditionale Effekte der Vignettenreligion (marginale Effekte basieren auf den Modellen M9)
 
 von der Bildung des Befragten abhängt, ergibt sich in diesem Modell, eine signifikante Modellverbesserung hinsichtlich des Arbeitsrechtes (LR-Test M5 vs. M7: _p_ = 0,011). Dementsprechend haben wir diese Dreifachinteraktion in das Gesamtmodell M8 übernommen. 
 
@@ -261,7 +232,7 @@ Abb. 4 basiert auf den Modellen M9 und zeigt die marginalen Effekte der Religion
 
 ![Figure 5](figures/Czymara_2016_Wer-ist-in-deutschland-willkommen/figure-5.png)
 
-**Abb. 5** Konditionale Effekte der Vignettenqualifikation (marginale Effekte basieren auf den Modellen M9) 
+**Abb. 5.** Konditionale Effekte der Vignettenqualifikation (marginale Effekte basieren auf den Modellen M9)
 
 der Gruppenzugehörigkeit der Befragten. Während Befragte ohne Religionszugehörigkeit und solche mit einer nicht-christlichen Religionszugehörigkeit (Kategorie „Andere“) keine auffälligen Unterschiede in der Akzeptanz von christlichen oder muslimischen Einwanderern aufweisen, ergibt sich für christliche Befragte durchaus eine Differenzierung nach der Religionszugehörigkeit. So diskriminieren christliche Befragte christliche Einwanderer tendenziell positiv im Vergleich zu nicht-religiösen Personen, während sie muslimische Einwanderer negativ diskriminieren. Diese Beobachtungen sprechen für die Gültigkeit der _Religiösen-Differenz-Hypothese_. 
 
@@ -271,7 +242,7 @@ Es ergibt sich innerhalb der Gruppe von Vollzeit-Beschäftigten und Nicht-Erwerb
 
 Unterschied im Effekt der Qualifikation der Einwanderer. Das heißt, unabhängig von der eigenen Qualifikation gibt es in diesen Gruppen eine gleichermaßen ausgeprägte Präferenz für hochgebildete Einwanderer. Unter arbeitslosen Befragten dagegen ergibt sich zwischen hoch- und geringgebildeten Befragten ein auffälliger Unterschied. Arbeitslose hochgebildete Befragte weisen im Vergleich zu arbeitslosen geringgebildeten Befragten eine signifikant geringere Präferenz für hochgebildete Einwanderer auf (_p_ = 0,01). Diese Beobachtung entspricht den Erwartungen aus der _Ökonomischen-Konkurrenz-Hypothese_. 
 
-## **5 Zusammenfassung und Diskussion** 
+## Zusammenfassung und Diskussion
 
 In dieser Studie haben wir eine Vignettenanalyse zur Akzeptanz von Einwanderern in Deutschland durchgeführt. Unser primäres Interesse galt der Identifikation derjenigen Eigenschaften, die zur Akzeptanz von Einwanderern führen. Unsere Auswahl von Merkmalen orientierte sich zum einen an der bestehenden Literatur, zum anderen auch an der aktuellen öffentlichen Debatte über die „Flüchtlingskrise“. Unsere Ergebnisse legen nahe, dass die Einwanderungsmotivation den wichtigsten Faktor für die Akzeptanz seitens der einheimischen Bevölkerung darstellt. Personen, die vor politischer Verfolgung flüchten, werden grundsätzlich stärker akzeptiert als Personen, die aus rein ökonomischen Motiven einwandern wollen. Insbesondere zur Verteilung von sozialstaatlichen Leistungen an Geflüchtete ist die Zustimmung hoch. Unter solchen Einwanderern, die aus rein ökonomischen Motiven nach Deutschland kommen wollen, ist die Akzeptanz gegenüber Personen, die sich bereits um eine Arbeitsstelle bemüht haben, deutlich größer als gegenüber Personen, die möglicherweise auf staatliche Leistungen angewiesen sind. 
 
@@ -285,9 +256,9 @@ Angesicht der aktuellen Debatte über die „Flüchtlingskrise“ lassen unsere 
 
 **Danksagung** Wir bedanken uns herzlich bei Dominik Leiner, dem Betreiber des SoSci Panels und des SoSci Surveys, für die Unterstützung unserer Forschung. Sara Carol danken wir für ihre hilfreichen Kommentare. Unser Dank gilt weiterhin Hermann Dülmer, der das Vignettensample mit Hilfe der Software SAS gezogen hat. Außerdem möchten wir uns bei Tamara Gutfleisch für ihre Unterstützung bei der Fertigstellung des Manuskripts bedanken. 
 
-## **Anhang** 
+## Anhang
 
-**Tab. 2** Deskriptive Statistiken der Befragtenmerkmale 
+**Tab. 2.** Deskriptive Statistiken der Befragtenmerkmale
 
 ||_N_|Mittelwert|Std.<br>Abw|Min|Max|
 |---|---|---|---|---|---|
@@ -316,7 +287,7 @@ Angesicht der aktuellen Debatte über die „Flüchtlingskrise“ lassen unsere 
 
 Statistiken auf Befragtenebene Grundlage ist ein Datensatz nach Ausschluss aller nicht verwendbaren Fälle 
 
-**Tab. 3** Korrelationen der Variablen auf Befragtenebene 
+**Tab. 3.** Korrelationen der Variablen auf Befragtenebene
 
 |||1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -341,7 +312,7 @@ Statistiken auf Befragtenebene Grundlage ist ein Datensatz nach Ausschluss aller
 
 Statistiken auf Befragtenebene Grundlage ist ein Datensatz nach Ausschluss aller nicht verwendbaren Fälle 
 
-#### **Tab. 4** Mehrebenenmodelle – Haupteffekte 
+**Tab. 4.** Mehrebenenmodelle – Haupteffekte
 
 |M0|||M1|||M2|||
 |---|---|---|---|---|---|---|---|---|
@@ -371,7 +342,7 @@ Statistiken auf Befragtenebene Grundlage ist ein Datensatz nach Ausschluss aller
 |< 30||||||Ref|Ref|Ref|
 |31–44||||||–0,211|–0,304*|–0,387*|
 
-#### **Tab. 4** Mehrebenenmodelle – Haupteffekte (Fortsetzung) 
+**Tab. 4.** Mehrebenenmodelle – Haupteffekte (Fortsetzung)
 
 |M0|||M1|M2|||
 |---|---|---|---|---|---|---|
@@ -396,7 +367,7 @@ Statistiken auf Befragtenebene Grundlage ist ein Datensatz nach Ausschluss aller
 |(Ref. = West)|||||||
 |Konstante<br>5,146***|5,522***|3,936***|4,102***<br>4,748***<br>3,151***|3,883***|4,527***|2,876***|
 
-**Tab. 4** Mehrebenenmodelle – Haupteffekte (Fortsetzung) 
+**Tab. 4.** Mehrebenenmodelle – Haupteffekte (Fortsetzung)
 
 ||M0|||M1|||M2|||
 |---|---|---|---|---|---|---|---|---|---|
@@ -411,7 +382,7 @@ Statistiken auf Befragtenebene Grundlage ist ein Datensatz nach Ausschluss aller
 
 _N_ (Befragte) = 978, _n_ (Vignetten) = 13.692 * _p_ < 0,05 ** _p_ < 0,01 *** _p_ < 0,001 (zweiseitige Tests) 
 
-**Tab. 5** Mehrebenenanalyse – Interaktionseffekte 
+**Tab. 5.** Mehrebenenanalyse – Interaktionseffekte
 
 ||M8<br>Leben|Arbeiten|Sozialhilfe|M9<br>Leben|Arbeiten|Sozialhilfe|
 |---|---|---|---|---|---|---|
@@ -452,7 +423,7 @@ _N_ (Befragte) = 978, _n_ (Vignetten) = 13.692 * _p_ < 0,05 ** _p_ < 0,01 *** _p
 |Keine|Ref|Ref|Ref|Ref|Ref|Ref|
 |Ostdeutschland (Ref. =<br>West)|–0,149|–0,101|0,090|–0,038|0,008|0,189|
 
-**Tab. 5** Mehrebenenanalyse – Interaktionseffekte (Fortsetzung) 
+**Tab. 5.** Mehrebenenanalyse – Interaktionseffekte (Fortsetzung)
 
 |_Migranten im Freundeskreis_|||||||
 |---|---|---|---|---|---|---|
@@ -488,7 +459,7 @@ _N_ (Befragte) = 978, _n_ (Vignetten) = 13.692 * _p_ < 0,05 ** _p_ < 0,01 *** _p
 |Nicht-erwerb. X hohe<br>Bildung X hochqual|–0,956|–0,940|–0,719|–1,168*|–1,135*|–0,926|
 |<br>Konstante|3,851*|**<br>4,343***|3,027***|4,291***|4,814***|3,262***|
 
-**Tab. 5** Mehrebenenanalyse – Interaktionseffekte (Fortsetzung) 
+**Tab. 5.** Mehrebenenanalyse – Interaktionseffekte (Fortsetzung)
 
 |**Varianzkomponenten**|||||||
 |---|---|---|---|---|---|---|
@@ -504,7 +475,7 @@ _N_ (Befragte) = 978, _n_ (Vignetten) = 13.692 * _p_ < 0,05 ** _p_ < 0,01 *** _p
 
 _N_ (Befragte) = 978, _n_ (Vignetten) = 13.692 * _p_ < 0,05 ** _p_ < 0,01 *** _p_ < 0,001 (zweiseitige Tests) 
 
-### **Literatur** 
+## Literatur
 
 - Allport, Gordon W. 1979. _The nature of prejudice_. New York: Basic Books. 
 
@@ -611,3 +582,27 @@ _N_ (Befragte) = 978, _n_ (Vignetten) = 13.692 * _p_ < 0,05 ** _p_ < 0,01 *** _p
 **Christian S. Czymara** 1988, Msc., Doktorand an der Cologne Graduate School in Management, Economics and Social Sciences, Universität zu Köln. Forschungsgebiete: Migration, Integration, Methoden und Statistik in den Sozialwissenschaften 
 
 **Alexander W. Schmidt-Catran** 1983, Dr. rer. pol., akademischer Rat am Institut für Soziologie und Sozialpsychologie, Universität zu Köln. Forschungsgebiete: Methoden und Statistik in den Sozialwissenschaften, Soziologie des Wohlfahrtstaates. Veröffentlichungen: Immigration and Welfare Support in Germany. American Sociological Review (2016); Applied Panel Data Analysis for Social and Economic Surveys, Wiesbaden 2013
+
+[^1]: Siehe [http://www.i-finger.de/pegida-positionspapier.pdf](http://www.i-finger.de/pegida-positionspapier.pdf).
+
+[^2]: Für Niederländer wurde dies bei Türken und Marokkanern im Vergleich zu Surinamer und Menschen aus den Antillen nachgewiesen (Coenders et al. 2008), für US-Amerikaner für Iraker, Sudanesen und Somalier verglichen mit Deutschen (kein Effekt für Chinesen, Inder, Polen, Philippiner, Mexikaner und Franzosen; Hainmueller und Hopkins 2014a) und in Australien, Kanada, Japan, Südkorea, Norwegen, dem Vereinigten Königreich und den USA für Kuwaiter im Vergleich zu Menschen, die einer Migrantengruppe angehören, die einen höheren Anteil der Gesamtpopulation von Einwanderern in dem jeweiligen Land ausmacht (Iyengar et al. 2013).
+
+[^3]: Sprachkenntnisse haben allerdings auch ökonomischen Wert, ermöglichen oder verhindern sie doch die direkte Kommunikation. Aus Perspektive der Wirtschaftlichkeit können Einwanderer mit guten Deutschkenntnissen also entweder im Sinne der Konkurrenzhypothese als potenzielle Konkurrenz auf dem Arbeitsmarkt oder im Sinne der Humankapitalhypothese als eine Bereicherung für die Wirtschaft und Gesellschaft insgesamt betrachtet werden.
+
+[^4]: Es lässt sich offensichtlich argumentieren, dass Sprachkenntnisse ebenfalls eine ökonomische Komponente beinhalten. So ist der Erfolg auf dem Arbeitsmarkt auch von der Fähigkeit, die Landessprache zu sprechen, abhängig. Bei der Interpretation der Ergebnisse werden wir dies entsprechend berücksichtigen.
+
+[^5]: 24 der 216 Vignetten weisen die Kombination „Frankreich“ und „politische Verfolgung auf“. Diese Zahl ergibt sich durch die möglichen Kombinationen der verbleibenden Faktorstufen, wenn das Herkunftsland und die Einwanderungsmotivation konstant gehalten werden (2<sup>3</sup> × 3 = 24).
+
+[^6]: Zur Identifikation der Vignetten haben wir das SAS-Makro %Mktex von Kuhfeld (2010) verwendet (Modified-Federov-Algorithmus, Startwert = 819179).
+
+[^7]: [www.soscisurvey.de/panel](http://www.soscisurvey.de/panel).
+
+[^8]: „Wir sind daran interessiert, inwieweit Einwanderer Ihrer Meinung nach aufgenommen werden sollen und welche staatlichen Leistungen sie bekommen sollen. Dafür werden Ihnen im Folgenden 14 verschiedene fiktive Einwanderer vorgestellt. Wir würden gerne Ihre Meinung darüber erfahren, ob diese Einwanderer prinzipiell in Deutschland aufgenommen werden sollen, ob sie die Möglichkeit haben sollten, hier zu arbeiten und ob sie ein Recht auf wohlfahrtsstaatliche Leistungen haben sollten. Bitte beachten Sie, dass es bei diesen Bewertungen keine richtigen oder falschen Antworten gibt, sondern Ihre persönliche Meinung von Interesse ist, unabhängig von der aktuellen Gesetzeslage.“.
+
+[^9]: Berlin ist hier als Ostdeutsch definiert. Eine Zuordnung von Berlin zu Westdeutschland hat keinen Einfluss auf die Ergebnisse.
+
+[^10]: Der Online-Anhang ist unter folgender Adresse verfügbar: [http://kzfss.uni-koeln.de/download/materialien/anhaenge/ks-68-2-czymara-et-al.pdf](http://kzfss.uni-koeln.de/download/materialien/anhaenge/ks-68-2-czymara-et-al.pdf). Der verwendete Datensatz und Stata Do-Files zur Replikation unserer Analysen werden ebenfalls online bereitgestellt unter: [http://www.schmidt-catran.de/kzfss.html](http://www.schmidt-catran.de/kzfss.html).
+
+[^11]: An dieser Stelle sei allerdings nochmals darauf hingewiesen, dass die verwendete Stichprobe nicht repräsentativ ist.
+
+[^12]: Die R<sup>2</sup> -Werte in allen Mehrebenenregressionen wurden mit dem mlt-Package für Stata berechnet (Möhring und Schmidt 2013).

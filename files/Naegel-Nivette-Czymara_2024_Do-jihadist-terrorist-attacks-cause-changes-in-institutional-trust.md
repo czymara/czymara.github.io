@@ -9,7 +9,6 @@ Nägel, C., Nivette, A., & Czymara, C. S. (2024). *European Journal of Political
 
 ---
 
-
 # **Do jihadist terrorist attacks cause changes in institutional trust? A multi-site natural experiment** 
 
 CHRISTOF NÄGEL,<sup>1</sup> AMY NIVETTE<sup>2</sup> & CHRISTIAN CZYMARA<sup>3,4</sup> 
@@ -22,11 +21,9 @@ CHRISTOF NÄGEL,<sup>1</sup> AMY NIVETTE<sup>2</sup> & CHRISTIAN CZYMARA<sup>3,4
 
 **Keywords:** institutional trust; meta-analysis; quasi-experiment; rally around the flag; terror attacks 
 
-## **Introduction** 
+## Introduction
 
 Previous research has examined how terrorist attacks influence a variety of societal outcomes, including public trust in government institutions (Dinesen & Jaeger, 2013; Fenn & Brunton-Smith, 2021; Godefroidt, 2022; Perrin & Smolek, 2009), immigration attitudes (Breton & Eady, 2021; Czymara et al., 2023; Jungkunz et al., 2019; Larsen et al., 2020; Legewie, 2013; Mancosu & Ferrín Pereira, 2021; Nägel & Lutter, 2020), well-being (Coupe, 2017; Metcalfe et al., 2011; Tsai & Venkataramani, 2015) and political behaviour (Balcells & Torrats-Espinosa, 2018; Finseraas et al., 2011; Montalvo, 2011). One of the more consistent findings is the collective increase in support for political institutions following attacks (Godefroidt, 2022; Van Hauwaert & Huber, 2020). Terrorist attacks, particularly those perpetrated by ‘out-group’ members, are expected to motivate collective feelings of angst and ‘activate’ in-group solidarity and support for national institutions (Porat et al., 2019). There is evidence that attacks motivated by Islamic ideology are associated with stronger ‘rally’ effects compared to other ideologies (Godefroidt, 2022). 
-
-> 
 
 A growing number of studies has taken advantage of the coincidental overlap between the terrorist attack and survey fieldwork to estimate causal effects. This analytical approach, known as unexpected event during survey design (UESD), allows researchers to use the timing of the interview to assign respondents to either treatment (i.e., interviewed after the attack) or control (i.e., interviewed before the attack) group (Muñoz et al., 2020). The unexpected nature of the event means that assignment to treatment and control is exogenous to respondent characteristics, conditional on excludability and ignorability assumptions. 
 
@@ -36,7 +33,7 @@ To advance quasi-experimental research on the effects of terrorist attacks on in
 
 A meta-analysis of self-conducted natural experiments has some advantages over traditional meta-analyses. Traditional meta-analyses are limited by the quality of previously published studies, but our multisite natural experiment approach allows us to apply the same high methodological standards to each individual case study, improving the validity and comparability of the conclusions. Additionally, traditional meta-analyses may face issues with measurement variance in different outcomes. Godefroidt found in her meta-analysis on the effect of terrorist attacks on political attitudes that ‘…there is considerable variation in average correlations depending on the exact operationalisation of the outcome variable’. (Godefroidt, 2022, p. 32). Our approach, using only the ESS and its standardised measurement instruments, eliminates these problems. Finally, we are not subjected to only using _published_ research, since we design and conduct all case studies ourselves, alleviating issues of potential publication bias. In this way, our research design can add to the reliability of findings regarding the important societal, institutional and policy implications of violent extremism. 
 
-## **Rally-round-the-flag effects** 
+## Rally-round-the-flag effects
 
 Research generally shows that jihadist terrorist attacks lead to relatively short-term increases in trust in institutions (Dinesen & Jaeger, 2013; Satherley et al., 2021). The explanation for this increase is known as the ‘rally effect’, whereby individuals respond to crises and threats to the in-group with more positive support for political leaders and institutions, reinforcing the political status quo (Van Hauwaert & Huber, 2020). Terrorist attacks, particularly those committed by ‘outgroup’ actors such as Islamic terror groups, generate negative emotional reactions and feelings of uncertainty among the public (Godefroidt, 2022). These cognitive and emotional responses 
 
@@ -52,7 +49,7 @@ An additional issue that hinders broader conclusions about rally effects is the 
 
 The current study therefore evaluates the effect of jihadist terrorist attacks on both aggregate and disaggregated measures of institutional trust. Since we are interested in the generalisability of the rally-hypothesis, our aim is to study potential heterogenous effects across domestic institutions. 
 
-## **Hypotheses** 
+## Hypotheses
 
 Based on the arguments outlined above, we test the following hypothesis regarding rally effects: 
 
@@ -60,13 +57,13 @@ Based on the arguments outlined above, we test the following hypothesis regardin
 
 The above hypothesis concerns the main treatment effect of jihadist attacks on aggregate trust in institutions. As discussed above, however, effects may differ by institution. Our interest is to explore whether potential general effects also translate to other domestic institutions. However, it is beyond the scope this paper to causally explain these differences. In addition, we thus assess the treatment effect on the different institutions separately: 
 
-- H2: Following a jihadist terrorist attack (treatment), respondents will report higher trust in <u>police compared to respondents participating prior to the attack (control).</u> 
+- H2: Following a jihadist terrorist attack (treatment), respondents will report higher trust in police compared to respondents participating prior to the attack (control). 
 
-- H3: Following a jihadist terrorist attack (treatment), respondents will report higher trust in <u>the legal system compared to respondents participating prior to the attack (control).</u> 
+- H3: Following a jihadist terrorist attack (treatment), respondents will report higher trust in the legal system compared to respondents participating prior to the attack (control). 
 
-- H4: Following a jihadist terrorist attack (treatment), respondents will report higher trust in <u>parliament compared to respondents participating prior to the attack (control).</u> 
+- H4: Following a jihadist terrorist attack (treatment), respondents will report higher trust in parliament compared to respondents participating prior to the attack (control). 
 
-- H5: Following a jihadist terrorist attack (treatment), respondents will report higher trust in <u>politicians compared to respondents participating prior to the attack (control).</u> 
+- H5: Following a jihadist terrorist attack (treatment), respondents will report higher trust in politicians compared to respondents participating prior to the attack (control). 
 
 One issue highlighted in research on terrorist attacks and public opinion is the potentially ‘short term’ impact of such events, whereby effects may last for merely days (Satherley et al., 2021). A number of studies have put specific emphasis on analysing timeframes of effects when it comes to changes in political attitudes after a terrorist attack. Mancosu and Ferrín Pereira (2021), for example, find that negative attitudes against immigrants after the 2017 Manchester bombing lasted only for a very limited time, while Epifanio et al. (2023), only observe changes in public attitudes toward counter-terrorist policies in the following weeks after the 2005 London bombings. We therefore examine to what extent the size of the effect varies by the investigated period (i.e., the bandwidth after the event); whereby larger periods (in days) reflect a longer timeframe post-attack in which to detect an effect. Specifically, we evaluate the following hypothesis: 
 
@@ -76,7 +73,7 @@ We pre-registered our study on OSF on 21 February 2022 \[[https://osf.io/zgq2u](
 
  
 
-## **Methods and data** 
+## Methods and data
 
 The study combines observational data with natural experiments (i.e., jihadist terrorist attacks) to assign respondents to treatment (post-attack) and control (pre-attack) groups. This design resembles a quasi-experiment making it possible to analyse shifts in trust after unexpected events occurring during the fieldwork period of survey programs. We will examine all jihadist terrorist attacks resulting in at least one civilian (non-perpetrator) death in a European country that took place during the fieldwork of the European Social Survey (ESS) with respect to their potential impact on institutional trust. 
 
@@ -84,13 +81,13 @@ The ESS is a cross-national survey that reviews attitudes, beliefs and behaviour
 
 The data on jihadist terrorist attacks in Europe are drawn from the Global Terrorism Database (National Consortium for the Study of Terrorism and Responses to Terrorism, 2021), which provides information on, among other things, the date and location of the event, the perpetrators, the type of event (e.g., bombing, shooting) and the number of deaths associated with the attack. 
 
-Our selection of jihadist terrorist attacks depended on three conditions: first, the attack had to be clearly attributed to jihadist perpetrators, second, the attack resulted in one or more civilian (nonperpetrator) deaths and third, the attack had to have taken place during the fieldwork of the ESS. The fieldwork of the ESS typically takes place between September and March, meaning that attacks that fit the other three criteria that occur outside this period are generally not included. These selection criteria mirror a recent paper examining the effects of jihadist attacks on perceptions of safety and prejudice using ESS case studies (Giani, 2021). We therefore cross-checked our list of case studies with Giani’s to ensure that all potential case studies are included in our sample. Our selection corresponds to Giani’s with three important exceptions: (1) since we do not investigate perpetrator-only deaths, we do not include the (failed) terror attack in Stockholm, 2010. (2) We do include the Strasbourg, Christmas market attack in 2018, which was not included by Giani (possibly because the data had not been released at the time when the study was conducted). (3) Finally, we do not include an attack that happened on October 7, in Israel since there was no non-perpetrator death and the attack thus does not fit our inclusion criteria.<sup>1</sup> 
+Our selection of jihadist terrorist attacks depended on three conditions: first, the attack had to be clearly attributed to jihadist perpetrators, second, the attack resulted in one or more civilian (nonperpetrator) deaths and third, the attack had to have taken place during the fieldwork of the ESS. The fieldwork of the ESS typically takes place between September and March, meaning that attacks that fit the other three criteria that occur outside this period are generally not included. These selection criteria mirror a recent paper examining the effects of jihadist attacks on perceptions of safety and prejudice using ESS case studies (Giani, 2021). We therefore cross-checked our list of case studies with Giani’s to ensure that all potential case studies are included in our sample. Our selection corresponds to Giani’s with three important exceptions: (1) since we do not investigate perpetrator-only deaths, we do not include the (failed) terror attack in Stockholm, 2010. (2) We do include the Strasbourg, Christmas market attack in 2018, which was not included by Giani (possibly because the data had not been released at the time when the study was conducted). (3) Finally, we do not include an attack that happened on October 7, in Israel since there was no non-perpetrator death and the attack thus does not fit our inclusion criteria.[^1] 
 
-## _Cases under study_ 
+### Cases under study
 
 As outlined in the pre-registration plan, we conducted initial checks to compare the pre- and postevent sample sizes and thus the feasibility of the respective single case studies, see Table A1.1 in the Appendix in the Supporting Information. 
 
-## _Dependent variables_ 
+### Dependent variables
 
 We selected variables for analyses that were included in the core ESS questionnaire. This allowed us to use consistent instruments across attacks. We analyse both aggregated and disaggregated measures of trust in institutions as dependent variables. The aggregated variable trust in institutions consists of four items including trust in _police_, the _legal system_, _parliament_ and _politicians_. Each item is measured on a scale from 0 to 10, whereby 0 means that the respondent has no trust at 
 
@@ -98,21 +95,21 @@ We selected variables for analyses that were included in the core ESS questionna
 
 all in the given institution, and 10 means the respondent has complete trust. For each case study, we constructed a mean scale, which all had acceptable reliability values (Cronbach’s alpha _>_ 0.70 in all cases). We ran these analyses prior to testing any hypothesis to ensure the feasibility of our analysis plan (see Section A1.3 and Table A2 in the Appendix in the Supporting Information). 
 
-## _Covariates_ 
+### Covariates
 
 We included a range of socio-demographic variables that were relevant for assessing the ignorability assumption, and to include as control(s) if necessary. These include age (in years), gender (1 = female, 0 = male), household net income, education years and ethnic minority (1 = respondent reports to belong to ethnic minority group in country, 0 = respondent reports not to belong to ethnic minority group in country). We used the natural logarithm of the income variable to account for the skewed distribution. The decision to use these specific variables was based on recommendations for this particular design (Muñoz et al., 2020). 
 
-## **Analytical approach** 
+## Analytical approach
 
 As outlined in our pre-registration plan, we followed best practice in UESD research (Muñoz et al., 2020) by running ordinary least squares (OLS) regressions with two modelling strategies: (1) We began with a baseline model in each country that regressed the combined mean scales of trust in different institutions as well as trust in each institution respectively on a binary treatment indicator that separates people interviewed before the event from those interviewed after the event. People interviewed on the day of the event will generally be considered part of the control group, but we have run robustness checks to see whether deleting these cases might influence results (see Section A.3.3, Figures A24 and A25 in the Appendix in the Supporting Information). (2) We then added the host of exogenous covariates (age, gender, household income (logged), education years, ethnic minority indicator) to account for potential pre- and post-event imbalances. We first use the complete bandwidth for each of the main models with and without covariates (i.e., _all_ respondents interviewed before and after the attack). To study in how far the effects are sensitive to the exact time frame, we conducted additional analyses that varied the after-period from 14, 21, 28, to 35 days. 
 
-Since we utilised four institutional trust variables relevant for our analyses (legal institutions, police, politicians, country’s parliament), the analytical approach in this study will result in multiple effects for each case study and outcome. Specifically, for each case study (n = 8) and outcome (n = 5) a number of models will be estimated: (1) effect of treatment without covariates at the complete bandwidth, (2) effect of treatment with covariates at the complete bandwidth, (3) effect of treatment with and without covariates for four shorter time-frame-periods (14, 21, 28, 35 days). This means that for each outcome and case study, we will estimate a maximum of 10 models resulting in 10 effects (10 × (4 +1 outcomes) = 50 total per case study). The maximum number of additional bandwidth analyses depends on the length of the fieldwork following each attack.<sup>2</sup> 
+Since we utilised four institutional trust variables relevant for our analyses (legal institutions, police, politicians, country’s parliament), the analytical approach in this study will result in multiple effects for each case study and outcome. Specifically, for each case study (n = 8) and outcome (n = 5) a number of models will be estimated: (1) effect of treatment without covariates at the complete bandwidth, (2) effect of treatment with covariates at the complete bandwidth, (3) effect of treatment with and without covariates for four shorter time-frame-periods (14, 21, 28, 35 days). This means that for each outcome and case study, we will estimate a maximum of 10 models resulting in 10 effects (10 × (4 +1 outcomes) = 50 total per case study). The maximum number of additional bandwidth analyses depends on the length of the fieldwork following each attack.[^2] 
 
-## _Assumptions: Ignorability and excludability_ 
+### Assumptions: Ignorability and excludability
 
 The validity of conclusions drawn from our design hinges on two important causal inference assumptions. (1) _Excludability_ implies that the timing of the interview affects the outcome through no other channel than the event itself, that is, the exclusion restriction in instrumental variable analysis (Labrecque & Swanson, 2018; Murray, 2006; Stock & Watson, 2007). This assumption can be violated when collateral or simultaneous events occurred, when unrelated time trends are present or the timing of the event itself is endogenous. We followed the literature (Muñoz et al., 2020) and applied the following robustness checks: Examination of pre-existing time trends as well as falsification tests on other units (placebo specifications for the previous ESS round) and on other outcomes (interpersonal trust) were assessed in each case study. (2) The _ignorability_ assumption considers whether the chance of being assigned to either the control or the treatment group is as-good-as-random (Bor et al., 2014; Gangl, 2010; Legewie, 2013; Muñoz et al., 2020). Possible violations include imbalances on observables, reachability, attrition, noncompliance, heterogeneous effects. We conducted balance tests, chose multiple bandwidth selections, adjusted for the covariates listed above, and analysed non-response patterns and placebo treatments in each respective case study.
 
-## _Meta-analysis and meta-regression_ 
+### Meta-analysis and meta-regression
 
 We use meta-analytical techniques to examine the distribution of effects over all cases. In these models, effect sizes are nested within case studies. We thus use a multilevel meta-analytical approach to estimate summary effects for each outcome. Multilevel meta-analyses are similar to multilevel models in that it is possible to model sampling variance of each effect size (level 1), variance between effect sizes within each case study (level 2) and variance between case studies (level 3) (Assink & Wibbelink, 2016). The dependent variable in the multilevel metaanalysis is the unstandardised beta coefficient for the treatment effect, and the variance is calculated by squaring the standard error of the effect size (Harrer et al., 2021). As pre-registered, we use a restricted maximum likelihood estimator (REML) and the Knapp–Hartung adjustment for estimating summary effects (Viechtbauer, 2010). REML is generally recommended as an estimator of heterogeneity that provides a balance between ‘unbiasedness and efficiency’ (Langan et al., 2019; Viechtbauer, 2010, p. 291). The Knapp–Hartung adjustment, which accounts for the uncertainty in the estimate of the between-study heterogeneity, is usually recommended in random-effects models since it reduces the chance of type 1 error in small samples (Harrer et al., 2021) We also estimated the _I_<sup>2</sup> statistic for each level, which reflects the percentage of variation that can be attributed to heterogeneity at that level (Cheung, 2019; Higgins, 2003). One limitation of this approach is that it does not capture the correlation in sampling errors (i.e., dependence within case studies) due to the use of the same sample to calculate multiple effects (Harrer et al., 2021). This is problematic since within each case study, our pooled estimates derive from the same data and are therefore dependent by definition. We thus also calculate correlated and hierarchical effects models with robust variance estimation for each summary effect and meta-regression (not pre-registered). Specifically, we define a constant correlation coefficient used in the model (rho = 0.80, since there are only small differences between models and we assume the correlations to be large), which is then used to calculate the variance-covariance matrix for each case study (Harrer et al., 2021). We use the bias-reduced linearisation method (‘CR2’) recommended for small samples to calculate the confidence intervals and _p_ -values (Tipton & Pustejovsky, 2015). Here we present both the pre-registered and robust meta-analytic results. 
 
@@ -120,9 +117,9 @@ We use meta-analytical techniques to examine the distribution of effects over al
 
 Previous studies that synthesised effects of different terrorist attacks employed standard regression techniques to draw overall conclusions (e.g., Giani, 2021; Peri et al., 2021; Turkoglu & Chadefaux, 2022). We believe meta-analyses are preferable for answering our specific research question for the following two reasons: (1) Each terrorist attack should be considered a unique case study, which might affect political attitudes differently depending on the specific context. As such, meta-analyses are the appropriate tool to synthesise effects from different (case) studies. Prior research has indicated that positive rally effects could be driven largely by single and potentially exceptionable cases (Godefroidt, 2022). A meta-analytical approach allows one to evaluate each case study separately using multiple specifications and then pool analyses while accounting for dependence between and within each case study. While other researchers (e.g., Nussio, Böhmelt, & Bove, 2021), also include an analysis by terrorist attack, to avoid the problem of ‘outlier’ cases or opposing effects cancelling each other out, conceptually framing each attack as unique natural experiment, makes it reasonable that pooled results should always be compared to disaggregated findings since terror attacks are idiosyncratic by nature. (2) On a similar note, if each terrorist attack is considered to be a unique case study, it is clear that causal inference assumptions need to be tested for each respective case study. This means that the placebo and assumptions checks recommended by Muñoz et al. (2020) have to be tested for each individual case study – as each case study constitutes a natural experiment in its own right. Finally, using a meta-analysis to synthesise results conveniently allows researchers to calculate an effect size that summarises a large number of assumption checks (e.g., different bandwidth choices, different outcomes, baseline models and models with controls). 
 
-## _A priori assumption checks_ 
+### A priori assumption checks
 
-To ensure the feasibility of each individual case study, we analysed non-response patterns before testing our hypotheses. Unlike pre–post treatment imbalances for variables included in the ESS, certain non-response patterns can be a source of considerable bias that cannot be dealt with by post hoc statistical methods like covariate adjustment or matching. If, on average, a subgroup of respondents is more likely to be interviewed early (or late) in the fieldwork period, regressing the outcome(s) on the binary treatment indicator might falsely attribute this correlation to a potentially non-existing treatment effect. The lower panel of Figure 1 shows that most of our cases do not have clear non-response patterns, as the daily number of interviews and their distribution over time appear to be comparable before and after the respective terror attack. Because this is less true for the Chechnya attack in 2008, we ran our analysis with and without this case.<sup>3</sup> 
+To ensure the feasibility of each individual case study, we analysed non-response patterns before testing our hypotheses. Unlike pre–post treatment imbalances for variables included in the ESS, certain non-response patterns can be a source of considerable bias that cannot be dealt with by post hoc statistical methods like covariate adjustment or matching. If, on average, a subgroup of respondents is more likely to be interviewed early (or late) in the fieldwork period, regressing the outcome(s) on the binary treatment indicator might falsely attribute this correlation to a potentially non-existing treatment effect. The lower panel of Figure 1 shows that most of our cases do not have clear non-response patterns, as the daily number of interviews and their distribution over time appear to be comparable before and after the respective terror attack. Because this is less true for the Chechnya attack in 2008, we ran our analysis with and without this case.[^3] 
 
 The upper panel in Figure 1 shows the results of an imbalance analysis (Ferrín et al., 2020; Legewie, 2013; Mancosu & Ferrín Pereira, 2021; Rubin, 2001), which assesses whether the respondents in the pre- and post-intervention groups are sufficiently comparable regarding our included exogenous covariates. The x-axis provides the standardised difference in means and the y-axis provides the variance ratio of the covariates age, education years, gender and household net income. Different shapes correspond to the respective covariate while the colours indicate the affiliation to the respective case study. The box in the middle of the image is the ‘Rubin’s threshold’ illustrating the acceptable limit of imbalance. The absolute standardised difference in means should not exceed 0.25 and the variance ratio should be between 0.5 and 2. Case studies 1 (age), 3 (household net income), 4 (household net income) and 5 (Ethnic Minority) show problematic 
 
@@ -130,17 +127,15 @@ The upper panel in Figure 1 shows the results of an imbalance analysis (Ferrín 
 
 ![Figure 1](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-1.png)
 
-_Figure 1._ Lower pattern shows number of respondents before and after each terrorist strike for each case study. Upper panel provides an imbalance analysis of before/after covariate differences for each case study. 
+**Figure 1.** Lower pattern shows number of respondents before and after each terrorist strike for each case study. Upper panel provides an imbalance analysis of before/after covariate differences for each case study.
 
 values. These could be due to reachability issues, reduced sample size (e.g., Case study 1), or random processes. Controlling for these covariates thus increases confidence in the assumption that the design can be considered (quasi-) experimental and that the assignment to pre- or postintervention groups is essentially exogenous. 
 
-> 
-
-## **Effects of terror attacks on institutional trust** 
+## Effects of terror attacks on institutional trust
 
 Figure 2 gives an overview of the results for each individual case study for every outcome for a baseline specification using the full possible bandwidth and no covariates. The plot shows considerable variation within and between the case studies. For example, while the attack in Tel Aviv 2003 seemed to have had little significant impact on any outcome, the murder of Theo Van Gogh, in Amsterdam in 2004, apparently increased trust in the parliament but in no other state institution. Even within countries, results are barely comparable: The Chechnya attack in Russia in 2008 shows no association with any outcome variable, while respondents being interviewed after the bombing in Moscow in 2011 report significantly less trust in the police and the legal system. Still, the results are based on a naïve before/after comparison and might be biased by covariate imbalances as presented in Figure 1 (violation of ignorability), as well as collateral or simultaneous events due to the prolonged bandwidth (violation of excludability). 
 
-## _Meta-analytic and meta-regression results_ 
+### Meta-analytic and meta-regression results
 
 To arrive at a better understanding of the effect and to test H1–H5, we turn to the results of the meta-analysis. While it is possible to select one of the estimates to calculate average effects across outcomes and case studies, this ignores potential model-level variation in effects within each case study (Cheung, 2019). Accordingly, we use meta-analytical techniques to estimate the average treatment effect across models for each outcome. 
 
@@ -152,33 +147,29 @@ Since effects can be positive or negative, we used the absolute value of the eff
 
 ![Figure 4](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-4.png)
 
-Figure 4. Meta regression results with bandwidth as moderator.
+**Figure 4.** Meta regression results with bandwidth as moderator.
 
  
 
 ![Figure 2](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-2.png)
 
-_Figure 2._ Baseline results for all case studies. 
-
-> 
+**Figure 2.** Baseline results for all case studies.
 
 ![Figure 3](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-3.png)
 
-_Figure 3._ Results from multilevel meta-analysis. Panel a presents the summary effects estimated using the threelevel mixed effects meta-analytical model. Panel b presents the summary effects using the CHE with robust variance estimator model. 
+**Figure 3.** Results from multilevel meta-analysis. Panel a presents the summary effects estimated using the threelevel mixed effects meta-analytical model. Panel b presents the summary effects using the CHE with robust variance estimator model.
 
-> 
-
-## _Post hoc assumption checks_ 
+### Post hoc assumption checks
 
 Table A4 in the Appendix in the Supporting Information gives an overview of the results of all assumption tests for each individual case study. A value of ‘1’ indicates that this specific test has been passed by the respective case study while ‘0’ indicates a failed check. Details on the specific tests and their results are included in Section A2 in the Appendix in the Supporting Information. While no case study passes every single assumption check, most case studies perform well which can be seen from the additive score on the left column of the table. To assess whether the case studies which are less robust regarding the causal inference assumptions might bias the results, we excluded the two cases studies that score ≤7. This did not change any summary effects (see Section A2.8, Figures A19 and A20 in the Appendix in the Supporting Information). 
 
-## _Robustness to design choices_<sup>_4_</sup> 
+### Robustness to design choices[^4]
 
-First, as has been mentioned before, Case Study 3 (Russia 2008) shows very clear differences in response patterns before and after the incident. This threatens the ignorability assumption since it might imply that fieldwork attrition endangers the validity of the design. We excluded this case, which did not change the results in any significant way (see Section A3.1, Figures A21 and A22 in the Appendix in the Supporting Information). Second, we included another terrorist strike that had happened in Israel on 7 October 2015, which did overlap with the fieldwork period of the ESS. We had listed this attack in our pre-registration but realised that it did not fit our inclusion criteria since there occurred no non-perpetrator death (more information in Section A1.2 in the Appendix in the Supporting Information, Case Study X, Israel 7 October 2015: Hamas-member wounds a civilian and a soldier). We reran the analyses including this case study since excluding it is a deviation from our pre-registration. Doing so does not alter our results as can be seen in Section A3.2 in Figure A23 in the Appendix in the Supporting Information.<sup>5</sup> 
+First, as has been mentioned before, Case Study 3 (Russia 2008) shows very clear differences in response patterns before and after the incident. This threatens the ignorability assumption since it might imply that fieldwork attrition endangers the validity of the design. We excluded this case, which did not change the results in any significant way (see Section A3.1, Figures A21 and A22 in the Appendix in the Supporting Information). Second, we included another terrorist strike that had happened in Israel on 7 October 2015, which did overlap with the fieldwork period of the ESS. We had listed this attack in our pre-registration but realised that it did not fit our inclusion criteria since there occurred no non-perpetrator death (more information in Section A1.2 in the Appendix in the Supporting Information, Case Study X, Israel 7 October 2015: Hamas-member wounds a civilian and a soldier). We reran the analyses including this case study since excluding it is a deviation from our pre-registration. Doing so does not alter our results as can be seen in Section A3.2 in Figure A23 in the Appendix in the Supporting Information.[^5] 
 
 Finally, we deleted all respondents from the analyses who were interviewed on the day of the event. This seems plausible since we cannot be sure whether those respondents have been exposed to the event or not. This does not change our results (see Section A3.3, Figures A25 and A26 in the Appendix in the Supporting Information). 
 
-## _Non-pre-registered exploratory analyses_ 
+### Non-pre-registered exploratory analyses
 
 We also **conducted** some exploratory analyses that we did not pre-register. In these analyses, we primarily investigate whether the results vary by geographical and socio-political context. Following Turkoglu and Chadefaux (2022), we assume that countries in civil conflict, defined by Gleditsch et al (2002), might generally experience terrorist attacks more frequently. Accordingly, an attack in Russia or Israel could be perceived differently from an attack in an EU country. This threatens the Stable Unit Treatment Value Assumption (SUTVA) because respondents might not have been exposed to the treatment similarly, or in other words, ‘treatment’ might not mean the same for respondents in countries with and without civil conflict. We explored three different questions to test whether the presence of civil conflict influences our conclusions drawn from the results: (1) Do the results change when we exclude the Russian case studies? (2) Do the results change when we exclude the Israeli case studies? And finally, (3) do the results change if we exclude both the Russian and Israeli case studies? As can be seen in Section A4 in the Appendix 
 
@@ -190,7 +181,7 @@ Previous research indicates that trust is dependent on political attitudes, and 
 
 As a final robustness check, we employed matching methods to reduce sample imbalances. We apply both propensity score matching as well as coarsened exact matching. Details can be found in Section A4.5, Figures A33 and A34 in the Appendix in the Supporting Information. Notably, our results remain largely unchanged. 
 
-## **Discussion and conclusion** 
+## Discussion and conclusion
 
 In this study, we applied multilevel meta-analytic techniques on a set of eight unique and selfconducted natural experiments to answer the question whether jihadist terrorist attacks lead to increases in political trust. Summarizing our results from the descriptive comparison of these natural experiments or ‘case studies’ reveals that only the Charlie Hebdo attack in November 2015 in Paris demonstrated a clear positive effect on most of the chosen outcomes, with the only exception being trust in legal institutions. Conversely, only the Moscow airport bombing in January 2011 seemed to have had a clear negative effect on trust in institutions, although the effect on trust in politicians and the parliament is less clear here. While the Charlie Hebdo attack had been the focal event for several studies (Castanho Silva, 2018; Muñoz et al., 2020; Savelkoul et al., 2022), to the best of our knowledge, the attack in Russia 2011 has been largely ignored by previous UESD research. This is problematic, since this particular case illustrates that effects can go in the opposite direction from theoretical expectations depending on the context (for another example, see Falcó-Gimeno et al. (2022). 
 
@@ -198,7 +189,7 @@ All other individual case studies provide rather mixed results between outcomes.
 
  
 
-scrutiny, or which may not be affected at all by terrorist attacks. As our results show, differences in the effects between outcomes illustrate that the reality of findings is much less clear than previous research made it appear.<sup>6</sup> 
+scrutiny, or which may not be affected at all by terrorist attacks. As our results show, differences in the effects between outcomes illustrate that the reality of findings is much less clear than previous research made it appear.[^6] 
 
 In short, there is very weak evidence for a generalisable ‘rally effect’ of Jihadist attacks. Effects on trust in the police and (partially) the legal system are negative on average, while all other effects are positive. Still, none of those estimates are significantly different from zero. 
 
@@ -222,41 +213,25 @@ external validity, it should be clear that one natural experiment is still a cas
 
 Finally, we hope that our approach to answer the question whether Jihadist terror attacks shape public opinion as reasoned by the ‘rally-effects’, will help researchers answer other salient sociological and political science questions building from our proposed design of synthesizing results of self-conducted natural experiments. The clear advantage of this approach, apart from minimizing type 1 and type 2 errors, lies in the control and comparability of the included case studies. This meta-analytic design of a multi-site natural experiment can be extended to other outcomes like conservatism, outgroup attitudes, feelings of safety and contexts, such as police misconduct and right-wing extremism. 
 
-## **Acknowledgement** 
+## Acknowledgements
 
 This work was supported by Nederlandse organisatie voor wetenschappelijk onderzoek [Dutch Research Council, Grant Number: VI.Vidi.191.135]. 
 
-## **Conflict of Interest Statement** 
+## Conflict of interest
 
 The authors declare no conflict of interest. 
 
-## **Data Availability Statement** 
+## Data availability
 
 Replication materials are available on the Open Science Framework: [https://osf.io/e2mn8/](https://osf.io/e2mn8/). 
 
-## **Online Appendix** 
+## Supplementary material
 
 Additional supporting information may be found in the Online Appendix section at the end of the article: 
 
 Supporting Information 
 
-## **Notes** 
-
-1. In our pre-registration plan, we still listed this case because we wrongly assumed that there was a non-perpetrator death. For this reason, we also present analyses including this particular case, but we exclude it from the main analyses. See Section A3.2 and Figure A24 in the Appendix in the Supporting Information. We refer to this case study as Case Study x. 
-
-2. To avoid errors stemming from re-running models with only small specification changes, we have automated the results in R. Details can be found in the replication package containing all code, data and readme files, which are accessible via OSF. 
-
-3. Arguably, the distribution of the Paris 2015 case study appears to be somewhat suspicious as well. However, this ‘natural experiment’ has been assessed in multiple preceding studies with different outcomes (Castanho Silva, 2018), including studies that investigated non-response patterns in detail (Muñoz et al., 2020), which conclude that non-response is not a significant problem for this case. 
-
-4. To test whether our results might be due to design choices, we assessed several pre-registered and nonpreregistered changes in the design of the study. 
-
- 
-
-5. We also pre-registered to include another possible case study involving a ‘terrorist’ attack in Kongsberg, Norway in October 2021. We have not done so since (1) the data had not been published before submission, (2) the case is not included in the GTD and (3) there has been doubt on whether the attack was actually a Jihadist terror strike or a since the perpetrator has a history of mental illness and no clear connection to any terrorist organisation https://tinyurl.com/4kbf7td8 
-
-6. One way to disentangle the divergent effects on different outcomes could be to operationalise the announcements of investigation committees or comparable political measures on specific institutions. For example, the Moscow airport bombing was linked to failures of the Russian security services which apparently suffered from considerable corruption problems which might have facilitated the attack. While this might be one explanation for the negative effects in this case study, investigating such questions from a comparative perspective is difficult since information on such a measure is not available in a standardised form, unlike other specifics of terrorist attacks in the GTD. 
-
-## **References** 
+## References
 
 - Arvanitidis, P., Economou, A., & Kollias, C. (2016). Terrorism’s effects on social capital in European countries. _Public Choice_, _169_ (3–4), 231–250. [https://doi.org/10.1007/s11127-016-0370-3](https://doi.org/10.1007/s11127-016-0370-3) 
 
@@ -394,5 +369,16 @@ Supporting Information
 
 - Wimmer, A. (2008). Elementary strategies of ethnic boundary making. _Ethnic and Racial Studies_, _31_ (6), 1025–1055. 
 
-- Wollebæk, D., Enjolras, B., Steen-Johnsen, K., & Ødegård, G. (2012). After Utøya: How a high-trust society reacts to terror—Trust and civic engagement in the aftermath of July 22. _PS: Political Science & Politics_, _45_ (1), 32–37. https://doi.org/10.1017/S1049096511001806 
+- Wollebæk, D., Enjolras, B., Steen-Johnsen, K., & Ødegård, G. (2012). After Utøya: How a high-trust society reacts to terror—Trust and civic engagement in the aftermath of July 22. _PS: Political Science & Politics_, _45_ (1), 32–37. https://doi.org/10.1017/S1049096511001806
 
+[^1]: In our pre-registration plan, we still listed this case because we wrongly assumed that there was a non-perpetrator death. For this reason, we also present analyses including this particular case, but we exclude it from the main analyses. See Section A3.2 and Figure A24 in the Appendix in the Supporting Information. We refer to this case study as Case Study x.
+
+[^2]: To avoid errors stemming from re-running models with only small specification changes, we have automated the results in R. Details can be found in the replication package containing all code, data and readme files, which are accessible via OSF.
+
+[^3]: Arguably, the distribution of the Paris 2015 case study appears to be somewhat suspicious as well. However, this ‘natural experiment’ has been assessed in multiple preceding studies with different outcomes (Castanho Silva, 2018), including studies that investigated non-response patterns in detail (Muñoz et al., 2020), which conclude that non-response is not a significant problem for this case.
+
+[^4]: To test whether our results might be due to design choices, we assessed several pre-registered and nonpreregistered changes in the design of the study.
+
+[^5]: We also pre-registered to include another possible case study involving a ‘terrorist’ attack in Kongsberg, Norway in October 2021. We have not done so since (1) the data had not been published before submission, (2) the case is not included in the GTD and (3) there has been doubt on whether the attack was actually a Jihadist terror strike or a since the perpetrator has a history of mental illness and no clear connection to any terrorist organisation https://tinyurl.com/4kbf7td8
+
+[^6]: One way to disentangle the divergent effects on different outcomes could be to operationalise the announcements of investigation committees or comparable political measures on specific institutions. For example, the Moscow airport bombing was linked to failures of the Russian security services which apparently suffered from considerable corruption problems which might have facilitated the attack. While this might be one explanation for the negative effects in this case study, investigating such questions from a comparative perspective is difficult since information on such a measure is not available in a standardised form, unlike other specifics of terrorist attacks in the GTD.

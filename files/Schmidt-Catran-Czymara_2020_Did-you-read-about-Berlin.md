@@ -33,9 +33,7 @@ zeigt, dass letztere negativer wurde, wohingegen allgemeine Einstellungen stabil
 
 **Stichworte:** Flüchtlinge; Terroranschlag; Medien; natürliches Experiment; Migration 
 
-## **1** 
-
-## **Introduction** 
+## Introduction
 
 From 2015 to 2017, Europe has witnessed an unprecedented inflow of people applying for asylum. The number of asylum applications reached about 1.3 million, and thereby more than doubled compared to 2015 (Czymara 2020; Ziller/Heizmann 2020; Koos/Seibel 2019; Bansak/Hainmueller/Hangartner 2017). In total, Germany has by far been the most popular country of destination for refugees in Europe. More than a third of the refugees who entered EU territory applied for asylum in Germany (Connor 2016). These developments were met by dramatic events. For example, several acts of sexual harassment happened in Cologne and other German cities on New Year’s Eve 2015/16 (Czymara/Schmidt-Catran 2017). Many public speakers and media reports directly connected these incidents to the fact that Germany received many refugees because the victims described the perpetrators primarily as men of “Arab or North African” appearance (Deutsche Welle 2018). On the other hand, Germany witnessed a massive rise in attacks against refugees and asylum shelters (Entorf/Lange 2019; Jäckle/König 2018). In this paper, we examine how the Islamist terror attacks in Berlin on 19 December 2016, which left 12 dead and 56 wounded, affected attitudes toward immigration in general and openness toward refugees specifically. To get behind the mechanism underlying (potential) changes in attitudes, we compare trends in public opinion to actual media reporting about refugees in popular German online media during this time. To this end, we draw upon latent Dirichlet allocation (Blei/Ng/Jordan 2003), 
 
@@ -43,7 +41,7 @@ From 2015 to 2017, Europe has witnessed an unprecedented inflow of people applyi
 
 an unsupervised machine learning approach to analyze large amounts of text, to extract the topics dominating media discourses in three major German news websites. We then descriptively compare the trends in media reporting before and after the Berlin attacks with attitudes using the German data from the European Social Survey. 
 
-## **2 Terrorist attacks and public opinion** 
+## Terrorist attacks and public opinion
 
 It is an established finding in social science literature that threat perceptions are one of the core determinants of negative attitudes toward migrants and ethnic minorities (Hjerm 2007; Semyonov et al. 2004; Sides/Citrin 2007). This is based on the idea that migrants pose a threat to the majority group of a society (Blumer 1958). However, there is considerably less consensus on the question of what drives the perception of migrants as a threat. While some studies suggest that anti-immigrant attitudes correlate with a larger actual allochthonous population in a country (Meuleman/Davidov/Billiet 2009; Semyonov/Raijman/Gorodzeisky 2006; Quillian 1995; Blalock 1967), others argue that individual perceptions are largely disconnected from demographic reality (Herda 2010; Wong 2007; Hainmueller/Hopkins 2014). 
 
@@ -65,19 +63,13 @@ _Event-Proposition_: The terror attacks in Berlin decreased support for immigrat
 
 However, some scholars argue that an event should primarily affect attitudes toward the group that is connected to the event in public debates (Jungkunz/Helbling/ Schwemmer 2018; de Rooij/Goodwin/Pickup 2015; Czymara/Schmidt-Catran 2017). Most discourses on ethnic minorities are particular and target specific (Meuleman et al. 2018), for example targeting Muslim immigration (Czymara 2019). There is no reason to assume that, for example, Islamist attacks affect attitudes toward the economic impact of immigration in general. Intermingling various dimensions of immigration attitudes by analyzing rather general survey items would, in this case, lead to a watering down of the actual effect on the attitude toward one particular group. 
 
-There are studies that tackle this issue by having a more nuanced design, which allows differentiating attitudes toward different kinds of immigrants. And indeed, the results suggest that only attitudes toward those groups which are connected to a particular event do change (Czymara/Schmidt-Catran 2017; Jungkunz/Helbling/ Schwemmer 2018). In the context of the present study, support for refugees might be especially affected by the Berlin attack because the attacker entered Germany to apply for asylum. The fact that the attacker entered Germany as a refugee was an important part in the debates after the attack.<sup>1</sup> For example, on the day after the attack Spiegel Online released an article titled “Merkel: Act by a refugee would be particularly hard to bear.”<sup>2</sup> As we mentioned above, Germany by far took in most refugees in absolute numbers in Europe (Connor 2016). Hence, the Berlin attack and the larger context of the so-called “European Migrant Crisis” were intertwined. This leads to our second proposition: 
+There are studies that tackle this issue by having a more nuanced design, which allows differentiating attitudes toward different kinds of immigrants. And indeed, the results suggest that only attitudes toward those groups which are connected to a particular event do change (Czymara/Schmidt-Catran 2017; Jungkunz/Helbling/ Schwemmer 2018). In the context of the present study, support for refugees might be especially affected by the Berlin attack because the attacker entered Germany to apply for asylum. The fact that the attacker entered Germany as a refugee was an important part in the debates after the attack.[^1] For example, on the day after the attack Spiegel Online released an article titled “Merkel: Act by a refugee would be particularly hard to bear.”[^2] As we mentioned above, Germany by far took in most refugees in absolute numbers in Europe (Connor 2016). Hence, the Berlin attack and the larger context of the so-called “European Migrant Crisis” were intertwined. This leads to our second proposition: 
 
 _Refugee-Proposition_: The Berlin attack primarily decreased Germans’ support for refugees, but did not alter attitudes toward immigrants in general. 
 
-## **3 Mass media and attitudes toward ethnic minorities** 
+## Mass media and attitudes toward ethnic minorities
 
-In a subsequent step, we aim to shed more light on the mechanism underlying the impact of the attack on individual attitudes. In particular, we incorporate an aspect that previous literature on terror effects vividly discussed but hardly tested empirically: mass media reporting. The recent intake of refugees was intensely discussed in the European media (Greussing/Boomgaarden 2017; Kluknavská/Bernhard/Boomgaarden 2019). The Berlin attack thus happened during a time when the refugee 
-
-> 1 Note that the attacker did not originate from the most popular sending countries of refugees (Syria, Iraq, Afghanistan), but from Tunisia. However, the relevant point for this paper is that he entered Germany as an asylum applicant. 
-
-> 2 https://www.spiegel.de/politik/deutschland/angela-merkel-zu-berlin-tat-durch-fluechtlingwaere-a-1126709.html. All translations by the authors. 
-
-issue was generally very salient in public debates. We expect that the terrorist attack received much attention in the media due to its dramatic nature: 
+In a subsequent step, we aim to shed more light on the mechanism underlying the impact of the attack on individual attitudes. In particular, we incorporate an aspect that previous literature on terror effects vividly discussed but hardly tested empirically: mass media reporting. The recent intake of refugees was intensely discussed in the European media (Greussing/Boomgaarden 2017; Kluknavská/Bernhard/Boomgaarden 2019). The Berlin attack thus happened during a time when the refugee issue was generally very salient in public debates. We expect that the terrorist attack received much attention in the media due to its dramatic nature: 
 
 _Media Salience-Proposition_: The media strongly reacted to the Berlin attack. 
 
@@ -85,15 +77,13 @@ However, whether and how this relates to trends in public opinion is an open que
 
 Several studies report an effect of media reporting on individual attitudes toward immigration and immigrants for Germany (Czymara/Dochow 2018; Boomgaarden/Vliegenthart 2009) and other European countries (Schemer 2012; Van Klingeren et al. 2015; Schlueter/Davidov 2013; Boomgaarden/Vliegenthart 2007). Moreover, Meeusen and Jacobs (2017) find that prejudice is especially strong for those ethnic groups that news media typically associate with problems, or crime related issues. Thus, the particular content of news seems to play an important role (McLaren/Boomgaarden/Vliegenthart 2018). In this reasoning, news reporting functions as a mediator between the event and the individual attitudes (Czymara 2018: 12 ff.). While we approach this question empirically in an explorative manner, it seems reasonable to expect that people’s attitudes respond to developments in mass media reporting. 
 
-## **4 Data and method**<sup>3</sup> 
+## Data and method[^3]
 
-### 4.1 Public opinion data 
+### Public opinion data
 
 To measure attitudes toward immigration in general and toward refugees in particular, we use the German data from the eighth wave of the European Social Survey (ESS8), edition ESS8e02. The fieldwork period of the ESS8 for Germany (23 August 2016 to 26 March 2017) coincides with the Berlin attack (19 December 2016), allowing us to analyze the consequences of the tragic event within the framework of a natural experiment. 
 
 To capture general attitudes toward immigration, one of our two dependent variables, we use three established items from the core module of the ESS: (1.) “ _Is Germany made a worse or a better place to live by people coming to live here from other_ 
-
-> 3 R code and Stata do-files for replication are available at: https://dx.doi.org/10.17605/OSF.IO/ Y5U84. 
 
 _countries?_ ”; (2.) “ _Would you say that it is generally bad or good for Germany’s economy that people come to live here from other countries?”_; (3.) “ _Would you say that Germany’s cultural life is generally undermined or enriched by people coming to live here from other countries?_ ”. Responses to these items are measured on 11-point scales ranging from negative [0] to positive [10] views on migration. We employed confirmatory factor analysis to identify the latent factor underlying these three items. Specifically, we estimated a multi-group model that tests for scalar measurement invariance between those interviewed before the event and those interviewed after the event. A one-factor model assuming scalar measurement invariance, i.e. comparability of the latent factor’s levels, fitted the data very well (Chi<sup>2</sup> = 2.93 (p = 0.71), RMSEA = 0.00) and we predicted the latent factor from this model (full model in Table A1 in the appendix). 
 
@@ -101,17 +91,13 @@ To measure specific attitudes toward refugees, our second dependent variable, we
 
 The two dependent variables—general attitudes toward migration and specific attitudes toward refugees—are measured on different response scales. We therefore _z_ - standardized both variables for the regression analysis, which allows a comparison of the effect sizes of the independent variables between the models. The factor score of general attitudes toward migration has also been reversed to align its direction with the item on refugees. Thus, for both dependent variables higher values indicate more critical attitudes toward migration respectively refugees. 
 
-To investigate the causal effect of the Berlin terror attack, we employ two different experimental designs. First, a standard experimental specification, in which we compare responses in their levels before and after the event. Second, a regression discontinuity alike design, which assumes that the trend in attitudes changed after the event. The former is implemented via a simple dummy variable, which is zero until (and including) the 19 December 2016 and one from the day after the attack.<sup>4</sup> The latter is implemented via linear spline regressions, where the knot (i.e., the point at which the slopes are allowed to change) is the day after the attack. With this model, we want to test whether a change in attitudes happens gradually over time, as the media revealed the details of the attack. In contrast to a classical regres- 
-
-> 4 Note that the attack took place in the evening of the 19 December, at about 8pm. With one exception, all interviews conducted on that day were concluded before 8pm. The last interview on the 19 December started at 8:24 pm and it is unlikely that the respondent has learned about the attack at that point in time. We therefore assume that the interviews conducted on the 19 December happened before the event. 
-
-sion discontinuity design, our model assumes that there are no immediate effects of the attack; this is, there is no difference in levels right around the attack.<sup>5</sup> Both designs were implemented with OLS regressions, which allowed us to also adjust for unbalanced covariates between the group of the treated and the non-treated.<sup>6</sup> 
+To investigate the causal effect of the Berlin terror attack, we employ two different experimental designs. First, a standard experimental specification, in which we compare responses in their levels before and after the event. Second, a regression discontinuity alike design, which assumes that the trend in attitudes changed after the event. The former is implemented via a simple dummy variable, which is zero until (and including) the 19 December 2016 and one from the day after the attack.[^4] The latter is implemented via linear spline regressions, where the knot (i.e., the point at which the slopes are allowed to change) is the day after the attack. With this model, we want to test whether a change in attitudes happens gradually over time, as the media revealed the details of the attack. In contrast to a classical regression discontinuity design, our model assumes that there are no immediate effects of the attack; this is, there is no difference in levels right around the attack.[^5] Both designs were implemented with OLS regressions, which allowed us to also adjust for unbalanced covariates between the group of the treated and the non-treated.[^6] 
 
 Covariates for the adjustment are sex (male=0, female=1), age and age squared (in years), education (ES-ISCED I [=reference], ES-ISCED II, ES-ISCED IIIa, ES-ISCED IIIb, ES-ISCED IV, ES-ISCED V1, ES-ISCED V2), employment status (employed [=reference], unemployed looking for a job, unemployed not looking for a job, permanently disabled, retired, housework, other), residence (Big city [=reference], suburbs, town or small city, country village, farm or countryside) and migration background (no=0, yes=1), which is defined as at least one parent being born outside Germany. 
 
 The ESS8 includes in total n=2,852 observations from Germany. Following Legewie (2013), we excluded respondents who were not born in Germany or have no German citizenship (n=315); and we control for the migration background based on respondents’ parents. In addition, respondents which had their interviews not within a day have also been excluded from the analysis (n=162). For the regression analysis, we used listwise deletion on the observations (n=39), leaving an analysis sample of n=2,336, of which 1,980 have been observed before the event and 356 afterwards. Table 1 shows descriptive statistics, Table A3 in the appendix presents correlations between all individual-level variables. 
 
-Table 1: Descriptive statistics 
+**Table 1.** Descriptive statistics
 
 |Variable|N|Mean|Std. Dev.|Min|Max|
 |---|---|---|---|---|---|
@@ -122,10 +108,6 @@ Table 1: Descriptive statistics
 |Event (dummy)|2336|0.152|0.359|0|1|
 |Linear spline before treatment (in days)|2336|65.742|36.485|1|114|
 |Linear spline after treatment (in days)|2336|3.789|11.556|0|87|
-
-> 5 Such a model has also been tested and shows that there are indeed no level differences around the attack, once differences in the slopes of the trend variable are allowed. These results are available on request. 
-
-> 6 We control for a variety of covariates to account for a potentially non-random distribution of interview dates. We used a logistic regression to test whether any of the mentioned covariates are related to the likelihood of being interviewed after the event. From 21 estimated coefficients, only two were statistically significant: Respondents living on farms or the countryside and retired people have a significantly lower probability to be interviewed after the event. Note that both of these variables do not correlate with the event dummy (compare Table A3 in the appendix). None of the other coefficients reaches common levels of significance. The full logit model can be found in the appendix (Table A2). 
 
  
 
@@ -158,55 +140,37 @@ Table 1: Descriptive statistics
 |Welt Online|851|5679.592|3522.788|2001|33027|
 |Zeit Online|162|8150.037|9007.851|2145|85971|
 
-_Source:_ ESS8e02, LexisNexis 
+_Source:_ ESS8e02, LexisNexis
 
-### 4.2 Media data 
+### Media data
 
-We draw upon data from three of the largest online news websites in Germany, all with dozens of millions of visitors per month.<sup>7</sup> These are _Spiegel Online_, _Welt Online_, and _Zeit Online_. Together these websites reach a very large audience and, in combination, are assumed to have a balanced ideological position. Hence, we use their output to proxy the media environment at large. Our goal is to capture preand post-attack media reporting about refugees. To this end, we used LexisNexis to download all articles about refugees that were published between 14 November 2016 and 23 January 2017; this is, from five weeks before the attack to five weeks https://doi.org/10.5771/0038-6073-2020-1-2-201 
-
-> 7 https://de.statista.com/statistik/daten/studie/547728/umfrage/anzahl-unique-visitors-von-nach richten-websites-in-deutschland/. 
-
- 
-
-afterwards. We define relevant articles as those including at least two terms related to refugees.<sup>8</sup> 
+We draw upon data from three of the largest online news websites in Germany, all with dozens of millions of visitors per month.[^7] These are _Spiegel Online_, _Welt Online_, and _Zeit Online_. Together these websites reach a very large audience and, in combination, are assumed to have a balanced ideological position. Hence, we use their output to proxy the media environment at large. Our goal is to capture preand post-attack media reporting about refugees. To this end, we used LexisNexis to download all articles about refugees that were published between 14 November 2016 and 23 January 2017; this is, from five weeks before the attack to five weeks https://doi.org/10.5771/0038-6073-2020-1-2-201 afterwards. We define relevant articles as those including at least two terms related to refugees.[^8] 
 
 We used the R packages from Gruber (2019) and Benoit et al. (2018) for the data import and preprocessing. First, we deleted duplicates (defined as articles that are up to 97 percent similar), a common issue with LexisNexis data, as well as English articles, those with missing date, or those with less than 2,000 characters. This results in 1,216 unique articles on which our analyses are based. From these articles, we removed all punctuation, numbers, symbols, separators (such as white spaces), URLs, and stop words (commonly used words that do not have substantive meaning, such as articles (“der/die/das”) or “in”). From this cleared data, we created a so-called document-term-matrix (DTM), where each row is a document (article), each column is a term (word) and each cell counts the occurrence of each term in each article. We remove all terms that occur in more than 50 percent or in less than one percent of articles because such terms do not differentiate well between topics. Hence, removing them enables better identification of meaningful structures in the text. This leaves us with 4,350 terms. Hence, our DTM has 1,216 rows (articles) and 4,350 columns (terms). 
 
-### 4.3 
+### Topic Modelling
 
-### Topic Modelling 
+We employ Latent Dirichlet Allocation (LDA) on our DTM (Blei/Ng/Jordan 2003). LDA is a machine learning approach that identifies dominant clusters in the data without a priori restrictions and in an explorative manner. Topics, in this sense, are patterns of terms that cluster together. Put differently, some terms are more likely to be in one topic than in another. LDA relies on the bag-of-words assumption that each term in a text contributes to its meaning independent of its position therein (Boumans/Trilling 2016). It estimates models, which determine how a predefined number of topics are distributed across the collection of articles. For the present analysis, we chose ten topics. In an iterative process, LDA yields two posterior probability distributions: the distribution of terms within each topic and the distribution of topics within each article. In other words, there is one probability measure which indicates the likelihood for each term to be in a topic, theoretically ranging from zero (term certainly does not belong to the topic) to one (term certainly belongs to the topic). Similarly, the probabilities of the presence of each topic are calculated per article, also potentially ranging from zero (topic does not appear in the article at all) to one (article consists only of this topic). The probabilities of all terms to belong to a topic sum up to one and so do the probabilities of all topics to belong to an article. This means that if one topic has a higher value in a certain article, this article has to score lower on at least one other topic (Blei/Ng/Jordan 2003; Grimmer/Stewart 2013). 
 
-We employ Latent Dirichlet Allocation (LDA) on our DTM (Blei/Ng/Jordan 2003). LDA is a machine learning approach that identifies dominant clusters in the data without a priori restrictions and in an explorative manner. Topics, in this sense, are patterns of terms that cluster together. Put differently, some terms are more likely to be in one topic than in another. LDA relies on the bag-of-words assumption that each term in a text contributes to its meaning independent of its position therein (Boumans/Trilling 2016). It estimates models, which determine how a predefined number of topics are distributed across the collection of articles. For the present analysis, we chose ten topics. In an iterative process, LDA yields two posterior probability distributions: the distribution of terms within each topic and the distribution of topics within each article. In other words, there is one probability measure which indicates the likelihood for each term to be in a topic, theoretically ranging from zero (term certainly does not belong to the topic) to one (term certainly belongs to the topic). Similarly, the probabilities of the presence of each topic are calculated per article, also potentially ranging from zero (topic does not appear in the article at all) to one (article consists only of this topic). The probabilities of all terms to belong to a topic sum up to one and so do the probabilities of all topics to belong to an article. This means that if one topic has a higher value in a certain 
+## Results
 
-> 8 We used the following search string (! are wildcards): ATLEAST2(!flüchtling!). Results are similar when the string, in addition, includes “Geflüchteter” (synonym for refugee) or “Asylbewerber” (asylum applicant). We did not include search terms more broadly connected to immigration in order to minimize articles that are more broadly dealing with migration related issues but not refugees. 
+### Analysis of the impact of Berlin attack
 
-article, this article has to score lower on at least one other topic (Blei/Ng/Jordan 2003; Grimmer/Stewart 2013). 
-
-## **5 Results** 
-
-### 5.1 Analysis of the impact of Berlin attack 
-
-The upper panel of Figure 1 shows the development of attitudes toward refugee intake. The black vertical line marks the terror attack on 19 December 2016. This descriptive figure is relevant in several aspects. First, it is obvious that there is no strong and immediate effect of the terror attack. Second, the attitude seems to fluctuate quite a bit between the measurement points, which have been aggregated to weeks for this graphical presentation.<sup>9</sup> This fluctuation makes it difficult to see whether there is any indication of an effect of the event. Nevertheless, the very strong fluctuations toward the end of the observation period is due to the everdecreasing number of interviews per week, a figure presented in the histogram at the bottom of Figure 1. From the beginning of February until the end of March 2017, the average number of interviews was less than one interview per day. All data to the right side of the grey vertical line in Figure 1 are estimated from less than 30 observations in total. Consequently, the confidence intervals of these measures increase dramatically (and are, thus, not displayed) and we believe the pattern to the right side of the line should not be interpreted substantially. 
+The upper panel of Figure 1 shows the development of attitudes toward refugee intake. The black vertical line marks the terror attack on 19 December 2016. This descriptive figure is relevant in several aspects. First, it is obvious that there is no strong and immediate effect of the terror attack. Second, the attitude seems to fluctuate quite a bit between the measurement points, which have been aggregated to weeks for this graphical presentation.[^9] This fluctuation makes it difficult to see whether there is any indication of an effect of the event. Nevertheless, the very strong fluctuations toward the end of the observation period is due to the everdecreasing number of interviews per week, a figure presented in the histogram at the bottom of Figure 1. From the beginning of February until the end of March 2017, the average number of interviews was less than one interview per day. All data to the right side of the grey vertical line in Figure 1 are estimated from less than 30 observations in total. Consequently, the confidence intervals of these measures increase dramatically (and are, thus, not displayed) and we believe the pattern to the right side of the line should not be interpreted substantially. 
 
 The time trend between August and the end of January should be more reliable and may indicate an upward trend after the event. But again, the potential effect does neither appear to be immediate nor does it seem very strong. To test whether the data signal any significant effect of the terror attack, we present the regression analyses next. 
 
-Table 2 shows the results of two regression analyses. Models M1 to M4 test the effect of the event on the attitude toward refugees, while models M5 to M8 test for an effect on general attitudes toward immigration. The latter models do not show any significant effects of the event. Thus, we do not identify an effect of the terror attack on general attitudes toward immigration, leading us to refute our general _Event-Proposition_. In contrasts, there are some indications of an effect regarding the attitude toward refugees. Models 1 and 2 compare the level of this dependent variable between respondents interviewed before and after the attack. M1 does not adjust for unbalanced covariates and yields an effect of 0.142 (p = 0.013, two-sided test). Thus, people interviewed after the attack are significantly more critical of a liberal refugee policy. Model M2 includes controls to adjust for any non-random distribution of relevant covariates. The effect of the terror attack slightly decreases in model M2 to 0.117 but remains significant at the 5%-level (p = 0.037, two-sided 
-
-> 9 Weeks in all figures start on Tuesday because the attack happened on a Monday. 
-
- 
-
-test). Since the presented coefficients are semi-standardized, the adjusted effect of the attack (M2) is about 10 percent of a standard deviation. 
+Table 2 shows the results of two regression analyses. Models M1 to M4 test the effect of the event on the attitude toward refugees, while models M5 to M8 test for an effect on general attitudes toward immigration. The latter models do not show any significant effects of the event. Thus, we do not identify an effect of the terror attack on general attitudes toward immigration, leading us to refute our general _Event-Proposition_. In contrasts, there are some indications of an effect regarding the attitude toward refugees. Models 1 and 2 compare the level of this dependent variable between respondents interviewed before and after the attack. M1 does not adjust for unbalanced covariates and yields an effect of 0.142 (p = 0.013, two-sided test). Thus, people interviewed after the attack are significantly more critical of a liberal refugee policy. Model M2 includes controls to adjust for any non-random distribution of relevant covariates. The effect of the terror attack slightly decreases in model M2 to 0.117 but remains significant at the 5%-level (p = 0.037, two-sided test). Since the presented coefficients are semi-standardized, the adjusted effect of the attack (M2) is about 10 percent of a standard deviation. 
 
 ![Figure 1](figures/Schmidt-Catran-Czymara_2020_Did-you-read-about-Berlin/figure-1.png)
 
-**Figure 1:** Trend in attitude toward a liberal refugee policy in Germany 
+**Figure 1.** Trend in attitude toward a liberal refugee policy in Germany
 
-_Note_: The black line indicates weekly means of a negative attitude toward refugee intake, the grey area the 95% confidence intervals. The vertical black line is the attack and vertical grey line separates spares data. The histogram at the bottom presents the number of interviews. _Source:_ ESS8e02. 
+_Note:_ The black line indicates weekly means of a negative attitude toward refugee intake, the grey area the 95% confidence intervals. The vertical black line is the attack and vertical grey line separates spares data. The histogram at the bottom presents the number of interviews. _Source:_ ESS8e02.
 
  
 
-Table 2: Regression of attitudes toward migration and refugees on treatment variables 
+**Table 2.** Regression of attitudes toward migration and refugees on treatment variables
 
 |||||Dependent variable|||||
 |---|---|---|---|---|---|---|---|---|
@@ -259,13 +223,13 @@ Table 2: Regression of attitudes toward migration and refugees on treatment vari
 |R<sup>2</sup>|0.003|0.064|0.004|0.065|0.000|0.111|0.001|0.112|
 |N|2336|2336|2336|2336|2336|2336|2336|2336|
 
-_Note_: * p < 0.05; ** p< 0.01; *** p < 0.001 (two-sided tests). Standard errors of treatment variables in brackets. 
+_Note:_ \* p < 0.05; \*\* p< 0.01; \*\*\* p < 0.001 (two-sided tests). Standard errors of treatment variables in brackets.
 
 One explanation for the small effect size could be that the impact is not an immediate effect on the levels of the dependent variable but a change in the time trend, which is caused by the event and, as we argue here, build up by the media reports following in the aftermath of a terror attack. Therefore, models M3 and M4 use linear spline regressions to test whether the effect of the event is not on levels but on the time trend. Model M3 does indeed find that there is a significant upwards trend after the event (coefficient = 0.005, p = 0.017, two-sided test) but no trend before the attack (coefficient = 0.000). Model M4 adjusts the estimates for unbalanced covariates and yields the same conclusion. The effect of the event decreases slightly but remains significant at the 5%-level (coefficient = 0.004, p = 0.043, twosided test). The measurement units of the linear splines are days, which means that the predicted increase in the dependent variable over a time period of, say, four weeks from the attack is about 0.112 (0.004*7*4). Overall, we thus find supporting evidence for our _Refugee-Proposition_. However, the effect on specifically refugee-related attitudes appears to be limited in size. 
 
 We tested the significant treatment effects (Models M1 to M4) for their robustness with the help of placebo regressions. For these models, we used data from the previous, seventh, round of the ESS and treated December the 19<sup>th</sup> of 2014 as a placebo (Muñoz et al. 2019: 13). None of the tested placebo treatments have a significant effect in these models, indicating that the effects found for the event of December 19<sup>th</sup> in 2016 are indeed likely to be more than mere placebo effects (full results in Table A4 in the appendix). In the next section, we report the results of our media analysis and, subsequently, relate them to the development of the refugee attitude to check descriptively whether the upward trend in refugee-critical attitudes found in the public opinion data is associated with the media reporting about the attack. 
 
-### 5.2 Descriptives of media data 
+### Descriptives of media data
 
 The output clearly structurally differs among the three news websites, as the last three rows in Table 1 show. _Welt Online_, which is usually considered the most conservative of the three outlets under investigation, published by far most articles about refugees. With 851 articles in total, it published more than four times as many as _Spiegel Online_ (n=203) and almost 6.5 times as many as _Zeit Online_ (n=162). However, articles published in _Zeit Online_ are considerably longer compared to _Spiegel Online_ and _Welt Online._ Quantitative differences in the output among the three outlets can also be observed in Figure 2, which shows the total number of articles published on each website over time (aggregated by week for the sake of clarity). Again, _Welt Online_ clearly outperforms the other two in terms of quantity. Interestingly, even the trends seem to somewhat differ across the news websites. While _Welt Online_ and _Spiegel Online_ peak at the time of the attacks, which is indicated by the vertical line, this is not at all the case for _Zeit Online_. Moreover, attention in these news websites appears to be quite short lived, as the number of publis- 
 
@@ -275,9 +239,9 @@ hed articles about refugees clearly decreases in the week after the attack for a
 
 ![Figure 2](figures/Schmidt-Catran-Czymara_2020_Did-you-read-about-Berlin/figure-2.png)
 
-**Figure 2:** Trends of online news reporting 
+**Figure 2.** Trends of online news reporting
 
-_Source:_ LexisNexis. 
+_Source:_ LexisNexis.
 
 Figure 3 shows the most frequent terms throughout the whole vocabulary in our corpus of online news articles. One can see that, generally speaking, politics seem to dominate the refugee issue, as the most frequent terms are _Merkel_ (German chancellor), _CDU_ (Merkel’s party), _Europa_, _EU_ (European Union) etc. However, the 
 
@@ -287,47 +251,35 @@ Berlin attack already shines through with terms like _anschlag_ (attack) or _amr
 
 ![Figure 3](figures/Schmidt-Catran-Czymara_2020_Did-you-read-about-Berlin/figure-3.png)
 
-**Figure 3:** Most frequent terms in German online media reporting on refugees 
+**Figure 3.** Most frequent terms in German online media reporting on refugees
 
-### 5.3 Topic definition and salience 
+### Topic definition and salience
 
-The ten topics LDA yields are shown in Table A5 in the appendix, which includes the 20 (stemmed) terms with the highest probability to be in each topic. Our main interest is in topic 1, which clearly and unambiguously captures the Berlin attacks. For example, the article where this topic is most prominent<sup>10</sup> has the headline “Polish truck driver was shot dead“(_Polnischer Beifahrer im Sattelschlepper wurde_ 
+The ten topics LDA yields are shown in Table A5 in the appendix, which includes the 20 (stemmed) terms with the highest probability to be in each topic. Our main interest is in topic 1, which clearly and unambiguously captures the Berlin attacks. For example, the article where this topic is most prominent[^10] has the headline “Polish truck driver was shot dead“(_Polnischer Beifahrer im Sattelschlepper wurde_ 
 
-> 10 _Prominence_ here refers to the topic’s posterior probability. We also refer to this probability as _salience_ in this paper. 
-
-_erschossen_) and refers to the progression of the event. This article was published by _Welt Online_ at 20 December and includes the attack topic with a probability of almost 80 percent.<sup>11</sup> The top terms of the topic are _berlin_, _anschlag_ (attack), _amri_ (surname of the attacker), _polizei_ (police), _weihnachtsmarkt_ (Christmas market), and _tunesi_ (referring to Tunisia, the attacker’s country of origin). Most of these terms are directly connected to the attack itself. Moreover, while the origin (_tunesi_) and the Islamist motivation (_islamist_) was part of the narrative, it did not as prominently cover the fact that the attacker entered in Germany to apply for asylum since none of the top 20 terms in this topic relates to asylum or refugees. 
+_erschossen_) and refers to the progression of the event. This article was published by _Welt Online_ at 20 December and includes the attack topic with a probability of almost 80 percent.[^11] The top terms of the topic are _berlin_, _anschlag_ (attack), _amri_ (surname of the attacker), _polizei_ (police), _weihnachtsmarkt_ (Christmas market), and _tunesi_ (referring to Tunisia, the attacker’s country of origin). Most of these terms are directly connected to the attack itself. Moreover, while the origin (_tunesi_) and the Islamist motivation (_islamist_) was part of the narrative, it did not as prominently cover the fact that the attacker entered in Germany to apply for asylum since none of the top 20 terms in this topic relates to asylum or refugees. 
 
 Over the whole period of investigation, however, the Berlin attack is only the eighth prominent from the ten topics, with an average probability of nine percent. Since we are dealing with ten topics, one would expect a probability of ten percent if all topics would occur with the same frequency in the data. In total, topic nine, which deals with the German government and German politics in general, is most salient one, with a probability of about twelve percent. One reason for this finding is that the Berlin attack-topic is unlikely to be found and, by logic, not related to the attack of interest in the time before the event. Furthermore, the attention on the attack seems rather short-lived, which was already indicated by the fact that the total number of articles strongly decreased already in the week after the attack (see Figure 2). 
 
-Another outstanding topic is the second one, which captures the rape and murder of a female student in the German city of Freiburg, where the suspect was an Afghani asylum seeker. The capture and arrest of the suspect happened on December 3, 2016. This event explains the first peek in media reporting in the two weeks before the Berlin attacks in Figure 2. Across the whole collection, the Freiburg-topic is even a bit more prominent compared to the Berlin attack. It is, for example, the most dominant topic of 132 articles,<sup>12</sup> whereas the Berlin attack is only the main topic of 100 articles. 
+Another outstanding topic is the second one, which captures the rape and murder of a female student in the German city of Freiburg, where the suspect was an Afghani asylum seeker. The capture and arrest of the suspect happened on December 3, 2016. This event explains the first peek in media reporting in the two weeks before the Berlin attacks in Figure 2. Across the whole collection, the Freiburg-topic is even a bit more prominent compared to the Berlin attack. It is, for example, the most dominant topic of 132 articles,[^12] whereas the Berlin attack is only the main topic of 100 articles. 
 
-Figure 4 shows that the topics follow plausible trends. The Berlin topic was negligible in the three news websites before the attack.<sup>13</sup> In the week of the attack, however, the Berlin topic’s salience rose from merely six percent to as much as 25 percent, which is by far the largest value across all topics and time points. While 25 
-
-> 11 The article is accessible here: https://www.welt.de/politik/deutschland/article160458218/Pol nischer-Beifahrer-im-Sattelschlepper-wurde-erschossen.html. 
-
-> 12 The article most dominated by the Freiburg murder topic is titled “Murder of Maria L.; Suspects of age according to Greek authorities” (_Mord an Maria L.; Tatverdächtiger soll laut griechischen Behörden volljährig sein_) and published by _Welt Online_ (accessible at: https://www.we lt.de/politik/deutschland/article160297275/Tatverdaechtiger-soll-laut-griechischen-Behoerde n-volljaehrig-sein.html). 
-
-> 13 Obviously, the media did not report on the attack itself in the period before it happened. The presence of the topic in the time prior to the attack just means that some terms that describe the attack topic also appear in articles before the attack (e.g.: Berlin, Police [ _polizei_ ]). 
-
- 
-
-percent might not seem very large, mind that it is the prominence of the topic _in competition to all other topics combined_ during this time. Similar to the pattern of overall media reporting shown in Figure 2, we see that the relative media attention on the attack drops after the first week to values ranging between seven and eleven percent in all of the following weeks. Hence, the attack generated much attention when it happened, but the relative as well as the absolute attention quickly diminished, apparently. The other topics, in contrast, seem relatively stable over time. This further supports our _Media Salience-Proposition_. 
+Figure 4 shows that the topics follow plausible trends. The Berlin topic was negligible in the three news websites before the attack.[^13] In the week of the attack, however, the Berlin topic’s salience rose from merely six percent to as much as 25 percent, which is by far the largest value across all topics and time points. While 25 percent might not seem very large, mind that it is the prominence of the topic _in competition to all other topics combined_ during this time. Similar to the pattern of overall media reporting shown in Figure 2, we see that the relative media attention on the attack drops after the first week to values ranging between seven and eleven percent in all of the following weeks. Hence, the attack generated much attention when it happened, but the relative as well as the absolute attention quickly diminished, apparently. The other topics, in contrast, seem relatively stable over time. This further supports our _Media Salience-Proposition_. 
 
 ![Figure 4](figures/Schmidt-Catran-Czymara_2020_Did-you-read-about-Berlin/figure-4.png)
 
-**Figure 4:** Topic salience over time 
+**Figure 4.** Topic salience over time
 
-_Source:_ LexisNexis. 
+_Source:_ LexisNexis.
 
  
 
 ![Figure 5](figures/Schmidt-Catran-Czymara_2020_Did-you-read-about-Berlin/figure-5.png)
 
-**Figure 5:** Covariation of media reporting on Berlin attack and attitude toward refugee intake 
+**Figure 5.** Covariation of media reporting on Berlin attack and attitude toward refugee intake
 
-_Source:_ ESS8e02, LexisNexis. 
+_Source:_ ESS8e02, LexisNexis.
 
-### 5.4 Media reporting and attitudes 
+### Media reporting and attitudes
 
 In a final step, we want to compare online media reporting to the trends in German public opinion before and after the terror attack. Figure 5 shows the weekly trends in media reporting and a negative attitude toward refugees. Again, it is clearly visible how the event causes the media reporting on the topic, but also that the attention quickly fades. The public attitude, on the other hand, reacted significantly slower to the event. In fact, and contrary to theoretical expectations, respondents were relatively _positive_ toward the intake of refugees in the week after the attack, which is when media reporting on refugees in the three online media outlets peaked. However, there is a steady tendency toward a more exclusionary attitude from the week 
 
@@ -335,9 +287,7 @@ In a final step, we want to compare online media reporting to the trends in Germ
 
 after the attack on, with the most negative attitude five weeks after the event. Media reporting on the particular event is clearly already less salient during this time. Assuming that the three online outlets proxy the media environment at large, these descriptive results contradict the idea that mass media reporting directly triggers hostility toward refugees. 
 
-## **6** 
-
-## **Discussion** 
+## Discussion
 
 Previous research demonstrates that mass media have considerable impact on people’s attitudes toward immigration and immigrants (e.g.: Boomgaarden/Vliegenthart 2009; Czymara/Dochow 2018; Van Klingeren et al. 2015; Schlueter/Davidov 2013). Moreover, there is evidence that the way mass media report on ethnic minorities relates to their evaluation among the general public (Esses/Medianu/Lawson 2013; Meeusen/Jacobs 2017). This corresponds to recent developments in research on ethnic prejudice, which argues that attitudes have a specific component and that it is thus important to pay attention to the particular social context under investigation (Meuleman et al. 2018; Meeusen/Barlow/Sibley 2017). A society’s immigration discourses relate more to certain immigrants than to others. This is why, for example, it is particularly hostility toward Muslim immigrants that is more widespread in countries where political elites are more exclusionary (Czymara 2019). Terrorist attacks can be considered as a strongly threatening event that boosts exclusionary attitudes (Finseraas/Jakobsson/Kotsadam 2011; Legewie 2013; Hopkins 2010), which should especially concern attitudes toward the ideological, ethnic or religious group of the attacker. In contrast, there is little reason to assume that such an event spills over on very general evaluations of immigration. In line with these theoretical considerations, we find that the attack on a Christmas market in Berlin did not alter Germans’ overall view on immigration in general. We do find, however, that people’s attitude toward the intake of refugees became less liberal over the weeks after the attack, which was conducted by a migrant who entered Germany to apply for asylum. Hence, it seems to be the case that mainly the attitude toward the group that is seemingly associated with the event are affected, refugees in our case. Put differently, the public seems to erroneously attribute the attack to the out-group at large. In different scenarios, this might refer more to other minorities. Hence, while the event in this particular context was connected to the intake of refugees, it is not _per se_ associated with this group. However, the fact that refugee status, ethnicity, religious denomination and related aspects are often confounded in Europe complicates the isolation of the effect on one specific group only, especially with observational data. Experimental designs help in this respect (for example: Czymara/Schmidt-Catran 2017). The use of rather general survey items may also explain why some studies on the impact of terror attacks do not find an effect on attitudes toward immigration in other European countries (Castanho Silva 2018; Smiley/Emerson/Markussen 2017; Finseraas/Listhaug 2013; Sniderman et al. 2019). However, it might also be that Germans reacted stronger to the attack 
 
@@ -355,7 +305,7 @@ There are other limitations of our study, which need to be addressed. If the tim
 
 because the observation window (the ESS fieldwork) ended a few weeks after the attack. Another potentially disturbing factor is that the week directly after the attack included the Christmas holidays, followed by New Year’s Eve, which might have influenced who participates in interviews. We tried to counter potential differences in treatment and control group by adjusting for several covariates, but one might argue that there are relevant unobserved characteristics. Furthermore, we assume our media data to capture the overall information environment as a contextual characteristic. While this approach has been used in previous research (Van Klingeren et al. 2015; Schlueter/Davidov 2013; Czymara/Dochow 2018), we cannot assure whether and to what degree individuals really are exposed to this information. It might be the case that our three news websites do not mirror the media that our analyzed respondents were really consuming or discussed with their peers. Since all three analyzed outlets can be considered classical or quality media, exposure to such outlets might also correlate with age, education, or ideological position. Unfortunately, items on the consumption of particular news outlets are hardly included in secondary survey data. Moreover, we cannot rule out the possibility that our news websites differ from the reporting of, for example, non-profit news websites or internet blogs. Nevertheless, we believe to contribute to the rising body of literature on terror effects as well as to studies linking public opinion to mass media. 
 
-## **References** 
+## References
 
 - Bail, Christopher A., Argyle, Lisa P., Brown, Taylor W., Bumpus, John P., Chen, Haohan, Hunzaker, M. B. Fallin, Lee, Jaemin, Mann, Marcus, Merhout, Friedolin & Volfovsky, Alexander (2018): Exposure to Opposing Views on Social Media Can Increase Political Polarization. _Proceedings of the National Academy of Sciences_ 115(37): 9216–21. 
 
@@ -477,9 +427,9 @@ because the observation window (the ESS fieldwork) ended a few weeks after the a
 
 - Wong, Cara J. (2007): ‘Little’ and ‘Big’ Pictures in Our Heads. Race, Local Context, and Innumeracy About Racial Groups in the United States. _Public Opinion Quarterly_ 71(3): 393–412. 
 
-#### Appendix 
+## Appendix
 
-Table A1: Multi-group confirmatory factor analysis testing for scalar measurement invariance 
+**Table A1.** Multi-group confirmatory factor analysis testing for scalar measurement invariance
 
 ||Before|attack|After|attack|
 |---|---|---|---|---|
@@ -494,9 +444,9 @@ Table A1: Multi-group confirmatory factor analysis testing for scalar measuremen
 |Bad or good for economy|2.510|2.645|
 |Culture undermined or enriched|1.932|1.961|
 
-_Note:_ Variance of latent factor is restricted to 1. RMSEA = 0.00, Chi<sup>2</sup> = 2.93 (p = 0.71). _Source:_ ESS8e02. 
+_Note:_ Variance of latent factor is restricted to 1. RMSEA = 0.00, Chi<sup>2</sup> = 2.93 (p = 0.71). _Source:_ ESS8e02.
 
-Table A2: Logistic regression of treatment on covariates 
+**Table A2.** Logistic regression of treatment on covariates
 
 |Variable|Coefficient|
 |---|---|
@@ -526,11 +476,11 @@ Table A2: Logistic regression of treatment on covariates
 |Migration background (dummy)|0.084|
 |Constant|-1.005|
 
-_Notes: Logit coefficients;_ * p < 0.05, ** p < 0.01, *** p < 0.001 (two-sided tests). _Source:_ ESS8e02. 
+_Notes:_ Logit coefficients; \* p < 0.05, \*\* p < 0.01, \*\*\* p < 0.001 (two-sided tests). _Source:_ ESS8e02.
 
  
 
-Table A3: Correlations of all individual-level variables 
+**Table A3.** Correlations of all individual-level variables
 
 |Variable|[1]|[2]|[3]|[4]|[5]|[6]|[7]|[8]|[9]|[10]|[11]|[12]|[13]|[14]|[15]|[16]|[17]|[18]|[19]|[20]|[21]|[22]|[23]|[24]|[25]|[26]|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -565,9 +515,9 @@ Table A3: Correlations of all individual-level variables
 |[25] Other|-0.04|-0.02|-0.01|0.00|-0.02|-0.09|-0.08|0.00|-0.06|0.15|0.00|0.02|-0.03|-0.02|0.02|0.01|-0.03|-0.02|-0.04|-0.02|-0.01|-0.02|-0.08|-0.03|1.00||
 |[26] Migration background (dummy)|-0.05|-0.03|0.02|0.01|0.00|-0.10|-0.10|0.05|-0.01|0.06|-0.04|-0.01|-0.03|0.01|-0.02|0.00|0.02|-0.04|0.09|0.02|0.04|0.06|-0.07|0.00|0.02|1.00|
 
-_Source:_ ESS8e02. 
+_Source:_ ESS8e02.
 
-Table A4: Robustness Test via Placebo 
+**Table A4.** Robustness Test via Placebo
 
 |Variable|M9|M10|M11|M12|
 |---|---|---|---|---|
@@ -614,13 +564,13 @@ Table A4: Robustness Test via Placebo
 |R2|0.000|0.061|0.001|0.061|
 |N|2621|2621|2621|2621|
 
-_Notes_: * p < 0.05; ** p < 0.01; *** p < 0.001 (two-sided tests). These regressions use the 19<sup>th</sup> December 2014 as a placebo test. 
+_Notes:_ \* p < 0.05; \*\* p < 0.01; \*\*\* p < 0.001 (two-sided tests). These regressions use the 19<sup>th</sup> December 2014 as a placebo test.
 
-_Source_: ESS7e2_2 
+_Source:_ ESS7e2_2
 
  
 
-Table A5: Top terms per topic 
+**Table A5.** Top terms per topic
 
 |Berlin attack|Freiburg murder|Asylum|Culture|Economy|Syria|Family|Global politics|German politics|EU politics|
 |---|---|---|---|---|---|---|---|---|---|
@@ -644,3 +594,29 @@ Table A5: Top terms per topic
 |verletzt<br>-1-2-|vorwurf|freiwill|entscheid|liegt|flucht|angst|kunftig|rot|union|
 |terror<br>201|studentin|schutz|wert|wichtig|grenz|haus|hof|chef|parlament|
 |mutmass|ermittl|fordert|lass|laut|ost|schweig|alt|bundeskanzlerin|welt|
+
+[^1]: Note that the attacker did not originate from the most popular sending countries of refugees (Syria, Iraq, Afghanistan), but from Tunisia. However, the relevant point for this paper is that he entered Germany as an asylum applicant.
+
+[^2]: https://www.spiegel.de/politik/deutschland/angela-merkel-zu-berlin-tat-durch-fluechtlingwaere-a-1126709.html. All translations by the authors.
+
+[^3]: R code and Stata do-files for replication are available at: https://dx.doi.org/10.17605/OSF.IO/Y5U84.
+
+[^4]: Note that the attack took place in the evening of the 19 December, at about 8pm. With one exception, all interviews conducted on that day were concluded before 8pm. The last interview on the 19 December started at 8:24 pm and it is unlikely that the respondent has learned about the attack at that point in time. We therefore assume that the interviews conducted on the 19 December happened before the event.
+
+[^5]: Such a model has also been tested and shows that there are indeed no level differences around the attack, once differences in the slopes of the trend variable are allowed. These results are available on request.
+
+[^6]: We control for a variety of covariates to account for a potentially non-random distribution of interview dates. We used a logistic regression to test whether any of the mentioned covariates are related to the likelihood of being interviewed after the event. From 21 estimated coefficients, only two were statistically significant: Respondents living on farms or the countryside and retired people have a significantly lower probability to be interviewed after the event. Note that both of these variables do not correlate with the event dummy (compare Table A3 in the appendix). None of the other coefficients reaches common levels of significance. The full logit model can be found in the appendix (Table A2).
+
+[^7]: https://de.statista.com/statistik/daten/studie/547728/umfrage/anzahl-unique-visitors-von-nachrichten-websites-in-deutschland/.
+
+[^8]: We used the following search string (! are wildcards): ATLEAST2(!flüchtling!). Results are similar when the string, in addition, includes “Geflüchteter” (synonym for refugee) or “Asylbewerber” (asylum applicant). We did not include search terms more broadly connected to immigration in order to minimize articles that are more broadly dealing with migration related issues but not refugees.
+
+[^9]: Weeks in all figures start on Tuesday because the attack happened on a Monday.
+
+[^10]: _Prominence_ here refers to the topic’s posterior probability. We also refer to this probability as _salience_ in this paper.
+
+[^11]: The article is accessible here: https://www.welt.de/politik/deutschland/article160458218/Pol nischer-Beifahrer-im-Sattelschlepper-wurde-erschossen.html.
+
+[^12]: The article most dominated by the Freiburg murder topic is titled “Murder of Maria L.; Suspects of age according to Greek authorities” (_Mord an Maria L.; Tatverdächtiger soll laut griechischen Behörden volljährig sein_) and published by _Welt Online_ (accessible at: https://www.we lt.de/politik/deutschland/article160297275/Tatverdaechtiger-soll-laut-griechischen-Behoerde n-volljaehrig-sein.html).
+
+[^13]: Obviously, the media did not report on the attack itself in the period before it happened. The presence of the topic in the time prior to the attack just means that some terms that describe the attack topic also appear in articles before the attack (e.g.: Berlin, Police [ _polizei_ ]).

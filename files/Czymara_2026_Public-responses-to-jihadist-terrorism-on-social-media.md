@@ -9,7 +9,6 @@ Czymara, C. S. (2026). *Social Sciences & Humanities Open*, 14, 103569.
 
 ---
 
-
 # Social Sciences & Humanities Open 
 
 #### Regular Article 
@@ -24,7 +23,7 @@ _Netherlands Interdisciplinary Demographic Institute, KNAW/University of Groning
 |---|---|
 |_Keywords:_<br>Terrorism<br>Migration<br>Keyword-assisted topic modeling<br>Twitter<br>X<br>Europe<br>Social media<br>Computational Social Science|Over the past decade, several major Jihadist terror attacks have shaken Europe. This study examines how social<br>media users respond to Jihadist terrorism when discussing immigration-related issues from a comparative<br>perspective. The theoretical predictions, derived from integrating theories of terror management, group threat,<br>and social resilience, are empirically tested using LLM-validated Keyword-Assisted Topic Modeling (keyATM).<br>Unlike traditional topic modeling approaches, keyATM is a semi-supervised method that combines data-driven<br>discovery with theory-driven guidance. It incorporates pre-specified keywords, enhancing both the precision<br>and interpretability of results while mitigating the impact of researcher subjectivity. The study is based on over<br>100,000 time-stamped and geo-coded Tweets on immigration and related issues across four languages in the<br>week following eleven major Islamist terrorist attacks in nine European cities. Consistent with the theoretical<br>predictions, the findings reveal that both threat-related and tolerance-related topics emerge prominently across<br>all four languages. Deeper analyses uncover temporal shifts in the post-attack discourse: While initial reactions<br>often reflect nationalist views (but not prejudice), later stages show a rise in inclusionary and tolerance-oriented<br>topics. These results highlight the dynamic nature of social media debates on migration issues after dramatic<br>events, where initial threat-driven responses often give way to more inclusive and tolerance-oriented discussions<br>as time progresses.|
 
-##### **1. Introduction** 
+## Introduction
 
 The rise of social media has transformed how societies respond to crisis events, including acts of terrorism. While traditional media historically played a central role in drawing attention to crisis events, social media platforms have become increasingly prominent venues for addressing such topics. After crisis events, platforms like Twitter (now X) and Facebook facilitate real-time emotional expression and political discussion (Belcastro et al., 2025; Bove et al., 2024; Hurtado Bodell and Menshikova, 2026; Tambuscio & Tschiggerl, 2023). Jihadist terror attacks are particularly relevant to national migration debates, as some public speakers and political actors blame Jihadist terror attacks on immigration (Kaminski, 2015; Waterfield, 2015). 
 
@@ -34,13 +33,11 @@ As such, the study makes several contributions. Theoretically, it integrates the
 
 The remainder of the paper proceeds as follows. The next section develops the theoretical framework to derive expectations about threatrelated and inclusionary reactions to jihadist terrorist attacks in migration-related online discourse, as well as their temporal dynamics. This is followed by an outline of the modeling approach used to identify the theoretically grounded topics. The subsequent results section 
 
-> 1 Present address: Lange Houtstraat 19, NL-2511 CV The Hague, The Netherlands. 
-
 https://doi.org/10.1016/j.ssaho.2026.103569 Received 24 September 2025; Received in revised form 2 July 2026; Accepted 6 August 2026 presents the identified topics and examines how their prevalence changes between the immediate aftermath of attacks and the following days. The paper concludes with a discussion of the findings, their implications for understanding online intergroup dynamics after terrorist events, and directions for future research.
 
-##### **2. Theory** 
+## Theory
 
-##### _2.1. Online and offline effects of terrorist attacks_ 
+### Online and offline effects of terrorist attacks
 
 Terrorist attacks are dramatic events that create fear and uncertainty. Beyond the direct harm caused by such attacks, they can shape political trust (Dinesen & Jæger, 2013), voting behavior (Vasilopoulos et al., 2019), labor market discrimination (Reichelt & Müller, 2024), and immigration attitudes (Hopkins, 2010; Legewie, 2013). In this process, social media platforms play an important role, as they provide access to and production of digital content and foster real-time interactions that shape how such events are interpreted and politicized (Neubaum et al., 2014). Generally, discussions with others in one's social network can serve as a coping mechanism, as demonstrated by Yum and Schenck-Hamlin (2005), who surveyed 121 US-American undergraduate students after 9/11 and reported that “interpersonal communication is an important means of eliminating or reducing existential terror” (265). 
 
@@ -50,23 +47,21 @@ While these studies laid the groundwork for the question of how social media dis
 
 In the following, I will first discuss the common reactions to terrorism based on terror management theory, as developed by Yum and Schenck-Hamlin (2005). Then, I will integrate group threat theory and the concept of social resilience into terror management theory to identify which reactions are particularly relevant for the migration discourse on social media after jihadist terrorist attacks. 
 
-##### _2.2. Terror management theory_ 
+### Terror management theory
 
-_Terror management theory_ is a psychological theory that posits that humans have a fundamental fear of death, which drives much of their behavior, particularly after existential threats such as terrorist attacks. To manage this existential anxiety, people cling to cultural worldviews and self-esteem to help cope with the fear of their mortality. This idea was developed by Greenberg et al. (1986). Based on this reasoning and qualitative evidence, Pyszczynski et al. (2003) developed four proximal and six distal common reactions to the 9/11 attacks. While proximal defenses involve strategies aimed at reducing anxiety, distal defenses focus on reinforcing cultural worldviews. The distal reactions included a search for meaning and value (e.g., praying, going to religious services), patriotism and nationalistic sentiment (e.g., wearing patriotic symbols, listening to patriotic songs, derogating different cultural values), prejudice or stereotyping, counterbigotry activism (e.g., calling for tolerance and understanding, awareness), altruistic or prosocial behaviors (e.g., empathy or comforting), and appreciation of helpers.<sup>2</sup> Yum and Schenck-Hamlin (2005) tested these theoretical predictions by surveying 121 US-American undergraduate students after 9/11 and expanded the theory by introducing three additional types of distal reactions: communication for relationship investment, information sharing, and no action. Applying terror management theory to Twitter data following the 2016 terrorist attack on the Berlin Christmas market, Fischer-Preßler et al. (2019) identified several topics that can be mapped into the categorization theme of Yum and Schenck-Hamlin (2005). While not all the topics emerging in the aftermath of terrorist attacks are tied to the migration discourse, which is the focus of the present study, there are four that are particularly relevant in this context, as I will elaborate in the following. Two of these reactions are connected to _group threat_, and two to _social resilience_. 
+_Terror management theory_ is a psychological theory that posits that humans have a fundamental fear of death, which drives much of their behavior, particularly after existential threats such as terrorist attacks. To manage this existential anxiety, people cling to cultural worldviews and self-esteem to help cope with the fear of their mortality. This idea was developed by Greenberg et al. (1986). Based on this reasoning and qualitative evidence, Pyszczynski et al. (2003) developed four proximal and six distal common reactions to the 9/11 attacks. While proximal defenses involve strategies aimed at reducing anxiety, distal defenses focus on reinforcing cultural worldviews. The distal reactions included a search for meaning and value (e.g., praying, going to religious services), patriotism and nationalistic sentiment (e.g., wearing patriotic symbols, listening to patriotic songs, derogating different cultural values), prejudice or stereotyping, counterbigotry activism (e.g., calling for tolerance and understanding, awareness), altruistic or prosocial behaviors (e.g., empathy or comforting), and appreciation of helpers.[^2] Yum and Schenck-Hamlin (2005) tested these theoretical predictions by surveying 121 US-American undergraduate students after 9/11 and expanded the theory by introducing three additional types of distal reactions: communication for relationship investment, information sharing, and no action. Applying terror management theory to Twitter data following the 2016 terrorist attack on the Berlin Christmas market, Fischer-Preßler et al. (2019) identified several topics that can be mapped into the categorization theme of Yum and Schenck-Hamlin (2005). While not all the topics emerging in the aftermath of terrorist attacks are tied to the migration discourse, which is the focus of the present study, there are four that are particularly relevant in this context, as I will elaborate in the following. Two of these reactions are connected to _group threat_, and two to _social resilience_. 
 
-##### _2.3. Topic expectations: nationalism & prejudice_ 
+### Topic expectations: nationalism & prejudice
 
 According to sociological _group threat theory_, negative views of outgroups such as immigrants and ethnic or religious minorities arise when the social majority perceives them as threatening their interests, well-being, or the social status quo. In his influential work on racial prejudice in the US, Herbert Blumer posited that events “loaded with great collective significance” are “particularly potent in shaping the sense of social position” (Blumer, 1958, p. 6). Put differently, significant events play a crucial role in fostering exclusionary and discriminatory views and hostile behavior by reinforcing the majority's perception of minority groups as threats. Jihadist terror attacks, often attributed to immigrants, are examples of such significant events, as they threaten both individual and collective security as well as social norms (Czymara & Schmidt-Catran, 2017; Legewie, 2013). 
 
 In line with this reasoning, several studies reported greater levels of anti-immigration attitudes after jihadist terrorist attacks based on quasi-experimental secondary survey data (Finseraas et al., 2011; Hopkins, 2010; Nägel & Lutter, 2020; Nussio et al., 2019). It should be noted, however, that there is also an increasing number of studies showing limited to no effect of terrorism on immigration attitudes based on similar research designs (Brouard et al., 2018; Castanho Silva, 2018; Savelkoul et al., 2022). Existing research on social media content suggests that public reactions to terrorism on these platforms tend to be more pronounced compared to those typically observed in survey data (Czymara et al., 2023; Czymara & Gorodzeisky, 2024; Giavazzi et al., 2023; Hurtado Bodell and Menshikova, 2026; Spörlein & Schlueter, 2020). A likely explanation is that people actively turn to social media to process and discuss events. Thus, Twitter is an excellent case to study how jihadist terrorism shapes the prominence of exclusionary topics in social media debates about migration. 
 
-> 2 The proximal reactions include shock and disbelief, diverting attention, withdrawing, and willingness to sacrifice individual freedom and privacy (Pyszczynski et al., 2003). 
-
 Such exclusionary sentiments correspond to terror management theory's reactions of “patriotism and nationalistic sentiment” and “prejudice or stereotyping” (which Yum and Schenck-Hamlin (2005) merge into one category). Thus, I expect that posts relating to migration after terror attacks feature _nationalism_ as well as _prejudice_. 
 
 “Prejudice or stereotyping” refers to hostile reactions against outgroups or prejudice and stereotypical thinking, which can manifest as racist hate speech and ethnic insults on social media (Kaakinen et al., 2018; Spörlein & Schlueter, 2020). “Patriotism and nationalistic sentiment”, on the other hand, captures strengthened positive attitudes toward ethnic, religious, and political ingroups (Pyszczynski et al., 2003), although it can be accompanied by derogating different values. While the former is a negative evaluation of an outgroup, the latter is mostly a positive reference to one's ingroup. 
 
-##### _2.4. Topic expectations: prosocial behavior & counterbigotry_ 
+### Topic expectations: prosocial behavior & counterbigotry
 
 Reactions to terrorist attacks are not always hostile or exclusionary. For example, Fischer-Preßler et al. (2019) reported that users also expressed sympathy for the victims and advocated for tolerance after the terror attack in Berlin. Notably, this also concerns terrorist attacks against ethno-religious minorities, which can lead to higher levels of acceptance among the majority population (Bulbulia et al., 2023). Garcia and Rimé (2019) explain this phenomenon with the _social resilience_ that can follow from the collective trauma caused by such events. Shared emotional experiences can foster solidarity among ethno-religious groups and promote prosocial communication through the peer-to-peer perspective offered by social media. Ultimately, the shared distress can unite people by strengthening a common identity. Accordingly, while negative reactions to an attack are often short-lived, the resulting increase in solidarity tends to have a longer-lasting impact (Garcia & Rimé, 2019). 
 
@@ -74,7 +69,7 @@ Tolerance and solidarity-related topics are captured by terror management theory
 
 Both are supportive social reactions, connecting individuals across ethnic, religious, and political groups. The former can include expressions of empathy, offering support, or the sharing of emotions (Pyszczynski et al., 2003). The latter encompasses activities such as a call for tolerance and against hate and nationalism, and can as such be viewed as the counter-reaction to the nationalist and prejudiced reactions (Hohner et al., 2022). Such topics are regularly found in social media data following terrorist events (Fischer-Preßler et al., 2019; Garcia & Rimé, 2019; Kušen & Strembeck, 2022). 
 
-##### _2.5. The dynamic nature of topics_ 
+### The dynamic nature of topics
 
 The impact of terrorism on online discussions about migration issues evolves over time. Studies of social media activity reveal that initial spikes in online hate speech following terrorist attacks decrease over time (Czymara & Gorodzeisky, 2024; Kaakinen et al., 2018; Kostakos et al., 2018). This mirrors the survey research finding that the negative effects of Jihadist terrorist attacks on attitudes toward immigration tend to be short-lived (Hopkins, 2010; Legewie, 2013; Turkoglu & Chadefaux, 2022). Aligned with trends of declining hate speech, the content of online discussions about terrorism fluctuates. For example, Garcia and Rimé (2019) found that negative emotions in Tweets surged immediately after the November 2015 Paris terrorist attacks but subsided within days, followed by an increase in expressions of solidarity that persisted for a longer period. Similarly, Fischer-Preßler et al. (2019) observed that users were more likely to post emotionally charged Tweets in the immediate aftermath of an attack, while opinion-driven content became more prevalent in the days that followed.
 
@@ -84,9 +79,9 @@ Yet, hate speech also has a “half-life” as Williams and Burnap (2016) put it
 
 In brief, I expect both threat-related and resilience-related topics to emerge, with threat-related reactions (nationalism, prejudice) concentrated in the immediate aftermath and resilience-related reactions (Counterbigotry, prosocial) becoming more prominent in the following days. 
 
-##### **3. Data & method** 
+## Data & method
 
-##### _3.1. Cases and scraping_ 
+### Cases and scraping
 
 I draw upon Tweets posted in the week after eleven major jihadist terror attacks in Europe. This includes all major terrorist attacks that took place in Europe after the establishment of Twitter (before it was rebranded to X), defined as attacks that killed at least five and injured more than ten people. Table 1 gives an overview of the attacks that were included in the analysis. 
 
@@ -94,9 +89,7 @@ All Tweets were scraped between December 2022 and January 2023 from the v2 API e
 
 The analyses are based on accounts located in the city where the respective attack took place to examine reactions of those who were most likely affected and exposed to the event. People in the affected city are not only more likely to feel a heightened sense of threat and vulnerability, but they may also display stronger expressions of solidarity in response to shared trauma (Kušen & Strembeck, 2023). The target population of this study is residents of cities affected by an attack. 
 
-**Table 1** 
-
-Overview of attacks. 
+**Table 1.** Overview of attacks.
 
 |City|Date|Attack|Deaths|Injuries|Abbreviation|N|
 |---|---|---|---|---|---|---|
@@ -118,13 +111,15 @@ I identified these users based on the location they provided in their profiles, 
 
 Fig. 1 shows the distribution of Tweets after each attack by plotting the minutes after the attack on the x-axis and the distribution of the tweet density on the y-axis, standardized so that each case's maximum has a value of 1. The peaks thus indicate when tweet activity was most 
 
-**Fig. 1.** Distribution of Tweets over Time Note: Minutes after an attack on the x-axis; and the Kernel density estimate (scaled to a maximum of 1) of tweets on the y-axis. Dashed vertical lines separate days 1 and 2 from days 3 to 7. 
+**Figure 1.** Distribution of Tweets over Time
+
+_Note:_ Minutes after an attack on the x-axis; and the Kernel density estimate (scaled to a maximum of 1) of tweets on the y-axis. Dashed vertical lines separate days 1 and 2 from days 3 to 7.
 
 concentrated for each case. One can see that, generally, users tweeted most in the hours following the attacks, which then levels off over time. 
 
 Looking at the distribution of tweets by language reveals that the data are dominated by French and English, each making up roughly 46 percent of the data. With over 2700 German tweets and over 5300 Spanish tweets, however, the dataset provides enough texts per language to enable a meaningful quantitative analysis. One should also keep in mind that each case includes only tweets written in the respective national language.
 
-##### _3.2. Keyword-assisted topic modeling_ 
+### Keyword-assisted topic modeling
 
 I employ Keyword-Assisted Topic Modeling (keyATM) developed by Eshima et al. (2024). keyATM is a semi-supervised machine learning model that identifies topics predefined by keywords and estimates the prevalence of these topics in each tweet. This method offers significant advantages over traditional topic modeling approaches like Structural Topic Modeling (STM) or Latent Dirichlet Allocation (LDA), as well as other common techniques such as word frequency analysis (Eshima et al., 2024; Hurtado Bodell et al., 2024). Unlike word frequency techniques, keyATM can uncover unexpected patterns of words that tend to co-occur with the keywords. Moreover, the approach is not deterministic, as these words are only the starting point from which a model begins to learn word associations (Hurtado Bodell et al., 2024). Building on STM and LDA, keyATM uses the initial keywords linked to concepts of interest, such as nationalism or counterbigotry activism, to identify and refine relevant topics. Yet, the model can also discover previously unknown topics not captured by any predefined keywords, corresponding to fully unsupervised topic models (Eshima et al., 2024). Together, this approach enables the detection and measurement of both expected and unexpected ways in which twitter users discuss terrorist attacks. 
 
@@ -132,7 +127,7 @@ The concept of keyATM is thus perfectly suited for the research questions of thi
 
 In particular, I employ the _Covariate keyATM model_, which allows for the incorporation of document-level covariates to test the relationship between these covariates and the topic probabilities (Eshima et al., 2024, p. 9f.). Following Fischer-Preßler et al. (2019), I model the topic probabilities as a function of a binary variable that distinguishes Tweets posted in the first two days after an attack from those posted on days three to seven. The robustness checks show that the results are largely similar when using other reasonable bandwidths. 
 
-##### _3.3. Topic identification_ 
+### Topic identification
 
 I am particularly interested in the terror management theory reactions that relate to group threat and social resilience. As argued above, reactions following group threat include “patriotism and nationalistic sentiment” and “prejudice or stereotyping”. I call the first topic _Nationalism_. It includes concepts of nationalistic sentiment and antiimmigrant exclusionism. The second topic, which I call _Prejudice_, refers to prejudiced or stereotypical views of minorities. As discussed above, reactions related to social resilience, often countering group threat, include “counterbigotry activism” and “altruistic or prosocial behaviors”. The topic that I call _Counterbigotry_ captures tolerant and accepting views of minorities, and the topic _Prosocial_ contains support and empathy with affected groups.
 
@@ -140,9 +135,7 @@ The next step is to select the keywords that define these topics. As Hurtado Bod
 
 To validate the topics, I sampled the 150 most representative tweets for each topic-language combination based on the model's documenttopic distribution _θ_, and then employed GPT-3.5-turbo-0125 for zeroshot classification, which has been shown to mirror well or potentially even exceed (Törnberg, 2023) the judgment of human coders, which is usually considered the gold standard (Gilardi et al., 2023; Ornstein et al., 2025). I developed language-specific instructions and fed ChatGPT each tweet (see Appendix A for details). For the interpretation of these numbers, it is important to remember that not all texts assigned to a topic are expected to exclusively focus on that topic, as these are probability-based mixed-membership models. I manually 
 
-**Table 2** 
-
-Keyword lists for each topic by language. 
+**Table 2.** Keyword lists for each topic by language.
 
 ||Nationalism|Prejudice|Counterbigotry|Prosocial|
 |---|---|---|---|---|
@@ -153,15 +146,13 @@ Keyword lists for each topic by language.
 
 double-checked these classifications. The results show that the topics work reasonably well: On average, each topic overlapped 70 percent with the GPT classification, ranging from 49 percent (_Nationalism_ in English, _Prosocial_ in French) to 89 percent (_Prejudice_ in French and German). The full comparison scores can be found in Table A1 in the Appendix. Crucially, there is no reason to assume that measurement error is systematically related to time and, thus, the temporal analysis should not be affected by this. Yet, one might keep these differences in mind when interpreting the results. 
 
-##### **4. Results** 
+## Results
 
-##### _4.1. Topic estimation_ 
+### Topic estimation
 
 Table 3 presents the four empirical keyword topics in each language, displaying their ten most probable terms. The keywords are most prominent in the _Prejudice_ topic, with three to five keywords appearing in the top 10 terms for each language. In three cases, topics feature one keyword in their top 10 (_Nationalism_ in French and German, _Prosocial_ in English), while the remaining topics show two to four keywords in their 
 
-**Table 3** 
-
-Top terms of keyword-assisted topic models. 
+**Table 3.** Top terms of keyword-assisted topic models.
 
 |Nationalism|Prejudice|Counterbigotry|Prosocial|
 |---|---|---|---|
@@ -210,27 +201,23 @@ Top terms of keyword-assisted topic models.
 |años|vide|amor [✓]|atent|
 |muert|criminal [✓]|yihad|gent|
 
-Note: Columns list the most probable terms for a given keyword topic per language, ranked by their estimated within-topic probability. Keywords are indicated by [✓]. 
+_Note:_ Columns list the most probable terms for a given keyword topic per language, ranked by their estimated within-topic probability. Keywords are indicated by [✓].
 
 top 10 terms. 
 
-A qualitative examination shows that many Tweets on the _Nationalism_ topic blame open border policies for the terrorist attacks or emphasize national identification. For example, an English user writes: “Europe's woes result from an erosion of shared national identities - this has been exacerbated by mass migration”. An Austrian user wrote after the Vienna attack that “It was not a natural disaster, the perpetrator was an Islamist and came to Austria via the asylum route. Your appeasement policy is dangerous”.<sup>3</sup> The _Prejudice_ topic includes many Tweets that are derogatory toward migrants in general and Muslims in particular. An English user tweeted: “Mass 3rd world immigration has brought crime, disease, open drug dealing, violence, child grooming rape on an industrial scale & now terror!”. A French user wrote: “immigration is the mother of (almost) all our ills”. 
+A qualitative examination shows that many Tweets on the _Nationalism_ topic blame open border policies for the terrorist attacks or emphasize national identification. For example, an English user writes: “Europe's woes result from an erosion of shared national identities - this has been exacerbated by mass migration”. An Austrian user wrote after the Vienna attack that “It was not a natural disaster, the perpetrator was an Islamist and came to Austria via the asylum route. Your appeasement policy is dangerous”.[^3] The _Prejudice_ topic includes many Tweets that are derogatory toward migrants in general and Muslims in particular. An English user tweeted: “Mass 3rd world immigration has brought crime, disease, open drug dealing, violence, child grooming rape on an industrial scale & now terror!”. A French user wrote: “immigration is the mother of (almost) all our ills”. 
 
 In contrast to the two topics discussed so far, the _Counterbigotry_ topic captures openness and inclusivity. For example, an English user reports that “Christians giving flower & “You Are Loved” card 2 Muslims @ North Mcr Jamia Mosque after Fri prayer 2day. Wonderful gesture of solidarity”. After the Christmas market attack in Strasbourg, a French user wrote: “To put all Muslims on the same level is to play into the hands of these criminals, because their aim is to divide by terror and to set us against each other”. Finally, the _Prosocial_ topic captures processes involved in understanding and sharing the feelings of others. This includes an English user writing: “Muslim taxi drivers taking people home, Sikh and Jewish communities offering food and water, local business supplying brews”, or a German user writing: “Our thoughts are with the relatives and victims […] It is not a particular religion or “culture”, but the breeding ground for misanthropic ideologies that must now be combated”. 
 
-Overall, the two inclusive and empathizing topics, _Counterbigotry_ and _Prosocial_, are more prevalent than the group threat-related topics of _Nationalism_ and _Prejudice_ in all four languages, as shown in Fig. 2 (_Counterbigotry_ and _Prosocial_ also rank in the top five topics overall, as shown by Figs. A1–A4 in the Appendix).<sup>4</sup> Fig. 2 indicates that the two threat-related topics, _Prejudice_ and _Nationalism,_ occur with 3.1 to 5.2 percent in all languages. This, thus, confirms the theoretical expectations, particularly for the Counterbigotry and Prosocial topics, and somewhat less for the Prejudice and Nationalism topics. 
+Overall, the two inclusive and empathizing topics, _Counterbigotry_ and _Prosocial_, are more prevalent than the group threat-related topics of _Nationalism_ and _Prejudice_ in all four languages, as shown in Fig. 2 (_Counterbigotry_ and _Prosocial_ also rank in the top five topics overall, as shown by Figs. A1–A4 in the Appendix).[^4] Fig. 2 indicates that the two threat-related topics, _Prejudice_ and _Nationalism,_ occur with 3.1 to 5.2 percent in all languages. This, thus, confirms the theoretical expectations, particularly for the Counterbigotry and Prosocial topics, and somewhat less for the Prejudice and Nationalism topics. 
 
 Combined, the four keyword topics comprise roughly a quarter of the English and of the Spanish corpus, and just over a fifth of the French and of the German corpus, respectively. Given that the expected proportion of these topics would be 17 percent if all topics occurred with the same frequency (1/24*4, as they are four out of 24), the four keyword topics jointly account for a disproportionately high share of the total data (see Tables A2.1 to A2.4 in the Appendix for all topics). Yet, as argued above, one benefit of the keyATM approach is that it also learns other, nonkeyword topics from the data. This residual part of the data allows for identifying aspects that were not identified ex-ante. While discussing all of the 20 non-keyword topics in four languages is not feasible, there are some interesting patterns. There are some attack-specific topics (e.g. the French topic 10, which discusses the Charlie Hebdo attack, or the German topic 7 on the Breitscheidplatz Christmas market attack). Others refer to the broader political contexts of the attacks. For example, there are several topics mentioning Brexit and its relation to asylum and immigration in the English data (e. g., “Mass immigration [is] part of being in EU”). The occurrence of Merkel in various topics in the German data points to users blaming the then chancellor Angela Merkel and her liberal border policy for the attack (e.g. “Merkel wanted refugees as truck drivers - The result: Breitscheidplatz BerlinAttack. Resign Mrs. Merkel!”). Comparing these topics across cases is difficult, however, since they are very context-specific. 
 
-> 3 All translations were done with the neural machine translation service DeepL, with manual corrections in some cases to improve readability or ensure anonymity. 
-
-> 4 Note that the proportion of each topic depends on the number of topics in the model – more topics in total imply a smaller share for each. Thus, the relative position of a topic vis-a-vis others and the changes in topics over time ` are more meaningful than the mere percentages. 
-
 ![Figure 2](figures/Czymara_2026_Public-responses-to-jihadist-terrorism-on-social-media/figure-2.png)
 
-**Fig. 2.** Overall Prevalence of Keyword Topics 
+**Figure 2.** Overall Prevalence of Keyword Topics
 
-##### _4.2. Temporal analysis_ 
+### Temporal analysis
 
 Turning to the second part of this study's research question, Fig. 3 tests whether the occurrence of the four keyword topics differs between the first two and the last five days. It is based on the marginal posterior means of the topic probability distributions for the two levels of the predictor (Days 1 and 2 vs. Days 3 to 7) and their 90 percent credible intervals (Eshima et al., 2024). 
 
@@ -244,27 +231,29 @@ Finally, the lower right panel of Fig. 3 shows that the _Prosocial_ topic was al
 
 In sum, the results are largely, but not always, in line with the theoretical expectations. While the fact that nationalistic content was more frequent at earlier stages and the two empathizing and inclusionary topics became more prevalent at a later point is consistent with the theoretical predictions, the unclear pattern of the _Prejudice_ topic was unexpected. 
 
-##### _4.3. Robustness checks_ 
+### Robustness checks
 
 I assess the robustness of the findings reported above to the choice of the temporal cut-point and the number of topics specified in the model. First, the main analysis contrasts the aftermath of an attack (Days 1–2) with the subsequent period (Days 3–7). However, defining these periods may have consequences for the observed early-versus-late dynamic. To examine this, I re-estimate topic prevalence under two alternative splits, comparing Day 1 against Days 2–7, and Days 1–3 against Days 4–7 (Panel A in Fig. A6 in the Appendix). The substantive pattern is robust to the cut-off: Nationalism was more prevalent in the earlier window (except Spain) and declined thereafter, while Counterbigotry and Prosocial content were consistently more prevalent in the later window in all cases. Prejudice increased in the later period in English and French, but is flat or somewhat higher early in German and Spanish. The direction and ordering of effects, therefore, by and large do not depend on the specific cut-point, though Prejudice remains the topic that does not behave as theoretically expected. 
 
 ![Figure 3](figures/Czymara_2026_Public-responses-to-jihadist-terrorism-on-social-media/figure-3.png)
 
-**Fig. 3.** Changes in Topic Prevalence Over Time Note: Posterior topic-probability estimates with 90% credible intervals. 
+**Figure 3.** Changes in Topic Prevalence Over Time
+
+_Note:_ Posterior topic-probability estimates with 90% credible intervals.
 
 Second, keyATM requires the analyst to fix the number of topics the model should identify. Eshima et al. (2024) note that keyATM is less sensitive to the number of topics compared to other topic model approaches. I nevertheless re-estimated the model with 10 and with 30 non-keyword topics (Panel B in Fig. A6 in the Appendix). Naturally, absolute topic probabilities are lower when the overall content is divided among more topics, but the substantive contrasts are stable: Nationalism was higher in the first two days across all languages, though this change is weaker for Germany in the 30- and for Spanish in the 10-topic model, where the difference is rather small and, in some cases, not statistically significant. The later increase in Counterbigotry and Prosocial content holds across both specifications and all four languages. Prejudice is again heterogeneous, as it remains larger in the later period in English and French, but significantly more prevalent in the early period in German and Spanish in the 30-topic model. 
 
 Taken together, these checks indicate that the early nationalist reaction and the later increase of counter-bigoted and prosocial discourse are largely robust to reasonable alternative specifications of both the time window and the topic count, whereas Prejudice shows a mixed pattern.
 
-##### **5. Conclusion** 
+## Conclusion
 
-##### _5.1. Summary and implications_ 
+### Summary and implications
 
 Jihadist terrorist attacks shape public debates on migration-related issues on social media. Integrating psychology's terror management theory with sociology's group threat theory and the concept of social resilience, this study examined the heterogeneity in such responses. Employing Keyword-Assisted Topic Modeling on tweets from eleven case studies, the paper has shown that such discussions reflect empathetic and inclusionary as well as prejudiced and nationalistic topics. 
 
 Deeper analyses revealed that the content in these discussions fluctuated with time. During the first days after an attack, tweets were more likely to feature nationalism. This pattern suggests a mechanism by which the threat induced by terrorist attacks leads some users to post nationalist content in direct response to the event, as predicted by group threat theory (Blumer, 1958; Legewie, 2013). However, the prevalence of this topic diminished over time, consistent with prior research demonstrating that the negative effects of terrorist attacks tend to wane over time, both in regard to ethno-religious hostility on social media (Czymara & Gorodzeisky, 2024) as well as public opinion toward immigration more broadly (Hopkins, 2010; Legewie, 2013; Turkoglu & Chadefaux, 2022). In contrast to theoretical expectations, prejudice content showed more inconsistent patterns and actually peaked at the later period in English and French. While this should not be overinterpreted, this may suggest that the initial reaction to terror attacks boosts in-group affirmation more than out-group derogation. However, this is only part of the story. As the picture shifts in the later days following an attack, positive views of intergroup relations and tweets countering bigoted arguments become more important. Inclusionary topics relating to counter-activism and prosocial behavior that have become more frequent in later days indicate the long-term effects of the attacks on solidarity. Thus, existential threats can also evoke efforts to affirm shared values and foster inclusivity and solidarity (Weber et al., 2023). This dual response suggests a temporal dimension to how online communities process traumatic events, where initial fear and exclusion are gradually tempered by calls for solidarity and tolerance. Such a pattern would have been difficult to detect with secondary survey data, as it usually relies on predefined standardized items and cannot capture shifts in the composition of a discourse. Social media data, in contrast, provides insights into the organic and diverse expressions of users, enabling a more detailed understanding of these dynamics.
 
-##### _5.2. Limitations and future research_ 
+### Limitations and future research
 
 Of course, this study has its limitations, which might inspire future research on the matter. The finding that inclusive and empathizing topics were more prevalent in the data than group threat-related topics is somewhat surprising given previous research on negative emotions and hate speech in social media debates about migration (Bove et al., 2024; Menshikova & van Tubergen, 2022), although, other studies suggest that the effects of terrorism on solidarity tend to be longer lasting than the rise of intolerance (Garcia & Rimé, 2019). One possible explanation is that hate speech may manifest not only as prejudice, but as direct insults or slurs, forms of expression that the topic was not designed to capture, as insulting is not part of terror management theory (see, e. g., Spörlein & Schlueter, 2020). Another explanation for the relative lack of hateful content in the data is that extreme forms of hate speech violated Twitter's terms of service and were thus more likely to be instantly deleted by the platform. Assuming that hate speech is most likely to occur in the context of the _Prejudice_ topic, this study likely underestimates the prevalence of this topic (although it is still among the 10 most prevalent topics in three of the four languages). This is a common problem when working with historical social media data, as deletions inherently limit access to certain extreme expressions. While this limitation cannot be resolved ex post facto, real-time collection of social media data in the future could help address the issue of data deletion. Instead, this study analyzed the visible and accessible discourse, which is representative of the content most users encounter. 
 
@@ -274,35 +263,35 @@ Finally, it is unclear to what extent the findings generalize to different socia
 
 These limitations notwithstanding, this paper offers valuable insights into the dynamics of public debates on social media regarding migration-related issues in the aftermath of jihadist terrorist attacks. Given that online rhetoric can translate into offline behavior, such as xenophobic violence (Müller & Schwarz, 2021) and far-right voting (Giavazzi et al., 2023), understanding the emergence of hostile as well as inclusive narratives on social media remains a crucial area of study. 
 
-##### **Data availability** 
+## Data availability
 
 The data generated during the study are not publicly available owing to privacy issues and Twitter's terms of service. However, corresponding Tweet identifiers are available from the corresponding author upon request. Supplemental materials and code to reproduce the analysis are available at [https://doi.org/10.17605/OSF.IO/HFJ7Y](https://doi.org/10.17605/OSF.IO/HFJ7Y). 
 
-##### **Ethical statement** 
+## Ethics statement
 
 Ethical approval is not applicable to this manuscript. 
 
-##### **Declaration of generative AI use** 
+## Declaration of generative AI use
 
 Grammarly and ChatGPT were used to assist with language polishing. The author reviewed, verified, and takes full responsibility for the content. 
 
-##### **Funding** 
+## Funding
 
 Christian S. Czymara was supported by the Israel Academy of Sciences and Humanities & Council for Higher Education Excellence Fellowship Program for International Postdoctoral Researchers. 
 
-##### **Declaration of competing interests** 
+## Conflict of interest
 
 The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper. 
 
-##### **Acknowledgments** 
+## Acknowledgements
 
 Earlier versions of this paper were presented at the European Consortium for Sociological Research annual conference, the tenth Conference of the European Survey Research Association, the Migration and Societal Change conference at Utrecht University, and the ODISSEI Conference for Computational Social Science. I thank all discussants there, as well as four anonymous reviewers, Miriam Hurtado Bodell, and Anastasia Gorodzeisky, for helpful comments and feedback. 
 
-##### **Appendix A. Supplementary data** 
+## Supplementary material
 
 Supplementary data to this article can be found online at [https://doi.org/10.1016/j.ssaho.2026.103569](https://doi.org/10.1016/j.ssaho.2026.103569). 
 
-##### **References**  
+## References
 
 - Badaan, V., Hoffarth, M., Roper, C., Parker, T., & Jost, J. T. (2023). Ideological asymmetries in online hostility, intimidation, obscenity, and prejudice. _Scientific Reports, 13_(1), Article 22345. <https://doi.org/10.1038/s41598-023-46574-2> 
 
@@ -412,4 +401,10 @@ Supplementary data to this article can be found online at [https://doi.org/10.10
 
 - Williams, M. L., & Burnap, P. (2016). Cyberhate on social media in the aftermath of Woolwich: A case Study in computational criminology and big data. _British Journal of Criminology, 56_(2), 211–238. <https://doi.org/10.1093/bjc/azv059> 
 
-- Yum, Y.-O., & Schenck-Hamlin, W. (2005). Reactions to 9/11 as a function of terror management and perspective taking. _The Journal of Social Psychology, 145_(3), 265–286. <https://doi.org/10.3200/SOCP.145.3.265-286> 
+- Yum, Y.-O., & Schenck-Hamlin, W. (2005). Reactions to 9/11 as a function of terror management and perspective taking. _The Journal of Social Psychology, 145_(3), 265–286. <https://doi.org/10.3200/SOCP.145.3.265-286>
+
+[^2]: The proximal reactions include shock and disbelief, diverting attention, withdrawing, and willingness to sacrifice individual freedom and privacy (Pyszczynski et al., 2003).
+
+[^3]: All translations were done with the neural machine translation service DeepL, with manual corrections in some cases to improve readability or ensure anonymity.
+
+[^4]: Note that the proportion of each topic depends on the number of topics in the model – more topics in total imply a smaller share for each. Thus, the relative position of a topic vis-a-vis others and the changes in topics over time ` are more meaningful than the mere percentages.

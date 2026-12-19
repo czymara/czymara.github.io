@@ -17,19 +17,19 @@ a Department of Sociology and Anthropology, Tel Aviv University, Tel Aviv, Israe
 
 Exclusionist positions on immigration have become a key component of right-wing ideology in most countries around the world. Combining group threat and news values theory, this study sheds light on the emergence of right-wing discourses on immigration based on one of Germany’s most influential rightwing print outlets. I employ supervised and unsupervised machine-learning methods on almost 54,000 articles published between 1998 and 2019 to test whether real-world conditions shape immigration news. Results show that reporting on immigration generally increased over time and peaked during the refugee inflow in 2015/16. Immigration numbers, foreigner crime rates, and Jihadist terror attacks predict the salience of the immigration issue in the overall news as well as discursive shifts within immigration news. During times of high immigration, articles were more likely to address topics related to deportation and closing borders or the criminalization of immigration. Terrorism was more present in immigration news after attacks, especially after attacks in Germany. Foreigner crime did not significantly increase reporting on crime in immigration news. In short, right-wing immigration discourses seem responsive to real-world developments and events that enable exclusionary rhetoric and a threatening portrayal of immigrants. 
 
-### **Introduction** 
+## Introduction
 
 In recent years, right-wing alternative media have mushroomed in many countries around the globe, challenging “classical” mainstream media as the main source of information for a growing number of people (Atton, 2015; Holt et al., 2019; Rone, 2021). A key component of these outlets is their criticism of generous immigration politics and the seemingly too-liberal reporting on immigration by mainstream media (Klawier et al., 2022). Although the internet contributed to the proliferation of these alternative media, their existence predates the web (Atton, 2015). Holt (2016) coined the term “immigration-critical alternative media” for such outlets, defined by their immigration-critical perspective and accusations of mainstream media as being biased against such a perspective (also see Nygaard, 2019). Since media reporting on immigration can influence attitudes (Meeusen & Jacobs, 2017; Meltzer et al., 2020) and voting (Boomgaarden & Vliegenthart, 2007), the increasing success of right-wing alternative media calls for a systematic, large-scale analysis of the real-world drivers of immigration news in such outlets. 
 
 This paper analyzes the relationships between real-world indicators and immigration news in one of Germany’s most popular right-wing outlets, _Junge Freiheit_ (JF). I first use validated supervised machine learning to predict articles on immigration based on all articles published between 1998 and 2019. Based on these almost 54,000 articles, I test whether potentially threatening developments, i.e., actual immigration, Jihadist terror attacks, and foreigner crime, predict the salience of immigration in the news overall. Subsequently, I employ unsupervised topic modeling to decompose immigration news into its thematic subcomponents and examine whether these real-world indicators explain discursive shifts within immigration news. 
 
-#### **_The political right and immigration_** 
+#### The political right and immigration
 
 In public debates, the political right has become almost perfectly aligned with a more exclusionary stance on immigration. On the level of voters, the predictive power of left/right self-identification regarding anti-immigrant attitudes has increased over time (Abou-Chadi et al., 2021; de Vries et al., 2013). On the level of political parties, the presence of far-right parties has led to a legitimization of such views in national parliaments (Valentim, 2021), to the politicization of the immigration issue (Hutter & Kriesi, 2021), and has increased its salience (Gessler & Hunger, 2021). Both levels are also connected, as indicated by the association between political elite discourses on immigration and public opinion on the matter (Bohman, 2011; Schmidt-Catran & Czymara, 2022). 
 
 At the same time, immigration plays an increasingly important role in mass media (Eberl et al., 2018). Newspapers often link immigration to negative aspects such as crime (Harris & Gruenewald, 2019) or describe immigration in terms of naturalized metaphors such as floods (El Refaie, 2001; Gabrielatos & Baker, 2008). A particularly immigration-hostile position is taken by right-wing alternative media (Holt, 2016; Nygaard, 2019), which became increasingly popular in recent years (Figenschou & Ihlebæk, 2019; Müller & Freudenthaler, 2022). These outlets are dependent on mainstream media to generate their content and “create an appearance of objectivity” (Nygaard, 2019, p. 13). Existing studies on right-wing alternative media have analyzed how they report the news (Müller & Freudenthaler, 2022; Nygaard, 2019), their relationship to mainstream media (Figenschou & Ihlebæk, 2019; Holt et al., 2019; von Nordheim et al., 2019), or how they organize political mobilization (Rone, 2021). The present paper adds to this literature by exploring the drivers of right-wing immigration news over more than two decades.
 
-#### **_Explaining right-wing alternative media reporting on immigration_** 
+#### Explaining right-wing alternative media reporting on immigration
 
 Due to practical limits, journalists and editors must make selection decisions when evaluating what should be covered in the news. By reporting some aspects and neglecting others, newsmakers can create a reality that might not correspond to actual conditions (Lippmann, 1921). Which news gets selected depends on its estimated value and commercial aspects. According to _news value theory_, elements such as negativity and proximity influence an event’s newsworthiness (Jacobs et al., 2018; Vliegenthart & Boomgaarden, 2007). Events of negative nature or those that happen closer to oneself are, ceteris paribus, expected to attract more journalistic attention than neutral or positive events or events happening further away (Altheide, 1976, 2002). 
 
@@ -39,11 +39,11 @@ Group threat theory also helps explain which developments are deemed threatening
 
 In line with the assumption that threat plays a particularly strong role for right-wing alternative media, Nygaard (2019) qualitatively shows that Scandinavian right-wing alternative media often describe immigration as a “serious threat against the societal peace and order” (Nygaard, 2019, p. 13) and von Nordheim et al. (2019) demonstrate quantitatively that content related to economic and cultural threats that refugees allegedly pose to German society made up a significant share of immigration news in the _Junge Freiheit_ in 2015/16. In the following, I will discuss how threatrelated content is connected to real-world developments. 
 
-#### **_Real-world developments as drivers of immigration news_** 
+#### Real-world developments as drivers of immigration news
 
 The topics typically associated with immigration threat, i.e., demographic replacement, crime, terrorism, or economic competition, appear to be rooted in real-world conditions. As argued above, a threatening character should increase news value particularly for right-wing alternative media given their anti-immigration position. While, for example, the negative nature of terror attacks makes them newsworthy for mainstream media according to news values theory, Islamist attacks are particularly relevant for right-wing immigration news because it fits their ideology. I analyze three real-world indicators that are relevant according to group threat theory: actual immigration, crime, and terrorism. 
 
-#### **_Immigration_** 
+#### Immigration
 
 Immigrant group size is perhaps the most used indicator in research testing group threat theory (see Pottie-Sherman & Wilkes, 2017 for a meta-analysis on its correlation with immigration attitudes). If society is perceived as a zero-sum game, which is an argument regularly found among the farright, more immigrants imply fewer economic or cultural resources for natives. Put differently, immigration poses a threat to the majority, which, in turn, increases its news value.
 
@@ -55,15 +55,15 @@ Immigration numbers might not only increase the salience of the immigration issu
 
 **H1b:** Rising immigration rates increase threat-related topics within immigration news in right-wing alternative media. (Immigration-TopicsHypothesis) 
 
-#### **_Crime_** 
+#### Crime
 
-Crime is a recurring topic in media reporting on immigration. News about crime often describes ethnic minority perpetrators as more crime-prone and threatening (Harris & Gruenewald, 2019; Jacobs, 2017) and the focus on crime is even stronger for conservative newspapers (Lubbers et al., 1998). Research from the US suggests that racialized reporting on crime is associated with more concerns and a higher perception of Black people as violent (Dixon, 2008). Concerns about crime also correlate with negative views on immigration in Germany (Fitzgerald et al., 2012). Jacobs et al. (2018) report no effect of crime rates on crime reporting in immigration news in mainstream media. However, Jacobs et al. (2018) use total criminal offenses recorded by the police and do not further differentiate between types of perpetrators. While all crime is negative, crime with foreign suspects can most clearly be connected to immigration.<sup>1</sup> This, in turn, increases its value, particularly for immigration-critical right-wing alternative media. Thus, I expect that:
+Crime is a recurring topic in media reporting on immigration. News about crime often describes ethnic minority perpetrators as more crime-prone and threatening (Harris & Gruenewald, 2019; Jacobs, 2017) and the focus on crime is even stronger for conservative newspapers (Lubbers et al., 1998). Research from the US suggests that racialized reporting on crime is associated with more concerns and a higher perception of Black people as violent (Dixon, 2008). Concerns about crime also correlate with negative views on immigration in Germany (Fitzgerald et al., 2012). Jacobs et al. (2018) report no effect of crime rates on crime reporting in immigration news in mainstream media. However, Jacobs et al. (2018) use total criminal offenses recorded by the police and do not further differentiate between types of perpetrators. While all crime is negative, crime with foreign suspects can most clearly be connected to immigration.[^1] This, in turn, increases its value, particularly for immigration-critical right-wing alternative media. Thus, I expect that:
 
 **H2a:** Rising foreigner crime rates are associated with more articles on immigration in right-wing alternative media. (Crime-Salience-Hypothesis) 
 
 **H2b:** Rising foreigner crime rates increase the crime topic within immigration news in right-wing alternative media. (Crime-Topic-Hypothesis) 
 
-#### **_Terrorism_** 
+#### Terrorism
 
 Several terrorist attacks conducted in the name of political Islam have hit Europe, including Germany, in recent years (see Helbling & Meierrieks, 2020). The media sometimes connects these attacks to immigration (Galantino, 2020), with public speakers of the right being particularly likely to connect immigration and terrorism. For example, Hungarian Prime Minister Viktor Orbán stated in 2015 that “all the terrorists are basically migrants” (Kaminski, 2015). Chan et al. (2020) show that news about refugees was more related to fear when connected to terrorism. Jacobs et al. (2018) point to a positive but small effect of terrorism on the salience of terrorism in migration news in mainstream media. One reason for small effects is that undifferentiated measures of terrorism lump together very different attacks. Mixing different attacks is especially problematic when analyzing right-wing media because the effects of right-wing and Islamist terrorism can cancel each other out (cf. Jacobs & van Spanje, 2021). As Islamist attacks can most clearly be connected to immigration, the value of such attacks should be high for right-wing alternative media, as they have an anti-immigration disposition. Therefore, I expect: 
 
@@ -71,21 +71,17 @@ Several terrorist attacks conducted in the name of political Islam have hit Euro
 
 **H3b:** Islamist attacks increase the terrorism topic within immigration news in right-wing alternative media. (Terrorism-Topic-Hypothesis) 
 
-Another aspect that increases the value of news is the proximity of an event (Altheide, 1976; Vliegenthart & Boomgaarden, 2007). This implies that 
-
-> 1 Foreigners are not identical to immigrants, as the former are defined by citizenship and the latter by migration status. However, this conceptual difference usually plays a minor role in public perceptions. Similarly, refugees are not identical to immigrants and Europeans tend to view refugees more positively than immigrants (De Coninck, 2020), even though this was not always the case (Abdelaaty & Steele, 2022). 
-
-terrorist attacks that happen in the home country are particularly newsworthy, which is the final hypothesis: 
+Another aspect that increases the value of news is the proximity of an event (Altheide, 1976; Vliegenthart & Boomgaarden, 2007). This implies that terrorist attacks that happen in the home country are particularly newsworthy, which is the final hypothesis: 
 
 **H3c:** Domestic attacks have a greater impact than international attacks. (Domestic Attacks-Hypothesis) 
 
-#### **_Case selection_** 
+#### Case selection
 
-#### **_A brief history of immigration in postwar Germany_** 
+#### A brief history of immigration in postwar Germany
 
 Immigration to West Germany after the Second World War rose in the 1960s when the Federal Republic of Germany signed a contract with Turkey to receive so-called _Gastarbeiter_ (“guest workers”), which would fill temporary labor shortages but ultimately lead to long-term immigration (Ellermann, 2015). Until the 1990s, Germany’s national identity was rather exclusionary even though the country became increasingly diverse (Kurthen, 1995). In the investigated period of this study, immigration peaked in late 2015, when Germany received five times as many asylum applications as any other EU country (Burmann & Valeyatheepillay, 2017). During this time, media influence on concerns about immigration was especially strong (Vestergaard, 2020). Rage against Germany’s handling of the refugee inflows among the far-right further intensified after refugees were connected to the sexual assaults in Germany on New Year’s Eve in 2015/16 (Czymara & Schmidt-Catran, 2017, p. 737 f.; Schwemmer, 2021), which caused a rise in anti-refugee violence (Frey, 2020; Jäckle & König, 2018). After 2016, immigration to Germany ebbed again. Nevertheless, the Alternative für Deutschland (_AfD_), a right-wing party advocating for stricter immigration laws, became the third largest party in the 2017 federal election and has remained in the parliament since (Arzheimer, 2015; Mushaben, 2020). 
 
-#### **The** **_Junge Freiheit_** 
+### The Junge Freiheit
 
 Established in 1986, the _Junge Freiheit_ (JF) is Germany’s largest right-wing print outlet. With a circulation of over 30,000 sold copies each quarter (IVW, 2021), JF is the fifth-largest weekly newspaper in Germany. In fact, it is one of the very few examples of print media for which circulation numbers are increasing. Between 2008 and 2019, the circulation of paid copies almost doubled, rising from roughly 16,600 to over 31,000, as Figure 1 shows. At the height of the so-called Migration Crisis, the JF sold more than 43,500 copies. 
 
@@ -93,19 +89,19 @@ Ideologically, the JF is located between the conservative and the far-right, oft
 
 ![Figure 1](figures/Czymara_2024_Real-World-Developments-Predict-Immigration-News-in-Right-Wing-Media/figure-1.png)
 
-**Figure 1.** Circulation of _Junge Freiheit_ over time. Source: IVW (Data only available from 2008 onward) 
+**Figure 1.** Circulation of _Junge Freiheit_ over time.
 
-2007; Czymara & Bauer, 2023). It has been described as “one of the sharpest weapons in the arsenal of the New Right” in Germany (Braun et al., 2007, p. 17).<sup>2</sup> The JF often refers to itself as challenging the leftist mainstream in politics and media, which is reflected in its slogan “Wochenzeitung für Debatte” (“Weekly for Debate”). Albeit officially unaffiliated, the JF also has a strong connection with the AfD. _The Economist_ described the relationship between JF and AfD as overlapping “much as Fox News does with America’s Republicans” (The Economist, 2016). Its outreach, ideological position, and political influence make the JF a relevant case for studying right-wing news on immigration. 
+_Source:_ IVW (Data only available from 2008 onward)
 
-> 2 All translations by the author. 
+2007; Czymara & Bauer, 2023). It has been described as “one of the sharpest weapons in the arsenal of the New Right” in Germany (Braun et al., 2007, p. 17).[^2] The JF often refers to itself as challenging the leftist mainstream in politics and media, which is reflected in its slogan “Wochenzeitung für Debatte” (“Weekly for Debate”). Albeit officially unaffiliated, the JF also has a strong connection with the AfD. _The Economist_ described the relationship between JF and AfD as overlapping “much as Fox News does with America’s Republicans” (The Economist, 2016). Its outreach, ideological position, and political influence make the JF a relevant case for studying right-wing news on immigration. 
 
-### **Data & method** 
+## Data & method
 
-#### **_Identifying immigration news_** 
+#### Identifying immigration news
 
-I draw upon web-scraped data from the online archive of _Junge Freiheit_, which provides all articles published in its print edition from 1997 to the present. For the period between 1998 and 2018, for which data on the covariates were available, this resulted in almost 54,000 unique articles in total. To identify articles about immigration, I first used regular expressions to select articles that mention at least one keyword.<sup>3</sup> Manually evaluating this sample revealed that some articles were unrelated to immigration. To tackle this, I drew a random sample of 600 articles, which were manually coded by a student assistant. In the next step, I trained a Naive Bayes classifier using Benoit et al. (2021) to detect articles about immigration in the overall dataset. Using an unseen part of the hand-coded data for validation shows that the machine caught almost all relevant articles in the validation data (recall: 0.97) while selecting primarily relevant articles only (precision: 0.78).<sup>4</sup> Employing the trained model on the test data resulted in 5,695 positive predictions. Thus, about 10.6% of articles were predicted to be immigration news. 
+I draw upon web-scraped data from the online archive of _Junge Freiheit_, which provides all articles published in its print edition from 1997 to the present. For the period between 1998 and 2018, for which data on the covariates were available, this resulted in almost 54,000 unique articles in total. To identify articles about immigration, I first used regular expressions to select articles that mention at least one keyword.[^3] Manually evaluating this sample revealed that some articles were unrelated to immigration. To tackle this, I drew a random sample of 600 articles, which were manually coded by a student assistant. In the next step, I trained a Naive Bayes classifier using Benoit et al. (2021) to detect articles about immigration in the overall dataset. Using an unseen part of the hand-coded data for validation shows that the machine caught almost all relevant articles in the validation data (recall: 0.97) while selecting primarily relevant articles only (precision: 0.78).[^4] Employing the trained model on the test data resulted in 5,695 positive predictions. Thus, about 10.6% of articles were predicted to be immigration news. 
 
-#### **_Real-world indicators_** 
+#### Real-world indicators
 
 _Immigration_ is measured by the number of immigrants to Germany with non-EU citizenship (Eurostat’s table _migr_imm1ctz_). Further disaggregating citizenship by country, unfortunately, is not possible, because such data is not available for the period before 2008. 
 
@@ -113,11 +109,7 @@ To measure _Crime_, I draw upon the Police Crime Statistics of Germany provided 
 
 For _Terrorism_, I draw upon data from the Fondation pour l’innovation politique (Fondapol), which collects information on Islamist attacks throughout the world (see Fondapol, 2021: 10f. for their definitions of terrorism and Islamism). To select the most relevant events, I focus on attacks that had at least one casualty and happened in either Western 
 
-> 3 The regular expression is _”migran*t|fl(u|ü)cht|asyl|(ein|zu)wander|ausländer|integration| aufenthaltsgenehmigung|einbürgerung.”_ 
-
-> 4 These scores are similar but somewhat exceed von Nordheim et al. (2019), who use a search string-based approach to identify articles on the Migration Crisis in the JF. Alternatively, I also trained a support vector machine, which performed a little better regarding precision (0.82) but worse regarding recall (0.84). 
-
-**Table 1.** Descriptive statistics <u>(</u> _n_ = 53,818). 
+**Table 1.** Descriptive statistics ( _n_ = 53,818).
 
 ||Mean|Std. dev.|Min|Max|
 |---|---|---|---|---|
@@ -131,51 +123,49 @@ For _Terrorism_, I draw upon data from the Fondation pour l’innovation politiq
 
 Europe or the US. Given the weekly nature of the JF publications, I created a binary variable with the value 1 for the two weeks following at least one attack and 0 if no attack happened in the two weeks before. To test H3c, I also generated a version of this variable that captures only attacks in Germany. 
 
-For the regression models, I rescaled immigration and crime rates to range from 0 to 1 to ensure the comparability of coefficients. Table 1 shows descriptive [statistics of all variables and Figure A1 in the supplemental materials plots](https://doi.org/10.1080/15205436.2023.2240307) the correlations between these variables. 
+For the regression models, I rescaled immigration and crime rates to range from 0 to 1 to ensure the comparability of coefficients. Table 1 shows descriptive statistics of all variables and Figure A1 in the supplemental materials plots the correlations between these variables. 
 
-#### **_Method_** 
+#### Method
 
 To test the influence of real-world indicators on the overall _salience_ of immigration in the news, I run a set of models that regress the binary outcome (1: article is about immigration vs. 0: article is not about immigration) on each real-world indicator based on the whole corpus (_N_ = 53,818 articles). To account for the potential clustering of articles published in the same issue, I employ hierarchical linear probability models that estimate a random intercept on the issue (i.e.: week) level using Bates et al. (2015). All models control a yearly trend. The results are stable to other modeling choices, as I report in more detail below. 
 
 For my second aim, I analyze whether real-world indicators change the _composition_ of immigration news. To answer this question, I draw upon the subset of articles that are about immigration, i.e. the ones with the value 1 in the outcome of the previous analysis (_N_ = 5,695). To decompose immigration news into its thematic subcomponents, I use Structural Topic Modelling (STM) (Roberts et al., 2019), an unsupervised machine-learning method that identifies word clusters that often represent latent themes (_topics_). STM yields, first, the probability for each term in each topic and, second, the probability of each topic in each article. Each topic consists of all terms, terms, with varying probabilities, and each article consists of all topics, topics, with varying probabilities. I run models that estimate 30 topics in total. Appendix A documents this decision. After identifying relevant topics, I run a set of models that regress the probability of each topic on each real-world indicator (see the estimateEffect() function of Roberts et al. (2019) for more details).
 
-### **Results** 
+## Results
 
-#### **_Descriptive overview_** 
+#### Descriptive overview
 
 Plotting articles over time in Figure 2 (black line) shows that immigrationrelated content has increased in the past 20 years. In 1998, the first year of the analyzed period, the average number of weekly articles on immigration issues was merely 2.37. During the peak of the refugee debate in 2016, this number increased more than sixfold to 15.1. After 2016, there is a downward tendency, but attention remains at significantly higher levels 
 
 ![Figure 2](figures/Czymara_2024_Real-World-Developments-Predict-Immigration-News-in-Right-Wing-Media/figure-2.png)
 
-**Figure 2.** Development of immigration news in _Junge Freiheit_, actual immigration numbers, foreigner crime rates, and terror attacks. LOESS for rescaled variables for readability. Grey vertical lines are Jihadist attacks in Western countries, black vertical lines are attacks in Germany. 
+**Figure 2.** Development of immigration news in _Junge Freiheit_, actual immigration numbers, foreigner crime rates, and terror attacks. LOESS for rescaled variables for readability. Grey vertical lines are Jihadist attacks in Western countries, black vertical lines are attacks in Germany.
 
 compared with the period before 2015. In 2019, there were still roughly 10 articles on immigration in an average week, while the overall output of the JF remained largely stable. 
 
 The importance of immigration in right-wing media has increased over time, which mirrors prior research on far-right parties (Abou-Chadi et al., 2021) and voters (de Vries et al., 2013). The Migration Crisis seems to have worked as a catalyst in this respect. Figure 2 reveals that real-world immigration (blue line) and foreigner crime (red line) seem to follow similar trends. To test these relationships more thoroughly, I turn to the regression models. 
 
-#### **_The relationship between issue salience and real-world indicators_** 
+#### The relationship between issue salience and real-world indicators
 
 All four predictors are positively associated with the overall issue salience of immigration (_p <_ .01 in all cases). Figure 3 shows the coefficients of the four hierarchical linear probability models (full models shown in Table A1 in the 
 
 ![Figure 3](figures/Czymara_2024_Real-World-Developments-Predict-Immigration-News-in-Right-Wing-Media/figure-3.png)
 
-**Figure 3.** Predictors of immigration news. 
+**Figure 3.** Predictors of immigration news.
 
-appendix). All effect sizes are comparable as the continuous variables were standardized. The relationship is strongest for the foreigner crime rate, where moving from the minimum value to the maximum implies a 15% point increase in the probability that an article is about immigration, 95% CI [.14, .17]. With an estimated effect of 13 percentage points, the effect is similar in size but slightly weaker for immigration rates, 95% CI [.11, .14]. These associations are sizable and resemble roughly half a standard deviation of the outcome _(SD_ = 0.31).<sup>5</sup> 
+appendix). All effect sizes are comparable as the continuous variables were standardized. The relationship is strongest for the foreigner crime rate, where moving from the minimum value to the maximum implies a 15% point increase in the probability that an article is about immigration, 95% CI [.14, .17]. With an estimated effect of 13 percentage points, the effect is similar in size but slightly weaker for immigration rates, 95% CI [.11, .14]. These associations are sizable and resemble roughly half a standard deviation of the outcome _(SD_ = 0.31).[^5] 
 
 Articles that are published two weeks after an Islamist terror attack in the West have a four points higher probability of addressing immigration compared to those that are not published after an attack. While this effect is statistically significant, it is not very large. In comparison, the effect doubles when such an attack happened in Germany. Due to the limited number of attacks, however, the effect of attacks in Germany is estimated with high statistical uncertainty, 95% CI [.02, .14]. 
 
 H1a, H2a, and H3a stated that actual immigration numbers, foreigner crime, and terror attacks, respectively, predict higher salience of immigration in the news. The results support these expectations. The correlations are substantial and, interestingly, immigration and foreigner crime rates outperform terror attacks in these models. H3c argued that domestic attacks have a greater impact than international ones. The data also confirms this, as the estimated effect for domestic attacks is roughly twice as strong as the effect for attacks in the West in general. A likelihood ratio test confirms the statistical difference between both models at _p_ < .0001. 
 
-These results are stable to numerous modeling choices. In the [supplemental materials, I present hierarchical logistic instead of linear](https://doi.org/10.1080/15205436.2023.2240307) probability models (Table A2), models that allow the effect of the respective predictor to vary across issues (i.e. include a random slope) (Table A3), models without a time trend (Table A4), models that control for the exceptional years 2015/16 (Table A5), or that drop 2015/16 altogether (Table A6). All conclusions above hold. 
+These results are stable to numerous modeling choices. In the supplemental materials, I present hierarchical logistic instead of linear probability models (Table A2), models that allow the effect of the respective predictor to vary across issues (i.e. include a random slope) (Table A3), models without a time trend (Table A4), models that control for the exceptional years 2015/16 (Table A5), or that drop 2015/16 altogether (Table A6). All conclusions above hold. 
 
-#### **_Discursive shifts in immigration news and real-world indicators_** 
+#### Discursive shifts in immigration news and real-world indicators
 
 After establishing that the real-world indicators correlate with overall issue salience, I turn to the topic models to examine whether they also influence the composition of articles within the immigration discourse. I coded the topics based on their most probable terms as well as articles. Table 2 shows 
 
-> 5 These estimates are based on separate models for each predictor since my interest lies in the total relationship between each predictor and issue salience and one should generally refrain from substantively interpreting multiple coefficients of the same model (cf. Westreich & Greenland, 2013). 
-
-#### **Table 2.** Topics. 
+**Table 2.** Topics.
 
 |||_Immi_|_gration topics_||||
 |---|---|---|---|---|---|---|
@@ -197,15 +187,13 @@ After establishing that the real-world indicators correlate with overall issue s
 |afghanistan|officer|racism|christ|nation|roma|tax|
 |authorities|man|arab|christian|history|social assistance|private|
 
-_Note_: The table shows the most likely English translations of the stemmed German terms (duplicates are not duplicates in the German original, see Table A7 in the appendix). 
+_Note:_ The table shows the most likely English translations of the stemmed German terms (duplicates are not duplicates in the German original, see Table A7 in the appendix).
 
-the relevant topics and their most probable terms. Six topics directly relate to immigration (_German immigration policy, EU immigration policy, Integration/citizenship, Asylum, Illegal immigration, Demography_), two correspond to cultural (_Religion, National identity_), and two to economic (_Economy, Welfare state_) issues, and one is _Ethnic violence_. Moreover, there is also one topic particularly addressing _Terrorism_ and a _Crime_ topic.<sup>6</sup> Figure 4 plots the coefficients of the models that regress the articles’ probabilities for each topic on actual immigration. The two topics most 
+the relevant topics and their most probable terms. Six topics directly relate to immigration (_German immigration policy, EU immigration policy, Integration/citizenship, Asylum, Illegal immigration, Demography_), two correspond to cultural (_Religion, National identity_), and two to economic (_Economy, Welfare state_) issues, and one is _Ethnic violence_. Moreover, there is also one topic particularly addressing _Terrorism_ and a _Crime_ topic.[^6] Figure 4 plots the coefficients of the models that regress the articles’ probabilities for each topic on actual immigration. The two topics most 
 
 ![Figure 4](figures/Czymara_2024_Real-World-Developments-Predict-Immigration-News-in-Right-Wing-Media/figure-4.png)
 
-**Figure 4.** Topic probabilities and immigration. 
-
-> 6 Note that not all 30 topics are theoretically relevant, including for example content related to certain countries. Finding irrelevant topics is common when applying topic modeling to journalistic texts (Jacobi et al., 2016, p. 11) and is to be expected, as news articles most often cover more than one topic (Grimmer & Stewart, 2013, p. 272). The full set of topics is available in Table A7 in the appendix. I refrain from labeling the other topics in Table A7 to avoid imposing structure on unclear topics. 
+**Figure 4.** Topic probabilities and immigration.
 
 strongly correlating with real-world immigration are _Asylum_ and _German immigration policy_. Comparing times of lowest immigration with those of highest immigration roughly equals a 5.7-point increase in the probability that an article covers the _Asylum_ topic and a 4.6-point increase that it includes the _German immigration policy_ topic (both _p_ < .001). _Illegal immigration_ is weaker but still positively associated with immigration (_p_ = .003). The other topics are either negligibly or negatively correlated with immigration. For example, the JF appeared to write less about culture (_National identity_, _Religion_), security (_Crime_, _Ethnic violence_), or economy (_Economy_, _Welfare state_) when immigration numbers are high. Note, however, that this is a relative decrease vis-à-vis all other content. Still, this implies that the JF did not react to immigration by turning to cultural, economic, or security topics, which are the classical domains in the group threat literature. H1b stated that right-wing media reporting includes more threatrelated topics when immigration is high. The evidence is somewhat ambiguous: On the one hand, topics related to cultural, economic, or security threats are not more present when immigration is high. On the other hand, immigration increases the salience of several topics that deal with deporting immigrants and closing borders. 
 
@@ -217,9 +205,9 @@ Finally, reporting on terrorism is more present in immigration news after an att
 
 ![Figure 5](figures/Czymara_2024_Real-World-Developments-Predict-Immigration-News-in-Right-Wing-Media/figure-5.png)
 
-**Figure 5.** Crime and terrorism models. 
+**Figure 5.** Crime and terrorism models.
 
-### **Conclusion** 
+## Conclusion
 
 With the politicization of the immigration issue, the far-right has gained momentum in recent years (Hutter & Kriesi, 2021). Alternative media play a key role in shaping right-wing discourses (Figenschou & Ihlebæk, 2019; Holt et al., 2019; Rone, 2021). While existing research has focused on the way right-wing alternative media report immigration news (Müller & Freudenthaler, 2022; Nygaard, 2019), compared them to mainstream media (Figenschou & Ihlebæk, 2019; Holt et al., 2019; von Nordheim et al., 2019), and examined their mobilization strategies (Rone, 2021), the present paper extends this literature by looking at the patterns of immigration news and their relationship with real-world developments. Right-wing alternative media is most likely to report developments that are understood as threatening the ethnic majority (Quillian, 1995; Semyonov et al., 2006) because such media should see these developments as particularly newsworthy (Altheide, 2002) due to its anti-immigration ideology (Nygaard, 2019; von Nordheim et al., 2019).
 
@@ -231,27 +219,27 @@ These findings have implications for future research on real-world developments 
 
 While the _Junge Freiheit_ is a relevant case to study, it is hard to assess how well it represents conservative or right-wing media in general or across different political contexts. Thus, the generalizability to other right-wing alternative media remains an open question. Future research could take a comparative perspective and analyze differences across countries with different histories or political systems. Analyzing news valence or stance could also be a promising endeavor. The most probable terms of many topics suggest a negative framing (e.g., illegal, violent, uncontrolled), but future research may want to quantify tone or emotion. Finally, the number of articles about immigration roughly resembles the trend in circulation, with both correlating with 0.65. However, whether addressing immigration topics _causes_ a rise in sales remains speculation due to the observational nature of this study. Future research might address this question using a natural experimental design. 
 
-### **Acknowledgments** 
+## Acknowledgements
 
 I presented this paper at the 72nd Annual International Communication Association Conference, the European Consortium for Sociological Research Annual Conference 2022, and the European Consortium for Political Research General Conference 2022. I thank all discussants there as well as Laura Jacobs for helpful comments and feedback on a previous version of the paper, Leo Bauer for writing the scraper, and Jannik Track for annotating the training data. 
 
-### **Disclosure statement** 
+## Conflict of interest
 
 No potential conflict of interest was reported by the author(s). 
 
-### **Data availability statement** 
+## Data availability
 
 Data cannot be shared publicly because of Germany’s copyright law, which allows scraping of openly available data for scientific purposes but not sharing copyprotected material. Interested researchers can download the data from [https://jf-archiv.de/](https://jf-archiv.de/) using the following scraper: [https://github.com/leo-bauer/junge-freiheit-scraper](https://github.com/leo-bauer/junge-freiheit-scraper). The author had no special access privileges others would not have. 
 
-### **Open scholarship** 
+## Open scholarship
 
 This article has earned the Center for Open Science badge for Open Materials. The materials are openly accessible at https://doi.org/10.17605/OSF.IO/BWH78 
 
-### **Notes on contributor** 
+## About the author
 
 **_Christian S. Czymara_** is a postdoc at the Department of Sociology and Anthropology, Tel Aviv University, and the Department of Sociology with Focus on Quantitative Methods for Social Research, Goethe University Frankfurt. His research focuses on immigration, media, political communication, and public opinion and has been published in journals such as _Social Forces_, _European Sociological Review, Journal of Ethnic and Migration Studies_, and _Communications_. 
 
-### **References** 
+## References
 
 - Abdelaaty, L., & Steele, L. G. (2022). Explaining attitudes toward refugees and immigrants in Europe. _Political Studies_, _70_ (1), 110–130. [https://doi.org/10.1177/0032321720950217](https://doi.org/10.1177/0032321720950217) 
 
@@ -400,3 +388,15 @@ This article has earned the Center for Open Science badge for Open Materials. Th
 - von Nordheim, G., Müller, H., & Scheppe, M. (2019). Young, free and biased: A comparison of mainstream and right-wing media coverage of the 201516 refugee crisis in German newspapers. _Journal of Alternative and Community Media_, _4_ (1), 38–56. https://doi.org/10.1386/joacm_00042_1 
 
 - Westreich, D., & Greenland, S. (2013). The table 2 fallacy: Presenting and interpreting confounder and modifier coefficients. _American Journal of Epidemiology_, _177_ (4), 292–298. https://doi.org/10.1093/aje/kws412
+
+[^1]: Foreigners are not identical to immigrants, as the former are defined by citizenship and the latter by migration status. However, this conceptual difference usually plays a minor role in public perceptions. Similarly, refugees are not identical to immigrants and Europeans tend to view refugees more positively than immigrants (De Coninck, 2020), even though this was not always the case (Abdelaaty & Steele, 2022).
+
+[^2]: All translations by the author.
+
+[^3]: The regular expression is _”migran*t|fl(u|ü)cht|asyl|(ein|zu)wander|ausländer|integration| aufenthaltsgenehmigung|einbürgerung.”_
+
+[^4]: These scores are similar but somewhat exceed von Nordheim et al. (2019), who use a search string-based approach to identify articles on the Migration Crisis in the JF. Alternatively, I also trained a support vector machine, which performed a little better regarding precision (0.82) but worse regarding recall (0.84).
+
+[^5]: These estimates are based on separate models for each predictor since my interest lies in the total relationship between each predictor and issue salience and one should generally refrain from substantively interpreting multiple coefficients of the same model (cf. Westreich & Greenland, 2013).
+
+[^6]: Note that not all 30 topics are theoretically relevant, including for example content related to certain countries. Finding irrelevant topics is common when applying topic modeling to journalistic texts (Jacobi et al., 2016, p. 11) and is to be expected, as news articles most often cover more than one topic (Grimmer & Stewart, 2013, p. 272). The full set of topics is available in Table A7 in the appendix. I refrain from labeling the other topics in Table A7 to avoid imposing structure on unclear topics.

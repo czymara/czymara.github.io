@@ -9,7 +9,6 @@ Czymara, C. S. & Bauer, L. (2025). *German Politics*, 34(1), 128–155.
 
 ---
 
-
 ## **Discursive Shifts in the German Right-Wing Newspaper** **_Junge Freiheit_ 1997–2019: A Computational Approach** 
 
 CHRISTIAN S. CZYMARA a and LEO BAUERb a Faculty of Social Sciences, Tel Aviv University, Tel Aviv, Israel; <sup>b</sup>Department of Government and Politics, University of Maryland, College Park, MD, USA
@@ -18,31 +17,31 @@ CHRISTIAN S. CZYMARA a and LEO BAUERb a Faculty of Social Sciences, Tel Aviv Uni
 
 Right-wing media are pivotal for the success of the political right. We investigate the discursive trends in roughly 57,000 articles published in Germany’s biggest far-right weekly newspaper, _Junge Freiheit_ (_JF_), between 1997 and 2019. During this period, _JF_ expanded steadily in terms of both circulation and output. Quantitative content analyses reveal that, firstly, _JF_ shows clear partisanship: although officially independent, _JF_ has already covered the relatively new right-wing party _Alternative für Deutschland_ more than all other parties combined. Secondly, _JF_ tends to form its identity mostly through railing against the perceived dominance of liberalism in politics and society, although attention to these aspects has decreased in recent years. At the same time, whitewashing Germany’s past has been a rather stable theme. Lastly, the _JF_ clearly casts immigrants, refugees, and Muslims as a threat to Germany. However, this aspect has mainly become prominent in recent years, and the refugee inflows of 2015/16 worked as a catalyst that boosted attention on related topics. We discuss implications for scholarship on right-wing media in general, and Germany in particular. 
 
-#### **Introduction** 
+## Introduction
 
 Over the last 20 years, the political right has gained political and discursive power in Germany (Arzheimer 2019; Salzborn 2016) and other European democracies (Mudde 2019). In Germany, this includes the establishment and electoral success of the right-wing party Alternative for Germany (AfD) (Arzheimer and Berning 2019) and the formation of the PEGIDA movement. While the former became the second strongest party in local elections in Saxony in 2017, the latter organised weekly demonstrations against Islam, refugees and immigration, attracting up to 25,000 participants during its peak (Schwemmer 2021). Right-wing media play a crucial role in this development (Figenschou and Ihlebæk 2019; Rone 2021). The weekly newspaper _Junge Freiheit_ (_JF_) is an important part of the media environment of the political right in Germany (Braun and Vogt 2007; Salzborn 2016) and has become the country’s sixth-largest weekly newspaper overall (IVW 2021). In this study, we analyse the content that _JF_ communicates to its audience and how the newspaper adapted its content while significantly increasing its readership. To this end, we investigate trends in _all_ content published in _JF_’s printed edition between 1997 and 2019. We use algorithm-based topic modelling on a rich, web-scraped dataset consisting of roughly 57,000 unique articles. We focus on three aspects that we consider particularly relevant in the context of the far-right in Germany: (i) reporting on party politics, (ii) the references to nationalistic topics, and (iii) the perceived cultural threat posed by minorities and immigrants. We quantify how much space the _JF_ devotes to each of these aspects vis-à-vis all other content and analyse the trends in these topics over time. 
 
 Results show that the right-wing discourse has shifted in recent years. While the political left served as the main enemy in the late 1990s, _JF_ now focuses more on immigration and integration issues and propagates the AfD as its (unofficial) parliamentary representation. These findings are relevant to scholars of Germany’s far-right and the development of European far-right politics at large. The results on the representation of German party politics and national identity in _JF_ demonstrate the crucial role the AfD plays in right-wing media (and vice versa, see Bachl 2018), and the far-right’s self-conception in a decidedly German context. Our results pertaining to representations of ethnic threats are relevant for a broader scholarship on European far-right politics: as Germany has been only one country among several in receiving refugees, our findings on this issue are particularly relevant for the comparative study of reactions to these developments in right-wing media across the continent. 
 
-#### **The Weekly Newspaper Junge Freiheit** 
+## The Weekly Newspaper Junge Freiheit
 
-We focus on the weekly newspaper _Junge Freiheit_ as a representation of the so-called New Right in contemporary Germany. Salzborn (2016) characterises the New Right as pursuing the ‘intellectualization of right-wing extremism’ and ‘(right-wing) cultural hegemony’ (38), and _JF_ itself as ‘the flagship of the New Right [and] a leading right-wing media outlet’ in Germany (46). Similarly, Braun, Geisler, and Gerster (2007) describe the _JF_ as ‘one of the sharpest weapons in the arsenal of the New Right’ (17).<sup>1</sup> Based on a comparison of several German right-wing outlets, Müller and Freudenthaler (2022) find that _JF_ belongs to the group of ‘core right-wing populist’ outlets, which are characterised by the prominence of topics relating to right-wing ideology and populism. Similarly, Klawier, Prochazka, and Schweiger (2022) and von Nordheim, Müller, and Scheppe (2019) show that _JF_ has a distinct negative style of reporting on topics such as immigration or politics as compared to mainstream outlets. Czymara (2023) shows that these topics are featured more prominently during times of high immigration or after Jihadist terror attacks. As such, the newspaper can be understood as a hyperpartisan media outlet in line with Rae (2021), serving a broad right-wing conservative clientele. Yet, _JF_ has an appearance similar to conventional mainstream media outlets (Heft et al. 2020), indicating its goal is to target both far-right and more moderate conservative readers.
+We focus on the weekly newspaper _Junge Freiheit_ as a representation of the so-called New Right in contemporary Germany. Salzborn (2016) characterises the New Right as pursuing the ‘intellectualization of right-wing extremism’ and ‘(right-wing) cultural hegemony’ (38), and _JF_ itself as ‘the flagship of the New Right [and] a leading right-wing media outlet’ in Germany (46). Similarly, Braun, Geisler, and Gerster (2007) describe the _JF_ as ‘one of the sharpest weapons in the arsenal of the New Right’ (17).[^1] Based on a comparison of several German right-wing outlets, Müller and Freudenthaler (2022) find that _JF_ belongs to the group of ‘core right-wing populist’ outlets, which are characterised by the prominence of topics relating to right-wing ideology and populism. Similarly, Klawier, Prochazka, and Schweiger (2022) and von Nordheim, Müller, and Scheppe (2019) show that _JF_ has a distinct negative style of reporting on topics such as immigration or politics as compared to mainstream outlets. Czymara (2023) shows that these topics are featured more prominently during times of high immigration or after Jihadist terror attacks. As such, the newspaper can be understood as a hyperpartisan media outlet in line with Rae (2021), serving a broad right-wing conservative clientele. Yet, _JF_ has an appearance similar to conventional mainstream media outlets (Heft et al. 2020), indicating its goal is to target both far-right and more moderate conservative readers.
 
 Current editor-in-chief Dieter Stein launched _JF_ as a student newspaper in 1986, publishing it first at irregular intervals and then monthly, while expanding its readership gradually by establishing _JF_ reading groups for conservative university students (Kohrs 2016). The paper always catered to a far-right, conservative, and educated readership, embracing debates and opinions that crossed from the conservative centre-right CDU party spectrum into rightwing extremist territory (Weiß 2017, 20). The paper’s agnosticism towards party lines proved to be a successful strategy and was only abandoned when the AfD gained popularity. In the mid-1990s, the paper made the transition to a full-fledged weekly newspaper. As the paper increased its readership, it stood at the centre of several controversies in the early 2000s, which cantered on its exclusion from book fairs and freezing of its bank accounts due to its ideological leanings. However, these events only increased its visibility (Der Tagesspiegel 2006) and furthered its self-conception as a challenger of ‘liberal-mainstream’ media (Braun, Geisler, and Gerster 2007, 22). 
 
 _JF_ is the largest right-wing print outlet in Germany, and the fifth largest weekly newspaper in Germany overall, with a circulation of over 30,000 copies sold each quarter (IVW 2021). In contrast to most established print publications, which have witnessed a steady decline in circulation, _JF_ has achieved the opposite. Figure 1 shows that the circulation of paid copies more than doubled between 2008 and 2019, rising from roughly 16,600 to over 31,000. There was a peak during the first quarter of 2016, when _JF_ sold more than 43,500 copies. This roughly corresponds to the time during which the immigration of refugees to Germany and Europe was dominating public debates (Greussing and Boomgaarden 2017). 
 
-#### **Theory** 
+## Theory
 
 We are interested in three domains that are particularly relevant in the context of the New Right in Germany. First, we will investigate the prominence of German parties in the reporting of the _JF_ and how the _JF_ reacted to the establishment of Germany’s first successful right-wing party, the 
 
 ![Figure 1](figures/Czymara_2025_Discursive-Shifts-in-the-German-Right-Wing-Newspaper-Junge-Freiheit/figure-1.png)
 
-**Figure 1.** Circulation of _JF_ over time. 
+**Figure 1.** Circulation of _JF_ over time.
 
 AfD. Second, Salzborn (2016) describes the _JF_ as having been ‘heavily responsible for spreading _völkisch_ nationalism within the public sphere’ (46), we are interested in topics relating to issues around nationalism and national identity. Third, given the increased importance of immigration and integration issues for the political right (Abou-Chadi, Cohen, and Wagner 2021), especially since the refugee inflows of 2015/16 (Gessler and Hunger 2021), we analyse topics of ethnic and cultural threat and how these changed over time. 
 
-##### **_Party Politics_** 
+### Party Politics
 
 The centre-conservative Christian Democrats (CDU/CSU) have been the haven for the majority of German conservatives and have governed postwar Germany for 53 years of its 72-year existence. Before the ascent of the AfD, parties further to the right have at best enjoyed marginal success. These fringe parties have targeted far-right or outright fascist audiences: 
 
@@ -54,7 +53,7 @@ Since 2013, the AfD’s rise has led to new dynamics in the conservative spectru
 
 Our first research question relates to the coverage of German parties in general, and the AfD in particular. The AfD resonates with a broad segment of the far right and is the first successful right-wing party in postwar Germany. Thus, we expect that _JF_ features the AfD increasingly and prominently from its inception onward while coverage of other parties declines. 
 
-##### **_Nationalism_** 
+### Nationalism
 
 The nationalist discourse within the post-war German far right can be traced along the fault line between Neo-Fascists and various strands of right-wing conservatism, the latter of which can be subsumed under the label New Right. This cleavage can be traced back to the changing nature of rightwing conservatism in the 1980s, specifically a New Right distancing itself from a fascist Old Right (Minkenberg 1992). _JF_ clearly belongs to the New Right, both in its own and scholars’ view (Braun, Geisler, and Gerster 2007; Salzborn 2016), which is why the focus here is on right-wing conservative identity discourse. 
 
@@ -64,7 +63,7 @@ The New Right, having gained discursive influence throughout the late 1990s and 
 
 Our second research question concerns nationalism and Germany’s history. Based on existing qualitative research (Braun and Vogt 2007; Pechel 2007; Salzborn 2016), we expect discourse on nationalism and on the political left to feature prominently in _JF_, with a particular rise in coverage on national identity after the AfD’s inception, while historical topics mainly focus on aspects that allow for positive identification. 
 
-##### **_Cultural Threat_** 
+### Cultural Threat
 
 As a final aspect, we are interested in cultural threat. Fear of demographic replacement and threats to a country’s perceived ethnic and cultural homogeneity are among the key concerns of the far right (Abou-Chadi, Cohen, and Wagner 2021; Gessler and Hunger 2021). Accordingly, the New Right in Germany is often characterised by racist sentiments and rejection of immigration (Salzborn 2016). For example, Braun, Geisler, and Gerster (2007) argue that _JF_ tolerates foreigners as long as they remain foreign and abroad, but ‘as part of the German society, however, the foreign appears as a constant threat’ (27). Similarly, Klawier, Prochazka, and Schweiger (2022) show that _JF_ primarily frames immigration as threatening by focusing on aspects such as crime. 
 
@@ -72,35 +71,35 @@ The literature often explains out-group hostility with the perception that newco
 
 In recent years, the German right has increasingly politicised immigration (Hutter and Kriesi 2021) and arguments of the far right have diffused into the political mainstream (Abou-Chadi and Krause 2020). The climate among the far right became particularly hostile with the inflow of refugees to Europe in 2015 (Salzborn 2016; von Nordheim, Müller, and Scheppe 2019). At more than a million, the number of first-time asylum applications was five times as large in Germany as compared to other EU countries in 2015 and 2016 (Burmann and Valeyatheepillay 2017). The situation intensified after refugees were connected to the sexual assaults in Germany on New Year’s Eve in 2015/16, which were vividly discussed among the far-right in Germany (Czymara and Schmidt-Catran 2017, 737 f.) and caused a spike in antirefugee violence (Frey 2020). Moreover, statements in the media by antiimmigration politicians following Islamist terror attacks also increased the likelihood of violent attacks against refugees in Germany (Jäckle and König 2018). We thus expect that immigration-related topics were particularly prevalent during the refugee inflow in late 2015. Moreover, we expect that _JF_ increasingly focused on refugees and Muslim immigrants as a threat to German society. Based on the years 2015/16, von Nordheim, Müller, and Scheppe (2019) show that _JF_ tends to emphasise the distinctions between ‘Muslim immigrants’ and ‘Christian natives’, constructing ‘a grand “we” that is set against Muslim aliens who pose a threat to the Christian majority’ (von Nordheim, Müller, and Scheppe 2019, 50). As a final aim, we compare trends in the amount of reporting on Christianity (‘us’) and Islam (‘them’).
 
-#### **Data** 
+## Data
 
-_Junge Freiheit_ provides articles published in its print edition since March 1997 openly on its website.<sup>2</sup> We downloaded a comprehensive data set covering 24 years, with 50 to 51 issues per year. Our aim is to show what readers of _JF_ were exposed to during this period. Thus, we do not remove any content a priori except for duplicates and articles with missing date information. This allows us to examine how present a given topic is in the output of _JF_ in general, and should proxy the experience of a reader during this period. Our final dataset consists of 56,726 unique documents. 
+_Junge Freiheit_ provides articles published in its print edition since March 1997 openly on its website.[^2] We downloaded a comprehensive data set covering 24 years, with 50 to 51 issues per year. Our aim is to show what readers of _JF_ were exposed to during this period. Thus, we do not remove any content a priori except for duplicates and articles with missing date information. This allows us to examine how present a given topic is in the output of _JF_ in general, and should proxy the experience of a reader during this period. Our final dataset consists of 56,726 unique documents. 
 
 ![Figure 2](figures/Czymara_2025_Discursive-Shifts-in-the-German-Right-Wing-Newspaper-Junge-Freiheit/figure-2.png)
 
-**Figure 2.** Trend in published articles. 
+**Figure 2.** Trend in published articles.
 
 Figure 2 shows that the number of articles rose successively from the late 1990s to 2005. For the very beginning of our investigated period, this is partly due to the fact that not all articles were yet available in the archive. However, even when taking these missing articles into account, the upward trend in early years remains. From 2005 on, the number of weekly articles stabilises at about 57. As discussed above, _JF_ saw substantial circulation growth during this time (cf. Figure 1). 
 
-#### **Method** 
+## Method
 
-All pre-processing and analyses were conducted in _R_ .<sup>3</sup> We deleted stop words, terms occurring in more than 20 per cent or in less than one percent of all articles, and non-letter characters and stemmed terms using Benoit et al. (2018). We then employed structural topic modelling (STM) from Roberts, Stewart, and Tingley (2019) to identify the dominant topics in these articles. STM is an unsupervised machine-learning method that identifies dominant word clusters in the data without any restrictions apart from the number of topics (see below). It relies on the bag-of-words assumption that each term in a text contributes to its meaning independent of its position (Boumans and Trilling 2016). Topic here thus refers to words that typically cluster together and represent a latent theme. It is likely that most articles in _JF_ consist of various topics simultaneously, for example refugees, nationalism, and the economic consequences of immigration. Topic modelling is especially suited for the analysis of such texts (Grimmer and Stewart 2013, 272). By bridging quantitative and qualitative approaches, topic models can be particularly helpful for discourse analysis (Jacobs and Tschötschel 2019). 
+All pre-processing and analyses were conducted in _R_ .[^3] We deleted stop words, terms occurring in more than 20 per cent or in less than one percent of all articles, and non-letter characters and stemmed terms using Benoit et al. (2018). We then employed structural topic modelling (STM) from Roberts, Stewart, and Tingley (2019) to identify the dominant topics in these articles. STM is an unsupervised machine-learning method that identifies dominant word clusters in the data without any restrictions apart from the number of topics (see below). It relies on the bag-of-words assumption that each term in a text contributes to its meaning independent of its position (Boumans and Trilling 2016). Topic here thus refers to words that typically cluster together and represent a latent theme. It is likely that most articles in _JF_ consist of various topics simultaneously, for example refugees, nationalism, and the economic consequences of immigration. Topic modelling is especially suited for the analysis of such texts (Grimmer and Stewart 2013, 272). By bridging quantitative and qualitative approaches, topic models can be particularly helpful for discourse analysis (Jacobs and Tschötschel 2019). 
 
 In an iterative process, STM yields two probability distributions: first, the term probability for each topic and, second, the topic probability for each article. The first probability captures how likely a term is in a topic, theoretically ranging from zero (term certainly does not pertain to the topic) to one (term certainly pertains to the topic). The second probability includes the likelihood that a topic is part of an article based on the words used in the article. This probability also potentially ranges from zero (topic does not appear in the article at all) to one (article consists only of this topic). Each topic consists of all terms, but to varying probabilities, and each article consists of all topics, but with a varying probability. Moreover, the probabilities of all terms belonging to a topic sum up to one, as do the probabilities of all topics belonging to an article. This implies that, within an article, a higher probability of one topic means a lower probability of at least one other topic (Grimmer and Stewart 2013). 
 
 The main choice one has to make when running topic models is the number of topics the machine should identify. To make an informed, inductive choice, we ran models with different numbers of topics, ranging from 10 to 150 (Jacobs and Tschötschel 2019). We then calculated semantic coherence and exclusivity and plotted both against each other (see Figure A1 in the appendix). Semantic coherence refers to the co-occurrence of a topic’s most probable terms and ‘correlates well with human judgment of topic quality’ (Roberts, Stewart, and Tingley 2019, 11). As semantic coherence is generally high in case of few topics with many very common words, we examined it together with exclusivity, which captures whether a topic’s most probable terms are unlikely to co-occur with those of other topics (Roberts, Stewart, and Tingley 2019, 12). Maximising semantic coherence and exclusivity simultaneously pointed toward a model with either 40 or 50 topics. While the model with 40 topics would be more parsimonious, we compared different models and chose the model with 50 topics because it allowed for the distinguishing of theoretically relevant topics (for example: Islam and immigration). We also checked models with more than 50 topics, but these did not lead to relevant new insights. Based on the final model, coherence and exclusivity are relatively high for all topics that are relevant for this study, as Figure A2 in the appendix displays (Table A1 in the appendix shows information for all topics). We allowed the topic probabilities to vary over time by including the publication date as a smooth term into the function (Roberts, Stewart, and Tingley 2019).
 
-We assigned names for each topic based on its most probable terms and articles, i.e. articles that mostly consisted of this topic. Both authors then decided together on the meaning of the topic and chose a name that represents this meaning. As is usual with journalistic texts (Jacobi, Van Atteveldt, and Welbers 2016, 11), we find some irrelevant topics, such as book, music, and movie reviews, or re-occurring op-eds or interview series.<sup>4</sup> While discussing all topics is clearly beyond the scope of a single paper, we will focus on topics that relate to the three domains of party politics, nationalism, and cultural threat. In order to estimate their overall salience and changes therein, however, it is necessary to include all other content in our statistical models as well. 
+We assigned names for each topic based on its most probable terms and articles, i.e. articles that mostly consisted of this topic. Both authors then decided together on the meaning of the topic and chose a name that represents this meaning. As is usual with journalistic texts (Jacobi, Van Atteveldt, and Welbers 2016, 11), we find some irrelevant topics, such as book, music, and movie reviews, or re-occurring op-eds or interview series.[^4] While discussing all topics is clearly beyond the scope of a single paper, we will focus on topics that relate to the three domains of party politics, nationalism, and cultural threat. In order to estimate their overall salience and changes therein, however, it is necessary to include all other content in our statistical models as well. 
 
-#### **Results** 
+## Results
 
-##### **_Overview of the Content of Junge Freiheit_** 
+### Overview of the Content of Junge Freiheit
 
 We identify four topics related to political parties, six related to nationalism, and four related to cultural threat. We will discuss these topics in depth below. The party and the nationalism topics each make up about 10 per cent of the overall content of the _JF_, the cultural threat topics together amount to five percent of all content. Somewhat surprisingly, cultural threat is thus not a highly prevalent theme averaged over the whole time span. Figure A3 in the appendix shows the average topic probabilities for all 50 topics. Of all relevant topics of this study, the biggest ones are those relating to parties and one on Ideology (see below). In sum, the topics of this paper resemble roughly a quarter of the overall print output of the _JF_. Figure A4 in the annex shows how the topics connect to each other.
 
-##### **_Party Politics_** 
+### Party Politics
 
-The first set of topics relates to politics and includes the conservative-centrist _CDU/CSU_, the other _major parties_ (Social Democrats, Greens, and Free Liberals), the right-wing _AfD_, and other minor _far-right parties_ (Republicans, NPD, Party for a Rule of Law Offensive). Table 1 gives an overview of the relative frequencies of these topics and their most probable terms and articles.<sup>5</sup> 
+The first set of topics relates to politics and includes the conservative-centrist _CDU/CSU_, the other _major parties_ (Social Democrats, Greens, and Free Liberals), the right-wing _AfD_, and other minor _far-right parties_ (Republicans, NPD, Party for a Rule of Law Offensive). Table 1 gives an overview of the relative frequencies of these topics and their most probable terms and articles.[^5] 
 
 Strikingly, the AfD is already the party the _JF_ writes about most, ranking as the 10th topic overall. This is particularly remarkable since the AfD has existed for only 6 years of the 24-year period of investigation. Accordingly, many articles of this topic deal with issues related to the establishment of the party (for example: Ahead of second party convention, AfD spokesman specifies party’s stance on Islam, 08 Nov 2013), important changes in its leadership, or in its ideological alignment (for example: The outcome of the ongoing dispute in the Executive Board will determine what role Bernd Lucke [Note: party founder] will play in the future (28 Nov 2014) or The dispute over the future leadership structure brings the euro critics to the brink of a split immediately before the party convention in Bremen (09 Jan 2015)). With a 2.8 per cent probability, the AfD’s prominence does not only surpass that of the CDU/CSU (2.1 per cent) but even that of all other major parties _combined_ (2.6 per cent). 
 
@@ -108,7 +107,7 @@ The dominance of the AfD is also evident in Figure 3, which plots the topic prop
 
 Looking at the time before 2013 (Figure A5 in the appendix) shows other far-right parties were more prominently discussed in the late 1990s but their presence in the _JF_ declined already in the early 2000s and has remained below 2 per cent since the establishment of the AfD. The CDU was not discussed more before the AfD was founded. Throughout the whole investigated period, the CDU topic fluctuates between roughly 2 to 2.5 per cent. Other major parties were more present in the _JF_ during the time of the government coalition between the Social Democrats and the Green Party 1998 to 2002 but then declined. Hence, it seems that, at least in the decade before the establishment of the AfD, the _JF_ does not seem to have been aligned with any right-wing or conservative party in particular. Rather it seemed to have spoken to right-wing voters without parliamentary representation. The _JF_ became unprecedently partisan with the establishment of the AfD and has remained like this since. 
 
-**Table 1.** Political <u>party topics.</u> 
+**Table 1.** Political party topics.
 
 ||CDU/CSU|Major parties|AfD|Far-right parties|
 |---|---|---|---|---|
@@ -131,13 +130,13 @@ Looking at the time before 2013 (Figure A5 in the appendix) shows other far-righ
 
 ![Figure 3](figures/Czymara_2025_Discursive-Shifts-in-the-German-Right-Wing-Newspaper-Junge-Freiheit/figure-3.png)
 
-**Figure 3.** Trend of political party topics. 
+**Figure 3.** Trend of political party topics.
 
-##### **_Nationalism_** 
+### Nationalism
 
 To examine _JF_’s reporting on nationalism and national identity, we look at six topics, two ideological (_national identity_ and _ideology_) and four historical (_Nazi Germany_, _German Empire, Nazi resistance_, and _GDR_ (German Democratic Republic, former East Germany)). This relatively strong focus on the national history is noticeable for a newspaper. These topics are shown in 
 
-##### **Table 2.** Nationalism topics. 
+**Table 2.** Nationalism topics.
 
 ||National identity|Ideology|GDR (German<br>Democratic Republic)|Nazi Germany|German Empire|Nazi resistance|
 |---|---|---|---|---|---|---|
@@ -165,11 +164,11 @@ The GDR topic, lastly, deals with the former German Democratic Republic and issu
 
 ![Figure 4](figures/Czymara_2025_Discursive-Shifts-in-the-German-Right-Wing-Newspaper-Junge-Freiheit/figure-4.png)
 
-**Figure 4.** Trends of nationalism-related topics. 
+**Figure 4.** Trends of nationalism-related topics.
 
 Figure 4 shows that the _national identity_ topic appears a bit more during the beginning of our period, but then stabilises at a lower level. This is not in line with our theoretical expectation that the national identity topic gains more prominence after the rise of the AfD. The _Ideology_ topic occurred more frequently during the late 1990s, but then decreased until 2004, when it rose again until 2009. Hence, right-wing debates about the political left are more frequent than discussions of national pride at all points, but also tend to rise and fall. Figure 4 also shows that the historical topics did not fluctuate much over time. At all points, _German Empire_ has the highest topic probability, followed by _Nazi Germany_, followed by _Nazi resistance_. The presence of the GDR topic decreased over time, although there is reversed trend at the end of our period. 
 
-##### **_Cultural Threat_** 
+### Cultural Threat
 
 We identify three topics that are related to the concept of cultural and ethnic threat: _Immigration_, _Middle East_, and _Islam_. Table 3 gives on overview of these topics, as well as the _Christianity_ topic, which we use as a reference for the _Islam_ topic. As expected, immigration is primarily covered in a threatening matter, for example by describing immigrants as illegal or criminals (The new crime statistics prove it: Many criminals came to Germany with the influx of refugees, 28 Apr 2017). In addition, the _JF_ mostly casts refugee applications as bogus, which is summarised by the title: Cheaters welcome (20 Aug 2019), which mocks the slogan ‘refugees welcome’. 
 
@@ -177,7 +176,7 @@ Averaged over the whole period, these four topics were not very present in the c
 
 As most refugees originate from Muslim-majority countries and many are Muslims themselves, _immigration_ was also frequently connected with _Islam_ (also see Figure A4 in the Appendix). Articles about _Islam_ are typically about Islamisation, political Islam, and religious fundamentalism, for example: Misunderstood tolerance: Germany is being Islamised, but politicians ignore the problems (16 Jun 2017) or A New Reconquista under reversed signs (08 Aug 2003). Further, the _Islam_ topic correlates with the _Middle East_ topic, which is where many recent refugees in Europe originate from. Interestingly though, the _Islam_ topic is not very present in _JF_ overall and only ranks 45th of all 50 topics. This is in contrast to our expectations. As Figure 5 shows, both the _Islam_ (lower left panel) and the _Middle East_ (upper right panel) topics follow similar trends as the _Immigration_ topic. Hence, the refugee inflow also gave rise to the _Islam_ and the _Middle East_ topics, with both peaking in early 2016. In contrast, the _Christianity_ topic, which correlates with _Islam_ but not strongly with _immigration_ or _Middle East_ (Figure A4 in the Appendix), actually decreased from about 2007 onward (lower right line in Figure 5). 
 
-##### **Table 3.** Cultural threat topics. 
+**Table 3.** Cultural threat topics.
 
 ||Immigration|Middle East|Islam|Christianity|
 |---|---|---|---|---|
@@ -197,9 +196,9 @@ As most refugees originate from Muslim-majority countries and many are Muslims t
 
 ![Figure 5](figures/Czymara_2025_Discursive-Shifts-in-the-German-Right-Wing-Newspaper-Junge-Freiheit/figure-5.png)
 
-**Figure 5.** Trends of cultural threat related topics. 
+**Figure 5.** Trends of cultural threat related topics.
 
-#### **Discussion and Conclusion** 
+## Discussion and Conclusion
 
 Our analysis of a rich dataset of roughly 57,000 unique articles published in the right-wing weekly newspaper _Junge Freiheit_ between 1997 and 2019 allows us to map the development of right-wing discourse in Germany in the last two decades. The results show that _JF_ expanded steadily over this period. While we quantify developments relative to _all_ other content, we focus on three domains in particular: party politics, nationalism, and cultural threat. 
 
@@ -219,35 +218,23 @@ Our aim was to show how right-wing media reporting in Germany has developed, bas
 
 In sum, our results show that, while apologetic content about Germany’s history occurs rather stable over time (Pechel 2007), other discourses ebb and flow. The amount of attention paid to the political left, which used to be pivotal for the New Right (Braun, Geisler, and Gerster 2007; Salzborn 2016), lost relevance according to our data. At the same time, the salience of topics related to cultural threat was boosted by the refugee inflow of 2015/16. Similarly, the establishment of the AfD had an enormous impact on _JF_. Given the growing circulation of _JF,_ this strategy seems to work in terms of increased outreach, and thus discursive power. 
 
-#### **Notes** 
-
-1. All translations by the authors. 
-
-2. The data do not include readers’ letters, event calendars, advertisements, or other documents that are not articles. Furthermore, note that not all articles from earlier years are available in the archive, so that we have access to the complete issues from 1999 on. However, only a few articles are missing from issues throughout 1997 and 1998 and we have no reason to assume those that are missing are systematic with respect to content. One should nevertheless keep this in mind when we discuss the beginning of our period of investigation. 
-
-3. Code is available at [https://doi.org/10.17605/OSF.IO/V9E36](https://doi.org/10.17605/OSF.IO/V9E36); the scraper is accessible at [https://github.com/leo-bauer/junge-freiheit-scraper](https://github.com/leo-bauer/junge-freiheit-scraper). 
-
-4. We did not delete this content because, first, our goal is to analyse shares and trends in the _overall_ content published in the _Junge Freiheit_ and deleting some parts a priori would disable us from doing so. Second, as topic models are mixed membership models, several of these texts are likely to not only contribute to, e.g. op-ed or review topics but also theoretically relevant topics such as _AfD_ or _Islam_. 
-
-5. Note that our approach does not count the citations of party representatives but rather how much of each article focuses on a party (i.e. the probability that a party topic is included in an article). 
-
-#### **Acknowledgments** 
+## Acknowledgements
 
 We presented this paper at the 7th International Conference on Computational Social Science IC2S2. We thank all discussants there as well as the anonymous reviewers for their helpful comments. 
 
-#### **DISCLOSURE STATEMENT** 
+## Conflict of interest
 
 No potential conflict of interest was reported by the author(s). 
 
-#### **SUPPLEMENTAL DATA AND RESEARCH MATERIALS** 
+## Supplementary material
 
-#### **ABOUT THE AUTHORS** 
+## About the authors
 
 **_Christian S. Czymara_** is a postdoctoral fellow at the Faculty of Social Sciences at Tel Aviv University. 
 
 **_Leo Bauer_** is a PhD student in the Department of Government and Politics at the University of Maryland, College Park. 
 
-#### **References** 
+## References
 
 - Abou-Chadi, Tarik. 2016. “Niche Party Success and Mainstream Party Policy Shifts - How Green and Radical Right Parties Differ in Their Impact.” _British Journal of Political Science_ 46 (2): 417–436. [https://doi.org/10.1017/S0007123414000155](https://doi.org/10.1017/S0007123414000155). 
 
@@ -379,4 +366,14 @@ No potential conflict of interest was reported by the author(s).
 
 - Weiß, Volker. 2017. _Die Autoritäre Revolte: Die Neue Rechte Und Der Untergang Des Abendlandes_. Stuttgart: Klett-Cotta. 
 
-- Wiliarty, Sarah Elise. 2018. “The State of the CDU.” _German Politics_ 27 (1): 113–118. [https://doi.org/10.1080/09644008.2018.1437906](https://doi.org/10.1080/09644008.2018.1437906). 
+- Wiliarty, Sarah Elise. 2018. “The State of the CDU.” _German Politics_ 27 (1): 113–118. [https://doi.org/10.1080/09644008.2018.1437906](https://doi.org/10.1080/09644008.2018.1437906).
+
+[^1]: All translations by the authors.
+
+[^2]: The data do not include readers’ letters, event calendars, advertisements, or other documents that are not articles. Furthermore, note that not all articles from earlier years are available in the archive, so that we have access to the complete issues from 1999 on. However, only a few articles are missing from issues throughout 1997 and 1998 and we have no reason to assume those that are missing are systematic with respect to content. One should nevertheless keep this in mind when we discuss the beginning of our period of investigation.
+
+[^3]: Code is available at [https://doi.org/10.17605/OSF.IO/V9E36](https://doi.org/10.17605/OSF.IO/V9E36); the scraper is accessible at [https://github.com/leo-bauer/junge-freiheit-scraper](https://github.com/leo-bauer/junge-freiheit-scraper).
+
+[^4]: We did not delete this content because, first, our goal is to analyse shares and trends in the _overall_ content published in the _Junge Freiheit_ and deleting some parts a priori would disable us from doing so. Second, as topic models are mixed membership models, several of these texts are likely to not only contribute to, e.g. op-ed or review topics but also theoretically relevant topics such as _AfD_ or _Islam_.
+
+[^5]: Note that our approach does not count the citations of party representatives but rather how much of each article focuses on a party (i.e. the probability that a party topic is included in an article).

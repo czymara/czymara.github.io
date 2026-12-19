@@ -9,7 +9,6 @@ May, A. C., & Czymara, C. S. (2024). *Nations and Nationalism*, 30, 90–109.
 
 ---
 
-
 ### ARTICLE 
 
 # Careless whisper: Political elite discourses activate national identities for far-right voting preferences 
@@ -42,7 +41,7 @@ Nations and Nationalism. 2024;30:90–109.
 
 90 [wileyonlinelibrary.com/journal/nana](http://wileyonlinelibrary.com/journal/nana) 
 
-## 1 | INTRODUCTION 
+## Introduction
 
 In the 2016 US election, Donald Trump put American nationalism and the threat of immigration at the top of his campaign agenda and succeeded. Specifically, the prominence of anti-immigration rhetoric supposedly activated a specific American national identity as an important driver of vote choice in this election (Bonikowski et al., 2021; Garand et al., 2020; Sides et al., 2019; Thompson, 2021). In the European context, similar arguments may be made regarding right-wing parties such as Rassemblement National (FR), Legal Nord (IT) or Alternative für Deutschland (DE), which argue for the (re-)nationalisation of politics in the face of increasing globalisation and migration flows. Picking up on this reasoning of latent national identities becoming behaviourally relevant through the discourses of the political elite, we test the activation hypothesis in the European context in a longitudinal comparative analysis. 
 
@@ -52,9 +51,9 @@ Public opinion on immigration correlates with the way political elites frame and
 
 We test whether exclusionary political elites increase the link between individual exclusionary national identity conceptions and far-right voting preferences based on comparative longitudinal data over more than 25 years. To this end, we analyse a rich dataset that harmonises various multi-national survey programmes compiled by the ONBound project (Bechert et al., 2020) and manifesto data from the Manifesto Project Dataset (Volkens et al., 2021b) from 1995 to 2020. Our analysis combines latent class analysis (LCA) on the individual level and within-country estimators on the national level. We show that, first, exclusionary national identity is widely prevalent in many European countries and correlates with far-right voting. Second, voters are more likely to choose far-right parties when political elites in general become more exclusionary. Third, we find that the effect of national identity is conditional on its prior activation through political elites: The within-country effect of anti-immigrant and pronational discourses on far-right voting preferences is particularly strong among those with an exclusionary national identity. Put differently, those with a narrow image of their national in-group are significantly more likely to vote for a far-right party if national political elites are more exclusionary. We conclude that otherwise latent national identities are activated through political elites across parties, which thereby leads to perhaps unintended negative consequences for social cohesion, political systems and society at large.
 
-## 2 | ARGUMENTS 
+## Arguments
 
-## 2.1 | National identity conceptions and far-right voting preferences 
+### National identity conceptions and far-right voting preferences
 
 Far-right parties are usually characterised by nativism and authoritarianism (cf. Mudde, 2007; Rooduijn et al., 2019). We follow Golder (2016) and use the term ‘far right’ as umbrella term, including ‘radical’ and ‘extreme’ right-wing parties. Individual-level predictors of support for such parties include lower education, economic vulnerability and anti-immigrant views (cf. Arzheimer, 2009; cf. Stockemer et al., 2018). Especially anti-immigrant views are closely related to specific conceptions of nationhood. Yet, this important aspect of political identity has only been sparsely researched as one of the drivers of the success of far-right parties (Lubbers & Coenders, 2017). 
 
@@ -68,7 +67,7 @@ Taken together, we expect that voters with a narrower and thus more exclusionary
 
 Hypothesis 1. Those with an exclusionary national identity are more likely to vote for the far right. (National Identity Hypothesis) 
 
-## 2.2 | Political elite discourses and far-right voting 
+### Political elite discourses and far-right voting
 
 From a cross-national perspective, issues of national identity and immigration are often prominently discussed in European societies. Political elites are one of the key players in these national discourses around immigration-related issues. By providing information about ethnic minorities, political elites play a key role in shaping discourses (Flores, 2018). They inform the public about social and political circumstances, interpret and contextualise arguments, and can thus affect people's understanding of reality (Careja, 2015; Chong & Druckman, 2007). Following Czymara (2020), we define political elite discourses as ‘the sum of political elites' frames, arguments, and narratives’ and as a ‘contextual character, in the sense that they are a feature of a country at a certain time point’ (p. 1215). Voters are directly or indirectly exposed to political information, for example, through mass media consumption (Meltzer et al., 2020), social media (Bail et al., 2018), interpersonal communication (Schmitt-Beck, 2003) or other sources. In other words, information and arguments put forward in elite discourses constitute an information environment to which individuals in a given context are exposed. Thus, such an information environment can influence individual perceptions, attitudes and behaviour beyond direct consumption. This does not imply, however, that everyone is similarly receptive of such information. In fact, our core argument is that these discourses resonate more with those holding an exclusionary identity. 
 
@@ -78,7 +77,7 @@ Our contextual argument concerns a country's discursive climate overall. While s
 
 Hypothesis 2. Increasing exclusionary political elite discourses in a country are associated with a higher probability to vote for the far right. (Elite Discourse Hypothesis) 
 
-## 2.3 | The activation of identities through elite discourses 
+### The activation of identities through elite discourses
 
 So far, we have hypothesised that national identity and exclusionary elite discourses affect far-right voting independently. Yet, national identity is a rather stable feature of individuals (cf. Mader & Schoen, 2023) in modern democracies and is therefore likely to have a continuous impact on voting decisions of the far right. In contrast, far-right voting is less stable and has only recently increased. Findings from the US presidential election in 2016 specify the relationship further. Studies (Bonikowski et al., 2021; Garand et al., 2020; Mason et al., 2021; Thompson, 2021) suspect Donald Trump to have played a crucial role in activating a nationalist base through ‘intense immigration rhetoric’ (Garand et al., 2020, p. 15), meaning the congruence between specific long-held ideas in the population and his ideas, respectively (Bonikowski et al., 2021). We test this activation hypothesis beyond the specific Trump context. 
 
@@ -90,15 +89,15 @@ Anti-immigrant rhetoric among political elites contributes to the overall salien
 
 Hypothesis 3. The relationship between exclusionary national identity and far-right voting is conditional on its prior activation through highly prevalent exclusionary political elite discourses. (Activation Hypothesis) 
 
-## 3 | DATA AND METHODS 
+## Data and methods
 
-We use data from the ONBound project, which combines harmonised data from the International Social Survey Programme (ISSP, 1998, 2012, 2015) and the European Values Study (EVS, 2020a, 2020b). Since we are interested in voting, we only include natives and individuals older than 18. After listwise deletion of missing data based on the variables in our model (see below), our analysis is based on 127,409 respondents observed in 26 countries and 26 years, with a total of 104 country-years. Table S1 shows the final samples sizes for each country in each year after data cleaning.<sup>1</sup> 
+We use data from the ONBound project, which combines harmonised data from the International Social Survey Programme (ISSP, 1998, 2012, 2015) and the European Values Study (EVS, 2020a, 2020b). Since we are interested in voting, we only include natives and individuals older than 18. After listwise deletion of missing data based on the variables in our model (see below), our analysis is based on 127,409 respondents observed in 26 countries and 26 years, with a total of 104 country-years. Table S1 shows the final samples sizes for each country in each year after data cleaning.[^1] 
 
-## 3.1 | Outcome 
+### Outcome
 
 To classify parties as far-right, we draw upon the definition of the PopuList project that classifies parties as ‘far-right’ (Rooduijn et al., 2019). Since we harmonise data over various programmes, we created a binary variable with value 1 if a respondent indicates to vote in the next election for (ISSP 1995, ISSP 2003, EVS 2008), has voted in the last election for (ISSP 2013) or prefers (EVS 2017) a far-right party and 0 otherwise. As we combine these different concepts, we refer to our outcome as a far-right voting preference. 
 
-## 3.2 | Individual-level predictor: National identity 
+### Individual-level predictor: National identity
 
 Based on recent advances (Bonikowski & DiMaggio, 2016) recommending person-centred methods to analyse individually held images of the national in-group, we follow May (2023) and employ LCA together with cluster analysis (CA) in a cross-country design. 
 
@@ -108,11 +107,11 @@ Figure 1 plots the results for each survey. Since the variables have been dichot
 
 Even though items vary across the survey waves, we identify comparable types across all five survey waves. Particularly, in each wave, we identify one type (indicated by red areas within the radial plots) that places high importance on each surveyed criterion, except for religion. We call this type the exclusionary identity, since respondents belonging to this type set high barriers to national membership. This type consistently appears with a very clear response pattern and thus displays a coherent national identity. Below, we test the relationship of this type to the far right and its interaction with political elite discourses, since we argue that those with narrow conceptions set high barriers to the national in-group are more likely to prefer far-right parties that offer harder stances on migration. 
 
-## 3.3 | Country-level predictor: Exclusionary political elite discourse 
+### Country-level predictor: Exclusionary political elite discourse
 
 To capture an exclusionary political elite discourse, we use data from the Comparative Manifestos Project (CMP, version 2021a; Volkens et al., 2021b). The CMP offers quantitative content analyses of election manifestos for parties competing in democratic elections after World War II in OECD nations, including EU member states and several other countries (Volkens et al., 2021b, p. 2). The content analysis of party manifestos is done through manual coding performed by trained humans working with a fixed set of coding rules. Party manifestos content analyses are 
 
-TABLE 1 Item availability across study waves. 
+**Table 1.** Item availability across study waves.
 
 |_Some people say that the following things are important for being truly [NATIONALITY]. Others say they are not important. How important do you think each of the following is…_|ISSP 1995|ISSP 2003|ISSP 2013|EVS 2008|EVS 2017|
 |---|---|---|---|---|---|
@@ -128,25 +127,25 @@ TABLE 1 Item availability across study waves.
 
 ![Figure 1](figures/May-Czymara_2024_Careless-whisper-Political-elite-discourses-activate-national-identities-for-far-right-voting-preferences/figure-1.png)
 
-FIGURE 1 Representations of national identity by survey wave. 
+**Figure 1.** Representations of national identity by survey wave.
 
 particularly suited to capturing the political stances of parties because manifestos represent parties as a whole, cover long time periods, allow comparisons within and between parties and countries and are replicable (see Dancygier & Margalit, 2020, p. 743). In particular, coders of the CMP quantify how much of a manifesto is devoted to certain predefined topics (Klingemann et al., 2006), theoretically ranging from 0% (issue not mentioned in a manifesto) to 100% (no other issues mentioned in a manifesto). These measures are based on the same coding instructions for all countries and are thus particularly well suited for cross-national comparative research (Bohman, 2011; Careja, 2015; Schmidt & Spies, 2014). We use the statements of party manifestos to proxy for the positions of political elites belonging to each party, whose arguments often have high visibility (Helbling et al., 2016, p. 752). Our measure reflects the prominence of exclusionary issues on the agenda (Arzheimer, 2009, p. 265). Research on the crossvalidation of the CMP data and expert surveys conclude that both approaches measure party positions similarly (Marks et al., 2007; Netjes & Binnema, 2007). Moreover, using CMP has the advantage of bypassing endogeneity bias due to party signals reacting to other parties' positions (Arzheimer, 2009, p. 265). 
 
 We combine two items from the CMP data: first, positive statements about a national way of life (per601), which cover ‘Favourable mentions of the manifesto country's nation, history, and general appeals’ and include appeals to patriotism, national pride or nationalism, as well as ‘Statement [sic] advocating the restriction of the process of immigration, i.e. accepting new immigrants’, and second, negative statements about multiculturalism (per608), which include ‘The enforcement or encouragement of cultural integration’ and ‘Calls for immigrants that are in the country to adopt [its] culture and fully assimilate’ (Volkens et al., 2021a). For our final measure of an exclusionary political elite discourse, we take the values of these two items for each party in each election, weighted by with the respective party's vote share to account for the fact that an argument is likely to be more visible in the national discourse if it comes from a more popular party. Similar to Helbling et al. (2016) and Czymara (2020), we generate the countryspecific mean for the two weighted items and sum them up. Finally, we standardise the variable with a mean of zero and a standard deviation of one, so that the coefficient represents the change in the outcome associated with the movement of one standard deviation of the predictor. Since individual-level variables and the CMP are not always measured within the same year, we matched respondents reporting retrospective voting decisions with CMP values of the respective previous election. Missing values for years without national elections were interpolated using values of the previous elections.
 
-## 3.4 | Controls 
+### Controls
 
 It might be that political elites primarily address actual immigration developments and that people turn to far-right parties during times of high immigration (cf. Arzheimer, 2009). Because we are interested in the effect of discourses beyond the influence of actual immigration, we control for national immigration rates as measured by the United Nations High Commissioner for Refugees (UNHCR, 2021), which includes data on refugees, asylum-seekers and stateless persons. To the best of our knowledge, other datasets on migration unfortunately do not include data prior to 1998 for all countries included in our analysis or only provide data for every 5 years. Thus, we decided to use harmonic annual data covering the whole time period for all countries. We standardise these numbers by total population size. Second, it is possible that political elites turn to immigration issues in times of economic hardship as a scapegoating strategy. Following realistic conflict theory, some people are also more likely to vote far right during such times (cf. Arzheimer, 2009; cf. Golder, 2016). To account for the national state of the economy, we control for unemployment rates (as per cent of total labour force) and gross domestic product per capita (based on purchasing power parity and the 2017 international US dollar). We take these data from the World Development Indicator database (World Bank Data, 2021). 
 
 On the individual level, we account for demographic and socio-economic characteristics that can influence national identity and voting. Far-right vote choices are more likely for less educated, younger, male and economically vulnerable individuals due to a higher likelihood to compete for resources and feeling threatened by immigrants (cf. Arzheimer, 2009; cf. Stockemer et al., 2021). In contrast, religiosity (Siegers & Jedinger, 2021) and union affiliation (Mosimann et al., 2019) can have an ‘immunising’ effect on far-right voting decisions. Thus, we control for education, work status, a non-linear age effect, gender, church attendance and union membership. Table 2 gives an overview of the descriptive statistics for the variables in our model. 
 
-## 3.5 | Statistical model 
+### Statistical model
 
 We employ country-fixed effects modelling with cluster-robust standard errors to estimate within-country effects of political elite discourses. These estimates are not plagued by omitted variable bias due to time-constant aspects on the country level (Bell et al., 2019; Fairbrother, 2014; Schmidt-Catran et al., 2019), which include stable differences in political or legal factors, such as the citizenship policies or historic path dependencies mentioned above. We employ fixed effects linear probability models. Results are similar for non-linear (logistic) probability models. 
 
 We are particularly interested in the question of whether an exclusionary political elite discourse has a stronger effect on far-right voting preferences for individuals who hold a nationalistic, exclusionary identity. To test this hypothesis, we use the cross-level interaction estimator developed by Giesselmann and Schmidt-Catran (2019). That is, we do not only interact the variables political elite discourse and identity but also country dummies with both the variables political elite discourse and the identity variables. These additional interaction terms absorb all potential between-country variances. Thus, this estimator provides a genuine within-estimator for the cross-level interaction term as well. This means that the interaction effect uses only variation within countries over time that, again, is not plagued by unobserved heterogeneity on the country level. 
 
-TABLE 2 Descriptives. 
+**Table 2.** Descriptives.
 
 ||N|Mean|Std. dev.|Min|Max|
 |---|---|---|---|---|---|
@@ -184,9 +183,9 @@ TABLE 2 Descriptives.
 |Once a year or less frequently|127,409|0.24|0.43|0|1|
 |Never, practically never|127,409|0.33|0.47|0|1|
 
-## 4 | RESULTS 
+## Results
 
-## 4.1 | Descriptive overview 
+### Descriptive overview
 
 A striking 53% of respondents hold an exclusionary national identity (see Table 2). Seemingly in contrast, merely 7% in our data prefer a far-right party. This implies that, although highly prevalent in Europe, an exclusionary identity correlates with far-right voting far less than one would usually expect. In the models below, we test our hypothesis that these identities need to be activated.
 
@@ -196,19 +195,19 @@ Figure 3 plots the average probability of far-right voting preferences on the ag
 
 To test these relationships more thoroughly and to examine whether the impact of an exclusionary political elite is stronger for natives with an exclusionary national identity, we now turn to the longitudinal fixed effects models. 
 
-## 4.2 | Longitudinal fixed effects models 
+### Longitudinal fixed effects models
 
 The results of the fixed effects models are shown in Table 3. Model M1 includes the two main predictors: national identity on the individual level and political elite discourse on the country level. We see that both have a clear and statistically significant positive effect on the probability to prefer voting for a far-right party. Holding exclusionary 
 
 ![Figure 2](figures/May-Czymara_2024_Careless-whisper-Political-elite-discourses-activate-national-identities-for-far-right-voting-preferences/figure-2.png)
 
-FIGURE 2 Trends in exclusionary political elite discourses. 
+**Figure 2.** Trends in exclusionary political elite discourses.
 
 ![Figure 3](figures/May-Czymara_2024_Careless-whisper-Political-elite-discourses-activate-national-identities-for-far-right-voting-preferences/figure-3.png)
 
-FIGURE 3 Far-right voting preferences and political elite discourses in Europe. 
+**Figure 3.** Far-right voting preferences and political elite discourses in Europe.
 
-TABLE 3 Fixed effects models. 
+**Table 3.** Fixed effects models.
 
 ||M1|M2|M3|
 |---|---|---|---|
@@ -227,7 +226,7 @@ TABLE 3 Fixed effects models.
 |AIC|−3122.48|−4063.52|−4700.88|
 |BIC|−3093.22|−4004.99|−4515.53|
 
-Note: Standard errors in parentheses. *p < .05, **p < .01, and ***p < .001. 
+_Note:_ Standard errors in parentheses. \*p < .05, \*\*p < .01, and \*\*\*p < .001.
 
 conceptions of the national in-group is associated with a 4-percentage point increase of the probability of voting preference for a far-right party (p < .001). Similarly, an increase of one standard deviation of the exclusionary political discourse variable is associated with a 5% increase of far-right voting probability (p < .001). Adding country-level controls reduces the within effect of political elite discourse to 4 points, while the difference between those with an exclusionary national identity and others remains similar, as model M2 shows. In model M3, adding control variables on the individual level does not change these coefficients at all. Table S2 includes the coefficients of all variables. 
 
@@ -235,11 +234,11 @@ To test whether the effect of exclusionary political elites differs for exclusio
 
 ![Figure 4](figures/May-Czymara_2024_Careless-whisper-Political-elite-discourses-activate-national-identities-for-far-right-voting-preferences/figure-4.png)
 
-FIGURE 4 Effect of exclusionary political elite discourse conditional on national identity.
+**Figure 4.** Effect of exclusionary political elite discourse conditional on national identity.
 
 In sum, both exclusionary national identity conceptions and exclusionary political elite discourses are positively related to far-right voting preferences. Both aspects also interact, with the exclusionary rhetoric of political elites fostering the relationship between exclusionary national identity and far-right voting. 
 
-## 4.3 | Robustness checks<sup>2</sup> 
+### Robustness checks[^2]
 
 Figures 2 and 3 show that Hungary has very high values regarding both our dependent and independent variables and could thus be viewed as an outlier. Although we believe that such strong cases also provide important information on the association of interest, we re-estimated the interaction model without Hungary to test the robustness of our findings. Interestingly, the interaction difference becomes slightly more pronounced when Hungary is excluded, amounting to 20 points (p < .001). Thus, we conclude that Hungary is indeed an influential case in our data but that it is not driving our results. 
 
@@ -255,9 +254,9 @@ Sixth, we estimated linear probability models for our binary outcome. Re-estimat
 
 Finally, the classification of far-right parties is not always perfectly clear. As an alternative measure, we use the ParlGov database (Döring & Manow, 2021) classification scheme for our outcome (however, there is a 96.3% overlap between both classifications in our data). ParlGov categorises parties as ‘right-wing’ based on their position in the classical two-dimensional economic (state/market) versus cultural (liberty/authority) left–right scheme. The coefficients are smaller with this outcome (national identity effect = 2.2 points and exclusionary discourse effect = 1 point), but both remain positive and statistically significant at p < .001. The interaction term also remains statistically significant at p = .004. 
 
-## 5 | DISCUSSION AND CONCLUSION 
+## Discussion and conclusion
 
-Our results show that exclusionary identities are prevalent in Europe, whereas far-right voting is less frequent. It thus appears that the connection between such identities and far-right voting is far weaker than one might assume based on their ideological overlap. We can however explain this empirical pattern: Identities need to be activated to become relevant for voting.<sup>3</sup> This happens through national political elites who employ exclusionary rhetoric. Based on the most extensive data available, we show that both national identity and political elite discourses influence farright voting preferences across countries and time in Europe. Within-country estimates demonstrate that the otherwise loose relationship of exclusionary identity and far-right preferences is significantly stronger in times of exclusive elite discourses across parties. Conforming to Krause et al. (2022) and Lochocki (2018), this implies that far-right parties benefit from an overall exclusionary political climate, in which national boundaries are on the political agenda. Consequently, it appears that parties that are not far right are likely to hurt themselves when they use such rhetoric. 
+Our results show that exclusionary identities are prevalent in Europe, whereas far-right voting is less frequent. It thus appears that the connection between such identities and far-right voting is far weaker than one might assume based on their ideological overlap. We can however explain this empirical pattern: Identities need to be activated to become relevant for voting.[^3] This happens through national political elites who employ exclusionary rhetoric. Based on the most extensive data available, we show that both national identity and political elite discourses influence farright voting preferences across countries and time in Europe. Within-country estimates demonstrate that the otherwise loose relationship of exclusionary identity and far-right preferences is significantly stronger in times of exclusive elite discourses across parties. Conforming to Krause et al. (2022) and Lochocki (2018), this implies that far-right parties benefit from an overall exclusionary political climate, in which national boundaries are on the political agenda. Consequently, it appears that parties that are not far right are likely to hurt themselves when they use such rhetoric. 
 
 Our results add to the puzzle of who is particularly moved by a more exclusionary climate and show that individuals with narrow conceptions of nationality, who account for more than half of the respondents, are more likely to be affected and driven towards right-wing parties, translating to enormous voter potential for the far right. Political elites who use exclusionary rhetoric might thus cause unintended negative social and political consequences. Additionally, we showed that narrow conceptions of national identity are more likely to align with far-right positions and thus are prone to being activated through exclusionary discourses. 
 
@@ -265,19 +264,11 @@ While we offer important insights on the mobilising potential of elite rhetoric 
 
 Despite these limitations, we highlight the role of both national identity and political elite discourses and their interplay for far-right voting preferences in Europe. Exclusionary national identities are widespread in Europe and offer huge electoral potential for far-right parties. But exclusionary national identities become especially relevant in times of high prevalence of exclusionary discourses by the overall discursive climate in a country. Thus, when it comes to taking more exclusionary positions in the hope of gaining votes, it is likely that the far right benefits most. 
 
-#### ACKNOWLEDGEMENTS 
+## Acknowledgements
 
 We gratefully thank the two anonymous reviewers and the editors of Nations and Nationalism, as well as Marc Helbling, Bernhard Weßels and Heiko Giebler for their very helpful comments. Any errors that remain are our sole responsibility. Open Access funding enabled and organized by Projekt DEAL. 
 
-#### ENDNOTES 
-
-- 1 All code is freely accessible at [https://www.doi.org/10.17605/OSF.IO/NTEXG](https://www.doi.org/10.17605/OSF.IO/NTEXG). 
-
-> 2 For all robustness checks, regression tables are available in Appendix S1. 
-
-> 3 Although there are of course other aspects that influence voting decisions, not everyone with an exclusionary identity becomes activated in an exclusionary discursive context. 
-
-#### REFERENCES 
+## References
 
 - Abou-Chadi, T., Cohen, D., & Wagner, M. (2022). The centre-right versus the radical right: The role of migration issues and economic grievances. Journal of Ethnic and Migration Studies, 48(2), 366–384. [https://doi.org/10.1080/1369183X.2020.1853903](https://doi.org/10.1080/1369183X.2020.1853903) 
 
@@ -459,7 +450,7 @@ We gratefully thank the two anonymous reviewers and the editors of Nations and N
 
 - Wright, M., Citrin, J., & Wand, J. (2012). Alternative measures of American national identity: Implications for the civic-ethnic distinction. Political Psychology, 33(4), 469–482. [https://doi.org/10.1111/j.1467-9221.2012.00885.x](https://doi.org/10.1111/j.1467-9221.2012.00885.x) 
 
-#### DATASETS 
+## Datasets
 
 - Bechert, I., May, A., Quandt, M., & Werhan, K. (2020). ONBound—Old and new boundaries: National identities and religion. Customized Dataset. 
 
@@ -483,6 +474,12 @@ We gratefully thank the two anonymous reviewers and the editors of Nations and N
 
 - World Bank Data. (2021). World development indicators. [https://databank.worldbank.org/source/world-development-indicators](https://databank.worldbank.org/source/world-development-indicators). (Accessed November 17, 2021). 
 
-#### SUPPORTING INFORMATION 
+## Supplementary material
 
-Additional supporting information can be found online in the Supporting Information section at the end of this article. 
+Additional supporting information can be found online in the Supporting Information section at the end of this article.
+
+[^1]: All code is freely accessible at [https://www.doi.org/10.17605/OSF.IO/NTEXG](https://www.doi.org/10.17605/OSF.IO/NTEXG).
+
+[^2]: For all robustness checks, regression tables are available in Appendix S1.
+
+[^3]: Although there are of course other aspects that influence voting decisions, not everyone with an exclusionary identity becomes activated in an exclusionary discursive context.

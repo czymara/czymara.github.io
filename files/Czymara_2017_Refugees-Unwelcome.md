@@ -9,7 +9,6 @@ Czymara, C. S. & Schmidt-Catran, A. W. (2017). *European Sociological Review*, 3
 
 ---
 
-
 # Refugees Unwelcome? Changes in the Public Acceptance of Immigrants and Refugees in Germany in the Course of Europe’s ‘Immigration Crisis’ 
 
 ## Christian S. Czymara<sup>1,</sup> * and Alexander W. Schmidt-Catran<sup>2</sup> 
@@ -20,7 +19,7 @@ Czymara, C. S. & Schmidt-Catran, A. W. (2017). *European Sociological Review*, 3
 
 Based on an innovative design, combining a multi-factorial survey experiment with a longitudinal perspective, we examine changes in the public acceptance of immigrants in Germany from the beginning of the so-called ‘migration crisis’ to after the sexual assaults of New Year’s Eve (NYE) 2015/2016. In contrast to previous studies investigating similar research questions, our approach allows to differentiate changes along various immigrant characteristics. Derived from discussions making up the German immigration discourse during this time, we expect reduced acceptance especially of those immigrants who were explicitly connected to the salient events, like Muslims and the offenders of NYE. Most strikingly, we find that refugees were generally highly accepted and even more so in the second wave, whereas the acceptance of immigrants from Arab or African countries further decreased. Moreover, female respondents’ initial preference for male immigrants disappeared. Contrary to our expectations, we find no changes in the acceptance of Muslims. We conclude that (i) public opinion research is well advised to match the particular political and social context under investigation to a fitting outcome variable to adequately capture the dynamics of anti-immigrant sentiment and that (ii) the vividly discussed upper limits for refugees seem to be contrary to public demands according to our data. 
 
-### Introduction 
+## Introduction
 
 In 2015, Europe experienced a strong increase in immigration and asylum rates, which included a disproportionate high share of young male refugees, many originating from Syria, Afghanistan, and Iraq (Connor, 2016). For these immigrants and refugees, Germany was the most popular destination (ibd.). During this time, several violent acts took place which were directly or indirectly connected to Islam or immigration from Africa and the Middle East, including the Islamist attack on the staff of the satirical newspaper Charlie Hebdo, the related attack on a Jewish supermarket (January), the fatal attacks on a cultural centre and a Synagogue in Copenhagen in February, a series of attacks in the inner city of Paris with 130 fatalities, as well as the cancelation of a football match between Germany and the Netherlands in Hannover due to terror threat in November. This series of fatal events was followed by dozens of incidents of sexual assault and robbery at the festivities in several German cities on New Year’s Eve (NYE) 2015/2016, where the perpetrators were described to the police as men of ‘Arab or North African appearance’ (DW, 2016). Many German media reports linked the sexual violence and robbery with the sexual harassment in crowds known from the protests at Cairo’s Tahrir Square at the time of the Egyptian revolution (Lutz, 2016). After the event was uncovered, the story went viral and brought into question the heretofore rather liberal German refugee policy (Spiegel Online, 2016).
 
@@ -30,7 +29,7 @@ We thus contribute to the literature by providing a more accurate effect of impo
 
 We base our analysis on an innovative design which combines a multi-factorial survey experiment with a longitudinal perspective: respondents rated a set of hypothetical immigrant profiles in the beginning of the so-called ‘migrant crisis’ and again shortly after NYE 2015/2016. We find not only that immigrants were generally rated more negatively in the second wave but also that this negative effect was almost twice as large for migrants originating from the Middle East or Africa compared with those from a European neighbour of Germany. Both areas were at the centre of the German refugee debate in general and of the discussions regarding the assaults on NYE in particular. In contrast, we find that persecuted migrants (‘refugees’) were accepted even more in the second wave, while changes in attitudes towards Muslim immigrants were not significant. Moreover, we show that female respondents’ acceptance of male immigrants diminished over time. 
 
-### The Impact of External Events on Migration-related Attitudes: Theory and Evidence 
+## The Impact of External Events on Migration-related Attitudes: Theory and Evidence
 
 The determinants of migration-related attitudes have been intensively studied by social scientists who have examined the effects of individual attributes as well as contextual characteristics (Ceobanu and Escandell, 2010). Much of the recent literature indicates that sociotropic and identity-related concerns are more important than self-interest (Hainmueller and Hopkins, 2014). The lion’s share of these studies refer to Blumer’s essay on group positions and collective threat perceptions, in which he argues that the dominant group of a society develops ethnic prejudices as a response to concerns about losing privileges to subordinate racial groups. Blumer particularly argues that ‘big events’ play a crucial role in developing a concept of the racial out-group and are thus fundamental for the emergence of ethnic prejudice. He states: ‘It is the events seemingly loaded with great collective significance that are the focal points of the public discussion. The definition of these events is chiefly responsible for the development of a racial image and of the sense of group position’ (Blumer, 1958: p. 6). 
 
@@ -42,25 +41,25 @@ Capturing these central aspects seems important, though, because, in Blumer’s 
 
 For example, the ethnic riots in London in 2011 had an effect on prejudice towards Blacks and East European minorities, but not towards Muslims (de Rooij et al., 2015). The authors of this study conclude that ‘events that are linked more explicitly to minority groups’ may ‘increase [. . .] prejudice by heightening perceived threats’ (de Rooij et al., 2015: p. 381, emphasis added). This implies that the effect of destabilizing events is likely to decrease natives’ acceptance of certain minority groups more than others. We take up this reasoning and put it to the test by making use of intraindividual variation not only between two time points but also regarding the acceptance of different immigrant subgroups. 
 
-### Germany’s Immigration and Refugee Discourse before and after NYE 2015/2016 
+## Germany’s Immigration and Refugee Discourse before and after NYE 2015/2016
 
-In 2015, more than 1.3 million asylum seekers first registered in European Union member states, a number more than twice as large as in the year before. More than a third of these refugees applied for asylum in Germany, making it the most popular destination in Europe (Connor, 2016). Thus, Germany by then was one of the key political players in the so-called European ‘migrant crisis’. Accordingly, immigration and the admission of refugees had been prominently discussed in Germany during our time of analysis. Figure 1 graphs this quantitatively, depicting the number of daily articles about immigration in three prestigious German online media (Spiegel Online, Welt Online, and Zeit Online), with several million unique visitors per month each.<sup>1</sup> It appears that media debates about immigration were relatively low in general during the first survey wave in April 2015.<sup>2</sup> As the number of immigrants and refugees steadily increased in late summer 2015, shown by the circles, immigration stories about Africa and the Middle East and about Islam came more into focus. 
+In 2015, more than 1.3 million asylum seekers first registered in European Union member states, a number more than twice as large as in the year before. More than a third of these refugees applied for asylum in Germany, making it the most popular destination in Europe (Connor, 2016). Thus, Germany by then was one of the key political players in the so-called European ‘migrant crisis’. Accordingly, immigration and the admission of refugees had been prominently discussed in Germany during our time of analysis. Figure 1 graphs this quantitatively, depicting the number of daily articles about immigration in three prestigious German online media (Spiegel Online, Welt Online, and Zeit Online), with several million unique visitors per month each.[^1] It appears that media debates about immigration were relatively low in general during the first survey wave in April 2015.[^2] As the number of immigrants and refugees steadily increased in late summer 2015, shown by the circles, immigration stories about Africa and the Middle East and about Islam came more into focus. 
 
 This strong increase in asylum applications was accompanied by fundamental, and partly violent, protests against the German immigration and asylum policy. The most prominent example is the so-called Patriotic Europeans Against the Islamisation of the West (Occident) (PEGIDA) movement. Starting as a weekly 
 
 ![Figure 1](figures/Czymara_2017_Refugees-Unwelcome/figure-1.png)
 
-Figure 1. Salience of different aspects of the immigration issue in popular German online media over time 
+**Figure 1.** Salience of different aspects of the immigration issue in popular German online media over time
 
-Note: Based on the number of daily articles from Spiegel Online, Welt Online, and Zeit Online (topics not mutually exclusive). Source: Nexis (search [string in Supplementary Appendix). Grey circles are monthly asylum applications (right axis), and grey bars indicate survey waves.](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcx071#supplementary-data) Salient events and attacks: C. H.: Charlie Hebdo and Jewish supermarket (January 15); Copen.: cultural centre and Synagogue in Copenhagen (February 15); Paris: Bataclan and others as well as cancellation of soccer game in Germany (November 15); NYE: New Year’s Eve 2015/2016. 
+_Note:_ Based on the number of daily articles from Spiegel Online, Welt Online, and Zeit Online (topics not mutually exclusive). Source: Nexis (search string in Supplementary Appendix). Grey circles are monthly asylum applications (right axis), and grey bars indicate survey waves. Salient events and attacks: C. H.: Charlie Hebdo and Jewish supermarket (January 15); Copen.: cultural centre and Synagogue in Copenhagen (February 15); Paris: Bataclan and others as well as cancellation of soccer game in Germany (November 15); NYE: New Year’s Eve 2015/2016.
 
 protest march in Dresden already in autumn 2014, different branches of PEGIDA formed in various cities in Germany, attracting from a few dozens to several thousands of participants every week. A significant proportion of the German civil society, however, was also characterized by a high degree of openness and willingness to help the newcomers (Knobbe et al., 2015). The German public was therefore characterized by a marked divide over the country’s immigration policy in general and the question of how to deal with different kinds of (potential) immigrants in particular. 
 
-As Figure 1 indicates, the salience of the immigration issue somewhat abated by the end of 2015. This changed abruptly in the days after NYE 2015/2016 when the circumstances of the assaults were gradually uncovered by the media. Now the attention on immigration from Arabic or (North)African as well as Islam strongly increased. The political right often explicitly framed refugees as being directly dangerous to the native population and harmful to Western values in the aftermath of these events (Meisner and Wischmeyer, 2016; Weiland, 2016). The assaults also boosted the opposition of the PEGIDA movement, by emphasizing the danger of ‘Islamization’. But the events were not only discussed by the far right. For example, Germany’s Federal Minister of the Interior at the time referred to the 2015/2016 NYE as a ‘turning point’ in the German refugee debate, emphasizing that newcomers must respect ‘our’ (so: German) values and culture (Spiegel Online, 2016).<sup>3</sup> Immigrants were hence prominently discussed as emanating symbolic threats, harming what is seen as the established norms and values (Hainmueller and Hopkins, 2014: p 234 ff.).
+As Figure 1 indicates, the salience of the immigration issue somewhat abated by the end of 2015. This changed abruptly in the days after NYE 2015/2016 when the circumstances of the assaults were gradually uncovered by the media. Now the attention on immigration from Arabic or (North)African as well as Islam strongly increased. The political right often explicitly framed refugees as being directly dangerous to the native population and harmful to Western values in the aftermath of these events (Meisner and Wischmeyer, 2016; Weiland, 2016). The assaults also boosted the opposition of the PEGIDA movement, by emphasizing the danger of ‘Islamization’. But the events were not only discussed by the far right. For example, Germany’s Federal Minister of the Interior at the time referred to the 2015/2016 NYE as a ‘turning point’ in the German refugee debate, emphasizing that newcomers must respect ‘our’ (so: German) values and culture (Spiegel Online, 2016).[^3] Immigrants were hence prominently discussed as emanating symbolic threats, harming what is seen as the established norms and values (Hainmueller and Hopkins, 2014: p 234 ff.).
 
 Finally, Figure 1 shows that the previously niche topic of immigration and sexual violence suddenly became important after NYE, as this was exactly what these events were about. This was also addressed by public speakers, especially from the far right, who stressed the ‘sexual danger’ that the inflow of male migrants from Arab and North African countries would cause (Weiland, 2016). For example, the far right party Pro NRW slandered refugees as ‘testosterone-ridden newcomers hunting down young native women’ (Meisner and Wischmeyer, 2016). Hence, immigrants were not only discussed as being symbolically threating but also as threats to the collective as well as to the individual safety (de Rooij et al., 2015), the latter especially concerning native women. 
 
-### Hypotheses 
+## Hypotheses
 
 Several important events took place between our two survey waves: the fatal attacks in the inner city of Paris, the cancelation of a football match in Germany due to terror threat (both in November 2015), and the assaults on NYE 2015/2016 in Germany. This makes the isolation of the effect of a single event impossible with our data. However, given that all events were part of the broader discourse of the ‘migrant crisis’, we think that the effects of the later events are generally not independent of the previous ones. This is because these events all happened in relatively short time, and they share a common core—they were all connected to the inflow of refugees by many public speakers. Thus, we assume that the effect of an event carries over and gets, at least partly, reactivated with each new event. This means that the effect of the most recent event of our analysis may cumulatively include parts of the events before. Since our survey was carried out in Germany, where the most recent prominent event in this chronology happened (the assaults on NYE 2015/2016), we hypothesize that general public acceptance of immigrants significantly decreased in the second wave of our survey because the events increased both safety and symbolic threat perceptions (de Rooij et al., 2015). 
 
@@ -84,27 +83,27 @@ H4: The negative change in the acceptance of immigrants who are male or Muslim o
 
 In an innovative and unique design, we combine the analysis of external events (as in Hopkins, 2010; Finseraas and Listhaug, 2013; Legewie, 2013) with the strengths of multi-factorial survey experiments (as in Iyengar et al., 2013; Hainmueller and Hopkins, 2015; Bansak et al., 2016) relying on intra-individual variation over time to test these hypotheses. 
 
-### Research Design, Data, and Methods 
+## Research Design, Data, and Methods
 
 Our data come from a two-wave panel survey of a convenience online pool administered through the 
 
 ![Figure 2](figures/Czymara_2017_Refugees-Unwelcome/figure-2.png)
 
-Figure 2. Distribution of dependent variable (in per cent) 
+**Figure 2.** Distribution of dependent variable (in per cent)
 
-Note: Vertical lines indicate mean values in the first and second wave. 
+_Note:_ Vertical lines indicate mean values in the first and second wave.
 
-SoSci-Panel.<sup>4</sup> Initially, 4,991 individuals were invited of which 1,352 participated in the first wave and 738 again in Wave 2. The dropout rate hence amounts to 45.41 per cent. We tested for selection into the second wave by using a logistic regression, where dropout after Wave 1 was regressed on the mean rating of each respondent across all immigrant profiles in Wave 1<sup>5</sup> as well as on a large number of covariates.<sup>6</sup> Neither a single variable nor the complete model was significant [Likelihood-Ratio-test (LR-test): χ<sup>2</sup> (df = 12)=18.45, P = 0.103]. Thus, there is no evidence indicating that unit non-response was selective. 
+SoSci-Panel.[^4] Initially, 4,991 individuals were invited of which 1,352 participated in the first wave and 738 again in Wave 2. The dropout rate hence amounts to 45.41 per cent. We tested for selection into the second wave by using a logistic regression, where dropout after Wave 1 was regressed on the mean rating of each respondent across all immigrant profiles in Wave 1[^5] as well as on a large number of covariates.[^6] Neither a single variable nor the complete model was significant [Likelihood-Ratio-test (LR-test): χ<sup>2</sup> (df = 12)=18.45, P = 0.103]. Thus, there is no evidence indicating that unit non-response was selective. 
 
-#### Outcome: Acceptance of Immigrants 
+### Outcome: Acceptance of Immigrants
 
-Respondents were asked to rate their willingness to give various fictive immigrant profiles the right to live in Germany on a seven-point Likert scale.<sup>7</sup> Figure 2 presents the distributions of the dependent variable separately for both waves, showing that acceptance of immigrants somewhat declined between both waves, from an average value of 5.12 in Wave 1 to 4.88 in Wave 2. Public opinion thus seems to have shifted during this time, and we will dissect these changes in our analysis below. 
+Respondents were asked to rate their willingness to give various fictive immigrant profiles the right to live in Germany on a seven-point Likert scale.[^7] Figure 2 presents the distributions of the dependent variable separately for both waves, showing that acceptance of immigrants somewhat declined between both waves, from an average value of 5.12 in Wave 1 to 4.88 in Wave 2. Public opinion thus seems to have shifted during this time, and we will dissect these changes in our analysis below. 
 
-#### Treatments: Immigrant Characteristics 
+### Treatments: Immigrant Characteristics
 
-Each immigrant profile consists of the six attributes: gender, country of origin, reason for migrating, qualification, language skills, and religious denomination. Table 1 presents all six characteristics with their values. Qualification and language skills are, at least partly, indicators of economic characteristics, while country of origin and religious denomination indicate cultural distance. The reason for migrating was included to test whether respondents differentiated between those who came as refugees, i.e. fleeing from political persecution, and those who came for economic reasons. We included three countries of origin: Lebanon, Kenya, and France. While the latter is culturally similar to Germany, Lebanon, and Kenya represent one country from the Middle East and one from Africa, two culturally more distant areas. These particular countries were chosen because they were not in the centre of public debates and therefore not confounded with specific aspects like war. Furthermore, they have religiously mixed populations, making the different combinations of countries and religious denominations plausible. For a detailed description of these profiles and their attributes and values also, see the [Supplementary](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcx071#supplementary-data) Appendix A as well as Czymara and Schmidt-Catran (2016). 
+Each immigrant profile consists of the six attributes: gender, country of origin, reason for migrating, qualification, language skills, and religious denomination. Table 1 presents all six characteristics with their values. Qualification and language skills are, at least partly, indicators of economic characteristics, while country of origin and religious denomination indicate cultural distance. The reason for migrating was included to test whether respondents differentiated between those who came as refugees, i.e. fleeing from political persecution, and those who came for economic reasons. We included three countries of origin: Lebanon, Kenya, and France. While the latter is culturally similar to Germany, Lebanon, and Kenya represent one country from the Middle East and one from Africa, two culturally more distant areas. These particular countries were chosen because they were not in the centre of public debates and therefore not confounded with specific aspects like war. Furthermore, they have religiously mixed populations, making the different combinations of countries and religious denominations plausible. For a detailed description of these profiles and their attributes and values also, see the Supplementary Appendix A as well as Czymara and Schmidt-Catran (2016). 
 
-Table 1. Immigrant profile characteristics 
+**Table 1.** Immigrant profile characteristics
 
 |Attributes|Values|
 |---|---|
@@ -115,7 +114,7 @@ Table 1. Immigrant profile characteristics
 |Language skills|(1) Bad<br>(2) Good|
 |Religion|(1) No religion<br>(2) Christ<br>(3) Muslim|
 
-Respondents were asked to rate the same set of 14 profiles in each wave, with randomized order. The 14 profiles contain a specific set of all possible combinations of attribute values. We drew a sample from all possible combinations in such a way that the values of each attribute tend to occur with the same frequency (balance) and to be uncorrelated (orthogonality).<sup>8</sup> This allows the estimation of the attributes’ causal effects under the assumption that interaction effects between them are negligible (Dülmer, 2007: p. 386). For two reasons our set is only approximately balanced and orthogonal: first, because it is practically impossible to divide all values for all attributes equally in 14 profiles and, secondly, because we imposed a restriction for the highly implausible combination of immigrants originating from France and migrating because of political persecution. This is no drawback, however, since ‘semi-orthogonal’ designs can be more efficient than perfectly orthogonal ones, e.g. in case of asymmetric numbers of values across attributes (Kuhfeld et al., 1994; Dülmer, 2016)—which is true for our set. Still, our set comes very close to the ideal of perfect balance and orthogonality.<sup>9</sup> [Supplementary](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcx071#supplementary-data) Table SA1 [(Supplementary](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcx071#supplementary-data) Appendix) shows the correlations between the attribute values and Table A1 their descriptive statistics. 
+Respondents were asked to rate the same set of 14 profiles in each wave, with randomized order. The 14 profiles contain a specific set of all possible combinations of attribute values. We drew a sample from all possible combinations in such a way that the values of each attribute tend to occur with the same frequency (balance) and to be uncorrelated (orthogonality).[^8] This allows the estimation of the attributes’ causal effects under the assumption that interaction effects between them are negligible (Dülmer, 2007: p. 386). For two reasons our set is only approximately balanced and orthogonal: first, because it is practically impossible to divide all values for all attributes equally in 14 profiles and, secondly, because we imposed a restriction for the highly implausible combination of immigrants originating from France and migrating because of political persecution. This is no drawback, however, since ‘semi-orthogonal’ designs can be more efficient than perfectly orthogonal ones, e.g. in case of asymmetric numbers of values across attributes (Kuhfeld et al., 1994; Dülmer, 2016)—which is true for our set. Still, our set comes very close to the ideal of perfect balance and orthogonality.[^9] Supplementary Table SA1 (Supplementary Appendix) shows the correlations between the attribute values and Table A1 their descriptive statistics. 
 
 To keep the approximate orthogonality, rating all immigrant profiles was programmed as mandatory. In total, 5.1 per cent of the respondents were excluded from the analysis because they dropped out during this part of the survey in the first wave (69 in total) and 2.57 per cent in the second wave (19 in total). Thus, item non-response in the main part of our survey is negligible.
 
@@ -123,23 +122,23 @@ We rely only on the data of those respondents who rated all 14 immigrant profile
 
 Treatment: Events during the ‘Migration Crisis’ Wave 1 of the survey took place in April 2015 and Wave 2 1 month after NYE. To capture changes between both waves, we generated a dummy variable t (0 = first wave, 1 = second wave). As we rely on intra-individual variation for the estimation, this time effect is not correlated with unobserved heterogeneity and therefore less prone to omitted variable bias. Furthermore, since the set of immigrant profiles was identical in both waves, we can estimate how the effects of the immigrant characteristics changed after the events by accounting for an interaction between the profile characteristics and t. 
 
-#### Respondents’ Characteristics 
+### Respondents’ Characteristics
 
 As the immigrant profile attributes are uncorrelated with respondents’ characteristics by design, it is not strictly necessary to control for them to obtain unbiased effects of the immigrant profiles. Nevertheless, we included several characteristics of the respondents in our analysis out of general interest. These variables are gender, employment status (full-time, part-time, unemployed, out of labour force), education (low, medium, high), religious denomination (Christian, other, none), age, living in East Germany, and number of migrant friends (many, some, few, none). Table A1 provides their summary statistics. 
 
-#### Validity and Representativeness 
+### Validity and Representativeness
 
 Our design is (quasi-)experimental and therefore does not require a representative sample to yield valid results. However, as we are dealing with a sample from an online access pool, the issue of representativeness shall be briefly discussed to demonstrate that our results are likely to be generalizable. Table A2 presents the distribution of the socio-demographic variables age, gender, and education in the German population and in our survey. With respect to gender, our sample seems to be perfectly representative. With respect to age we observe the expected overrepresentation of young and underrepresentation of older people, but overall this effect appears not dramatic except for those being older than 74.
 
 We observe a strong over-representation of both low- and high-educated individuals compared to those with medium education. This is due to the fact that we oversampled low-educated people to compensate their usual under-representation in online panels. 
 
-Based on the weighted multivariate distribution of age, gender, and education in the German SocioEconomic Panel, we constructed weights for our data set and compared the results from an unweighted and a weighted analysis. We performed a test proposed by DuMouchel and Duncan (1983), which indicates that the weighted estimates do not differ significantly from those in the unweighted models. Therefore, we present the unweighted analysis in the article. The weighted effects are in general very similar, but with slightly different significance levels for a few variables. We report a comparison between weighted and unweighted models in Supplementary [Figures](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcx071#supplementary-data) SA1 and SA2 (Supplementary Appendix). 
+Based on the weighted multivariate distribution of age, gender, and education in the German SocioEconomic Panel, we constructed weights for our data set and compared the results from an unweighted and a weighted analysis. We performed a test proposed by DuMouchel and Duncan (1983), which indicates that the weighted estimates do not differ significantly from those in the unweighted models. Therefore, we present the unweighted analysis in the article. The weighted effects are in general very similar, but with slightly different significance levels for a few variables. We report a comparison between weighted and unweighted models in Supplementary Figures SA1 and SA2 (Supplementary Appendix). 
 
-#### Statistical Model 
+### Statistical Model
 
-We estimated three-level mixed models with the ratings at level 1, nested in the survey wave, nested in respondents. This structure accounts for the statistical dependencies of the multiple ratings by each respondent (via Level 3) and for the additional dependency of the respondents’ ratings within one survey wave (via Level 2). We treat the seven-point Likert scale as quasi-metric and therefore estimate linear random effects models.<sup>10</sup> 
+We estimated three-level mixed models with the ratings at level 1, nested in the survey wave, nested in respondents. This structure accounts for the statistical dependencies of the multiple ratings by each respondent (via Level 3) and for the additional dependency of the respondents’ ratings within one survey wave (via Level 2). We treat the seven-point Likert scale as quasi-metric and therefore estimate linear random effects models.[^10] 
 
-### Results 
+## Results
 
 Table A3 presents the results from a series of four models. Model M0 is an empty model showing that the mean rating across all profiles and time is almost exactly 5. Since 7 is the most positive value, respondents rated immigrants rather positively on average. The model furthermore indicates that most of the variance is located at the immigrant profile level (2.18), meaning that respondents did indeed react to the varying immigrant characteristics. However, there is also a considerable amount of variance between respondents (1.52) and, more important for this study, between waves (0.61). 
 
@@ -151,9 +150,9 @@ The most outstanding effect relates to immigrants fleeing political prosecution�
 
 ![Figure 3](figures/Czymara_2017_Refugees-Unwelcome/figure-3.png)
 
-Figure 3. Coefficients plot for main and interaction effects 
+**Figure 3.** Coefficients plot for main and interaction effects
 
-Note: Point estimates and 95 per cent confidence interval, based on Model M2 (Table A3). 
+_Note:_ Point estimates and 95 per cent confidence interval, based on Model M2 (Table A3).
 
 hypothetical situation, by far outperform potential threats, clearly favouring H3a over H3b. 
 
@@ -171,7 +170,7 @@ Deeper analysis also uncovers that men were the main drivers behind the decrease
 
 The increasing support for immigrants fleeing prosecution reported before is almost irrespective of gender (cf. Figure 4C). However, the change for women (0.180) is statistically significant at the 1 per cent level (P = 0.006), while the effect’s increase for men (0.143) does not reach the 5 per cent level of significance (P = 0.072). Finally, neither men nor women appear to have significantly altered their view of Muslim immigrants between both waves. 
 
-### Summary and Discussion 
+## Summary and Discussion
 
 Our results indicate that the public acceptance of immigrants in Germany decreased significantly between April 2015 and January 2016. This change can be attributed to several events: the strong increase of refugees, several fatal attacks of Islamist terrorism, and the assaults of NYE 2015/2016 happening shortly before our second survey wave. This decrease, however, does not universally relate to all immigrants in the same way. It was about twice as large for immigrants from the Middle East and Africa compared with those from France. Both areas had been specifically emphasized in the German media after NYE 2015/2016, although neither of the two countries we included in our experiment (Kenya and Lebanon) were particularly in the centre of the current European immigration debate. In fact, avoiding such confounding was the reason why we opted for these countries in the first place. Thus, effects may differ for immigrants from, for example, Syria or Iraq.
 
@@ -183,9 +182,9 @@ Looking at men’s and women’s preferences separately, we observed that women 
 
 ![Figure 4](figures/Czymara_2017_Refugees-Unwelcome/figure-4.png)
 
-Figure 4. Marginal effects of immigrants’ characteristics, conditional on respondent’s gender and time point 
+**Figure 4.** Marginal effects of immigrants’ characteristics, conditional on respondent’s gender and time point
 
-Note: Point estimates and 95 per cent confidence intervals, based on Model M4 (Table A3). 
+_Note:_ Point estimates and 95 per cent confidence intervals, based on Model M4 (Table A3).
 
 and collective safety threats and symbolic threats with our design, a clearer distinction between these three sources of threat might be helpful to explain this finding in future research. 
 
@@ -197,33 +196,11 @@ In sum, our findings point to a paradoxical situation: On the one hand, people a
 
 Tackling this paradox can be the key to securing social cohesion in Germany and Europe in general. 
 
-> 7 Respondents were also asked to rate the immigrant profiles with respect to the right to work and the right to receive social benefits in Germany. In this article, we analyse only respondents’ ratings of the right to live in Germany because, first, results are generally quite similar for each of the three ratings with respect to our event treatment, and, secondly, given the interest in the effect of the assaults, we theoretically expect this to affect primarily the general right to enter the country and not particularly the rights to work or receive benefits in Germany. 
+## Supplementary material
 
-> 8 We drew this sample with the per cent Mktex macro for SAS from Kuhfeld (2010) using the modified Federov algorithm; seed number: 819179. 
+Supplementary data are available at ESR online. 
 
-> 9 The goodness of such a design can be quantified by its D-efficiency, where a value of 100 indicates a perfectly balanced and orthogonal design (Kuhfeld et al., 1994). We were able to obtain a D-efficiency of 96.94. 
-
-> 10 We used the mixed command in Stata 14.2 to estimate the models. 
-
-### Supplementary Data 
-
-[Supplementary data are available at ESR online.](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcx071#supplementary-data) 
-
-### Notes 
-
-> 1 Cf. [https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuchten-nachrichtenwebsites/](https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuchten-nachrichtenwebsites/) 
-
-> 2 Also mind that none of the events mentioned before took place immediately before the first wave. 
-
-> 3 All statements translated by the authors. 
-
-> 4 Data and do-files for replication are available in the online appendix under the following link: [www.schmidt-catran.de/refugees.html](http://www.schmidt-catran.de/refugees.html) 
-
-> 5 The mean ratings of our outcome (the right to live in Germany) in the pre-event survey was 5.12 for those who did not dropout after the first wave and 5.24 for those who did. A simple mean comparison already indicates that the difference between both groups is not significantly different from zero at the 5 per cent level. 
-
-> 6 The other covariates include gender, education, employment status, religious denomination, having migrant friends, and coming from East Germany. 
-
-### References 
+## References
 
 - Bansak, K., Hainmueller, J. and Hangartner, D. (2016). How economic, humanitarian, and religious concerns shape European attitudes toward asylum seekers. Science, 354, 217–222. 
 
@@ -287,9 +264,9 @@ Christian S. Czymara is a PhD fellow at the Cologne Graduate School in Managemen
 
 Alexander W. Schmidt-Catran is a Professor at the School of Social Sciences at the University of Mannheim. His research focuses on immigration and welfare states. He recently published related articles in the American Sociological Review, the Journal of European Social Policy and Comparative Political Studies. He also publishes on methodological issues in journals like Demography or the European Sociological Review. He is author of a text book on the analysis of panel data. 
 
-### Appendix 
+## Appendix
 
-Table A1. Descriptive statistics of all variables 
+**Table A1.** Descriptive statistics of all variables
 
 |Variable|N|Mean|Standard deviation|Minimum|Maximum|
 |---|---|---|---|---|---|
@@ -325,9 +302,9 @@ Table A1. Descriptive statistics of all variables
 |Some|644|0.31|0.46|0|1|
 |Few|644|0.32|0.47|0|1|
 
-Notes: Immigrant profile-level statistics are based on 28 observations per respondent (2 waves x 14 immigrant profiles), while respondent-level statistics are based on the 644 single respondents. 
+_Notes:_ Immigrant profile-level statistics are based on 28 observations per respondent (2 waves x 14 immigrant profiles), while respondent-level statistics are based on the 644 single respondents.
 
-Table A2. Comparison of our sample’s socio-demographic composition with population 
+**Table A2.** Comparison of our sample’s socio-demographic composition with population
 
 |Variable|GSOEP 2015<br>(weighted)|Our data|
 |---|---|---|
@@ -346,9 +323,9 @@ Table A2. Comparison of our sample’s socio-demographic composition with popula
 |Medium (per cent)|61.38|41.46|
 |High (per cent)|22.59|27.80|
 
-Notes: Population is defined as persons of 16 years of age and older who are living in Germany. Representative data are from the cross-national equivalence file of the German Socio-economic Panel (GSOEP) and have been weighted with the cross-sectional weights for 2015. Low education = low or intermediate secondary school; medium education = upper secondary school degree and/or apprenticeship and/or vocational school; high education = tertiary education. Note that the categorization of educational degrees in the GSOEP differs from the categorization we use for our analysis. For this comparison with the GSOEP, we adjusted our categorization to match the one of the GSOEP. This explains why the percentages of the categories low, medium, and high in Table A1 are different from the percentages found in Table A2, which presents the variable education, as it is used in our analysis. 
+_Notes:_ Population is defined as persons of 16 years of age and older who are living in Germany. Representative data are from the cross-national equivalence file of the German Socio-economic Panel (GSOEP) and have been weighted with the cross-sectional weights for 2015. Low education = low or intermediate secondary school; medium education = upper secondary school degree and/or apprenticeship and/or vocational school; high education = tertiary education. Note that the categorization of educational degrees in the GSOEP differs from the categorization we use for our analysis. For this comparison with the GSOEP, we adjusted our categorization to match the one of the GSOEP. This explains why the percentages of the categories low, medium, and high in Table A1 are different from the percentages found in Table A2, which presents the variable education, as it is used in our analysis.
 
-##### Table A3. Full regression models 
+**Table A3.** Full regression models
 
 |Variable|M0|M1|M2|M3|M4|
 |---|---|---|---|---|---|
@@ -457,4 +434,24 @@ Notes: Population is defined as persons of 16 years of age and older who are liv
 |LRv<sup>2 </sup>(df)||4,543.1 (10)|19.09 (9)|87.18 (13)|135.52 (19)|
 |Probability>χ<sup>2</sup>||<0.0001|0.0245|<0.0001|<0.0001|
 
-Notes: *P < 0.05; **P < 0.01; ***P < 0.001 (two-sided tests).
+_Notes:_ \*P < 0.05; \*\*P < 0.01; \*\*\*P < 0.001 (two-sided tests).
+
+[^1]: Cf. [https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuchten-nachrichtenwebsites/](https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuchten-nachrichtenwebsites/)
+
+[^2]: Also mind that none of the events mentioned before took place immediately before the first wave.
+
+[^3]: All statements translated by the authors.
+
+[^4]: Data and do-files for replication are available in the online appendix under the following link: [www.schmidt-catran.de/refugees.html](http://www.schmidt-catran.de/refugees.html)
+
+[^5]: The mean ratings of our outcome (the right to live in Germany) in the pre-event survey was 5.12 for those who did not dropout after the first wave and 5.24 for those who did. A simple mean comparison already indicates that the difference between both groups is not significantly different from zero at the 5 per cent level.
+
+[^6]: The other covariates include gender, education, employment status, religious denomination, having migrant friends, and coming from East Germany.
+
+[^7]: Respondents were also asked to rate the immigrant profiles with respect to the right to work and the right to receive social benefits in Germany. In this article, we analyse only respondents’ ratings of the right to live in Germany because, first, results are generally quite similar for each of the three ratings with respect to our event treatment, and, secondly, given the interest in the effect of the assaults, we theoretically expect this to affect primarily the general right to enter the country and not particularly the rights to work or receive benefits in Germany.
+
+[^8]: We drew this sample with the per cent Mktex macro for SAS from Kuhfeld (2010) using the modified Federov algorithm; seed number: 819179.
+
+[^9]: The goodness of such a design can be quantified by its D-efficiency, where a value of 100 indicates a perfectly balanced and orthogonal design (Kuhfeld et al., 1994). We were able to obtain a D-efficiency of 96.94.
+
+[^10]: We used the mixed command in Stata 14.2 to estimate the models.

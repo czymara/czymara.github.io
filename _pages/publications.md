@@ -807,7 +807,7 @@ permalink: /publications/
   </div>
   <div class="pub-links">
     <a href="#" class="abstract-toggle">▼ Abstract</a>
-    <a href="/read/?paper=Czymara_2024_Catalyst-of-hate-Ethnic-insulting-on-YouTube" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
+    <a href="/read/?paper=Czymara_2023_Catalyst-of-hate-Ethnic-insulting-on-YouTube" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Read</a>
     <a href="/files/Czymara_2024_Catalyst-of-hate-Ethnic-insulting-on-YouTube.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
     <a href="https://doi.org/10.4324/9781003533368-8" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>
   

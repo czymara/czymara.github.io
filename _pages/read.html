@@ -22,6 +22,7 @@ sticky_headings: false
 .paper-authors { font-size: 1em; }
 .paper-authors u { text-underline-offset: 3px; }
 .paper-meta { font-size: 0.8em; opacity: 0.7; margin-top: 0.2em; }
+.paper-meta a { color: inherit; }
 .paper-rule { width: 40px; height: 2px; background: var(--global-base-color); margin: 1.2em auto; border: none; }
 .paper-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5em; }
 .paper-btn { display: inline-flex; align-items: center; gap: 0.4em; font-size: 0.78em; line-height: 1; padding: 0.55em 1em; border-radius: 999px; border: 1px solid var(--global-box-border-color, var(--global-border-color)); color: var(--global-text-color) !important; background: transparent; text-decoration: none !important; cursor: pointer; font-family: inherit; transition: background 0.15s, border-color 0.15s; }
@@ -39,13 +40,29 @@ sticky_headings: false
 @media (max-width: 600px) { .paper-head h1.paper-title { font-size: 1.4em; } }
 
 #paper { line-height: 1.6; }
-#paper h1 { font-size: 1.6em; margin-top: 0; }
 #paper img { display: block; max-width: 100%; height: auto; margin: 1.2em auto 0.4em auto; border: 1px solid var(--global-box-border-color); }
 #paper table { display: block; overflow-x: auto; font-size: 0.75em; border-collapse: collapse; margin: 1em 0; }
 #paper th, #paper td { border: 1px solid var(--global-box-border-color) !important; padding: 3px 8px; vertical-align: top; }
 #paper tr:nth-child(even) td { background: var(--global-box-bg-color); }
 #paper blockquote { font-size: 0.9em; }
 #paper pre { white-space: pre-wrap; }
+/* the same heading sizes in every paper: chapters (dissertation), sections, subsections */
+#paper h1 { font-size: 1.5em; margin: 2em 0 0.6em 0; }
+#paper h2 { font-size: 1.3em; margin: 1.8em 0 0.5em 0; }
+#paper h3 { font-size: 1.1em; margin: 1.5em 0 0.4em 0; }
+#paper h4 { font-size: 1em; font-style: italic; margin: 1.3em 0 0.3em 0; }
+#paper > :first-child { margin-top: 0; }
+/* captions and the notes under tables and figures */
+#paper .paper-cap { font-size: 0.88em; line-height: 1.5; margin: 0.4em 0 0.6em 0; }
+#paper .paper-tnote { font-size: 0.78em; line-height: 1.5; opacity: 0.8; margin: -0.2em 0 1.4em 0; }
+/* footnotes: a number in the text that shows its note on hover, focus or tap */
+#paper sup.fn-ref { color: var(--global-base-color); cursor: pointer; font-weight: 600; padding: 0 0.12em; border-radius: 3px; line-height: 0; }
+#paper sup.fn-ref:hover, #paper sup.fn-ref:focus, #paper sup.fn-ref[aria-expanded="true"] { background: var(--global-box-bg-color); outline: none; }
+.fn-pop { position: absolute; z-index: 1000; max-width: 26em; padding: 0.7em 0.9em; font-size: 0.8em; line-height: 1.55;
+  background: var(--global-bg-color); color: var(--global-text-color); border: 1px solid var(--global-box-border-color);
+  border-radius: 6px; box-shadow: 0 4px 18px rgba(0,0,0,0.18); }
+.fn-pop[hidden] { display: none; }
+.fn-pop .fn-num { font-weight: 600; color: var(--global-base-color); margin-right: 0.35em; }
 #paper .paper-loading { font-size: 0.8em; opacity: 0.75; }
 </style>
 
@@ -74,10 +91,12 @@ sticky_headings: false
   var entry = fetch('/publications/').then(function (r) { return r.ok ? r.text() : ''; }).then(function (html) {
     if (!html) return null;
     var doc = new DOMParser().parseFromString(html, 'text/html');
-    var a = [].slice.call(doc.querySelectorAll('a[href*="paper="]')).filter(function (l) {
+    var hits = [].slice.call(doc.querySelectorAll('a[href*="paper="]')).filter(function (l) {
       return new URL(l.getAttribute('href'), location.origin).searchParams.get('paper') === slug;
-    })[0];
-    return a ? a.closest('.pub-entry') : null;
+    }).map(function (l) { return l.closest('.pub-entry'); });
+    /* a reprint can link to the same paper: prefer the entry whose PDF has the paper's own name */
+    var own = hits.filter(function (e) { return e && e.querySelector('a[href^="/files/' + slug + '."]'); })[0];
+    return own || hits[0] || null;
   }).catch(function () { return null; });
 
   Promise.all([load, entry]).then(function (res) {
@@ -105,6 +124,7 @@ sticky_headings: false
     var meta = [inEds.replace(/,$/, ''), spellOut(details)].filter(Boolean).join(' · ');
     var pdf = (md.match(/^- PDF: (\S+)/m) || [])[1];
     var doiUrl = (md.match(/^- Published version: (\S+)/m) || [])[1];
+    var reprint = (md.match(/^- Reprinted in: (.+)$/m) || [])[1];
 
     /* extras from the publications page */
     var authorsHtml = '', abstract = '', materials = '', appendix = '', altDoi = '', altId = '';
@@ -134,6 +154,7 @@ sticky_headings: false
     h += '<h1 class="paper-title">' + esc(title) + '</h1>';
     if (authorsHtml) h += '<div class="paper-authors">' + authorsHtml + '</div>';
     if (meta) h += '<div class="paper-meta">' + esc(meta) + '</div>';
+    if (reprint) h += '<div class="paper-meta">Reprinted in ' + DOMPurify.sanitize(marked.parseInline(reprint), { ALLOWED_TAGS: ['em', 'i', 'a'], ALLOWED_ATTR: ['href'] }).replace(/<a /g, '<a target="_blank" rel="noopener" ') + '</div>';
     h += '<hr class="paper-rule">';
     h += '<div class="paper-actions">';
     if (doiUrl) h += '<a class="paper-btn paper-btn--main" href="' + esc(doiUrl) + '" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>';
@@ -182,6 +203,12 @@ sticky_headings: false
     if (typeof window._altmetric_embed_init === 'function') window._altmetric_embed_init();
 
     /* the paper text: everything above the first horizontal rule is the header, now shown above */
+    /* footnotes are written as [^n] in the text with "[^n]: note" lines at the end; the note shows on hover or tap */
+    var fnotes = {};
+    md = md.replace(/^\[\^([\w-]+)\]:[ \t]*(.*)$/gm, function (_, k, v) { fnotes[k] = v; return ''; });
+    md = md.replace(/\[\^([\w-]+)\]/g, function (m, k) {
+      return Object.prototype.hasOwnProperty.call(fnotes, k) ? '<sup class="fn-ref" data-fn="' + k + '">' + k.replace(/^.*-/, '') + '</sup>' : m;
+    });
     var html = DOMPurify.sanitize(marked.parse(md, { gfm: true }));
     box.innerHTML = html;
     var hr = box.querySelector(':scope > hr');
@@ -197,7 +224,9 @@ sticky_headings: false
     else {
       /* a book-length text (the dissertation) starts at chapter 1, after acknowledgements and contents;
          a short piece without an introduction starts at its first section heading, if it follows a short opening */
-      var ch1 = kids.filter(function (e) { return /^H[12]$/.test(e.tagName) && /^\s*1\s+\S/.test(e.textContent); })[0];
+      var cont = kids.filter(function (e) { return /^H[1-6]$/.test(e.tagName) && /^\s*(contents|inhalt|inhaltsverzeichnis)\s*$/i.test(e.textContent); })[0];
+      var ch1 = cont ? kids.slice(kids.indexOf(cont) + 1).filter(function (e) { return e.tagName === 'H1'; })[0]
+                     : kids.filter(function (e) { return /^H[12]$/.test(e.tagName) && /^\s*1\s+\S/.test(e.textContent); })[0];
       var sec = ch1 || kids.slice(1, 12).filter(function (e) { return e.tagName === 'H2'; })[0];
       if (sec) { while (box.firstChild && box.firstChild !== sec) box.removeChild(box.firstChild); }
       /* and drop a repeated title at the top */
@@ -217,7 +246,7 @@ sticky_headings: false
        of a paragraph. When a paragraph stops mid-sentence and goes on after such blocks, join its two parts and
        put the figures and tables after it; the page headers and footers are dropped */
     var CAP = /^\s*(figure|fig\.|table|tab\.|tabelle|abb\.|abbildung|figuur|tabel)\s*[A-Z]?\.?\s*\d/i,
-        NOTE = /^\s*(\[?\s*(notes?|sources?|quelle|anmerkung(en)?|bron|noten)\s*[:.]|[*+]+\s*_?p_?\s*<|_?p_?\s*<\s*0?\.\d)/i;
+        NOTE = /^\s*(\[?\s*(notes?|sources?|quellen?|anmerkung(en)?|notiz|bron|noot|noten)\s*[:.]|[*+]+\s*_?p_?\s*<|_?p_?\s*<\s*0?\.\d)/i;
     function plain(el) { var c = el.cloneNode(true); c.querySelectorAll('sup').forEach(function (x) { x.remove(); }); return c.textContent.replace(/\s+/g, ' ').trim(); }
     function isFurniture(el) {
       /* a page number, "Page 3 of 19" or an all-capitals running head with a page number; never anything with a link */
@@ -242,7 +271,7 @@ sticky_headings: false
          body text with a verb ("Figure 2 displays", "Abb. 4 basiert") */
       var isCap = !!lab && ((f && /^(STRONG|B|EM|I)$/.test(f.tagName) && t.indexOf(f.textContent.trim()) === 0 && CAP.test(f.textContent)) ||
                             (t.length <= 300 && /^(\s*[.:|]|\s*$|\s*\(?[A-ZÄÖÜ0-9„“"(]|[A-Z])/.test(t.slice(lab[0].length))));
-      var isNoteLabel = f && /^(STRONG|B|EM|I)$/.test(f.tagName) && t.indexOf(f.textContent.trim()) === 0 && /^\s*(notes?|sources?)\s*$/i.test(f.textContent);
+      var isNoteLabel = f && /^(STRONG|B|EM|I)$/.test(f.tagName) && t.indexOf(f.textContent.trim()) === 0 && /^\s*(notes?|sources?|quellen?|anmerkung(en)?|notiz|bron|noot|noten)\s*:?\s*$/i.test(f.textContent);
       return isCap || isNoteLabel || NOTE.test(t) || isFurniture(el);
     }
     function isText(el) { return el && el.tagName === 'P' && !isInsert(el) && !el.querySelector('img') && plain(el).length > 0; }
@@ -270,6 +299,56 @@ sticky_headings: false
         continue;
       }
       a = b;
+    }
+    /* captions ("Figure 3." in bold) and table and figure notes ("Note:" in italics) */
+    [].slice.call(box.querySelectorAll(':scope > p')).forEach(function (p) {
+      var f = p.firstElementChild, t = p.textContent;
+      if (!f || t.indexOf(f.textContent) !== t.search(/\S/)) return;
+      if (f.tagName === 'STRONG' && CAP.test(f.textContent) && /\.\s*$/.test(f.textContent)) p.classList.add('paper-cap');
+      else if (f.tagName === 'EM' && /^\s*(notes?|sources?|quellen?|anmerkung(en)?|notiz|bron|noot|noten)\s*:\s*$/i.test(f.textContent)) p.classList.add('paper-tnote');
+    });
+    /* footnote pop-ups */
+    var refs = box.querySelectorAll('sup.fn-ref');
+    if (refs.length) {
+      var pop = document.createElement('div'); pop.className = 'fn-pop'; pop.id = 'fn-pop'; pop.setAttribute('role', 'tooltip'); pop.hidden = true;
+      document.body.appendChild(pop);
+      var current = null, hideTimer = null;
+      var place = function (ref) {
+        var r = ref.getBoundingClientRect(), vw = document.documentElement.clientWidth;
+        pop.style.maxWidth = Math.min(416, vw - 24) + 'px'; pop.style.left = '0px'; pop.style.top = '0px';
+        var w = pop.offsetWidth, h = pop.offsetHeight;
+        var x = Math.min(Math.max(12, r.left + r.width / 2 - w / 2), vw - w - 12);
+        var y = r.top - h - 8; if (y < 8) y = r.bottom + 8;
+        pop.style.left = (x + window.pageXOffset) + 'px'; pop.style.top = (y + window.pageYOffset) + 'px';
+      };
+      var show = function (ref) {
+        clearTimeout(hideTimer);
+        if (current === ref && !pop.hidden) return;
+        if (current) current.setAttribute('aria-expanded', 'false');
+        var k = ref.getAttribute('data-fn');
+        pop.innerHTML = '<span class="fn-num">' + esc(k.replace(/^.*-/, '')) + '</span>' + DOMPurify.sanitize(marked.parseInline(fnotes[k] || ''));
+        pop.querySelectorAll('a[href^="http"]').forEach(function (a) { a.target = '_blank'; a.rel = 'noopener'; });
+        pop.hidden = false; place(ref); current = ref; ref.setAttribute('aria-expanded', 'true');
+      };
+      var hide = function () { pop.hidden = true; if (current) current.setAttribute('aria-expanded', 'false'); current = null; };
+      var hideSoon = function () { clearTimeout(hideTimer); hideTimer = setTimeout(hide, 250); };
+      [].forEach.call(refs, function (ref) {
+        ref.setAttribute('tabindex', '0'); ref.setAttribute('role', 'button');
+        ref.setAttribute('aria-label', 'Note ' + ref.textContent); ref.setAttribute('aria-describedby', 'fn-pop'); ref.setAttribute('aria-expanded', 'false');
+        ref.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') show(ref); });
+        ref.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') hideSoon(); });
+        ref.addEventListener('focus', function () { show(ref); });
+        ref.addEventListener('blur', function () { hideSoon(); });
+        ref.addEventListener('click', function (e) { e.stopPropagation(); show(ref); });
+        ref.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(ref); } });
+      });
+      pop.addEventListener('pointerenter', function () { clearTimeout(hideTimer); });
+      pop.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') hideSoon(); });
+      pop.addEventListener('focusin', function () { clearTimeout(hideTimer); });
+      pop.addEventListener('focusout', hideSoon);
+      document.addEventListener('click', function (e) { if (!pop.contains(e.target)) hide(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
+      window.addEventListener('resize', function () { if (current && !pop.hidden) place(current); });
     }
     /* figures are stored next to the Markdown files */
     box.querySelectorAll('img').forEach(function (img) {

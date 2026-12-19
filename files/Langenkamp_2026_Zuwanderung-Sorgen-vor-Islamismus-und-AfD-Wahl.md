@@ -13,21 +13,11 @@ Langenkamp, A., & Czymara, C. S. (2026). In R. Melcher et al. (Hrsg.), *Subjekti
 
 ## Alexander Langenkamp und Christian Czymara 
 
-### **1 Einleitung** 
+## Einleitung
 
-Zunehmende Wahlerfolge rechtspopulistischer Parteien in Europa haben zu einem stark wachsenden Interesse sozialwissenschaftlicher Forschung an den Ursachen rechtspopulistischer Wahlpräferenz geführt (Bernhard & Kriesi, 2019; Rooduijn, 2019).<sup>1</sup> Neben Erklärungsversuchen wie beispielsweise Modernisierungsprozesse und damit verbundene kulturelle und ökonomische Sorgen geringqualifizierter Personen (Hartmann et al., 2022; Lengfeld, 2017; Norris & Inglehart, 2019) werden Ängste vor Zuwanderung als Ursache angeführt, welche seitens rechtspopulistischer Akteure insbesondere mit Ängsten vor islamistischer Gewalt und Zuwanderung verknüpft werden (Bitzl & Kurze, 2021; Lengfeld, 2018). Dies wird oft in Bezug auf die angeblich gewaltsamere islamische Religion und Kultur argumentiert. 
+Zunehmende Wahlerfolge rechtspopulistischer Parteien in Europa haben zu einem stark wachsenden Interesse sozialwissenschaftlicher Forschung an den Ursachen rechtspopulistischer Wahlpräferenz geführt (Bernhard & Kriesi, 2019; Rooduijn, 2019).[^1] Neben Erklärungsversuchen wie beispielsweise Modernisierungsprozesse und damit verbundene kulturelle und ökonomische Sorgen geringqualifizierter Personen (Hartmann et al., 2022; Lengfeld, 2017; Norris & Inglehart, 2019) werden Ängste vor Zuwanderung als Ursache angeführt, welche seitens rechtspopulistischer Akteure insbesondere mit Ängsten vor islamistischer Gewalt und Zuwanderung verknüpft werden (Bitzl & Kurze, 2021; Lengfeld, 2018). Dies wird oft in Bezug auf die angeblich gewaltsamere islamische Religion und Kultur argumentiert. 
 
-Korrespondierend damit nimmt eine Mehrheit der in Deutschland lebenden Bevölkerung den Islam als Gefahr wahr, und zivilgesellschaftliche Akteure wie die Organisation Amnesty International warnen, dass rechte politische Gruppen 
-
-1 Siehe hierzu auch den Beitrag von Hirth und Otteni in diesem Band. 
-
-> A. Langenkamp (B) 
-
-Institut für Soziologie, Goethe-Universität Frankfurt, Frankfurt, Deutschland  
-
-C. Czymara 
-
-Netherlands Interdisciplinary Demographic Institute, Den Haag, Niederlande zunehmend versuchen, aus migrationsbedingten Ängsten und sozialer Spaltung Profit zu schlagen (Amnesty International, 2018; Diekmann & Janzen, 2024).
+Korrespondierend damit nimmt eine Mehrheit der in Deutschland lebenden Bevölkerung den Islam als Gefahr wahr, und zivilgesellschaftliche Akteure wie die Organisation Amnesty International warnen, dass rechte politische Gruppen zunehmend versuchen, aus migrationsbedingten Ängsten und sozialer Spaltung Profit zu schlagen (Amnesty International, 2018; Diekmann & Janzen, 2024).
 
 Während die meisten Studien, welche sich mit den Zusammenhängen zwischen Migrationsdynamik, Sorgen in der Bevölkerung vor Islamismus und Wahlverhalten beschäftigen, großräumige, meist Länder vergleichende Daten analysieren, können nur wenige Arbeiten aus dem deutschen Raum auf kleinräumige Daten aufbauen, welche die unmittelbare Lebenssituation der befragten Personen widerspiegeln. Dies ist jedoch nötig, da neben der Salienz der Themen Migration und Islamismus in der Medienberichterstattung (Czymara & Dochow, 2018; Czymara & Klingeren, 2021; Hopkins, 2010; Meltzer et al., 2021) die unmittelbare Situation in der eigenen Lebensumgebung eine wichtige Rolle für die Bildung der individuellen Einstellung spielt (Bolet, 2020; Liu et al., 2020). Zudem erlaubt der Vergleich von kleinräumigen Clustern im Gegensatz zu Ländervergleichen, sich kulturell und politisch stark ähnliche Regionen zu vergleichen („MostSimilar-System Design“) und damit das Risiko durch potenzielle Störvariablen auf Clusterebene, wie unterschiedliche Gesetze oder Normen, zu reduzieren. Der Mangel an Studien, die den Einfluss der unmittelbaren Wohnumgebung auf Sorgen und Wahlverhalten in Deutschland untersuchen, ist insbesondere einer unzureichenden Datenlage geschuldet und stellt eine substanzielle Lücke im Forschungsstand dar. 
 
@@ -35,7 +25,7 @@ Neben der akademischen Relevanz einer kleinräumigen Untersuchung der Migrations
 
 Dieser Forschungslücke widmen wir uns mit dieser Studie und untersuchen am Beispiel des Bundeslandes Sachsen, ob die Migrationsentwicklung auf Gemeindeebene mit erhöhten Sorgen und, mediiert über diese erhöhte Bedrohungswahrnehmung vor islamistischer Gewalt, mit einer höheren Wahlwahrscheinlichkeit der rechtspopulistischen AfD korreliert. Da im deutschen Diskurs seitens rechtspopulistischer Akteure das Thema Migration insbesondere mit Ängsten vor islamistischer Gewalt verknüpft wird (Bitzl & Kurze, 2021), fokussieren wir uns in unserer Studie auf den Zusammenhang von Migration auf Sorgen vor islamistischer Gewalt und nachgelagertem Wahlverhalten. 
 
-### **2 Theorie – Migration und Bedrohungswahrnehmungen** 
+## Theorie – Migration und Bedrohungswahrnehmungen
 
 Der Zusammenhang zwischen Zuwanderung und Ressentiments in der einheimischen Bevölkerung ist ein seit Jahrzehnten diskutiertes Forschungsfeld. Hierbei ist das Feld von einer Vielzahl psychologischer sowie soziologischer Theorien geprägt, insbesondere die Gruppenkonflikttheorie sowie die Intergruppenkontakttheorie sind hier zu nennen, welche als theoretischer Ausgangspunkt vieler Studien dienen, sich in ihren Vorhersagen jedoch widersprechen. 
 
@@ -73,23 +63,19 @@ Der gerichtete azyklische Graph in Abb. 1 bildet das theoretische Modell ab, wel
 
 ![Figure 1](figures/Langenkamp_2026_Zuwanderung-Sorgen-vor-Islamismus-und-AfD-Wahl/figure-1.png)
 
-**Abb.1** Theoretisches Modell (Gerichteter azyklischer Graph, DAG) 
+**Abb. 1.** Theoretisches Modell (Gerichteter azyklischer Graph, DAG)
 
-### **3 Datengrundlage und Analysestrategie** 
+## Datengrundlage und Analysestrategie
 
-Unsere Studie basiert auf den Daten der vom Sächsischen Institut für Polizei und Sicherheitsforschung (SIPS) durchgeführten Studie „Sicherheit und Kriminalität in Sachsen“ (Melcher et al., 2024).<sup>2</sup> Sachsens politische und demografische Entwicklungen seit der Wiedervereinigung und die gesellschaftlichen Dynamiken dort bieten einen einzigartigen Rahmen, um die Wechselwirkungen zwischen individuellen Sicherheitswahrnehmungen, lokalen Migrationsbewegungen und Wahlverhalten eingehend zu untersuchen. Insbesondere hat Sachsen eine nennenswerte Zuwanderung aus dem Ausland erlebt und hat einen hohen Anteil an Wähler:innen, welche die AfD unterstützen. Da die Daten auf Postleitzahlenebene erhoben und zwecks Anonymisierung zu Gemeindeclustern von mindestens 10.000 Personen vergröbert wurden, erlaubt der Datensatz zudem eine räumlich feinkörnige Analyse der Fragestellung. Damit bietet die Studie für die hier bearbeitete Forschungsfrage eine gute empirische Basis. 
+Unsere Studie basiert auf den Daten der vom Sächsischen Institut für Polizei und Sicherheitsforschung (SIPS) durchgeführten Studie „Sicherheit und Kriminalität in Sachsen“ (Melcher et al., 2024).[^2] Sachsens politische und demografische Entwicklungen seit der Wiedervereinigung und die gesellschaftlichen Dynamiken dort bieten einen einzigartigen Rahmen, um die Wechselwirkungen zwischen individuellen Sicherheitswahrnehmungen, lokalen Migrationsbewegungen und Wahlverhalten eingehend zu untersuchen. Insbesondere hat Sachsen eine nennenswerte Zuwanderung aus dem Ausland erlebt und hat einen hohen Anteil an Wähler:innen, welche die AfD unterstützen. Da die Daten auf Postleitzahlenebene erhoben und zwecks Anonymisierung zu Gemeindeclustern von mindestens 10.000 Personen vergröbert wurden, erlaubt der Datensatz zudem eine räumlich feinkörnige Analyse der Fragestellung. Damit bietet die Studie für die hier bearbeitete Forschungsfrage eine gute empirische Basis. 
 
 Darüber hinaus ist das Bundesland Sachsen ein besonders geeigneter Anwendungsfall, um die Gruppenkontakt- und Gruppenkonflikttheorie zu testen. Sachsen ist bis heute durch eine hohe Abwanderung aus dem ländlichen Raum und ein spätestens seit den 2000er Jahren stetiges Bevölkerungswachstum in Großstädten Leipzig und Dresden charakterisiert. Zeitgleich erlebte Sachsen geringere Zuwanderungsraten als viele andere Bundesländer (Heiland, 2004), weil die Arbeitsmigration aus Ländern wie der Türkei in den 1960er Jahren in den ostdeutschen Bundesländern, anders als in Westdeutschland, ausblieb. Womöglich auch deshalb ist die Einstellung zu Migration in ostdeutschen Bundesländern negativer als in westdeutschen (Bertelsmann Stiftung, 2015). 
-
-> 2 Siehe die Einleitung der Herausgeber in diesem Band. 
 
 Der Migrationsanteil der regionalen Cluster wurde aus der absoluten Anzahl an Personen im Gemeindecluster und der absoluten Anzahl an Personen mit Migrationshintergrund im Jahr 2011 und 2021 innerhalb des Gemeindeclusters berechnet. Der finale Indikator der Migrationsentwicklung wurde aus der Entwicklung des Migrationsanteils im Zeitraum von 2011 bis 2021 berechnet. Dieser repräsentiert das Wachstum des Migrationsanteils in diesem Zeitraum in Prozent und reicht von -0,3 bis rund 6,7 %. 
 
 Migrationsskeptische Einstellungen werden in der Forschung sehr unterschiedlich gemessen. In unserer Studie operationalisieren wir aufgrund mangelnder Datenverfügbarkeit einen speziellen Fall von migrationsskeptischen Einstellungen, nämlich die Sorge vor Islamismus. Generell ist die Wahrnehmung von islamistischen Bedrohungen kein Synonym für eine allgemeine Migrationsskepsis. Jedoch verbinden im deutschen Kontext rechtspopulistische Parteien das Thema Migration direkt mit Ängsten vor islamistisch motivierter Gewalt. Analysen von Reden und Parteiprogrammen der AfD konnten zeigen, wie die Partei das Thema Migration mit islamfeindlichen Motiven verknüpft (Bitzl & Kurze, 2021). Entsprechend ist die Migrationsthematik in der öffentlichen Wahrnehmung eng mit der Zuwanderung aus islamischen Regionen verbunden. Das trifft auch auf andere Länder mit überwiegend außereuropäischer Zuwanderung zu (Blinder, 2015; Sidler et al., 2024). 
 
-Hinsichtlich eines Einflusses sozialer Erwünschtheit lässt sich zudem annehmen, dass allgemeine Sorgen vor Migration als stigmatisierender empfunden werden als Sorgen vor Islamismus, weil Islamismus als inhärent politisch extreme Strömung definiert wird (BMI, 2024).<sup>3</sup> Antworten auf die Frage nach der wahrgenommenen Bedrohung islamistischem Extremismus dürften daher weniger durch soziale Erwünschtheit verzerrt sein. Dies bedeutet auch, dass wir eine spezielle Variante der Gruppenkontakt- bzw. Gruppenkonflikttheorie testen, in der wir die Wirkung von Zuwanderung auf eine spezielle Form migrationsskeptischer Einstellungen anwenden: die Sorge vor Islamismus. 
-
-3 Siehe hierzu den Beitrag von Thieme in diesem Band. 
+Hinsichtlich eines Einflusses sozialer Erwünschtheit lässt sich zudem annehmen, dass allgemeine Sorgen vor Migration als stigmatisierender empfunden werden als Sorgen vor Islamismus, weil Islamismus als inhärent politisch extreme Strömung definiert wird (BMI, 2024).[^3] Antworten auf die Frage nach der wahrgenommenen Bedrohung islamistischem Extremismus dürften daher weniger durch soziale Erwünschtheit verzerrt sein. Dies bedeutet auch, dass wir eine spezielle Variante der Gruppenkontakt- bzw. Gruppenkonflikttheorie testen, in der wir die Wirkung von Zuwanderung auf eine spezielle Form migrationsskeptischer Einstellungen anwenden: die Sorge vor Islamismus. 
 
 Die Wahrnehmung von islamistischen Bedrohungen wurde durch drei Fragen gemessen, die wir zu einem Index zusammenfassen. Die Teilnehmenden mussten hierbei auf einer Fünfpunkte-Skala angeben, inwieweit sie in Bezug auf islamischen Extremismus (McDonald’s Omega = 0,87) folgenden Aussagen zustimmen, wobei niedrige Werte für geringe Bedrohungswahrnehmungen oder eine Abnahme der Entwicklung und hohe Werte für hohe Bedrohungswahrnehmungen oder eine Zunahme stehen: 
 
@@ -115,9 +101,9 @@ Die Analyse wird mehrstufig durchgeführt. Aufgrund der hierarchisch strukturier
 
 ![Figure 2](figures/Langenkamp_2026_Zuwanderung-Sorgen-vor-Islamismus-und-AfD-Wahl/figure-2.png)
 
-**Abb.2** Änderung des Migrationsanteils im Gemeindecluster (%) 
+**Abb. 2.** Änderung des Migrationsanteils im Gemeindecluster (%)
 
-**Tab.1** Deskriptive Statistik 
+**Tab. 1.** Deskriptive Statistik
 
 ||Mittelwert|Standardabweichung|Minimum|Maximum|
 |---|---|---|---|---|
@@ -167,15 +153,13 @@ N = 1559; alle Werte wurden auf eine Nachkommastelle gerundet
 
 Bedrohungswahrnehmung mit einer erhöhten Wahlneigung zugunsten der AfD assoziiert ist. Im zweiten Teil der Analyse untersuchen wir die zuvor theoretisch hergeleitete Mediation. Dabei untersuchen wir die direkte Assoziation von Migration auf AfD-Wahl getrennt vom indirekten Zusammenhang von Migration auf AfD über die Bedrohungswahrnehmung. 
 
-Um die binäre Natur der abhängigen Variablen AfD-Wahl im zweiten Teil der Analyse zu berücksichtigen, verwenden wir dieselben Kontrollvariablen wie im ersten Teil der Regressionsanalyse, nutzen jedoch die von Karlson, Holm und Breen vorgestellte Methode zum Vergleich ineinander geschachtelter NichtWahrscheinlichkeitsmodelle (KHB-Methode) anstelle einer linearen Regression. Die KHB-Methode ist eine Dekompositionstechnik, mit der direkte und indirekte Korrelationen, d. h. Mediationseffekte, für binäre abhängige Variablen zerlegt werden können (Kohler et al., 2011; Kohler & Karlson, 2010). Wie von Kohler und Kollegen erläutert, ist das zentrale Problem beim Vergleich ineinander geschachtelter nichtlinearer Modelle, dass diese reskaliert werden, wenn neue Variablen hinzugefügt werden. Dies verändert den Haupteffekt der unabhängigen Variablen (X) auf das Ergebnis (Y), wenn eine Mediatorvariable (Z) enthalten ist, unabhängig davon, ob sich Z tatsächlich auf X bezieht oder nicht. Kurz zusammengefasst löst die KHB-Methode dieses Problem und erlaubt eine verlässliche Mediationsanalyse (Breen et al., 2021).<sup>4</sup> 
+Um die binäre Natur der abhängigen Variablen AfD-Wahl im zweiten Teil der Analyse zu berücksichtigen, verwenden wir dieselben Kontrollvariablen wie im ersten Teil der Regressionsanalyse, nutzen jedoch die von Karlson, Holm und Breen vorgestellte Methode zum Vergleich ineinander geschachtelter NichtWahrscheinlichkeitsmodelle (KHB-Methode) anstelle einer linearen Regression. Die KHB-Methode ist eine Dekompositionstechnik, mit der direkte und indirekte Korrelationen, d. h. Mediationseffekte, für binäre abhängige Variablen zerlegt werden können (Kohler et al., 2011; Kohler & Karlson, 2010). Wie von Kohler und Kollegen erläutert, ist das zentrale Problem beim Vergleich ineinander geschachtelter nichtlinearer Modelle, dass diese reskaliert werden, wenn neue Variablen hinzugefügt werden. Dies verändert den Haupteffekt der unabhängigen Variablen (X) auf das Ergebnis (Y), wenn eine Mediatorvariable (Z) enthalten ist, unabhängig davon, ob sich Z tatsächlich auf X bezieht oder nicht. Kurz zusammengefasst löst die KHB-Methode dieses Problem und erlaubt eine verlässliche Mediationsanalyse (Breen et al., 2021).[^4] 
 
-> 4 Das Replikationsmaterial für sämtliche Analysen dieses Beitrags ist unter [https://osf.io/rkp9u](https://osf.io/rkp9u) herunterladbar. 
-
-### **4 Ergebnisse** 
+## Ergebnisse
 
 Da die Daten eine hierarchische Struktur aufweisen, d. h. da Personen in räumlichen Einheiten gruppiert sind, kalkulieren wir lineare Mehrebenenmodelle mit robusten Standardfehlern. Diese Modelle kontrollieren für die räumlichen Cluster und erlauben damit eine verlässlichere statistische Inferenz (Schmidt-Catran et al., 2019). Tab. 2 fasst die Mehrebenenmodelle zusammen, auf welchen unsere Analyse beruht. 
 
-**Tab.2** Mehrebenen-Regression auf Sorge vor Islamismus 
+**Tab. 2.** Mehrebenen-Regression auf Sorge vor Islamismus
 
 ||M1|M2|M3|M4|
 |---|---|---|---|---|
@@ -200,9 +184,9 @@ Da die Daten eine hierarchische Struktur aufweisen, d. h. da Personen in räumli
 |BIC|4038,105|4042,194|3993,02|3799,11|
 |N|1559|1559|1559|1904|
 
-Notiz:<sup>*</sup> _p_ < 0,05,<sup>**</sup> _p_ < 0,01,<sup>***</sup> _p_ < 0,001; Werte sind auf die dritte Nachkommastelle gerundet 
+_Notiz:_ <sup>*</sup> _p_ < 0,05,<sup>**</sup> _p_ < 0,01,<sup>***</sup> _p_ < 0,001; Werte sind auf die dritte Nachkommastelle gerundet 
 
-### **4.1 Assoziation von Migrationsentwicklung und Bedrohungswahrnehmungen** 
+### Assoziation von Migrationsentwicklung und Bedrohungswahrnehmungen
 
 In den Modellen M1, M2, M3 und M4 wird die Korrelation zwischen Migrationszuwachs im Gemeindecluster und der Wahrnehmung von islamistischer Bedrohung geschätzt. Ein zentraler Vorteil von Mehrebenenmodellen besteht in der sogenannten Varianzdekomposition, also darin, dass die gesamte Varianz der Bedrohungswahrnehmungen in den Anteil auf Cluster- und Individualebene getrennt wird. Hierfür wird im ersten Schritt in einem leeren Modell (M1) der Intraklassen-Korrelationskoeffizient bestimmt, in dem man den Varianzanteil auf der Clusterebene (0,024) durch die Gesamtvarianz von Y dividiert (ICC = (0,02/(0,02 + 0,761) = 0,026). Dies bedeutet substanziell, dass nur rund 2,4 % der gesamten Varianz der Bedrohungswahrnehmungen auf der Clusterebene liegt. Entsprechend sind Unterschiede auf kommunaler Ebene in Sachsen für die Bedrohungswahrnehmung von Islamismus recht gering. 
 
@@ -210,7 +194,7 @@ Wie Modell M2 zeigt, ist der Zusammenhang zwischen Migrationsentwicklung und Bed
 
 Dieser Zusammenhang bleibt auch unter Hinzunahme der Kontrollvariablen in Modell M3 und M4 statistisch signifikant, schwächt sich aber weiter ab. Der BIC zeigt, dass das Modell M4 das effizienteste Modell ist und dass der Zusammenhang zwischen Migrationsentwicklung und Bedrohungswahrnehmungen von islamistischer Gewalt in dieser Modellspezifikation bei −0,02 liegt (p < 0,05). Durch die statistische Berücksichtigung der Links-Rechts-Selbsteinschätzung der befragten Person in Model 4 können wir zudem sehen, dass die Korrelation zwischen Migrationsdynamik und Sorgen vor islamistischer Gewalt nicht durch regionale Selektionseffekte basierend auf politischen Einstellungen zu erklären ist. 
 
-### **4.2 Assoziation von Bedrohungswahrnehmungen und AfD-Wahl** 
+### Assoziation von Bedrohungswahrnehmungen und AfD-Wahl
 
 Wie zu Beginn hergeleitet, hat die Studie zum Ziel, den Zusammenhang von Migration und 1) Bedrohungswahrnehmungen von islamistischem Extremismus sowie 2) einer nachgelagerten AfD-Wahlneigung zu untersuchen. Nachdem wir zuvor einen schwach negativen Zusammenhang zwischen den Migrationsindikatoren und Bedrohungswahrnehmungen von islamistischem Extremismus gefunden haben, wird im nächsten Schritt der Analyse untersucht, ob es einen Zusammenhang zwischen der Bedrohungswahrnehmung und einer erhöhten Wahlwahrscheinlichkeit zu Gunsten der AfD gibt. Wie im vorhergegangenen Abschnitt berechnen wir zunächst die Assoziation von Bedrohungswahrnehmungen von islamistischer Gewalt und AfD-Wahl ohne soziodemografische Kontrollvariablen. Tab. 3 fasst die Ergebnisse der Regressionen zusammen. 
 
@@ -218,11 +202,11 @@ Wie zu Beginn hergeleitet, hat die Studie zum Ziel, den Zusammenhang von Migrati
 
 Wie in den Modellen M6 bis M8 dargestellt, ist die Wahrnehmung von islamistischer Bedrohung mit einer höheren Wahrscheinlichkeit assoziiert, die AfD zu wählen. Die soziodemografischen Kontrollvariablen in M7 verändern den Zusammenhang kaum, was nahelegt, dass Sorgen von Islamismus unabhängig von soziodemografischen Merkmalen die Wahl beeinflusst. Damit bestätigen wir Hypothese H2, dass Sorge vor Islamismus positiv mit einer Wahlneigung der AfD assoziiert sind. 
 
-### **4.3 Mediationsanalyse** 
+### Mediationsanalyse
 
 Die in der Literatur durchaus umstrittene These, dass Migrationsdynamik zu erhöhten Bedrohungswahrnehmungen in der Bevölkerung führt und damit Wahlneigung für migrationsfeindliche Parteien erhöht, hat in den ersten beiden Analyseschritten nur eingeschränkt Unterstützung gefunden. Zwar ist der Zusammenhang zwischen Migrationszuwachs und der Wahrnehmung von islamistischer Bedrohung statistisch signifikant, jedoch ist die Korrelation sehr klein. Dieser kleine Effekt auf Bedrohungswahrnehmungen kann jedoch, wie im zweiten Analyseschritt gezeigt, potenziell einen Einfluss auf Wahlneigung entfalten, weil die Bedrohungswahrnehmungen statistisch signifikant mit der Wahl der AfD assoziiert sind. Im letzten Analyseschritt untersuchen wir deswegen, ob wir 
 
-**Tab.3** Mehrebenen Regression auf Wahlwahrscheinlichkeit AFD 
+**Tab. 3.** Mehrebenen Regression auf Wahlwahrscheinlichkeit AFD
 
 ||M5|M6|M7|M8|
 |---|---|---|---|---|
@@ -247,13 +231,13 @@ Die in der Literatur durchaus umstrittene These, dass Migrationsdynamik zu erhö
 |BIC|777,155|679,723|690,081|567,375|
 |N|1559|1559|1559|1559|
 
-Notiz:<sup>*</sup> _p_ < 0,05,<sup>**</sup> _p_ < 0,01,<sup>***</sup> _p_ < 0,001; Werte sind auf die dritte Nachkommastelle gerundet 
+_Notiz:_ <sup>*</sup> _p_ < 0,05,<sup>**</sup> _p_ < 0,01,<sup>***</sup> _p_ < 0,001; Werte sind auf die dritte Nachkommastelle gerundet 
 
 einen mediierten Zusammenhang zwischen Migrationsentwicklung und AfD-Wahlneigung über die Bedrohungswahrnehmung durch islamischen Extremismus finden können. Tab. 4 fasst die Ergebnisse der im Methodenteil beschriebenen KHB-Mediationsanalyse zusammen. 
 
 Die Ergebnisse bestätigen, dass Migrationsentwicklung innerhalb eines Clusters in einem negativen Zusammenhang mit der AfD-Wahlabsicht steht (Koeffizient bei −0,148). Von dieser Korrelation werden ungefähr 14,19 % durch die Wahrnehmung einer islamistischen Bedrohung mediiert. Nach der Dekomposition zeigt sich, dass der mediierte Zusammenhang statistisch signifikant ist. Insgesamt legt unsere Analyse damit nahe, dass Zuwanderung in einer Region statistisch 
 
-**Tab.4** KHB Mediationsanalyse auf AFD Wahlneigung 
+**Tab. 4.** KHB Mediationsanalyse auf AFD Wahlneigung
 
 |Mediatoren|Islamismus|||
 |---|---|---|---|
@@ -264,7 +248,7 @@ Die Ergebnisse bestätigen, dass Migrationsentwicklung innerhalb eines Clusters 
 
 N = 1559;<sup>*</sup> _p_ < 0.05,<sup>**</sup> _p_ < 0.01,<sup>***</sup> _p_ < 0.001; Werte sind auf dritte Nachkommastelle gerundet. Kontrollvariablen: Alter, Geschlecht, Einkommen, Links-Rechts Skala, Bildungsabschluss signifikant Bedrohungswahrnehmungen vor Islamismus reduziert und damit indirekt die AfD Wahlneigung mindert. Dieser Zusammenhang ist jedoch substanziell klein. Diese Ergebnisse bleiben unverändert, wenn wir Personen aus der Analyse ausschließen, welche selbst einen Migrationshintergrund in der ersten Generation haben (erste Generation = 24 Personen und 41 Personen ohne Angabe, welche als fehlende Werte behandelt wurden).
 
-### **5 Diskussion** 
+## Diskussion
 
 Im öffentlichen Diskurs wird kontrovers diskutiert, ob regionaler Migrationszuwachs Sorgen in der Zivilbevölkerung auslöse, welche wiederum AfD Wahlerfolge befördern würden. Wie im Theorieteil diskutiert, basiert diese Vorhersage auf den Annahmen der Gruppenkonflikttheorie, welcher jedoch den Vorhersagen der Gruppenkontakttheorie entgegensteht. 
 
@@ -286,7 +270,7 @@ Dennoch ist es wichtig zu betonen, dass die Kausalrichtung der Mediationsanalyse
 
 Unsere Studie erweitert den bestehenden Forschungsstand und legt nahe, dass Zuwanderung in bestimmten Kontexten mit einer Verringerung von Sorgen vor Extremismus einhergehen und die Neigung, Parteien am rechten Rand des politischen Spektrums zu wählen, minimieren kann. Im Kontext der internationalen diffusen und in Teilen widersprüchlichen Befundlage sollten kommende Studien die zugrundeliegenden Bedingungen näher untersuchen, die den positiven oder negativen Einfluss von Migrationsdynamiken auf Einstellungen und Wahlverhalten in der Bevölkerung bestimmen. 
 
-### **Literatur** 
+## Literatur
 
 - Abou-Chadi, T. (2016). Niche party success and mainstream party policy shifts – How green and radical right parties differ in their impact. In _British Journal of Political Science, 46_ (2). [https://doi.org/10.1017/S0007123414000155](https://doi.org/10.1017/S0007123414000155). 
 
@@ -409,3 +393,11 @@ Unsere Studie erweitert den bestehenden Forschungsstand und legt nahe, dass Zuwa
 - Weber, H. (2015). National and regional proportion of immigrants and perceived threat of immigration: A three-level analysis in Western Europe. _International Journal of Comparative Sociology, 56_ (2). [https://doi.org/10.1177/0020715215571950](https://doi.org/10.1177/0020715215571950). 
 
 - Wong, C. J. (2007). „Little“ and „Big“ pictures in our heads race, local context, and innumeracy about racial groups in the United States. _Public Opinion Quarterly, 71_ (3). [https://doi.org/10.1093/poq/nfm023](https://doi.org/10.1093/poq/nfm023).
+
+[^1]: Siehe hierzu auch den Beitrag von Hirth und Otteni in diesem Band.
+
+[^2]: Siehe die Einleitung der Herausgeber in diesem Band.
+
+[^3]: Siehe hierzu den Beitrag von Thieme in diesem Band.
+
+[^4]: Das Replikationsmaterial für sämtliche Analysen dieses Beitrags ist unter [https://osf.io/rkp9u](https://osf.io/rkp9u) herunterladbar.

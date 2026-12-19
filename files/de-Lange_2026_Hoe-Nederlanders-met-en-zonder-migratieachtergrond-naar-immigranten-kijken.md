@@ -27,7 +27,7 @@ Eerder onderzoek naar houdingen tegenover migranten in Nederland wordt vaak geda
 
 Gezien de eerdergenoemde diversificatie en de gepolitiseerde context, is er meer verdieping nodig in het onderzoek naar de houding ten opzichte van migranten. Zijn er verschillen in standpunten over migratie en migranten tussen Nederlanders met en zonder migratieachtergrond, en tussen de eerste en de tweede generatie? Zo ja, waar liggen die verschillen dan precies? 
 
-## **Opvattingen over migratie** 
+## Opvattingen over migratie
 
 We vroegen bijna 3.900 respondenten hun mening te geven over stellingen over migratie en over mensen met een migratieachtergrond (zie kader). Het bleek dat de meningen van de drie onderscheiden groepen – eerste en tweede generatie migranten en mensen zonder migratieachtergrond – niet sterk van elkaar verschillen. Al lijken eerste en tweede generatie vaak meer op elkaar en verschillen zij van de groep zonder migratieachtergrond (zie figuur 1). Bij de economische stellingen en die over criminaliteit is een terugkerend patroon zichtbaar. Telkens vinden we het hoogste percentage dat het eens is met de stelling bij de groep zonder migratieachtergrond, en het hoogste percentage dat het oneens is bij de tweede generatie migranten. 
 
@@ -37,11 +37,11 @@ Er zijn dus duidelijk meningsverschillen tussen de groepen. Opvallend is dat de 
 
 ![Figure 1](figures/de-Lange_2026_Hoe-Nederlanders-met-en-zonder-migratieachtergrond-naar-immigranten-kijken/figure-1.png)
 
-**Figuur 1.** Aandeel dat het eens is met stellingen over mensen met een migratieachtergrond in Nederland (in procenten), onder respondenten zonder migratieachtergrond en met een eerste of tweedegeneratie migratieachtergrond 
+**Figuur 1.** Aandeel dat het eens is met stellingen over mensen met een migratieachtergrond in Nederland (in procenten), onder respondenten zonder migratieachtergrond en met een eerste of tweedegeneratie migratieachtergrond
 
-Bron: NIDI (2026, zie kader). 
+_Bron:_ NIDI (2026, zie kader).
 
-## **Een vignetstudie** 
+## Een vignetstudie
 
 Een tweede gedeelte van het onderzoek was een zogenaamde vignetstudie waarin de houding van respondenten tegenover immigranten met bepaalde kenmerken wordt onderzocht. De respondenten kregen vijf hypothetische profielen of beschrijvingen voorgelegd van personen die naar Nederland zijn gemigreerd. Deze profielen verschilden willekeurig naar geslacht, herkomstland, religie, verblijfsduur en beroep. In totaal beoordeelden de respondenten 19.305 profielen. Bij elk profiel legden we respondenten de vraag voor: “In hoeverre vindt u dat [mevr./dhr.] [initialen immigrant] goed in de Nederlandse samenleving past?” Zij antwoordden op een schaal van 0 tot 100, waarbij 0 staat voor “past heel slecht” en 100 voor “past heel goed”. Hierdoor konden we berekenen in hoeverre elk van deze kenmerken van migranten van invloed is op de manier waarop de respondenten de profielen van migranten beoordelen. Gemiddeld kregen de profielen een waardering van 64. De cijfers in de figuren laten zien hoeveel punten een bepaald kenmerk positiever of negatiever scoort. Een score van -10 betekent bijvoorbeeld een gemiddeld 10 punten lagere beoordeling. Het voordeel van deze methode is dat het effect van één kenmerk wordt berekend terwijl alle andere kenmerken willekeurig variëren. Figuur 2 toont de resultaten van de vignetstudie waarbij iedere respondent vijf willekeurige migrantenprofielen beoordeelde. Hieruit blijkt dat sommige kenmerken zwaarder meetellen in het oordeel dan andere. De respondenten hechten het meeste belang aan beroep. In vergelijking met een werkloze immigrant, beoordelen de respondenten een immigrant die als schoonmaker werkt gemiddeld 19 punten hoger op de schaal en een IT-specialist 23 punten hoger. Opvallend is dat de scores van een schoonmaker en IT-specialist dicht bij elkaar liggen: of iemand een baan heeft lijkt belangrijker dan het prestige van het beroep. Aan de andere kant zijn er ook kenmerken die negatiever worden beoordeeld. Zo zouden moslim-migrantenprofielen gemiddeld minder goed in de Nederlandse samenleving passen (-6 punten) dan niet-religieuze migranten. Ook Marokkaanse en Turkse migrantenprofielen zouden minder goed in de Nederlandse samenleving passen dan migranten met een Duitse achtergrond (-4 en -3 punten respectievelijk). Deze effecten zijn echter kleiner dan die van beroep. Daarentegen worden Surinaamse migranten niet anders beoordeeld dan Duitsers. Wat ook weinig verschil lijkt te maken, is het geslacht van de migrant en hoe lang deze al in Nederland verblijft. 
 
@@ -51,11 +51,11 @@ De kenmerken die wij varieerden, zijn deels cultureel van aard (herkomstland, re
 
 **Figuur 2.** Effecten van immigrantenkenmerken op de beoordeling of het profiel van een immigrant in de Nederlandse samenleving past (in vergelijking met een referentiecategorie)
 
-Noot: Deze figuur laat de gemiddelde effecten zien van de kenmerken die onderdeel zijn van de migrantenprofielen. De referentiecategorie is steeds waarmee het kenmerk wordt vergeleken in de schatting van effecten. 
+_Noot:_ Deze figuur laat de gemiddelde effecten zien van de kenmerken die onderdeel zijn van de migrantenprofielen. De referentiecategorie is steeds waarmee het kenmerk wordt vergeleken in de schatting van effecten.
 
-Bron: NIDI (2026, zie kader). 
+_Bron:_ NIDI (2026, zie kader).
 
-## **Verschillen tussen groepen in de samenleving** 
+## Verschillen tussen groepen in de samenleving
 
 Vergelijken we de beoordeling van profielen tussen de groepen respondenten, dan zien we opnieuw opvallende verschillen. Figuur 3 toont per groep in welke mate een migrantenprofiel in de Nederlandse samenleving zou passen. Dat het beroep belangrijk wordt gevonden is ook hier te zien: mensen zonder migratieachtergrond waarderen de IT-specialist hoger (25 punten) dan eerste en tweede generatie migranten (21 en 22 punten, respectievelijk), in vergelijking met een werkloze migrant. Dit laat zien dat mensen zonder migratieachtergrond wellicht meer belang hechten aan het specifieke beroep van een migrant dan mensen met een migratieachtergrond 
 
@@ -63,17 +63,17 @@ Wat religie betreft zijn alle drie groepen het eens dat moslim-migranten minder 
 
 Bij de stellingen over de kenmerken van immigranten lijken eerste- en tweedegeneratie migranten het meer met elkaar eens te zijn en de respondenten zonder migratieachtergrond steken daar wat bij af. Bij de profielen lijken de drie groepen het voornamelijk eens te zijn over de rol van beroep (werk), maar het meest te verschillen van elkaar als het gaat om herkomst. 
 
-## **Conclusie** 
+## Conclusie
 
 Houdingen tegenover migranten in Nederland blijken niet uniform te zijn, maar variëren naar gelang de achtergrond van de respondent. Mensen zonder migratieachtergrond oordelen over het algemeen negatiever over immigranten dan mensen met een migratieachtergrond, zowel bij de stellingen over migratie als bij de beoordeling van migrantenprofielen. Opvallend is daarbij dat de tweede generatie migranten, ondanks dat zij in Nederland zijn geboren, het meest afwijken van Nederlanders zonder migratieachtergrond. Tegelijkertijd laten de resultaten zien dat alle groepen het belang van werk bij migranten erkennen. Dit suggereert dat een economische bijdrage aan de maatschappij breed gewaardeerd wordt. De bevindingen benadrukken dat het maatschappelijke en politieke debat over migratie gebaat is bij meer nuance: niet alle migranten worden hetzelfde beoordeeld als mensen hun gevoel laten spreken, en niet alle Nederlanders – met en zonder migratieachtergrond – denken er hetzelfde over. 
 
 ![Figure 3](figures/de-Lange_2026_Hoe-Nederlanders-met-en-zonder-migratieachtergrond-naar-immigranten-kijken/figure-3.png)
 
-**Figuur 3.** Oordeel van respondenten zonder migratieachtergrond en met een eerste- of tweedegeneratie migratieachtergrond over kenmerken van immigranten of zij in de samenleving passen 
+**Figuur 3.** Oordeel van respondenten zonder migratieachtergrond en met een eerste- of tweedegeneratie migratieachtergrond over kenmerken van immigranten of zij in de samenleving passen
 
 Noten: De figuur toont per respondentengroep het gemiddelde effect van elk kenmerk van migranten ten opzichte van het referentiekenmerk. Bron: NIDI (2026, zie kader). 
 
-### NIDI-ONDERZOEK MIGRANTEN
+## Nidi-onderzoek migranten
 
 Dit onderzoek is gebaseerd op het project “Crossing boundaries: Migrants’ attitudes toward immigration and their political consequences” . De survey is in maart 2026 uitgevoerd door Ipsos I&O in opdracht van het NIDI-KNAW en gefinancierd door NWO. Het is een grootschalige steekproef die representatief is voor de Nederlandse bevolking zonder migratieachtergrond (1.709 respondenten), en oververtegenwoordigd voor de bevolking met een migratieachtergrond (1.023 eerste-generatie- en 1.129 tweede-generatie-migranten). Van de 11.261 uitgenodigde panelleden leverden er 3.861 een bruikbare vragenlijst op (34 procent), hun antwoorden liggen ten grondslag aan de analyses in dit artikel. Hiermee konden meningsverschillen tussen mensen met en zonder migratieachtergrond worden bestudeerd. 
 

@@ -27,7 +27,7 @@ Christian S. Czymara, Goethe University Frankfurt,Theodor-W.-Adorno-Platz 6, 603
 
 ## **Introduction** 
 
-In recent years, immigration has become a highly politicized issue in Europe (Grande, Schwarzbo¨zl, and Fatke 2018), increasing the polarization of European societies (Semyonov, Raijman, and Gorodzeisky 2006; Bohman and Hjerm 2016). In many countries, anti-immigration rhetoric among political elites is prevalent and not limited to far-right parties (van Spanje 2010; Alonso and da Fonseca 2012). Previous research suggests that such elite rhetoric is not without consequences: When political parties frequently articulate anti-immigration positions, Europeans are more negative toward immigration in general (Hjerm 2007; Bohman 2011), more exclusionary regarding national identities (Helbling, Reeskens, and Wright 2016), and less supportive of economic redistribution (Schmidt and Spies 2014). While these studies shed light on important aspects of public opinion, they do not address the fact that attitudes toward immigrants are generally nuanced, as people tend to perceive different kinds of immigrants as differently threatening (Czymara and Schmidt-Catran 2017; Meuleman et al. 2018; Gorodzeisky and Semyonov 2019b). Equally important, the role of political elites in shaping attitudes toward specific immigrant groups is largely unexplored. In this article, I examine how Europeans’ openness toward Muslim and ethnically similar immigrants varies across countries and how these views correspond with the way national political elites debate immigration-related issues, which I refer to as political elite discourses. 
+In recent years, immigration has become a highly politicized issue in Europe (Grande, Schwarzbözl, and Fatke 2018), increasing the polarization of European societies (Semyonov, Raijman, and Gorodzeisky 2006; Bohman and Hjerm 2016). In many countries, anti-immigration rhetoric among political elites is prevalent and not limited to far-right parties (van Spanje 2010; Alonso and da Fonseca 2012). Previous research suggests that such elite rhetoric is not without consequences: When political parties frequently articulate anti-immigration positions, Europeans are more negative toward immigration in general (Hjerm 2007; Bohman 2011), more exclusionary regarding national identities (Helbling, Reeskens, and Wright 2016), and less supportive of economic redistribution (Schmidt and Spies 2014). While these studies shed light on important aspects of public opinion, they do not address the fact that attitudes toward immigrants are generally nuanced, as people tend to perceive different kinds of immigrants as differently threatening (Czymara and Schmidt-Catran 2017; Meuleman et al. 2018; Gorodzeisky and Semyonov 2019b). Equally important, the role of political elites in shaping attitudes toward specific immigrant groups is largely unexplored. In this article, I examine how Europeans’ openness toward Muslim and ethnically similar immigrants varies across countries and how these views correspond with the way national political elites debate immigration-related issues, which I refer to as political elite discourses. 
 
 Muslims compose an increasing share of Europe’s population (Pew Research Center 2017), and political elites throughout Europe vividly argue over the inflow of people from Muslim countries (e.g., Kaminski 2015; Peachey 2018). At the same time, negative views of Muslims are relatively widespread in Europe (Strabac and Listhaug 2008), while individuals who are ethnically similar to the respective host society are usually more welcome (Gorodzeisky and Semyonov 2019b). This article shows that political elite discourses can, to some degree, account for cross-national differences in attitudes toward these two groups of immigrants. Building on this finding, I argue that political elite discourses are a theoretically and empirically important aspect of the canonical group-threat paradigm, albeit one that has received only limited attention in comparative research so far. 
 
@@ -41,17 +41,17 @@ The collective image of the abstract group grows up not by generalizing from exp
 
 Political elites are such representatives. They shape national discourses by providing information related to certain immigrant groups and articulating specific arguments about these groups (Flores 2018). In their review of the literature on public attitudes toward immigration, Hainmueller and Hopkins (2014, 244) conclude that “Information environments and elite rhetoric play central theoretical roles in explanations of immigration attitudes.” Political elites inform the general public about social and political circumstances, interpreting and contextualizing such information and, thus, affecting people’s understanding of reality (Careja 2015). In related fashion, regular or recent exposure to certain information can make positive or negative dimensions of complex issues more accessible in peoples’ memories (Chong and Druckman 2007). By framing immigrant groups in a certain way, political elites can alter natives’ evaluation of these groups (Bohman 2011). Research from the United States indicates that the way political elites frame immigrants (Flores 2018) or immigration policies (Merolla, Ramakrishnan, and Haynes 2013) influences individual attitudes toward the matter, which, in turn, can affect voting outcomes (Abrajano and Hajnal 2017). Moreover, evidence from Germany shows that natives’ attitudes toward immigrants reflect arguments put forward in national political discussions (Czymara and Schmidt-Catran 2017).
 
-My interest in this article is in national political elite discourses and their relationship with natives’ views on immigrants in Europe. I define political elite discourses as the sum of political elites’ frames, arguments, and narratives. Discourses are an important part of a country’s political climate and have a contextual character, in the sense that they are a feature of a country at a certain time point. Modelling discourses as a contextual influence implies that, first, they are not limited to single frames (cf. Merolla, Ramakrishnan, and Haynes 2013; Czymara and Schmidt-Catran 2017; Flores 2018) and that, second, they relate to the general public beyond supporters of particular parties (cf. Jolly and DiGiusto 2014; Vrˆanceanu and Lachat 2018). Such macro-level discourses theoretically concern all residents, although not necessarily to the same degree. People can be directly exposed to political information, for example, through mass media consumption (Czymara and Dochow 2018; van Klingeren et al. 2015). Moreover, exposure to such information can be indirect through interpersonal communication (Kalogeropoulos and Hopmann 2018), social media (Bail et al. 2018), or other sources. Previous research has demonstrated that political elite articulations directly (Hjerm 2007; Bohman 2011) or indirectly (Careja 2015) correlate with Europeans’ broader attitudes related to immigration. However, the impact of political elite discourses on the immigrant preferences of the autochthonous population is largely unexplored. Since prejudice is context specific (Meuleman et al. 2018), the effect of discourses on attitudes of those belonging to a society’s ethnic majority should depend on the evaluated group of immigrants. Following Blumer, the collective image that is the foundation of anti-immigrant resentments should be specific to the subordinate group characterized by public speakers. 
+My interest in this article is in national political elite discourses and their relationship with natives’ views on immigrants in Europe. I define political elite discourses as the sum of political elites’ frames, arguments, and narratives. Discourses are an important part of a country’s political climate and have a contextual character, in the sense that they are a feature of a country at a certain time point. Modelling discourses as a contextual influence implies that, first, they are not limited to single frames (cf. Merolla, Ramakrishnan, and Haynes 2013; Czymara and Schmidt-Catran 2017; Flores 2018) and that, second, they relate to the general public beyond supporters of particular parties (cf. Jolly and DiGiusto 2014; Vrânceanu and Lachat 2018). Such macro-level discourses theoretically concern all residents, although not necessarily to the same degree. People can be directly exposed to political information, for example, through mass media consumption (Czymara and Dochow 2018; van Klingeren et al. 2015). Moreover, exposure to such information can be indirect through interpersonal communication (Kalogeropoulos and Hopmann 2018), social media (Bail et al. 2018), or other sources. Previous research has demonstrated that political elite articulations directly (Hjerm 2007; Bohman 2011) or indirectly (Careja 2015) correlate with Europeans’ broader attitudes related to immigration. However, the impact of political elite discourses on the immigrant preferences of the autochthonous population is largely unexplored. Since prejudice is context specific (Meuleman et al. 2018), the effect of discourses on attitudes of those belonging to a society’s ethnic majority should depend on the evaluated group of immigrants. Following Blumer, the collective image that is the foundation of anti-immigrant resentments should be specific to the subordinate group characterized by public speakers. 
 
 ## **Political Discourses on Muslim Immigration in Europe** 
 
-Muslim immigration has played a prominent role in political debates throughout Europe in recent years (Aisch, Pearce, and Rousseau 2017). Existing research points to lower levels of acceptance of Muslim immigrants compared to other migrant groups (Strabac and Listhaug 2008; Bansak, Hainmueller, and Hangartner 2016; Czymara and Schmidt-Catran 2016). This difference can be explained by a combination of developments and events. One factor concerns demographic shifts caused by the increasing migration of people from Islamic countries to several European societies (Pew Research Center 2017). For example, about half the 1.3 million persons that applied for asylum in the European Union (EU) in 2015 originated from Syria, Afghanistan, and Iraq (Connor 2016), all of which are Muslimmajority countries. As discussed above, the group-threat paradigm predicts that an increase in size of an immigrant group leads to higher levels of rejection among natives (e.g., Semyonov, Raijman, and Gorodzeisky 2006). Moreover, many Europeans consider (some) Muslims as threatening liberal and secular values (van der Noll 2010; Helbling 2014; Helbling and Traunmu¨ller 2018; see also Koopmans 2015). Several Islamist terror attacks in Europe have further sparked political debates, with public speakers sometimes directly connecting Muslim immigration to terrorism (e.g., Kaminski 2015; Waterfield 2015). Notably, even in some European countries with a very small Muslim population, such as Hungary (see below), political elites regularly articulate anti-Muslim positions (e.g., Peachey 2018).
+Muslim immigration has played a prominent role in political debates throughout Europe in recent years (Aisch, Pearce, and Rousseau 2017). Existing research points to lower levels of acceptance of Muslim immigrants compared to other migrant groups (Strabac and Listhaug 2008; Bansak, Hainmueller, and Hangartner 2016; Czymara and Schmidt-Catran 2016). This difference can be explained by a combination of developments and events. One factor concerns demographic shifts caused by the increasing migration of people from Islamic countries to several European societies (Pew Research Center 2017). For example, about half the 1.3 million persons that applied for asylum in the European Union (EU) in 2015 originated from Syria, Afghanistan, and Iraq (Connor 2016), all of which are Muslimmajority countries. As discussed above, the group-threat paradigm predicts that an increase in size of an immigrant group leads to higher levels of rejection among natives (e.g., Semyonov, Raijman, and Gorodzeisky 2006). Moreover, many Europeans consider (some) Muslims as threatening liberal and secular values (van der Noll 2010; Helbling 2014; Helbling and Traunmüller 2018; see also Koopmans 2015). Several Islamist terror attacks in Europe have further sparked political debates, with public speakers sometimes directly connecting Muslim immigration to terrorism (e.g., Kaminski 2015; Waterfield 2015). Notably, even in some European countries with a very small Muslim population, such as Hungary (see below), political elites regularly articulate anti-Muslim positions (e.g., Peachey 2018).
 
 While political debates on immigration might not revolve around Muslim immigration alone, exclusionary arguments in general imply a reinforcement of ethnic boundaries (Bohman 2011) and should mainly concern those immigrants considered different from one’s own culture. Research has shown that many Europeans perceive Muslims in this way (van der Noll 2010; Helbling 2014). A political elite discourse that is generally more exclusionary should, thus, lead to more dismissive attitudes toward Muslims in particular. For these reasons, I hypothesize that an exclusionary political elite discourse leads to higher levels of rejection of Muslim immigrants (Hypothesis 1a). In contrast, immigrants who are ethnically similar to a country’s majority are usually also seen to share the country’s culture and, thus, to pose less threat to national identity (Gorodzeisky and Semyonov 2019b). Hence, I hypothesize that the impact of an exclusionary political elite discourse and attitudes toward ethnically similar immigrants is negligible (Hypothesis 1b). 
 
 Some political elites also show support for Muslims, such as Germany’s chancellor, Angela Merkel, who stated that “Islam belongs to Germany” in early 2015 (Rinke 2015). While scholars tend to focus on the emergence of anti-immigration attitudes, from a theoretical viewpoint, it is just as plausible that positive political elite rhetoric leads to more acceptance of immigrants among natives. Inclusionary arguments mitigate ethnic boundaries by emphasizing similarities (Bohman 2011), which should lead to more openness toward newcomers. Therefore, negative attitudes should be scarcer in political environments characterized by a positive, open political elite discourse. Ethnic boundaries can most strongly be mitigated for immigrant groups that are otherwise considered different, which, as argued above, corresponds more to Muslim immigrants in a European context (van der Noll 2010; Helbling 2014). Thus, I hypothesize that, similar to exclusionary discourse but in opposite direction, an inclusionary political elite discourse leads to more positive views of Muslim immigrants but does not alter attitudes toward ethnically similar immigrants (Hypothesis 2a). On the other hand, inclusionary arguments tend to have a universal scope as they are essentially about the equality of all people (Davidov et al. 2014). Schwartz (2007, 711) argues that “where moral inclusiveness is high, people understand universalism . . . as applying to all members of society.” If this reasoning holds, the mechanisms underlying the effects of exclusionary and inclusionary discourses differ, leading to the competing hypothesis that an inclusionary political elite discourse leads to welcoming attitudes toward the immigration of both Muslim and ethnically similar people (Hypothesis 2b).
 
-It should be noted that even in countries that are not majority Muslim, Muslims and ethnically similar people are not two poles of one dimension since ethnicity and religiosity are not identical concepts. However, religion is a central aspect of many ethnic identifications, and for this reason, some scholars treat religiosity and ethnicity as functionally equivalent (see Brubaker 2013, 3–4). Tibi (2010, 128), for example, argues that, although Islam is not an ethnic identity, European Muslims “invent an ‘Islamic ethnicity’. In their interaction with Europeans under diasporic conditions their belonging to the umma becomes an ethnic one.” On the other hand, Helbling and Traunmu¨ller (2018) show that it is not ethnic discrimination but considerations of religious fundamentalism that drive many Europeans’ evaluation of Muslims. Yet the sources of Europeans’ hostility toward Muslim immigrants are still largely unexplored from a comparative perspective. I examine political elites as drivers of attitudes toward Muslim immigrants and toward ethnically similar immigrants. In particular, I will show how attitudes toward both immigrant groups differ, depending on the discursive political context. 
+It should be noted that even in countries that are not majority Muslim, Muslims and ethnically similar people are not two poles of one dimension since ethnicity and religiosity are not identical concepts. However, religion is a central aspect of many ethnic identifications, and for this reason, some scholars treat religiosity and ethnicity as functionally equivalent (see Brubaker 2013, 3–4). Tibi (2010, 128), for example, argues that, although Islam is not an ethnic identity, European Muslims “invent an ‘Islamic ethnicity’. In their interaction with Europeans under diasporic conditions their belonging to the umma becomes an ethnic one.” On the other hand, Helbling and Traunmüller (2018) show that it is not ethnic discrimination but considerations of religious fundamentalism that drive many Europeans’ evaluation of Muslims. Yet the sources of Europeans’ hostility toward Muslim immigrants are still largely unexplored from a comparative perspective. I examine political elites as drivers of attitudes toward Muslim immigrants and toward ethnically similar immigrants. In particular, I will show how attitudes toward both immigrant groups differ, depending on the discursive political context. 
 
 ## **The Moderating Role of Individual Openness to Political Messages** 
 
@@ -71,7 +71,7 @@ I measure opposition toward Muslim immigration with the ESS7 item, “Please tel
 
 Measures of national political elite discourses come from the Comparative Party Manifesto data (CPM, version 2018b), collected by the Manifesto Research on 
 
-> 1My analysis excludes Lithuania, for which there is not sufficient information on control variables, and Israel, which is not a European country. 
+> 1 My analysis excludes Lithuania, for which there is not sufficient information on control variables, and Israel, which is not a European country. 
 
 Political Representation project, which belongs to the WZB Berlin Social Science Center.<sup>2</sup> The CPM provides quantitative content analyses of election manifestos<sup>3</sup> for parties competing in democratic elections after World War II in OECD and EU member states, as well as in Central and Eastern Europe, Latin America, and other countries (Werner, Lacewell, and Volkens 2015, 2). The content analyses of manifestos consist of manual coding performed by trained humans working with a fixed set of coding rules (Werner, Lacewell, and Volkens 2015). In particular, coders quantify how much of a manifesto is devoted to certain pre-defined topics (Klingemann et al. 2006), theoretically ranging from 0 percent (issue not mentioned in a manifesto) to 100 percent (no other issues mentioned in a manifesto). These measures are based on the same coding instructions for all countries. This systematical collection makes the CPM data ideally suited for cross-national comparisons (e.g., Bohman 2011; Schmidt and Spies 2014; Careja 2015; Helbling, Reeskens, and Wright 2016). The statements of party manifestos proxy for the positions of political elites belonging to this party, and their arguments often have high visibility (Helbling et al. 2016, 752). Research on the cross-validation of the CPM data and expert surveys conclude that both approaches measure party positions similarly (Marks et al. 2007; Netjes and Binnema 2007). For these reasons, I consider the manifesto data as valid measures of a country’s political elite discourses. 
 
@@ -79,11 +79,11 @@ I employ two CPM items that include immigration-related topics: national way of 
 
 > 2https://manifestoproject.wzb.eu/ 
 
-> 3Party manifestos are here defined as “text published by a political party in order to compete for votes in national elections” (Werner, Lacewell, and Volkens 2015, 2). 
+> 3 Party manifestos are here defined as “text published by a political party in order to compete for votes in national elections” (Werner, Lacewell, and Volkens 2015, 2). 
 
-> 4See Werner, Lacewell, and Volkens (2015) or https://manifesto-project.wzb.eu/coding_ schemes/mp_v5 
+> 4 See Werner, Lacewell, and Volkens (2015) or https://manifesto-project.wzb.eu/coding_schemes/mp_v5 
 
-> 5The underlying logic is that positive nationalism consists of positive views of the nation and a restrictive position on immigration. Negative nationalism, thus, includes negative views of the nation and a liberal position on immigration. 
+> 5 The underlying logic is that positive nationalism consists of positive views of the nation and a restrictive position on immigration. Negative nationalism, thus, includes negative views of the nation and a liberal position on immigration. 
 
 I operationalize a country’s overall political elite discourses with the following procedure: First, I take the values of the four items from the CPM data for each party in the closest national election preceding the ESS7 fieldwork period. I weight these items with the respective party’s vote share to account for the fact that an argument is likely to be more visible in the national discourse if it comes from a more prominent party. Subsequently, I generate the country-specific mean for each of the four weighted items and combine these country means by summing them in the following way for each country<sup>7</sup> : 
 
@@ -95,9 +95,9 @@ I operationalize a country’s overall political elite discourses with the follo
 
 To investigate whether the associations between elite discourses and Europeans’ attitudes depend on individual receptiveness, I include two potential moderators: political interest, measured on a 4-point scale (1: ‘Very interested’ to 4: ‘Not at all interested’), and political orientation, measured on a left-right scale (0: ‘Left’ to 10: ‘Right’). Following previous research (e.g., Bohman 2011; Hjerm and Nagayoshi 2011; Careja 2015), I account for various confounding factors to avoid spurious relationships. On the country level, I include control variables for the share of the Muslim population (2010 estimates taken from Pew Research Center 2011, cross-validated with data from the Association of Religion Data Archives), the share of foreigners (as percent foreign born of the total population, 2013), and the national unemployment rate (2014, taken from the OECD). To account for possible composition effects, I control for education, employment status, income satisfaction, age, and gender on the individual level. I exclude Muslim respondents and respondents with a migration background in order not to estimate attitudes of people on themselves (Hjerm 2007; but see Sarrasin et al. 2015). 
 
-> 6Subitems related to immigration and diversity/assimilation would fit the theoretical argument ideally. However, such subitems are not reported separately for most countries in the analysis. Therefore, I opt for the more general items, assuming them to proxy for an immigration discourse. 
+> 6 Subitems related to immigration and diversity/assimilation would fit the theoretical argument ideally. However, such subitems are not reported separately for most countries in the analysis. Therefore, I opt for the more general items, assuming them to proxy for an immigration discourse. 
 
-> 7In line with Helbling, Reeskens, and Wright (2016), who use a similar procedure, the correlation between inclusionary and exclusionary party discourse is only moderate (r = 0.30). Hence, it does not seem as if some parties become more exclusionary or inclusionary primarily as a reaction to rival parties’ opposing statements. 
+> 7 In line with Helbling, Reeskens, and Wright (2016), who use a similar procedure, the correlation between inclusionary and exclusionary party discourse is only moderate (r = 0.30). Hence, it does not seem as if some parties become more exclusionary or inclusionary primarily as a reaction to rival parties’ opposing statements. 
 
 ## _Statistical Model and Final Sample_ 
 
@@ -113,7 +113,7 @@ Political elite discourses on immigration issues vary across Europe, as Figure 1
 
 > 8I use the mixed command in Stata 15 to estimate the models. Do-files for replication are available at: https://dx.doi.org/10.17605/OSF.IO/EW6AJ. 
 
-> 9Note that the latest CPM data for Poland are from the 2011 election, which resulted in a government that was much more liberal compared to the 2015 elections. Since Poland has the fourth most anti-Muslim natives in the data (see Figure 2 or Table A1 in the Supplemental Appendix), we likely see an underestimation of the correlation between exclusionary discourse and the rejection of Muslim immigrants. 
+> 9 Note that the latest CPM data for Poland are from the 2011 election, which resulted in a government that was much more liberal compared to the 2015 elections. Since Poland has the fourth most anti-Muslim natives in the data (see Figure 2 or Table A1 in the Supplemental Appendix), we likely see an underestimation of the correlation between exclusionary discourse and the rejection of Muslim immigrants. 
 
 **Table 1.** Descriptives. 
 
@@ -144,7 +144,7 @@ Political elite discourses on immigration issues vary across Europe, as Figure 1
 |Medium (Advanced vocational)|24,529|0,14|0,35|0|1|
 |Medium (Upper secondary)|24,529|0,37|0,48|0|1|
 |Low (Lower secondary or less)|24,529|0,26|0,44|0|1|
-|Income satisfaction (ref.: living comfort|ably)|||||
+|Income satisfaction (ref.: living comfortably)||||||
 |Coping|24,529|0,46|0,50|0|1|
 |Difficult|24,529|0,14|0,35|0|1|
 |Very difficult|24,529|0,04|0,18|0|1|
@@ -165,11 +165,11 @@ Null models reveal that the share of variance on the country level is 16.3 perce
 
 Table 2 contains the results of four models, two examining attitudes toward Muslim immigrants and two analyzing attitudes toward ethnically similar immigrants. Models m1 show that, when controlling individual-level variables, an exclusionary discourse correlates significantly with a more negative view on Muslim immigrants, but not with the opinion on ethnically similar ones. In contrast, an inclusionary discourse is significantly associated with more welcoming natives regarding both immigrant groups. These findings are stable when country-level control variables are added, as models m2 show.<sup>10</sup> Figure 3 depicts the effects of the discourse variables net of all control variables based on the m2 models. 
 
-> 10The only other macro-level association that reaches conventional levels of statistical significance is the share of Muslims on the rejection of Muslim immigrants. Interestingly, the association is negative and thereby runs counter to the group-threat paradigm’s predictions (Hjerm and Nagayoshi 2011). Further analyses show that countries with the most hostile public opinion toward Muslim immigrants are in fact those with a negligible Muslim population (Czech Republic, Estonia, Poland, and Hungary). Self-selection of Muslims into more welcoming social climates is one possible explanation. 
+> 10 The only other macro-level association that reaches conventional levels of statistical significance is the share of Muslims on the rejection of Muslim immigrants. Interestingly, the association is negative and thereby runs counter to the group-threat paradigm’s predictions (Hjerm and Nagayoshi 2011). Further analyses show that countries with the most hostile public opinion toward Muslim immigrants are in fact those with a negligible Muslim population (Czech Republic, Estonia, Poland, and Hungary). Self-selection of Muslims into more welcoming social climates is one possible explanation. 
 
 **Table 2.** Effects on Exclusionary Attitudes toward Muslim and Ethnically similar Immigrants 
 
-||Muslim im|migrants|ethnically simi|lar immigrants|
+||Muslim immigrants||Ethnically similar immigrants||
 |---|---|---|---|---|
 ||m1|m2|m1|m2|
 |_Country-level_|||||
@@ -208,14 +208,14 @@ Table 2 contains the results of four models, two examining attitudes toward Musl
 ||(0.014)|(0.014)|(0.013)|(0.013)|
 |Low (Lower Secondary or Less)|0.397***|0.396***|0.302***|0.303***|
 ||(0.016)|(0.016)|(0.015)|(0.015)|
-|Income satisfaction (ref.: living comfo|rtably)||||
+|Income satisfaction (ref.: living comfortably)|||||
 |Coping|0.111***|0.110***|0.100***|0.100***|
 ||(0.012)|(0.012)|(0.011)|(0.011)|
 |||||_(continued)_|
 
 **Table 2.** (continued) 
 
-||Muslim im<br>|migrants<br>|ethnically simi<br>|lar immigrants<br>|
+||Muslim immigrants||Ethnically similar immigrants||
 |---|---|---|---|---|
 ||m1|m2|m1|m2|
 |Difficult|0.200***|0.199***|0.194***|0.194***|
@@ -251,11 +251,11 @@ Hypotheses 3, 4a, and 4b state that the associations between discourses and atti
 
 Hypothesis 3 concerns the question how political orientation moderates the link between political elite discourses and attitudes. The left panel of Figure 4 shows that the association between exclusionary discourse and an anti-Muslim immigrant attitude is statistically insignificant for those with a left-leaning political orientation (95 percent CI: –0.06 - 0.6). For those on the political right, this correlation is more than twice as large and significant (95 percent CI: 0.23–0.9). However, this difference itself is not statistically significant. Regarding the negative correlation between 
 
-> 11Further analyses of attitudes toward other immigrant groups corroborate this reasoning. Inclusionary discourse similarly correlates with attitudes toward the immigration of Jews and ethnically distant people. 
+> 11 Further analyses of attitudes toward other immigrant groups corroborate this reasoning. Inclusionary discourse similarly correlates with attitudes toward the immigration of Jews and ethnically distant people. 
 
 **Table 3.** Interaction Effects on Exclusionary Attitudes toward Muslim Immigrants. 
 
-||Ideolog<br>|y×<br>|Political i<br>|nterest ×<br>|
+||Ideology ×||Political interest ×||
 |---|---|---|---|---|
 ||Exclusionary<br>discourse|Inclusionary<br>discourse|Exclusionary<br>discourse|Inclusionary<br>discourse|
 |_Country-level_|||||
@@ -276,7 +276,7 @@ Hypothesis 3 concerns the question how political orientation moderates the link 
 |Interactions|||||
 |Excl. discourse ×LR-scale|0.290<br>(0.281)||||
 |Incl. discourse ×LR-scale||0.350<br>(0.274)|||
-|Excl. Discourse ×political inte|rest (ref.: none)||||
+|Excl. Discourse ×political interest (ref.: none)|||||
 |Very interested|||0.179||
 ||||(0.127)||
 |Quite interested|||0.128<br>(0.105)||
@@ -291,7 +291,7 @@ Hypothesis 3 concerns the question how political orientation moderates the link 
 
 **Table 3.** (continued) 
 
-||Ideolo<br>|gy×<br>|Political i<br>|nterest ×<br>|
+||Ideology ×||Political interest ×||
 |---|---|---|---|---|
 ||Exclusionary<br>discourse|Inclusionary<br>discourse|Exclusionary<br>discourse|Inclusionary<br>discourse|
 |_Variance components_|||||
@@ -320,7 +320,7 @@ _p_ < .05. ** _p_ < .01. *** _p_ < .001 (two-sided tests). All continuous variab
 
 inclusionary discourse and an anti-Muslim attitude, the right panel of Figure 4 suggests that it is double the size for those with a left-leaning orientation (95 percent CI: –1.1 - –0.44) compared to those on the political right (95 percent CI: –0.76 - – 0.09) but that the interaction is again not statistically significant.<sup>12</sup> Although the direction of effects are in line with the argument that elite rhetoric resonates more when it is congruent with existing ideology, the results are too imprecise to clearly support this reasoning. 
 
-> 12For both exclusionary and inclusionary discourse, the interaction terms with political orientation are statistically significant in a model without a random slope at p < 0.001. However, simulations show that these standard errors tend to be biased toward zero (Heisig and Schaeffer 2019), and a likelihood-ratio test indicates that the models including the random effects fit the data at hand significantly better (p < 0.001). Nevertheless, one should keep in mind that estimating various (co-)variances for the random effects is demanding regarding the degrees of freedom on the higher level, which only includes 19 countries. 
+> 12 For both exclusionary and inclusionary discourse, the interaction terms with political orientation are statistically significant in a model without a random slope at p < 0.001. However, simulations show that these standard errors tend to be biased toward zero (Heisig and Schaeffer 2019), and a likelihood-ratio test indicates that the models including the random effects fit the data at hand significantly better (p < 0.001). Nevertheless, one should keep in mind that estimating various (co-)variances for the random effects is demanding regarding the degrees of freedom on the higher level, which only includes 19 countries. 
 
 ![Figure 4](figures/Czymara_2020_Propagated-Preferences/figure-4.png)
 
@@ -332,9 +332,9 @@ Hypotheses 4a and 4b state that the effects of political elite discourses on att
 
 Because of the limited number of countries in the analysis, it is crucial that findings are not driven by single-outlier countries. I re-estimated the models 19 times, leaving out one country at a time, and calculated the averages across these models (deleteone Jackknife). Supplemental Table A2 in the Supplemental Appendix shows the results of these 19 models, which are very stable to such resampling. Across all subsamples, the relationship between exclusionary discourse and the attitude toward Muslim immigrants ranges from 0.37 (without Sweden) to 0.51 (without Czech Republic) and from –0.035 (without Poland) to 0.11 (without Czech Republic) for the attitude toward ethnically similar immigrants. The correlation between inclusionary discourse and attitudes varies from –0.49 (without Czech Republic) to –0.63 (without Denmark) for Muslim immigrants and from –0.29 (without Sweden) to – 0.44 (without Poland) for ethnically similar immigrants. All estimated effects are statistically significant on the 5-percent level, and all but two are significant on the 0.1-percent level. As in the results reported above, the only exceptions are the associations for exclusionary discourse and the attitude toward ethnically similar immigrants, for which p-values are far above the usual levels of significance throughout all subsamples. The estimated effects also remain significant on at least the five percent level when using bootstrapped standard errors (last row of Supplemental Table A2). Thus, individual outlier countries do not cause the results. 
 
-> 13Without the random slope for political interest, the interaction with exclusionary discourse is statistically significant at the one-percent level. A likelihood-ratio test again indicates that omitting the random slope yields a significant loss in model fit (p < 0.001). 
+> 13 Without the random slope for political interest, the interaction with exclusionary discourse is statistically significant at the one-percent level. A likelihood-ratio test again indicates that omitting the random slope yields a significant loss in model fit (p < 0.001). 
 
-To draw valid conclusions from such comparative analyses, it is necessary that the constructs under investigation are comparable across countries. Recent research on the measurementequivalence ofthe two dependent variables suggeststhatcomparisons are valid for the ESS7, although France, Ireland, and Slovenia might be problematic cases (Davidov, Cieciuch, and Schmidt 2018). Excluding these three countries reduces the numberofcountrycasesto16.However,theresultsremainstrikinglysimilar totheones reported above, as Supplemental Table A3 in the Supplemental Appendix shows. 
+To draw valid conclusions from such comparative analyses, it is necessary that the constructs under investigation are comparable across countries. Recent research on the measurement equivalence ofthe two dependent variables suggests that comparisons are valid for the ESS7, although France, Ireland, and Slovenia might be problematic cases (Davidov, Cieciuch, and Schmidt 2018). Excluding these three countries reduces the number of country cases to 16. However, the results remain strikingly similar to the ones reported above, as Supplemental Table A3 in the Supplemental Appendix shows. 
 
 The relationships between the discourse variables and the outcomes do not depend on different model specifications regarding the inclusion or exclusion of macro-level variables, nor do the conclusions change when estimating hierarchical ordered logit models<sup>14</sup> (columns 4 and 5 in Supplemental Table A3) or keeping individuals with migration background as well as Muslims in the analysis (Sarrasin et al. 2015). In sum, decisions regarding the sample or modeling strategy do not influence the results reported in the main analysis. 
 
@@ -348,7 +348,7 @@ Contrary to theoretical expectations, neither political orientation nor politica
 
 Analyzing attitudes toward Muslim immigrants limits the investigation to a crosssectional design, due to data availability. While this article focused on the impact of elite discourses on natives’ attitudes, it is also plausible that political parties aim at maximizing their popularity by picking up public sentiments. A relationship of mutual response seems most likely where both aspects are also affected by significant external events (e.g., Legewie 2013; Czymara and Schmidt-Catran 2017). I tried to counter spurious correlations by controlling for important confounding variables on individual and country levels, comparing various model specifications, systematic resampling, and allowing the treatments (political elite discourses) to precede the outcomes (attitudes). While these considerations are no panacea regarding the causal direction, this article’s main claim is to inform about the link between different kinds of elite discourses and individual immigrant preferences. Future research based on longitudinal or quasi-experimental designs could help clarify the direction(s) of causality.
 
-If natives are susceptible to political elites’ rhetoric, politicians’ use of inflammatory language is an obstacle to immigrant integration into the host society. Political elites using dehumanizing language can reinforce or activate prejudice, thereby contributing to conflicts along ethnic lines (Flores 2018). Recent research even suggests that elite rhetoric can spark anti-immigrant violence (Ja¨ckle and Ko¨nig 2018). Inclusive political elites can, in contrast, facilitate newcomers’ incorporation by improving openness among the autochthonous population (see also Esses, Hamilton, and Gaucher 2017, 104–05). Since immigration to Europe is likely to continue, including a growing Muslim population (Pew Research Center 2017), political elites play an important role in fostering social cohesion. 
+If natives are susceptible to political elites’ rhetoric, politicians’ use of inflammatory language is an obstacle to immigrant integration into the host society. Political elites using dehumanizing language can reinforce or activate prejudice, thereby contributing to conflicts along ethnic lines (Flores 2018). Recent research even suggests that elite rhetoric can spark anti-immigrant violence (Jäckle and König 2018). Inclusive political elites can, in contrast, facilitate newcomers’ incorporation by improving openness among the autochthonous population (see also Esses, Hamilton, and Gaucher 2017, 104–05). Since immigration to Europe is likely to continue, including a growing Muslim population (Pew Research Center 2017), political elites play an important role in fostering social cohesion. 
 
 ### **Acknowledgements** 
 
@@ -364,21 +364,19 @@ The author(s) received no financial support for the research, authorship, and/or
 
 ### **Supplemental Material** 
 
-Supplemental material for this article is available online at [https://journals.sagepub.com/](https://journals.sagepub.com/home/mrx) [home/mrx](https://journals.sagepub.com/home/mrx) 
+Supplemental material for this article is available online at [https://journals.sagepub.com/home/mrx](https://journals.sagepub.com/home/mrx) 
 
 ### **References** 
 
 - Abrajano, M., and Z. L. Hajnal. 2017. White Backlash: Immigration, Race, and American Politics. Princeton, NJ: Princeton University Press. 
 
-- Aisch, G., A. Pearce, and B. Rousseau. 2017. “How Far Is Europe Swinging to the Right?” [https://www.nytimes.com/interactive/2016/05/22/world/europe/europe-right-wing-](https://www.nytimes.com/interactive/2016/05/22/world/europe/europe-right-wing-austria-hungary.html) [austria-hungary.html](https://www.nytimes.com/interactive/2016/05/22/world/europe/europe-right-wing-austria-hungary.html) 
+- Aisch, G., A. Pearce, and B. Rousseau. 2017. “How Far Is Europe Swinging to the Right?” [https://www.nytimes.com/interactive/2016/05/22/world/europe/europe-right-wing-austria-hungary.html](https://www.nytimes.com/interactive/2016/05/22/world/europe/europe-right-wing-austria-hungary.html) 
 
 - Alonso, S., and S. C. da Fonseca. 2012. “Immigration, Left and Right.” Party Politics 18(6): 865–84. 
 
 - Bail, C. A., L. P. Argyle, T. W. Brown, J. P. Bumpus, H. Chen, M. B. Fallin Hunzaker, J. Lee, M. Mann, F. Merhout, and A. Volfovsky. 2018. “Exposure to Opposing Views on Social Media Can Increase Political Polarization.” Proceedings of the National Academy of Sciences 115(37):9216–21. 
 
-- Bansak, K., J. Hainmueller, and D. Hangartner. 2016. “How Economic, Humanitarian, and 
-
-Religious Concerns Shape European Attitudes toward Asylum Seekers.” Science 354(6309):217–22. 
+- Bansak, K., J. Hainmueller, and D. Hangartner. 2016. “How Economic, Humanitarian, and Religious Concerns Shape European Attitudes toward Asylum Seekers.” Science 354(6309):217–22. 
 
 - Bernardi, F., L. Chakhaia, and L. Leopold. 2017. “Sing Me a Song with Social Significance’: The (Mis) Use of Statistical Significance Testing in European Sociological Research.” European Sociological Review 33(1):1–15. 
 
@@ -396,17 +394,17 @@ Religious Concerns Shape European Attitudes toward Asylum Seekers.” Science 35
 
 - Chong, D., and J. N. Druckman. 2007. “Framing Theory.” Annual Review of Political Science 10(1):103–26. 
 
-- Connor, P. 2016. “Number of Refugees to Europe Surges to Record 1.3 Million in 2015.” Pew Research Center. [https://www.pewresearch.org/global/2016/08/02/number-of-refugees-](https://www.pewresearch.org/global/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) [to-europe-surges-to-record-1-3-million-in-2015/](https://www.pewresearch.org/global/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) 
+- Connor, P. 2016. “Number of Refugees to Europe Surges to Record 1.3 Million in 2015.” Pew Research Center. [https://www.pewresearch.org/global/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/](https://www.pewresearch.org/global/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) 
 
 - Czymara, C. S., and S. Dochow. 2018. “Mass Media and Concerns about Immigration in Germany in the 21st Century: Individual-Level Evidence over 15 Years.” European Sociological Review 34(4):381–401. 
 
-- ———, and A. W. Schmidt-Catran. 2016. “Wer Ist in Deutschland Willkommen?: Eine Vignettenanalyse Zur Akzeptanz von Einwanderern.” Ko¨lner Zeitschrift Fur Soziologie Und Sozialpsychologie 68(2):193–227. 
+- ———, and A. W. Schmidt-Catran. 2016. “Wer Ist in Deutschland Willkommen?: Eine Vignettenanalyse Zur Akzeptanz von Einwanderern.” Kölner Zeitschrift Fur Soziologie Und Sozialpsychologie 68(2):193–227. 
 
 - ———. 2017. “Refugees Unwelcome? Changes in the Public Acceptance of Immigrants and Refugees in Germany in the Course of Europe’s ‘Immigration Crisis’.” European Sociological Review 33(6):735–51. 
 
 - Davidov, E., J. Cieciuch, and P. Schmidt. 2018. “The Cross-Country Measurement Comparability in the Immigration Module of the European Social Survey 2014–15.” Survey Research Methods 12(1):15–27. 
 
-- ———, B. Meulemann, S. H. Schwartz, and P. Schmidt. 2014. “Individual Values, Cultural Embeddedness, and Anti-Immigration Sentiments: Explaining Differences in the Effect of Values on Attitudes toward Immigration across Europe.” Ko¨lner Zeitschrift Fu¨r Soziologie Und Sozialpsychologie 66(S1):263–85. 
+- ———, B. Meulemann, S. H. Schwartz, and P. Schmidt. 2014. “Individual Values, Cultural Embeddedness, and Anti-Immigration Sentiments: Explaining Differences in the Effect of Values on Attitudes toward Immigration across Europe.” Kölner Zeitschrift Für Soziologie Und Sozialpsychologie 66(S1):263–85. 
 
 - de Vries, C. E., A. Hakhverdian, and B. Lancee. 2013. “The Dynamics of Voters’ Left/Right Identification: The Role of Economic and Cultural Attitudes.” Political Science Research and Methods 1(02):223–38. 
 
@@ -418,7 +416,7 @@ Religious Concerns Shape European Attitudes toward Asylum Seekers.” Science 35
 
 - ———. 2019b. “Unwelcome Immigrants: Sources of Opposition to Different Immigrant Groups Among Europeans.” Frontiers in Sociology 4:1–10. 
 
-- Grande, E., T. Schwarzbo¨zl, and M. Fatke. 2018. “Politicizing Immigration in Western Europe.” Journal of European Public Policy. [https://doi.org/10.1080/13501763.2018.](https://doi.org/10.1080/13501763.2018.1531909) [1531909](https://doi.org/10.1080/13501763.2018.1531909) 
+- Grande, E., T. Schwarzbözl, and M. Fatke. 2018. “Politicizing Immigration in Western Europe.” Journal of European Public Policy. [https://doi.org/10.1080/13501763.2018.1531909](https://doi.org/10.1080/13501763.2018.1531909) 
 
 - Hainmueller, J., and D. J. Hopkins. 2014. “Public Attitudes Toward Immigration.” Annual Review of Political Science 17(1):225–49. 
 
@@ -428,7 +426,7 @@ Religious Concerns Shape European Attitudes toward Asylum Seekers.” Science 35
 
 - ———, T. Reeskens, and M. Wright. 2016. “The Mobilisation of Identities: A Study on the Relationship between Elite Rhetoric and Public Opinion on National Identity in Developed Democracies.” Nations and Nationalism 22(4):744–67. 
 
-- ———, and R. Traunmu¨ller. 2018. “What Is Islamophobia? Disentangling Citizens’ Feelings Towards Ethnicity, Religion and Religiosity Using a Survey Experiment.” British Journal of Political Science 1–18. 
+- ———, and R. Traunmüller. 2018. “What Is Islamophobia? Disentangling Citizens’ Feelings Towards Ethnicity, Religion and Religiosity Using a Survey Experiment.” British Journal of Political Science 1–18. 
 
 - Herda, D. 2010. “How Many Immigrants? Foreign-Born Population Innumeracy in Europe.” Public Opinion Quarterly 74(4):674–95. 
 
@@ -436,13 +434,13 @@ Religious Concerns Shape European Attitudes toward Asylum Seekers.” Science 35
 
 - ———, and K. Nagayoshi. 2011. “The Composition of the Minority Population as a Threat: Can Real Economic and Cultural Threats Explain Xenophobia?” International Sociology 26(6):815–43. 
 
-- Ja¨ckle, S., and P. D. Ko¨nig. 2018. “Threatening Events and Anti-Refugee Violence: An Empirical Analysis in the Wake of the Refugee Crisis during the Years 2015 and 2016 in Germany.” European Sociological Review 34(6):728–43. 
+- Jäckle, S., and P. D. König. 2018. “Threatening Events and Anti-Refugee Violence: An Empirical Analysis in the Wake of the Refugee Crisis during the Years 2015 and 2016 in Germany.” European Sociological Review 34(6):728–43. 
 
 - Jolly, S. K., and G. M. DiGiusto. 2014. “Xenophobia and Immigrant Contact: French Public Attitudes toward Immigration.” Social Science Journal 51(3):464–73. 
 
 - Kalogeropoulos, A., and D. N. Hopmann. 2018. “Interpersonal Discussions and Immigration Attitudes.” Communications 44(2):185–203. 
 
-- [Kaminski, M. 2015. “All the Terrorists Are Migrants.” https://www.politico.eu/article/viktor-](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/) [orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/) 
+- [Kaminski, M. 2015. “All the Terrorists Are Migrants.” https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/) 
 
 - Klingemann, H.-D., A. Volkens, J. Bara, I. Budge, and M. D. McDonald. 2006. Mapping Policy Preferences II: Estimates for Parties, Electors and Governments in Central and Eastern Europe, European Union and OECD 1990–2003. New York: Oxford University Press. 
 
@@ -452,7 +450,7 @@ Religious Concerns Shape European Attitudes toward Asylum Seekers.” Science 35
 
 - Marks, G., L. Hooghe, M. R. Steenbergen, and R. Bakker. 2007. “Crossvalidating Data on Party Positioning on European Integration.” Electoral Studies 26(1):23–38. 
 
-- Marzocchi, O. 2019. Fact Sheets on the European Union: Free Movement of Persons. European Parliament. [http://www.europarl.europa.eu/factsheets/en/sheet/147/free-](http://www.europarl.europa.eu/factsheets/en/sheet/147/free-movement-of-persons) [movement-of-persons](http://www.europarl.europa.eu/factsheets/en/sheet/147/free-movement-of-persons) 
+- Marzocchi, O. 2019. Fact Sheets on the European Union: Free Movement of Persons. European Parliament. [http://www.europarl.europa.eu/factsheets/en/sheet/147/free-movement-of-persons](http://www.europarl.europa.eu/factsheets/en/sheet/147/free-movement-of-persons) 
 
 - Meeusen, C., and L. Jacobs. 2017. “Television News Content of Minority Groups as an Intergroup Context Indicator of Differences Between Target-Specific Prejudices.” Mass Communication and Society 20(2):213–40. 
 
@@ -462,11 +460,11 @@ Religious Concerns Shape European Attitudes toward Asylum Seekers.” Science 35
 
 - Netjes, C. E., and H. A. Binnema. 2007. “The Salience of the European Integration Issue: Three Data Sources Compared.” Electoral Studies 26(1):39–49. 
 
-- [Peachey, P. 2018. “Hungary’s Muslims Fear Fallout from Anti-Islam Rhetoric.” https://www.](https://www.thenational.ae/world/europe/hungary-s-muslims-fear-fallout-from-anti-islam-rhetoric-1.711823) [thenational.ae/world/europe/hungary-s-muslims-fear-fallout-from-anti-islam-rhetoric-1.](https://www.thenational.ae/world/europe/hungary-s-muslims-fear-fallout-from-anti-islam-rhetoric-1.711823) [711823](https://www.thenational.ae/world/europe/hungary-s-muslims-fear-fallout-from-anti-islam-rhetoric-1.711823) 
+- [Peachey, P. 2018. “Hungary’s Muslims Fear Fallout from Anti-Islam Rhetoric.” https://www. thenational.ae/world/europe/hungary-s-muslims-fear-fallout-from-anti-islam-rhetoric-1. 711823](https://www.thenational.ae/world/europe/hungary-s-muslims-fear-fallout-from-anti-islam-rhetoric-1.711823) 
 
-- [Pew Research Center. 2017. Europe’s Growing Muslim Population. https://www.pewforum.](https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/) [org/2017/11/29/europes-growing-muslim-population/](https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/) 
+- [Pew Research Center. 2017. Europe’s Growing Muslim Population. https://www.pewforum. org/2017/11/29/europes-growing-muslim-population/](https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/) 
 
-- [Rinke, A. 2015. “Merkel Says Islam ‘Belongs to Germany’ Ahead of Dresden Rally.” https://](https://www.reuters.com/article/us-germany-islam-merkel/merkel-says-islam-belongs-to-germany-ahead-of-dresden-rally-idUSKBN0KL1S020150112) [www.reuters.com/article/us-germany-islam-merkel/merkel-says-islam-belongs-to-](https://www.reuters.com/article/us-germany-islam-merkel/merkel-says-islam-belongs-to-germany-ahead-of-dresden-rally-idUSKBN0KL1S020150112) [germany-ahead-of-dresden-rally-idUSKBN0KL1S020150112](https://www.reuters.com/article/us-germany-islam-merkel/merkel-says-islam-belongs-to-germany-ahead-of-dresden-rally-idUSKBN0KL1S020150112) 
+- [Rinke, A. 2015. “Merkel Says Islam ‘Belongs to Germany’ Ahead of Dresden Rally.” https://www.reuters.com/article/us-germany-islam-merkel/merkel-says-islam-belongs-to- germany-ahead-of-dresden-rally-idUSKBN0KL1S020150112](https://www.reuters.com/article/us-germany-islam-merkel/merkel-says-islam-belongs-to-germany-ahead-of-dresden-rally-idUSKBN0KL1S020150112) 
 
 - Sarrasin, O., E. G. T. Green, N. Fasel, and E. Davidov. 2015. “Does Survey Respondents’ Immigrant Background Affect the Measurement and Prediction of Immigration Attitudes? An Illustration in Two Steps.” International Journal of Public Opinion Research 27(2): 264–76. 
 
@@ -490,9 +488,9 @@ Religious Concerns Shape European Attitudes toward Asylum Seekers.” Science 35
 
 - van Spanje, J. 2010. “Contagious Parties: Anti-Immigration Parties and Their Impact on Other Parties’ Immigration Stances in Contemporary Western Europe.” Party Politics 16(5): 563–86. 
 
-- Vrˆanceanu, A., and R. Lachat. 2018. “Do Parties Influence Public Opinion on Immigration? Evidence from Europe.” Journal of Elections, Public Opinion and Parties 1–21. [https://](https://doi.org/10.1080/17457289.2018.1554665) [doi.org/10.1080/17457289.2018.1554665](https://doi.org/10.1080/17457289.2018.1554665) 
+- Vrânceanu, A., and R. Lachat. 2018. “Do Parties Influence Public Opinion on Immigration? Evidence from Europe.” Journal of Elections, Public Opinion and Parties 1–21. [https://doi.org/10.1080/17457289.2018.1554665](https://doi.org/10.1080/17457289.2018.1554665) 
 
-- Waterfield, B. 2015. “Greece’s Defence Minister Threatens to Send Migrants Including Jihadists to Western Europe.” [https://www.telegraph.co.uk/news/worldnews/islamic-](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html) [state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html) [to-Western-Europe.html](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html) 
+- Waterfield, B. 2015. “Greece’s Defence Minister Threatens to Send Migrants Including Jihadists to Western Europe.” [https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html) 
 
 - Werner, A., O. Lacewell, and A. Volkens. 2015. Manifesto Coding Instructions (5th Revised Edition). Berlin: WZB. 
 

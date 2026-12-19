@@ -109,7 +109,7 @@ For the multivariate statistical analysis, we z-standardised all non-dichotomous
 
 ## Method 
 
-We pool data from eight waves of the ESS, which provides a data set with a three-level structure in which individuals are nested in country-years, which are, in turn, nested in countries (Schmidt-Catran and Fairbrother 2016). This structure allows for an estimation of within-country effects of macro-level variables (Fairbrother 2014; SchmidtCatran, Fairbrother, and Andreß 2019). Following Fairbrother, we employ a hierarchical mixed effects model and decompose all country-level variables’ effects into their withinand between-country components. The basic model has the following form: 
+We pool data from eight waves of the ESS, which provides a data set with a three-level structure in which individuals are nested in country-years, which are, in turn, nested in countries (Schmidt-Catran and Fairbrother 2016). This structure allows for an estimation of within-country effects of macro-level variables (Fairbrother 2014; Schmidt-Catran, Fairbrother, and Andreß 2019). Following Fairbrother, we employ a hierarchical mixed effects model and decompose all country-level variables’ effects into their withinand between-country components. The basic model has the following form: 
 
 y jti = / + bX jti + g<sup>BE</sup> Zj + g<sup>WE</sup> (Z jt − Zj) + u0j + u1jt + e jti where y jti is the value of the dependent variable in country j, at year t for individual i. X jti is a vector of individual-level variables with corresponding coefficients b. Country-level characteristics are included in the vector Z, which is decomposed into its within (Z jt − Zj) and between (Zj) country components. While the between effects (g<sup>BE</sup> ) are based on cross-sectional variation and describe differences between countries, the within effects (g<sup>WE</sup> ) are identified from longitudinal variation within countries over time and are controlled for any time-constant characteristics on the country-level. This modelling technique has become very prominent, as it combines the virtues of panel data analysis with multilevel modelling and promises to provide better causal estimates (Schmidt-Catran et al. 2019).
 
@@ -194,9 +194,7 @@ Multilevel models with countries are characterised by a low number of higher-lev
 
 We also tested the cross-level interaction models (M15 and M20) with a delete-one approach. Figure 4 shows the results for model M15. With the full sample, the withincountry interaction between exclusionary discourse and political orientation was significantly positive. This result was confirmed in all models of the delete-one approach. In fact, two outliers (Hungary and Spain) drag the interaction effect between negative political discourse and left-right-self-placement towards zero; indicating that the effect may be even stronger. In other words: our conclusion of a positive significant effect is conservative. Overall, we conclude that our results are sufficiently robust with regard to outliers at the country level. The delete-one results for model M20 are presented in the online appendix (section B, Figure OA1) and confirm that there are no consistent interaction effects between education levels and the country-level variables. In sum, the delete-one robustness checks support the effects identified in models M10 and M15. Therefore, we tested these two models with a variety of additional checks to ensure that these effects are robust. 
 
-The models M10 and M15 have been re-estimated with an alternative operationalisation of the discourse variables, in which we did not use linear interpolation but instead forward interpolation. This results in a step function, rather than the continuous function 
-
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 99 we obtained from linear interpolation. We thereby follow Bohman (2011) and Mitchell (2021), who have worked with the same data and opted for this alternative (for more information, see section F in the online appendix). With this alternative operationalisation, the main effects decrease in size – by 35% for exclusionary and 24% for inclusionary discourse, but they remain significant. The interaction with the ideological position is unaffected by the operationalisation. Please see Section B and Table OA2 in the online appendix for details. Finally, we have re-estimated models M10 and M15 without a time trend to make sure that its inclusion does not produce methodological artifacts. 
+The models M10 and M15 have been re-estimated with an alternative operationalisation of the discourse variables, in which we did not use linear interpolation but instead forward interpolation. This results in a step function, rather than the continuous function we obtained from linear interpolation. We thereby follow Bohman (2011) and Mitchell (2021), who have worked with the same data and opted for this alternative (for more information, see section F in the online appendix). With this alternative operationalisation, the main effects decrease in size – by 35% for exclusionary and 24% for inclusionary discourse, but they remain significant. The interaction with the ideological position is unaffected by the operationalisation. Please see Section B and Table OA2 in the online appendix for details. Finally, we have re-estimated models M10 and M15 without a time trend to make sure that its inclusion does not produce methodological artifacts. 
 
 ![Figure 3](figures/Schmidt-Catran-Czymara_2023_Political-elite-discourses-polarize-attitudes/figure-3.png)
 
@@ -244,7 +242,7 @@ No potential conflict of interest was reported by the author(s).
 
 - Alonso, Sonia, and Saro Claro da Fonseca. 2012. “Immigration, Left and Right.” Party Politics 18 (6): 865–884. [doi:10.1177/1354068810393265.](https://doi.org/10.1177/1354068810393265) 
 
-- Bail, Christopher A., Lisa P. Argyle, Taylor W. Brown, John P. Bumpus, Haohan Chen, M. B. Fallin Hunzaker, Jaemin Lee, Marcus Mann, Friedolin Merhout, and Alexander Volfovsky. 2018. “Exposure to Opposing Views on Social Media Can Increase Political Polarization.” Proceedings of the National Academy of Sciences 115 (37): 9216–9221. [doi:10.1177/](https://doi.org/10.1177/1474022214539267) [1474022214539267.](https://doi.org/10.1177/1474022214539267) 
+- Bail, Christopher A., Lisa P. Argyle, Taylor W. Brown, John P. Bumpus, Haohan Chen, M. B. Fallin Hunzaker, Jaemin Lee, Marcus Mann, Friedolin Merhout, and Alexander Volfovsky. 2018. “Exposure to Opposing Views on Social Media Can Increase Political Polarization.” Proceedings of the National Academy of Sciences 115 (37): 9216–9221. [doi:10.1177/ 1474022214539267.](https://doi.org/10.1177/1474022214539267) 
 
 - Billiet, Jaak, Bart Meuleman, and Hans De Witte. 2014. “The Relationship Between Ethnic Threat and Economic Insecurity in Times of Economic Crisis: Analysis of European Social Survey Data.” Migration Studies 2 (2): 135–161. 
 
@@ -252,19 +250,19 @@ No potential conflict of interest was reported by the author(s).
 
 - Blumer, Herbert. 1958. “Race Prejudice as a Sense of Group Position.” The Pacific Sociological Review 1 (1): 3–7. 
 
-- Bohman, Andrea. 2011. “Articulated Antipathies: Political Influence on Anti-Immigrant Attitudes.” International Journal of Comparative Sociology 52 (6): 457–477. [doi:10.1177/](https://doi.org/10.1177/0020715211428182) [0020715211428182.](https://doi.org/10.1177/0020715211428182) 
+- Bohman, Andrea. 2011. “Articulated Antipathies: Political Influence on Anti-Immigrant Attitudes.” International Journal of Comparative Sociology 52 (6): 457–477. [doi:10.1177/ 0020715211428182.](https://doi.org/10.1177/0020715211428182) 
 
 - Bohman, Andrea, and Mikael Hjerm. 2016. “In the Wake of Radical Right Electoral Success: A Cross-Country Comparative Study of Anti-Immigration Attitudes Over Time.” Journal of Ethnic and Migration Studies [42 (11): 1729–1747. doi:10.1080/1369183X.2015.1131607.](https://doi.org/10.1080/1369183X.2015.1131607) 
 
 - Card, David, Christian Dustmann, and Ian Preston. 2012. “Immigration, Wages, and Compositional Amenities.” Journal of the European Economic Association 10 (1): 78–119. [doi:10.1111/j.1542-4774.2011.01051.x.](https://doi.org/10.1111/j.1542-4774.2011.01051.x) 
 
-- Careja, Romana. 2015. “Party Discourse and Prejudiced Attitudes Toward Migrants in Western Europe at the Beginning of 2000s.” International Migration Review 50 (3): 599–627. [doi:10.](https://doi.org/10.1111/imre.12174) [1111/imre.12174.](https://doi.org/10.1111/imre.12174) 
+- Careja, Romana. 2015. “Party Discourse and Prejudiced Attitudes Toward Migrants in Western Europe at the Beginning of 2000s.” International Migration Review 50 (3): 599–627. [doi:10. 1111/imre.12174.](https://doi.org/10.1111/imre.12174) 
 
 - Cavaille, Charlotte, and John Marshall. 2019. “Education and Anti-Immigration Attitudes: Evidence from Compulsory Schooling Reforms Across Western Europe.” American Political Science Review 113 (1): 254–263. [doi:10.1017/S0003055418000588.](https://doi.org/10.1017/S0003055418000588) 
 
 - Ceobanu, Alin M., and Xavier Escandell. 2010. “Comparative Analyses of Public Attitudes Toward Immigrants and Immigration Using Multinational Survey Data: A Review of Theories and Research.” Annual Review of Sociology 36 (1): 309–328. 
 
-- Chong, Dennis, and James N. Druckman. 2007. “A Theory of Framing and Opinion Formation in Competitive Elite Environments.” Journal of Communication 57 (1): 99–118. [doi:10.1111/j.](https://doi.org/10.1111/j.1460-2466.2006.00331.x) [1460-2466.2006.00331.x.](https://doi.org/10.1111/j.1460-2466.2006.00331.x) 
+- Chong, Dennis, and James N. Druckman. 2007. “A Theory of Framing and Opinion Formation in Competitive Elite Environments.” Journal of Communication 57 (1): 99–118. [doi:10.1111/j. 1460-2466.2006.00331.x.](https://doi.org/10.1111/j.1460-2466.2006.00331.x) 
 
 - Czymara, Christian S. 2020. “Propagated Preferences? Political Elite Discourses and Europeans’ Openness Toward Muslim Immigrants’.” International Migration Review 54 (4): 1212–1237. [doi:10.1177/0197918319890270.](https://doi.org/10.1177/0197918319890270) 
 
@@ -308,7 +306,7 @@ No potential conflict of interest was reported by the author(s).
 
 - Kalogeropoulos, Antonis, and David Nicolas Hopmann. 2018. “Interpersonal Discussions and Immigration Attitudes.” Communications 44 (2): 185–203. [doi:10.1515/commun-2018-2007.](https://doi.org/doi:10.1515/commun-2018-2007) 
 
-- Kaminski, Matthew. 2015. ‘All the Terrorists Are Migrants’. Politico.Eu. Retrieved 25 August 2021. [https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/) [borders-schengen/.](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/) 
+- Kaminski, Matthew. 2015. ‘All the Terrorists Are Migrants’. Politico.Eu. Retrieved 25 August 2021. [https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/.](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/) 
 
 - Klingemann, Hans-Dieter, Andrea Volkens, Judith Bara, Ian Budge, and Michael D. McDonald. 2006. Mapping Policy Preferences II: Estimates for Parties, Electors and Governments in Central and Eastern Europe, European Union and OECD 1990-2003. New York: Oxford University Press. 
 
@@ -322,7 +320,7 @@ No potential conflict of interest was reported by the author(s).
 
 - Mitchell, Jeffrey. 2021. “Social Trust and Anti-Immigrant Attitudes in Europe: A Longitudinal Multi-Level Analysis.” Frontiers in Sociology 6. [doi:10.3389/fsoc.2021.604884.](https://doi.org/doi:10.3389/fsoc.2021.604884) 
 
-- Newman, Benjamin J., and Yamil Velez. 2014. “Group Size Versus Change? Assessing Americans’ Perception of Local Immigration’.” Political Research Quarterly 67 (2): 293–303. [doi:10.1177/](https://doi.org/10.1177/1065912913517303) [1065912913517303.](https://doi.org/10.1177/1065912913517303) 
+- Newman, Benjamin J., and Yamil Velez. 2014. “Group Size Versus Change? Assessing Americans’ Perception of Local Immigration’.” Political Research Quarterly 67 (2): 293–303. [doi:10.1177/ 1065912913517303.](https://doi.org/10.1177/1065912913517303) 
 
 - Pettigrew, Thomas F. 1998. “Intergroup Contact Theory.” Annual Review of Psychology 49 (1): 65– 85. 
 
@@ -334,19 +332,19 @@ No potential conflict of interest was reported by the author(s).
 
 - Schafer, Joseph L. 1999. “Multiple Imputation: A Primer.” Statistical Methods in Medical Research 8 (1): 3–15. 
 
-- Schemer, Christian. 2012. “The Influence of News Media on Stereotypic Attitudes Toward Immigrants in a Political Campaign.” Journal of Communication 62 (5): 739–757. [doi:10.](https://doi.org/10.1111/j.1460-2466.2012.01672.x) [1111/j.1460-2466.2012.01672.x.](https://doi.org/10.1111/j.1460-2466.2012.01672.x) 
+- Schemer, Christian. 2012. “The Influence of News Media on Stereotypic Attitudes Toward Immigrants in a Political Campaign.” Journal of Communication 62 (5): 739–757. [doi:10. 1111/j.1460-2466.2012.01672.x.](https://doi.org/10.1111/j.1460-2466.2012.01672.x) 
 
 - Scheve, Kenneth F., and Matthew J. Slaughter. 2001. “Labor Market Competition and Individual Preferences Over Immigration Policy.” Review of Economics and Statistics 83 (1): 133–145. [doi:10.1162/003465301750160108.](https://doi.org/10.1162/003465301750160108) 
 
 - Schmidt-Catran, Alexander W., and Malcolm Fairbrother. 2016. “The Random Effects in Multilevel Models: Getting Them Wrong and Getting Them Right.” European Sociological Review 32 (1): 23–38. [doi:10.1093/esr/jcv090.](https://doi.org/10.1093/esr/jcv090) 
 
-- Schmidt-Catran, Alexander W., Malcolm Fairbrother, and Hans Jürgen Andreß. 2019. “Multilevel Models for the Analysis of Comparative Survey Data: Common Problems and Some Solutions.” Kölner Zeitschrift Fur Soziologie Und Sozialpsychologie 71: 99–128. [doi:10.1007/s11577-019-](https://doi.org/10.1007/s11577-019-00607-9) [00607-9.](https://doi.org/10.1007/s11577-019-00607-9) 
+- Schmidt-Catran, Alexander W., Malcolm Fairbrother, and Hans Jürgen Andreß. 2019. “Multilevel Models for the Analysis of Comparative Survey Data: Common Problems and Some Solutions.” Kölner Zeitschrift Fur Soziologie Und Sozialpsychologie 71: 99–128. [doi:10.1007/s11577-019-00607-9.](https://doi.org/10.1007/s11577-019-00607-9) 
 
 - Schmidt, Alexander W., and Dennis C. Spies. 2014. “Do Parties “Playing the Race Card’’ Undermine Natives’ Support for Redistribution? Evidence from Europe.” Comparative Political Studies 47 (4): 519–549. [doi:10.1177/0010414013488542.](https://doi.org/10.1177/0010414013488542) 
 
 - Semyonov, Moshe, Rebeca Raijman, and Anastasia Gorodzeisky. 2006. “The Rise of AntiForeigner Sentiment in European Societies, 1988–2000.” American Sociological Review 71 (3): 1988–2000. 
 
-- Semyonov, Moshe, Rebeca Raijman, and Anastasia Gorodzeisky. 2008. “Foreigners’ Impact on European Societies: Public Views and Perceptions in a Cross-National Comparative Perspective.” International Journal of Comparative Sociology 49 (1): 5–29. [doi:10.1177/](https://doi.org/10.1177/0020715207088585) [0020715207088585.](https://doi.org/10.1177/0020715207088585) 
+- Semyonov, Moshe, Rebeca Raijman, and Anastasia Gorodzeisky. 2008. “Foreigners’ Impact on European Societies: Public Views and Perceptions in a Cross-National Comparative Perspective.” International Journal of Comparative Sociology 49 (1): 5–29. [doi:10.1177/ 0020715207088585.](https://doi.org/10.1177/0020715207088585) 
 
 - Semyonov, Moshe, Rebeca Raijman, Anat Yom Tov, and Peter Schmidt. 2004. “Population Size, Perceived Threat, and Exclusion: A Multiple-Indicators Analysis of Attitudes Toward Foreigners in Germany.” Social Science Research 33 (4): 681–701. 
 
@@ -354,11 +352,11 @@ No potential conflict of interest was reported by the author(s).
 
 - Sniderman, Paul M., Louk Hagendoorn, and Markus Prior. 2004. “Predisposing Factors and Situational Triggers: Exclusionary Reactions to Immigrant Minorities.” American Political Science Review 98 (1): 35–49. 
 
-- Taber, Charles S., and Milton Lodge. 2006. “Motivated Skepticism in the Evaluation of Political Beliefs.” American Journal of Political Science 50 (3): 755–769. [doi:10.1111/j.1540-5907.2006.](https://doi.org/10.1111/j.1540-5907.2006.00214.x) [00214.x.](https://doi.org/10.1111/j.1540-5907.2006.00214.x) 
+- Taber, Charles S., and Milton Lodge. 2006. “Motivated Skepticism in the Evaluation of Political Beliefs.” American Journal of Political Science 50 (3): 755–769. [doi:10.1111/j.1540-5907.2006. 00214.x.](https://doi.org/10.1111/j.1540-5907.2006.00214.x) 
 
 - Thorisdottir, Hulda, John T. Jost, Ido Liviatan, and Patrick E. Shrout. 2007. “Psychological Needs and Values Underlying Left-Right Political Orientation: Cross-National Evidence from Eastern and Western Europe.” Public Opinion Quarterly 71 (2): 175–203. [doi:10.1093/poq/nfm008.](https://doi.org/10.1093/poq/nfm008) 
 
-- van der Brug, Wouter, and Eelco Harteveld. 2021. “The Conditional Effects of the Refugee Crisis on Immigration Attitudes and Nationalism.” European Union Politics 22 (2): 227–247. [doi:10.](https://doi.org/10.1177/1465116520988905) [1177/1465116520988905.](https://doi.org/10.1177/1465116520988905) 
+- van der Brug, Wouter, and Eelco Harteveld. 2021. “The Conditional Effects of the Refugee Crisis on Immigration Attitudes and Nationalism.” European Union Politics 22 (2): 227–247. [doi:10. 1177/1465116520988905.](https://doi.org/10.1177/1465116520988905) 
 
 - Van der Meer, Tom, Manfred Te Grotenhuis, and Ben Pelzer. 2010. “Influential Cases in Multilevel Modeling: A Methodological Comment.” American Sociological Review 75 (1): 173–178. 
 
@@ -411,7 +409,7 @@ Table A2. Empty model and time trend of anti-immigrant sentiments.
 
 ||M|0|M1||M2||M|3|
 |---|---|---|---|---|---|---|---|---|
-|Year dummies (Ref. = 2|002)||||||||
+|Year dummies (Ref. = 2 002)|||||||||
 |2003|||–0.074||||||
 |2004|||0.044||||||
 |2005|||0.011||||||

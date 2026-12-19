@@ -33,7 +33,7 @@ We vroegen bijna 3.900 respondenten hun mening te geven over stellingen over mig
 
 Hoewel bijna een derde van de groep zonder migratieachtergrond vindt dat mensen met een migratieachtergrond Nederland meer kosten dan ze opbrengen, geldt dit slechts voor ongeveer 20 procent van de eerste en tweede generatie. Een vergelijkbaar patroon zien we bij de stellingen over woningtekort en criminaliteit, waar 22 tot 25 procent van respondenten met een migratieachtergrond het eens is, tegenover iets meer dan een derde van de Nederlanders zonder migratieachtergrond. 
 
-Er zijn dus duidelijk meningsverschillen tussen de groepen. Opvallend is dat de tweede generatie, die dus in Nederland is geboren, de grootste kloof laat zien met personen zonder migratieachtergrond. Toch is er één punt waarover alle groepen het grotendeels eens zijn, en dat is dat mensen met een migratieachtergrond zich moeten aanpassen aan de Nederlandse cultuur. Minstens twee derde van elke groep is het hiermee eens, al is dit aandeel opnieuw het grootst onder perso- 
+Er zijn dus duidelijk meningsverschillen tussen de groepen. Opvallend is dat de tweede generatie, die dus in Nederland is geboren, de grootste kloof laat zien met personen zonder migratieachtergrond. Toch is er één punt waarover alle groepen het grotendeels eens zijn, en dat is dat mensen met een migratieachtergrond zich moeten aanpassen aan de Nederlandse cultuur. Minstens twee derde van elke groep is het hiermee eens, al is dit aandeel opnieuw het grootst onder personen zonder migratieachtergrond (78 procent) en het kleinst onder tweede generatie migranten (67 procent). 
 
 ![Figure 1](figures/de-Lange_2026_Hoe-Nederlanders-met-en-zonder-migratieachtergrond-naar-immigranten-kijken/figure-1.png)
 
@@ -41,15 +41,11 @@ Er zijn dus duidelijk meningsverschillen tussen de groepen. Opvallend is dat de 
 
 Bron: NIDI (2026, zie kader). 
 
-nen zonder migratieachtergrond (78 procent) en het kleinst onder tweede generatie migranten (67 procent). 
-
 ## **Een vignetstudie** 
 
-Een tweede gedeelte van het onderzoek was een zogenaamde vignetstudie waarin de houding van respondenten tegenover immigranten met bepaalde kenmerken wordt onderzocht. De respondenten kregen vijf hypothetische profielen of beschrijvingen voorgelegd van personen die naar Nederland zijn gemigreerd. Deze profielen verschilden willekeurig naar geslacht, herkomstland, religie, verblijfsduur en beroep. In totaal beoordeelden de respondenten 19.305 profielen. Bij 
+Een tweede gedeelte van het onderzoek was een zogenaamde vignetstudie waarin de houding van respondenten tegenover immigranten met bepaalde kenmerken wordt onderzocht. De respondenten kregen vijf hypothetische profielen of beschrijvingen voorgelegd van personen die naar Nederland zijn gemigreerd. Deze profielen verschilden willekeurig naar geslacht, herkomstland, religie, verblijfsduur en beroep. In totaal beoordeelden de respondenten 19.305 profielen. Bij elk profiel legden we respondenten de vraag voor: “In hoeverre vindt u dat [mevr./dhr.] [initialen immigrant] goed in de Nederlandse samenleving past?” Zij antwoordden op een schaal van 0 tot 100, waarbij 0 staat voor “past heel slecht” en 100 voor “past heel goed”. Hierdoor konden we berekenen in hoeverre elk van deze kenmerken van migranten van invloed is op de manier waarop de respondenten de profielen van migranten beoordelen. Gemiddeld kregen de profielen een waardering van 64. De cijfers in de figuren laten zien hoeveel punten een bepaald kenmerk positiever of negatiever scoort. Een score van -10 betekent bijvoorbeeld een gemiddeld 10 punten lagere beoordeling. Het voordeel van deze methode is dat het effect van één kenmerk wordt berekend terwijl alle andere kenmerken willekeurig variëren. Figuur 2 toont de resultaten van de vignetstudie waarbij iedere respondent vijf willekeurige migrantenprofielen beoordeelde. Hieruit blijkt dat sommige kenmerken zwaarder meetellen in het oordeel dan andere. De respondenten hechten het meeste belang aan beroep. In vergelijking met een werkloze immigrant, beoordelen de respondenten een immigrant die als schoonmaker werkt gemiddeld 19 punten hoger op de schaal en een IT-specialist 23 punten hoger. Opvallend is dat de scores van een schoonmaker en IT-specialist dicht bij elkaar liggen: of iemand een baan heeft lijkt belangrijker dan het prestige van het beroep. Aan de andere kant zijn er ook kenmerken die negatiever worden beoordeeld. Zo zouden moslim-migrantenprofielen gemiddeld minder goed in de Nederlandse samenleving passen (-6 punten) dan niet-religieuze migranten. Ook Marokkaanse en Turkse migrantenprofielen zouden minder goed in de Nederlandse samenleving passen dan migranten met een Duitse achtergrond (-4 en -3 punten respectievelijk). Deze effecten zijn echter kleiner dan die van beroep. Daarentegen worden Surinaamse migranten niet anders beoordeeld dan Duitsers. Wat ook weinig verschil lijkt te maken, is het geslacht van de migrant en hoe lang deze al in Nederland verblijft. 
 
-NIDI-ONDERZOEK MIGRANTEN 
-
-Dit onderzoek is gebaseerd op het project “Crossing boundaries: Migrants’ attitudes toward immigration and their political consequences” . De survey is in maart 2026 uitgevoerd door Ipsos I&O in opdracht van het NIDI-KNAW en gefinancierd door NWO. Het is een grootschalige steekproef die representatief is voor de Nederlandse bevolking zonder migratieachtergrond (1.709 respondenten), en oververtegenwoordigd voor de bevolking met een migratieachtergrond (1.023 eerste-generatie- en 1.129 tweede-generatie-migranten). Van de 11.261 uitgenodigde panelleden leverden er 3.861 een bruikbare vragenlijst op (34 procent), hun antwoorden liggen ten grondslag aan de analyses in dit artikel. Hiermee konden meningsverschillen tussen mensen met en zonder migratieachtergrond worden bestudeerd. 
+De kenmerken die wij varieerden, zijn deels cultureel van aard (herkomstland, religie en verblijfsduur) en deels economisch (beroep). Een verklaring voor het verschil in belangen bij de verschillende kenmerken kan zijn dat oordelen over migranten vaak op twee overwegingen berusten: draagt iemand economisch bij, en staat iemand cultureel dichtbij of juist veraf? De economische overweging betreft werkgelegenheid, inkomen en het beroep dat iemand doet op collectieve voorzieningen. De culturele overweging betreft waarden, tradities en de vraag of iemands achtergrond aansluit bij wat men als de Nederlandse cultuur beschouwt. De negatievere beoordeling van een bepaalde herkomst of religie hangt vermoedelijk samen met de culturele afstand die wordt ervaren. Het juist positieve gewicht van een beroep laat zich economisch verklaren: van een werkende migrant wordt eerder gedacht dat hij of zij bijdraagt en geen beroep zal doen. Geslacht zegt daarentegen weinig over economische bijdrage of culturele nabijheid en telt daarom misschien minder in de beoordeling. 
 
 ![Figure 2](figures/de-Lange_2026_Hoe-Nederlanders-met-en-zonder-migratieachtergrond-naar-immigranten-kijken/figure-2.png)
 
@@ -57,15 +53,7 @@ Dit onderzoek is gebaseerd op het project “Crossing boundaries: Migrants’ at
 
 Noot: Deze figuur laat de gemiddelde effecten zien van de kenmerken die onderdeel zijn van de migrantenprofielen. De referentiecategorie is steeds waarmee het kenmerk wordt vergeleken in de schatting van effecten. 
 
-sommige kenmerken zwaarder meetellen in het oordeel dan andere. De respondenten hechten het meeste belang aan beroep. In vergelijking met een werkloze immigrant, beoordelen de respondenten een immigrant die als schoonmaker werkt gemiddeld 19 punten hoger op de schaal en een IT-specialist 23 punten hoger. Opvallend is dat de scores van een schoonmaker en IT-specialist dicht bij elkaar liggen: of iemand een baan heeft lijkt belangrijker dan het prestige van het beroep. Aan de andere kant zijn er ook kenmerken die negatiever worden beoordeeld. Zo zouden moslim-migrantenprofielen gemiddeld minder goed in de Nederlandse samenleving passen (-6 punten) dan niet-religieuze migranten. Ook Marokkaanse en Turkse migrantenprofielen zouden minder goed in de Nederlandse samenleving passen dan migranten met een Duitse achtergrond (-4 en -3 punten respectievelijk). Deze effecten zijn echter kleiner dan die van beroep. Daarentegen worden Surinaamse migranten niet anders beoordeeld dan Duitsers. Wat ook weinig verschil lijkt te maken, is het geslacht van de migrant en hoe lang deze al in Nederland verblijft. 
-
 Bron: NIDI (2026, zie kader). 
-
-elk profiel legden we respondenten de vraag voor: “In hoeverre vindt u dat [mevr./dhr.] [initialen immigrant] goed in de Nederlandse samenleving past?” Zij antwoordden op een schaal van 0 tot 100, waarbij 0 staat voor “past heel slecht” en 100 voor “past heel goed”. Hierdoor konden we berekenen in hoeverre elk van deze kenmerken van migranten van invloed is op de manier waarop de respondenten de profielen van migranten beoordelen. Gemiddeld kregen de profielen een waardering van 64. De cijfers in de figuren laten zien hoeveel punten een bepaald kenmerk positiever of negatiever scoort. Een score van -10 betekent bijvoorbeeld een gemiddeld 10 punten lagere beoordeling. Het voordeel van deze methode is dat het effect van één kenmerk wordt berekend terwijl alle andere kenmerken willekeurig variëren. Figuur 2 toont de resultaten van de vignetstudie waarbij iedere respondent vijf willekeurige migrantenprofielen beoordeelde. Hieruit blijkt dat 
-
-De kenmerken die wij varieerden, zijn deels cultureel van aard (herkomstland, religie en verblijfsduur) en deels economisch (beroep). Een verklaring voor het verschil in belangen bij de verschillende kenmerken kan zijn dat oordelen over migranten vaak op twee overwegingen berusten: draagt iemand economisch bij, en staat iemand cultureel dichtbij of juist veraf? De economische overweging betreft werkgelegenheid, inkomen en het beroep dat iemand doet op collectieve voorzieningen. De culturele overweging betreft waarden, tradities en de vraag of iemands achtergrond aansluit bij wat men als de Nederlandse cultuur beschouwt. De negatievere beoordeling van een bepaalde herkomst of religie hangt vermoedelijk samen met de culturele afstand die wordt ervaren. Het juist positieve gewicht van een beroep laat zich economisch verklaren: van een werkende migrant wordt eerder gedacht dat hij of zij bijdraagt en geen beroep zal doen. Geslacht zegt 
-
-Foto: Roel Wijnants /Flickr daarentegen weinig over economische bijdrage of culturele nabijheid en telt daarom misschien minder in de beoordeling.
 
 ## **Verschillen tussen groepen in de samenleving** 
 
@@ -77,7 +65,7 @@ Bij de stellingen over de kenmerken van immigranten lijken eerste- en tweedegene
 
 ## **Conclusie** 
 
-Houdingen tegenover migranten in Nederland blijken niet uniform te zijn, maar variëren naar gelang de achtergrond van de respondent. Mensen zonder migratieachtergrond oordelen over het algemeen negatiever over immigranten dan mensen met een migratieachtergrond, zowel bij de stellingen over migratie als bij de beoordeling van migrantenprofielen. Opvallend is daarbij dat de tweede generatie migranten, ondanks dat zij in Nederland zijn geboren, het meest afwijken van Nederlanders zonder migratieachtergrond. Tegelijkertijd laten de resultaten zien dat alle groepen het belang van werk bij migranten erkennen. Dit suggereert dat een economische bijdrage aan de maatschappij breed gewaardeerd wordt. De bevindingen benadrukken dat het maatschappelijke 
+Houdingen tegenover migranten in Nederland blijken niet uniform te zijn, maar variëren naar gelang de achtergrond van de respondent. Mensen zonder migratieachtergrond oordelen over het algemeen negatiever over immigranten dan mensen met een migratieachtergrond, zowel bij de stellingen over migratie als bij de beoordeling van migrantenprofielen. Opvallend is daarbij dat de tweede generatie migranten, ondanks dat zij in Nederland zijn geboren, het meest afwijken van Nederlanders zonder migratieachtergrond. Tegelijkertijd laten de resultaten zien dat alle groepen het belang van werk bij migranten erkennen. Dit suggereert dat een economische bijdrage aan de maatschappij breed gewaardeerd wordt. De bevindingen benadrukken dat het maatschappelijke en politieke debat over migratie gebaat is bij meer nuance: niet alle migranten worden hetzelfde beoordeeld als mensen hun gevoel laten spreken, en niet alle Nederlanders – met en zonder migratieachtergrond – denken er hetzelfde over. 
 
 ![Figure 3](figures/de-Lange_2026_Hoe-Nederlanders-met-en-zonder-migratieachtergrond-naar-immigranten-kijken/figure-3.png)
 
@@ -85,13 +73,13 @@ Houdingen tegenover migranten in Nederland blijken niet uniform te zijn, maar va
 
 Noten: De figuur toont per respondentengroep het gemiddelde effect van elk kenmerk van migranten ten opzichte van het referentiekenmerk. Bron: NIDI (2026, zie kader). 
 
-en politieke debat over migratie gebaat is bij meer nuance: niet alle migranten worden hetzelfde beoordeeld als mensen hun gevoel laten spreken, en niet alle Nederlanders – met en zonder migratieachtergrond – denken er hetzelfde over. 
+### NIDI-ONDERZOEK MIGRANTEN
 
-**Madelief de Lange** , Universiteit Utrecht **Christian Czymara** , NIDI-KNAW/Rijksuniversiteit 
+Dit onderzoek is gebaseerd op het project “Crossing boundaries: Migrants’ attitudes toward immigration and their political consequences” . De survey is in maart 2026 uitgevoerd door Ipsos I&O in opdracht van het NIDI-KNAW en gefinancierd door NWO. Het is een grootschalige steekproef die representatief is voor de Nederlandse bevolking zonder migratieachtergrond (1.709 respondenten), en oververtegenwoordigd voor de bevolking met een migratieachtergrond (1.023 eerste-generatie- en 1.129 tweede-generatie-migranten). Van de 11.261 uitgenodigde panelleden leverden er 3.861 een bruikbare vragenlijst op (34 procent), hun antwoorden liggen ten grondslag aan de analyses in dit artikel. Hiermee konden meningsverschillen tussen mensen met en zonder migratieachtergrond worden bestudeerd. 
 
-Groningen 
+**Madelief de Lange**, Universiteit Utrecht **Christian Czymara**, NIDI-KNAW/Rijksuniversiteit Groningen
 
-<mark>LITERATUUR:</mark> 
+LITERATUUR: 
 
 - Czymara, C.S. en A.W. Schmidt-Catran (2017), Refugees unwelcome? Changes in the public acceptance of immigrants and refugees in Germany in the course of Europe’s ‘immigration crisis’. _European Sociological Review,_ 33(6), pp. 735-751. 
 
@@ -99,4 +87,4 @@ Groningen
 
 - Schneider, J., T. Fokkema, R. Matias, S. Stojčić, D. Ugrina en C. Vera-Larrucea (2012), Identities: Urban belonging and intercultural relations. In: M. Crul, J. Schneider en F. Lelie (red.), _The European second generation compared: Does the integration context matter?_ Amsterdam: Amsterdam University Press, pp. 285-340. 
 
-- Stephan, W.G. en C.W. Stephan (2000), An integrated threat theory of prejudice. In: S. Oskamp (red.), _Reducing prejudice and discrimination_ . Mahwah, NJ: Erlbaum, pp. 23-45.
+- Stephan, W.G. en C.W. Stephan (2000), An integrated threat theory of prejudice. In: S. Oskamp (red.), _Reducing prejudice and discrimination_. Mahwah, NJ: Erlbaum, pp. 23-45.

@@ -14,9 +14,9 @@ Czymara, C. S. & Dochow, S. (2018). *European Sociological Review*, 34(4), 381�
 
 ## Christian S. Czymara<sup>1,</sup> *<sup>,†</sup> and Stephan Dochow<sup>2,†</sup> 
 
-> 1Goethe-Universita¨t Frankfurt, Theodor-W.-Adorno-Platz 6, 60323 Frankfurt am Main, Germany and 
+> 1 Goethe-Universität Frankfurt, Theodor-W.-Adorno-Platz 6, 60323 Frankfurt am Main, Germany and 
 
-> 2Bremen International Graduate School of Social Sciences, University of Bremen, Mary-SomervilleStraße 9, Bremen 28359, Germany 
+> 2 Bremen International Graduate School of Social Sciences, University of Bremen, Mary-Somerville-Straße 9, Bremen 28359, Germany 
 
 ### Abstract 
 
@@ -34,7 +34,7 @@ We contribute to this growing field by employing a design which offers a very fi
 
 Subsequently, we also investigate under which conditions effects of frequent media reporting are particularly potent. We distinguish two sets of moderators: (i) contextual aspects, stressing the importance of the local opportunity structure for first-hand experiences (Voci and Hewstone, 2003) and (ii) personal characteristics, identifying who is more prone to media effects (cf. Ward and Masgoret, 2006).
 
-Germany is a very interesting case to study because it has been among the most popular destination countries in Europe since the turn of the millennium<sup>1</sup> and, accordingly, has an increasingly diverse ethnic composition.<sup>2</sup> The media attention on immigration and integration, on the other hand, has fluctuated considerably (Boomgaarden and Vliegenthart, 2009). This is related to certain events such as the reform of the German immigration policy in 2005 (Bauder, 2008), several Islamist terrorist attacks in Europe (Legewie, 2013), and the emergence of the antiimmigration PEGIDA protests in 2014. Moreover, Germany has been the most important country of destination for refugees in Europe in the course of the so-called immigration crisis (Connor, 2016). Violent acts performed by individuals reported as refugees (Czymara and Schmidt-Catran, 2017) as well as performed against refugees (Ja¨ckle and Ko¨nig, 2017) both lead to significant levels of media attention and started extensive national debates. Mass media will hence continue to play an important role in the formation of public opinion on immigration in the in the foreseeable future. 
+Germany is a very interesting case to study because it has been among the most popular destination countries in Europe since the turn of the millennium<sup>1</sup> and, accordingly, has an increasingly diverse ethnic composition.<sup>2</sup> The media attention on immigration and integration, on the other hand, has fluctuated considerably (Boomgaarden and Vliegenthart, 2009). This is related to certain events such as the reform of the German immigration policy in 2005 (Bauder, 2008), several Islamist terrorist attacks in Europe (Legewie, 2013), and the emergence of the antiimmigration PEGIDA protests in 2014. Moreover, Germany has been the most important country of destination for refugees in Europe in the course of the so-called immigration crisis (Connor, 2016). Violent acts performed by individuals reported as refugees (Czymara and Schmidt-Catran, 2017) as well as performed against refugees (Jäckle and König, 2017) both lead to significant levels of media attention and started extensive national debates. Mass media will hence continue to play an important role in the formation of public opinion on immigration in the in the foreseeable future. 
 
 ### Mass Media as a Source of Perceived Threat: Theory and Previous Research 
 
@@ -140,7 +140,7 @@ Apart from economic and terror-related news, culturalistic discussions were repe
 
 Wulff’s statement that ‘The Islam belongs to Germany’ in 3 October 2010. Almost simultaneously, Thilo Sarrazin’s bestseller book ‘Deutschland schafft sich ab’ (‘Germany is abolishing itself’) was released in 30 August 2010, in which highly controversial theses about the impact of immigration on German society are put forward. Both events make sense of the steep increase in 2010. Finally, the peak in 2014 coincides with the first PEGIDA demonstrations in Dresden which were primarily targeted against immigration from Muslim countries. 
 
-From late summer 2015 on, Europe faced a strong increase in immigration and asylum rates with more than twice as many first-time asylum applications in the EU compared to the year before, including a disproportionate high share of individuals from Syria, Afghanistan, and Iraq (Connor, 2016). From all European countries, Germany received more than a third of these asylum applications, making it by far the most popular destination for these refugees (ibd.). These turbulent times were accompanied by several acts of violence and terrorism. One of the most prominent events was the sexual assaults in various German cities on New Year’s Eve 2015/2016, where victims described the perpetrators as men of Arab or North African appearance, leading to a direct connection to the strong increase in asylum rates (Czymara and Schmidt-Catran, 2017). Other events include fatal Islamist terror attacks on the staff of the satirical newspaper Charlie Hebdo and on a Jewish supermarket (January 2015), the attacks on a cultural centre and a Synagogue in Copenhagen (February 2015), the series of attacks in Paris with 130 fatalities (November 2015), and the cancellation of a football match in Germany due to a terror warning (November 2015). At the same time, violence against refugees and refugee shelters erupted during this time (Ja¨ckle and Ko¨nig, 2017). It is hence hardly surprising that Figure 2 shows it strongest increase during the time between 2015 and 2016. 
+From late summer 2015 on, Europe faced a strong increase in immigration and asylum rates with more than twice as many first-time asylum applications in the EU compared to the year before, including a disproportionate high share of individuals from Syria, Afghanistan, and Iraq (Connor, 2016). From all European countries, Germany received more than a third of these asylum applications, making it by far the most popular destination for these refugees (ibd.). These turbulent times were accompanied by several acts of violence and terrorism. One of the most prominent events was the sexual assaults in various German cities on New Year’s Eve 2015/2016, where victims described the perpetrators as men of Arab or North African appearance, leading to a direct connection to the strong increase in asylum rates (Czymara and Schmidt-Catran, 2017). Other events include fatal Islamist terror attacks on the staff of the satirical newspaper Charlie Hebdo and on a Jewish supermarket (January 2015), the attacks on a cultural centre and a Synagogue in Copenhagen (February 2015), the series of attacks in Paris with 130 fatalities (November 2015), and the cancellation of a football match in Germany due to a terror warning (November 2015). At the same time, violence against refugees and refugee shelters erupted during this time (Jäckle and König, 2017). It is hence hardly surprising that Figure 2 shows it strongest increase during the time between 2015 and 2016. 
 
 Hence, the information environment our media measure is meant to capture fluctuates strongly, encompassing a heterogeneous set of different discourses and aspects of the immigration issue. 
 
@@ -177,7 +177,7 @@ Table 1. Panel Fixed-Effects Linear Probability Models of effect of media salien
 ||(0.004)|(0.004)|(0.004)|
 |SPD (Social Democrats)|−0.007*|−0.007*|−0.007*|
 ||(0.004)|(0.004)|(0.004)|
-|Die Gru¨nen (The Greens)|−0.012*|−0.012*|−0.019***|
+|Die Grünen (The Greens)|−0.012*|−0.012*|−0.019***|
 ||(0.007)|(0.007)|(0.007)|
 |Die Linke (The Left)|−0.005|−0.006|−0.007|
 ||(0.008)|(0.008)|(0.008)|
@@ -273,7 +273,7 @@ Table 1. (Continued)
 |No party preference×media salience, past 21 days||||
 |CDU/CSU (Christian Democrats)×media salience, past 21 days|||0.008**<br>(0.003)|
 |SPD (Social Democrats)×media salience, past 21 days|||−0.006*<br>(0.004)|
-|Die Gru¨nen (The Greens)×media salience, past 21 days|||−0.036****<br>(0.006)|
+|Die Grünen (The Greens)×media salience, past 21 days|||−0.036****<br>(0.006)|
 |Die Linke (The Left)×media salience, past 21 days|||−0.012*<br>(0.007)|
 |FDP (Free Democrats)×media salience, past 21 days|||−0.004<br>(0.010)|
 |Others and mixed×media salience, past 21 days|||−0.005<br>(0.014)|
@@ -341,41 +341,37 @@ While we believe that the general effect of media salience is highly interesting
 
 ### Notes 
 
-- 1 According to the International migrant stock 2015 database of the UN as well as the Organisation for Economic Co-operation and Development (OECD) Statistics, both retrieved 6 January 2018. 
+> 1 According to the International migrant stock 2015 database of the UN as well as the Organisation for Economic Co-operation and Development (OECD) Statistics, both retrieved 6 January 2018. 
 
-- 2 [https://de.statista.com/statistik/daten/studie/28347/](https://de.statista.com/statistik/daten/studie/28347/umfrage/zuwanderung-nach-deutschland/) [umfrage/zuwanderung-nach-deutschland/ (retrieved](https://de.statista.com/statistik/daten/studie/28347/umfrage/zuwanderung-nach-deutschland/) 16 August 2017). 
+- 2 [https://de.statista.com/statistik/daten/studie/28347/ umfrage/zuwanderung-nach-deutschland/ (retrieved](https://de.statista.com/statistik/daten/studie/28347/umfrage/zuwanderung-nach-deutschland/) 16 August 2017). 
 
-- 3 Mass media may affect the political public negatively through primarily focusing on negative news 
+> 3 Mass media may affect the political public negatively through primarily focusing on negative news (Robinson, 1976). However, whether Western media indeed reported immigration-related news more often in a negative tone (Ter Wal, D’Haenens and Koeman, 2005) or in a rather balanced one (Lawlor, 2015) is far from clear. Since our study covers a large time span, it is very likely to include very different debates, topics, and sentiments. 
 
-   - (Robinson, 1976). However, whether Western media indeed reported immigration-related news more often in a negative tone (Ter Wal, D’Haenens and Koeman, 2005) or in a rather balanced one (Lawlor, 2015) is far from clear. Since our study covers a large time span, it is very likely to include very different debates, topics, and sentiments. 
-
-- 4 Based on US data, Hopkins (2010) argues that media salience is more potent under strong changes of the ethnic environment. However, given that the ethnic composition of districts in Germany is rather stable during our period of investigation, this mechanism should be less important in our case. 
+> 4 Based on US data, Hopkins (2010) argues that media salience is more potent under strong changes of the ethnic environment. However, given that the ethnic composition of districts in Germany is rather stable during our period of investigation, this mechanism should be less important in our case. 
 
 - 5 https://www.nexis.com/ 
 
-- 6 The search string reads as follows (! are wildcards): (!wander! OR !migration! OR !migrant! OR !flu¨cht! OR !flucht! OR !ausla¨nder! OR !asyl!) AND (deutschland OR bundesrepublik OR brd) AND (!integration! OR !abschieb! OR abgeschob! OR !einbu¨rgerung! OR aufenthaltsgenehm! OR ausla¨nderkriminalita¨t OR (!kriminalita¨t! w/5 (!wander! OR !migrant! OR !flu¨cht! OR !ausla¨nder!)) OR (!kriminell! w/5 (!wander! OR !migrant! OR !flu¨cht! OR !ausla¨nder!)) OR !fachkr! OR (!qualifi! w/3 (!wander! OR !migrant! OR !flu¨cht! OR !ausla¨nder!)) OR (arbeit! w/3 (!wander! OR !migration! OR !flu¨cht! OR !ausla¨nder!)) OR (!erwerbs! w/3 (!wander! OR !migrant! OR !flu¨cht! OR !ausla¨nder!)) OR (!beruf! w/3 (!wander! OR !migrant! OR !flu¨cht! OR !ausla¨nder!)) OR ((!terror! OR !anschlag!) w/5 !islam!) OR zwangshochzeit OR zwangsheiratOR !parallelgesellschaft! OR !kopftuch! OR ehrenmord OR hasspredigerOR !burka! OR (!islam! OR !muslim! w/5 (!wander! OR !migrant! OR !flu¨cht! OR !ausla¨nder!)) OR mohammedkarikatur OR (mohammed w/3 karikatur!)). 
+> 6 The search string reads as follows (! are wildcards): (!wander! OR !migration! OR !migrant! OR !flücht! OR !flucht! OR !ausländer! OR !asyl!) AND (deutschland OR bundesrepublik OR brd) AND (!integration! OR !abschieb! OR abgeschob! OR !einbürgerung! OR aufenthaltsgenehm! OR ausländerkriminalität OR (!kriminalität! w/5 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR (!kriminell! w/5 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR !fachkr! OR (!qualifi! w/3 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR (arbeit! w/3 (!wander! OR !migration! OR !flücht! OR !ausländer!)) OR (!erwerbs! w/3 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR (!beruf! w/3 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR ((!terror! OR !anschlag!) w/5 !islam!) OR zwangshochzeit OR zwangsheiratOR !parallelgesellschaft! OR !kopftuch! OR ehrenmord OR hasspredigerOR !burka! OR (!islam! OR !muslim! w/5 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR mohammedkarikatur OR (mohammed w/3 karikatur!)). 
 
-- 7 While the time span of 21 days is somewhat arbitrary, it ensures that the topic was salient for long enough to be a discussed topic but short enough to be remembered at the time the interview took place. Generally, the results hold for different specifications of the chosen time span (see robustness checks). 
+> 7 While the time span of 21 days is somewhat arbitrary, it ensures that the topic was salient for long enough to be a discussed topic but short enough to be remembered at the time the interview took place. Generally, the results hold for different specifications of the chosen time span (see robustness checks). 
 
-- 8 Source: [http://inkar.de/.](http://inkar.de/) Values for 2015 were forwarded from 2014. We also run models with a time-stable share of foreigners to rule out that artificial fluctuations affect our results (e.g. through changes in measurement in certain districts). 
+> 8 Source: [http://inkar.de/.](http://inkar.de/) Values for 2015 were forwarded from 2014. We also run models with a time-stable share of foreigners to rule out that artificial fluctuations affect our results (e.g. through changes in measurement in certain districts). 
 
-- 9 Data on monthly migration inflows from 2006 to 2015 stems from the German Statistical Office through email contact. We imputed monthly 
+> 9 Data on monthly migration inflows from 2006 to 2015 stems from the German Statistical Office through email contact. We imputed monthly inflows from before 2006 by dividing the available yearly inflow by 12 for each year. 
 
-inflows from before 2006 by dividing the available yearly inflow by 12 for each year. 
+> 10 If there is geographical variation in the timing of the interviews (for example between the regional sampling points that underlie the stratified GSOEP sampling procedure), it is highly unlikely that this geographical variation is related to the debate on immigration as captured by our media salience measure. 
 
-- 10 If there is geographical variation in the timing of the interviews (for example between the regional sampling points that underlie the stratified GSOEP sampling procedure), it is highly unlikely that this geographical variation is related to the debate on immigration as captured by our media salience measure. 
+> 11 However, there may still be confounding factors on the aggregate level, that is, unmeasured period [effects. See the Online Appendix O2 for a variety of](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcy019#supplementary-data) strategies how we dealt with these issues. 
 
-- 11 However, there may still be confounding factors on the aggregate level, that is, unmeasured period [effects. See the Online Appendix O2 for a variety of](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcy019#supplementary-data) strategies how we dealt with these issues. 
+> 12 We use Stata 13.1’s xtreg command for our RE and FE LPMs and xtlogit command the RE logistic regression models. The use of robust standard errors did not change our results in any substantive way. The analyses including district level variables were conducted with ‘SOEPremote’, a remote access possibility offered by the DIW Berlin. All do-files are available [at: http://dx.doi.org/10.17605/OSF.IO/W8UZ9](http://dx.doi.org/10.17605/OSF.IO/W8UZ9) 
 
-- 12 We use Stata 13.1’s xtreg command for our RE and FE LPMs and xtlogit command the RE logistic regression models. The use of robust standard errors did not change our results in any substantive way. The analyses including district level variables were conducted with ‘SOEPremote’, a remote access possibility offered by the DIW Berlin. All do-files are available [at: http://dx.doi.org/10.17605/OSF.IO/W8UZ9](http://dx.doi.org/10.17605/OSF.IO/W8UZ9) 
+> 13 For certain events, the coloured dots are not very likely to mark the actual time of the main public debate. For example, the Eastern Expansion of the EU was discussed before it legally became effective and the main debate on the Mohammed cartoons took place several months after their original publication. Moreover, we do not use these weekly totals in our statistical analysis but a measure on a daily basis. 
 
-- 13 For certain events, the coloured dots are not very likely to mark the actual time of the main public debate. For example, the Eastern Expansion of the EU was discussed before it legally became effective and the main debate on the Mohammed cartoons took place several months after their original publication. Moreover, we do not use these weekly totals in our statistical analysis but a measure on a daily basis. 
+> 14 Note that there are seasonal fluctuations with highest concerns in winter. This is in line with research on the seasonality of depression and other negative moods (Harmatz et al., 2000) and could further reflect the yearly summer slump. We control for seasonal effects in our regression models. 
 
-- 14 Note that there are seasonal fluctuations with highest concerns in winter. This is in line with research on the seasonality of depression and other negative moods (Harmatz et al., 2000) and could further reflect the yearly summer slump. We control for seasonal effects in our regression models. 
+> 15 We refrain from making inferences about the interaction between radical right party preference and media salience because the number of observations is too small. The category is hence not included in Figure 5 (but it is included in the underlying model). 
 
-- 15 We refrain from making inferences about the interaction between radical right party preference and media salience because the number of observations is too small. The category is hence not included in Figure 5 (but it is included in the underlying model). 
-
-- 16 We did not include this outlet in our final analysis because data from the Frankfurter Rundschau is only available from 2003 onwards and because its distribution is limited. 
+> 16 We did not include this outlet in our final analysis because data from the Frankfurter Rundschau is only available from 2003 onwards and because its distribution is limited. 
 
 ### Supplementary Data 
 
@@ -385,7 +381,7 @@ inflows from before 2006 by dividing the available yearly inflow by 12 for each 
 
 The authors thank Marijn van Klingeren, Merlin Schaeffer, and Moshe Semyonov, the PhD supervisors (in alphabetical order): 
 
-Hans-Ju¨rgen Andreß, Eldad Davidov, Ce´line Teney, and Michael Windzio, as well as the anonymous reviewers, and colleagues for useful suggestions and feedback, and Lewis Taylor for proofreading. All remaining errors are, of course, the authors’. Moreover, the authors express their thanks to their graduate schools, the BIGSSS, and the CGS for their support. 
+Hans-Jürgen Andreß, Eldad Davidov, Céline Teney, and Michael Windzio, as well as the anonymous reviewers, and colleagues for useful suggestions and feedback, and Lewis Taylor for proofreading. All remaining errors are, of course, the authors’. Moreover, the authors express their thanks to their graduate schools, the BIGSSS, and the CGS for their support. 
 
 ### References 
 
@@ -411,7 +407,7 @@ Hans-Ju¨rgen Andreß, Eldad Davidov, Ce´line Teney, and Michael Windzio, as we
 
 - Ceobanu, A. M. and Escandell, X. (2010). Comparative analyses of public attitudes toward immigrants and immigration using multinational survey data: a review of theories and research. Annual Review of Sociology, 36, 309–328. 
 
-- Connor, P. (2016). Number of Refugees to Europe Surges to [Record 1.3 Million in 2015. Available from <http://www.pew](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) [global.org/2016/08/02/number-of-refugees-to-europe-surges-](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) [to-record-1-3-million-in-2015/> [accessed 26 April 2017].](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) 
+- Connor, P. (2016). Number of Refugees to Europe Surges to [Record 1.3 Million in 2015. Available from <http://www.pew global.org/2016/08/02/number-of-refugees-to-europe-surges-](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) [to-record-1-3-million-in-2015/> [accessed 26 April 2017].](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) 
 
 - Czymara, C. S. and Schmidt-Catran, A. W. (2017). Refugees unwelcome? Changes in the public acceptance of immigrants and refugees in Germany in the course of Europe’s ‘immigration crisis’. European Sociological Review, 33, 735–751. 
 
@@ -431,7 +427,7 @@ Hans-Ju¨rgen Andreß, Eldad Davidov, Ce´line Teney, and Michael Windzio, as we
 
 - Iyengar, S. and Kinder, D. R. (2010). News That Matters: Television and American Opinion. Chicago: University of Chicago Press. 
 
-- Ja¨ckle, S. and Ko¨nig, P. D. (2017). The dark side of the German ‘welcome culture’: investigating the causes behind attacks on refugees in 2015. West European Politics, 40, 223–251. 
+- Jäckle, S. and König, P. D. (2017). The dark side of the German ‘welcome culture’: investigating the causes behind attacks on refugees in 2015. West European Politics, 40, 223–251. 
 
 - Lancee, B. and Pardos-Prado, S. (2013). Group conflict theory in a longitudinal perspective: analyzing the dynamic side of ethnic competition. International Migration Review, 47, 106–131. 
 
@@ -447,9 +443,7 @@ Hans-Ju¨rgen Andreß, Eldad Davidov, Ce´line Teney, and Michael Windzio, as we
 
 - Pardos-Prado, S., Lancee, B. and Sagarzazu, I. (2014). Immigration and electoral change in mainstream political space. Political Behavior, 36, 847–875. 
 
-- Patterson, T. E. (2008). The news as a reflection of public opinion. In Donsbach, W. and Traugott, M. W. (Eds.), The SAGE 
-
-- Handbook of Public Opinion Research. Thousand Oaks: SAGE Publications Ltd, pp. 34–40. 
+- Patterson, T. E. (2008). The news as a reflection of public opinion. In Donsbach, W. and Traugott, M. W. (Eds.), The SAGE Handbook of Public Opinion Research. Thousand Oaks: SAGE Publications Ltd, pp. 34–40. 
 
 - Pettigrew, T. F. and Tropp, L. R. (2006). A meta-analytic test of intergroup contact theory. Journal of Personality and Social Psychology, 90, 751–783. 
 
@@ -475,9 +469,7 @@ Hans-Ju¨rgen Andreß, Eldad Davidov, Ce´line Teney, and Michael Windzio, as we
 
 - Van Klingeren, M. et al. (2015). Real world is not enough: the media as an additional source of negative attitudes toward immigration, comparing Denmark and the Netherlands. European Sociological Review, 31, 268–283. 
 
-- Van Klingeren, M., Boomgaarden, H. G. and de Vreese, C. H. (2017). Will conflict tear us apart? The effects of conflict and valenced media messages on polarizing attitudes toward EU 
-
-- immigration and border control. Public Opinion Quarterly, 81, 543–563. 
+- Van Klingeren, M., Boomgaarden, H. G. and de Vreese, C. H. (2017). Will conflict tear us apart? The effects of conflict and valenced media messages on polarizing attitudes toward EU immigration and border control. Public Opinion Quarterly, 81, 543–563. 
 
 - Vergeer, M., Lubbers, M. and Scheepers, P. (2000). Exposure to newspapers and attitudes toward ethnic minorities: a longitudinal analysis. Howard Journal of Communications, 11, 127–143. 
 
@@ -497,7 +489,7 @@ Hans-Ju¨rgen Andreß, Eldad Davidov, Ce´line Teney, and Michael Windzio, as we
 
 - Zucker, H. G. (1978). The variable nature of news media influence. Annals of the International Communication Association, 2, 225–240. 
 
-Christian S. Czymara is a PhD fellow at the Cologne Graduate School in Management, Economics and Social Sciences at the University of Cologne. His research focuses on discourses and the public opinion towards immigration and immigrants. He recently published papers on the acceptance of immigrants in the European Sociological Review and the Ko¨lner Zeitschrift fu¨r Soziologie und Sozialpsychologie. 
+Christian S. Czymara is a PhD fellow at the Cologne Graduate School in Management, Economics and Social Sciences at the University of Cologne. His research focuses on discourses and the public opinion towards immigration and immigrants. He recently published papers on the acceptance of immigrants in the European Sociological Review and the Kölner Zeitschrift für Soziologie und Sozialpsychologie. 
 
 Stephan Dochow is a PhD fellow at the Bremen International Graduate School of Social Sciences at the University of Bremen and the Jacobs University Bremen. His research focuses on public attitudes towards immigration, ethnic diversity and social cohesion, residential mobility and segregation, and causal inference. 
 
@@ -516,7 +508,7 @@ Table A1. Descriptive statistics of sample of analysis
 |No party preference|54.38|103,351|
 |CDU/CSU (Christian Democrats)|18.27|34,730|
 |SPD (Social Democrats)|16.05|30,509|
-|Die Gru¨nen (The Greens)|4.80|9,117|
+|Die Grünen (The Greens)|4.80|9,117|
 |Die Linke (The Left)|3.09|5,876|
 |FDP (Free Democrats)|1.77|3,355|
 |Others and mixed|0.92|1,755|

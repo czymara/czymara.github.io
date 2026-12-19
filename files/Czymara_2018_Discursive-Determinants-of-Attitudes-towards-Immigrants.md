@@ -133,21 +133,17 @@ Significant parts of European societies exhibit a fundamental opposition and hos
 
 The political climate in Europe became increasingly tense after several incidents which influenced the public debates about immigration. This includes Islamist terror attacks which shocked the public during this period (cf. Jungkunz et al., 2018; Silva, 2018; Smiley et al., 2017). Since most of the recent immigrants and asylum seekers originate from predominantly Islamic countries in Africa and the Middle East (Connor, 2016), discussions about national identity and about religious fundamentalism, which is currently mostly associated with Islam, are also highly present (cf. Helbling and Traunmüller, 2018). Other prominent examples are the sexual assaults and robberies that happened at the festivities in various German cities on New Year's Eve (NYE) 2015/2016 (Czymara and Schmidt-Catran, 2017 or chapter 4). These assaults were connected with the recent inflow of refugees in public debates because the perpetrators were mainly reported to have been male Arabs or North Africans (Deutsche Welle, 2016). Even before the recent developments, immigration has repeatedly been a prevalent topic in Europe, for example during the two Eastern Enlargements of the European Union in 2004 and 2007 (cf. Boehnke et al., 2007 or section 2.5). 
 
-1.1 Research question, setting & contribution 
-
 It is not surprising that these developments were very present in the public political debates in Europe in general and in Germany in particular.<sup>1</sup> Politicians as well as the media vividly, and often controversially, discussed the European and German immigration and asylum policy. The dynamics of such discourses can directly affect far-right violence (Koopmans and Olzak, 2004). Moreover, the question of how to deal with immigration and asylum has given rise to right-wing populist parties in many EU-member states. These parties often reject current politics and the political establishment altogether. They benefit from exclusionary sentiments in the public because they are mostly associated with anti-immigration positions (Arzheimer, 2008). The growing support for such anti-immigration and anti-European forces also poses a threat to the ideas and the cohesion of the European Union in general. 
 
 Because of the fundamental importance of immigration and migrant integration issues for the future of Europe, my aim in the present dissertation is to enhance our understanding of the way social contexts influence the emergence of negative attitudes towards immigration and immigrants in Europe and Germany. In contrast to many empirical-quantitative studies in this field, my focus is less on objective characteristics, such as actual immigration rates or economic wealth, than on political discourses, which in some cases might reflect actual circumstances but in others they might not. I argue that much prior research has practically neglected the role national discourses about immigration related issues play in the formation of public opinion. Models based mainly on objective country-level conditions are thus not always best suited to explain anti-immigration attitudes.<sup>2</sup> This reasoning is supported by the fact that many studies fail to find statistically or substantively significant correlations between objective country-level indicators and attitudes (e. g., Hjerm, 2007; Sides and Citrin, 2007, also see Hainmueller and Hopkins, 2014: 231). A crucial goal of the present dissertation is hence to examine whether different measures of national discourses help to explain attitudes. A subsequent question is to identify who is especially affected by certain discourses. 
 
-> 1For a depiction of the trajectories of different aspects of the German immigration debate in recent years see Figures 2.2 and 4.1 in the present dissertation. 
+> 1 For a depiction of the trajectories of different aspects of the German immigration debate in recent years see Figures 2.2 and 4.1 in the present dissertation. 
 
-> 2Empirical evidence suggests, however, that things look different on more local and regional levels, which more directly shape one's opportunity structure, for example, for inter-ethnic contact (Sluiter et al., 2015; Newman et al., 2015). 
+> 2 Empirical evidence suggests, however, that things look different on more local and regional levels, which more directly shape one's opportunity structure, for example, for inter-ethnic contact (Sluiter et al., 2015; Newman et al., 2015). 
 
 My main argument is that the feelings of threat leading to exclusionary attitudes stem from national discourses about certain developments or salient events related to immigration. Objective country-level migration rates, in contrast, are hardly perceivable to the individual and thus, their influence as a source of out-group threat perceptions has been overestimated in much of the existing literature. I will elaborate this point in the remainder of this chapter before turning to the single studies constituting the present dissertation. I will outline theoretical mechanisms and summarise the state of research on contextual explanations of attitudes related to immigration. To this end, I begin with the most prominent explanation in sociological studies concerning these attitudes: the group threat paradigm. Subsequently, I address theoretical and empirical shortcomings of the way a certain branch of research in this field applies this paradigm. Based on this critique, I develop a framework that, as I argue, is better suited to explain how social contexts form individual attitudes towards immigrants. In the “Concluding remarks” I synthesise and weave the findings of my studies into the broader picture. Moreover, I also derive implications for future research on the matter and point to potential advances which could build on my findings, as well as providing some practical guidelines for political communication. 
 
 But first I will discuss the key concepts underlying this dissertation. 
-
-1.2 Definitions of central concepts 
 
 ## 1.2 Definitions of central concepts 
 
@@ -167,7 +163,7 @@ By discourses, I mean the way public speakers, mass media, and national elites, 
 
 Macro-level discourses are latent constructs with many possible operationalisations. In the present dissertation, I employ different measures of discourses in each study. Firstly, I investigate different shapers of discourses although they often respond to one another. Chapter 2 focuses on mass media, chapter 3 investigates political elites and chapter 4 refers to both. Secondly, I also employ different data sources. These range from a self-conducted quantitative content analysis in chapter 2 to the use of secondary, hand-coded data in chapter 3 to a qualitative discourse analysis in chapter 4. I come back to discussing the benefits and drawbacks of the different measures in section 5.3. 
 
-> 4Blalock (1984) in his article particularly refers to what is now most commonly known as multi-level models. I employ this method in some, but not all, studies of the present dissertation. 
+> 4 Blalock (1984) in his article particularly refers to what is now most commonly known as multi-level models. I employ this method in some, but not all, studies of the present dissertation. 
 
 ### Connecting discourses and attitudes 
 
@@ -187,7 +183,7 @@ The group threat paradigm translates Blumer's ideas into empirical-quantitative 
 
 Social scientists interested in the contextual determinants of anti-immigration attitudes draw upon Blumer's argument of threat as a core driver of ethnic hostility and restrictive attitudes. Situations of threat are understood as the result of microlevel features, such as individual unemployment, as well as of structural, macro-level characteristics, such as economic deprivation of one's environment or the ethnic composition of one's residential area, or the combination of both. 
 
-> 5An earlier version of a similar argument can already be found in Blalock (1957). 
+> 5 An earlier version of a similar argument can already be found in Blalock (1957). 
 
 With the increasing availability of demographical, economic, and survey data, researchers put this reasoning to the test (e. g., Blalock, 1967; Quillian, 1995; Semyonov et al., 2004; Hjerm, 2007; Schneider, 2008, see Ceobanu and Escandell, 2010). 
 
@@ -195,15 +191,15 @@ With the increasing availability of demographical, economic, and survey data, re
 
 There are studies finding empirical support for the hypotheses derived from the 'realistic' group threat paradigm discussed above, for example by reporting significant associations of the proportion of immigrants in a country and public opinion (e. g., Meuleman et al., 2009; Semyonov et al., 2006; Quillian, 1995). A cumulative body of evidence, however, calls this interpretation into question (e. g., Hjerm, 2007; Sides and Citrin, 2007; Semyonov et al., 2004). In fact, a meta-analysis conducted by PottieSherman and Wilkes (2017) reveals that of almost 500 correlations between ethnic minority group size and attitudes provided in 55 studies, more than half were not statistically significant. Keeping in mind the general tendency to prioritise positive results, which is inherent in the publishing process of empirical research, this is a strikingly large proportion. Moreover, even the direction of significant correlations varies from study to study, casting further doubt on a clear causal effect.<sup>6</sup> Hainmueller and Hopkins (2014) in their review article state that country-level real-world indicators, measured as objective numbers, often fail to be reliable predictors of attitudes towards immigration (Hainmueller and Hopkins, 2014: 231). The authors even conclude that the economic branch of the group threat paradigm which concerns competition on the national labour market between natives and immigrants “has repeatedly failed to find empirical support, making it something of a zombie theory.” (Hainmueller and Hopkins, 2014: 241) This is in line with several studies which explicitly investigate the relationships between actual numbers, perceptions, and attitudes. For example, Sides and Citrin (2007) as well as Hjerm (2007) analyse data of the first wave of the European Social Survey and both find that neither national immigration rates, nor aggregate perceptions of out-group size (in the case of Hjerm, 2007), nor a country's economic condition are statistically significantly associated with anti-immigration attitudes. Semyonov et al. (2004) report similar findings by examining data of the German General Social Survey from 1996. 
 
-> 6Admittedly, the authors partly explain the varying correlations among studies by the different operationalisations of the ethnic out-group(s) variables. But interestingly neither the modelling strategy nor the choice of the unit of analysis were significantly related to the effect sizes (PottieSherman and Wilkes, 2017). Other researchers, however, argue that the level of measurement is important, which relates to the so-called modifiable areal unit problem (e. g., Weber, 2015). However, my argument mainly concerns the impact of immigration rates and characteristics on the country level, where exposure and personal everyday experiences are less likely. 
+> 6 Admittedly, the authors partly explain the varying correlations among studies by the different operationalisations of the ethnic out-group(s) variables. But interestingly neither the modelling strategy nor the choice of the unit of analysis were significantly related to the effect sizes (PottieSherman and Wilkes, 2017). Other researchers, however, argue that the level of measurement is important, which relates to the so-called modifiable areal unit problem (e. g., Weber, 2015). However, my argument mainly concerns the impact of immigration rates and characteristics on the country level, where exposure and personal everyday experiences are less likely. 
 
 But the doubts regarding the impact of many objective country characteristics are not only empirical ones. Rather, the theoretical mechanism connecting these macrolevel aspects and individual-level attitudes is on a shaky basis. Individual perception is the crucial link between social environments and attitudes. It is a well-established finding that individual perceptions of the ethnic composition in a country strongly correlate with attitudes, also in the studies discussed above (Hjerm, 2007; Sides and Citrin, 2007; Semyonov et al., 2004).<sup>7</sup> And Kuntz et al. (2017) report highly similar findings regarding the role of actual and perceived economic circumstances. However, the crucial question is whether inhabitants perceive their social environment in the way government statistics measure them. How, after all, should macro-level circumstances affect one's view if her or his picture about these numbers is considerably distorted? 
 
-> 7Although one should be cautious about the causal direction: Are natives more xenophobic because they think there are too many immigrants around them or do they see immigrants everywhere because they do not like them? To my knowledge, this is empirically still an open question. 
+> 7 Although one should be cautious about the causal direction: Are natives more xenophobic because they think there are too many immigrants around them or do they see immigrants everywhere because they do not like them? To my knowledge, this is empirically still an open question. 
 
 And indeed research has repeatedly shown that most people have highly biased perceptions of the ethnic composition in their country of residence, or to quote from a recent study on the nature of political misperceptions: “empirical research in public opinion yields a relatively simple answer to the question of how much people typically know about politics: not very much.” (Flynn et al., 2017: 127) For example, US-Americans of all races largely overestimate the share of different ethnic minorities in their country according to Wong's (2007) analysis of the General Social Survey. This leads her to conclude that, for example, larger numbers of black people are not the cause of greater anti-black prejudice among whites, because whites are unlikely to actually perceive the group size of blacks (Wong, 2007, also see Alba et al., 2005). Herda (2010) demonstrates similar misperceptions for European countries, analysing the first wave of the European Social Survey (also see Herda, 2013). Moreover, the discrepancy between subjective perceptions and objective immigrant numbers tends to be stronger for immigrant numbers measured at larger spatial units such as countries (Wong, 2007), perhaps because people have more direct and indirect contact and encounters with people in their more local environment. In a similar vein, Blinder (2015) finds that the perception of the immigrant population in Britain strongly diverges from what is implied by census data with a severe overestimation of the relative share of permanent arrivals and asylum seekers while largely ignoring international students. This reverses the actual ratios (Blinder, 2015: 88). The fact that misperceptions about the composition of a country's immigrant population correlate not only with demographic variables and media exposure but also with fears about losing national identity suggests that such misperceptions are more than random ignorance (Herda, 2015). 
 
-In sum, people not only have biased perceptions about the size of ethnic out-groups in their country but also of who 'immigrants' actually are and where they are from. As argued above, these misperceptions of national contexts have crucial implications for the use of census and government data as proxies for situations of perceived threat in cross-national comparative research. Moreover, relying on aggregated countrylevel demographics becomes even more problematic the larger and/or more segregated countries are.
+In sum, people not only have biased perceptions about the size of ethnic out-groups in their country but also of who 'immigrants' actually are and where they are from. As argued above, these misperceptions of national contexts have crucial implications for the use of census and government data as proxies for situations of perceived threat in cross-national comparative research. Moreover, relying on aggregated country-level demographics becomes even more problematic the larger and/or more segregated countries are.
 
 In spite of the empirical and theoretical shortcomings, much of the research on immigration related attitudes has mostly ignored another potential macro-level source of threat perceptions: the national discourses on immigration related issues. In contrast to objective numbers, their impact on public opinion has been largely underestimated in this field. 
 
@@ -227,13 +223,13 @@ The idea of discursive definitions of threatening images of ethnic groups also c
 
 As I have stated above, the present dissertation wants to bring together Lippmann's idea of people harbouring a picture of the real world inside their heads with Blumer's argument of definitions of threatening collective images of ethnic out-groups through public speakers drawing upon significant events. These discourses related to certain developments and events are the sources of information the members of the ethnic majority group have to form their own picture of a certain ethnic group (Lippmann, 1921). And the more these discourses contribute to a threatening picture, the more likely is a negative and adverse attitude for those belonging to the ethnic majority (Blumer, 1958). 
 
-> 8Many studies in this field contrast Blumer's group threat paradigm with Allport's contact paradigm (Allport, 1979: 261 ff.). They often test the competing hypotheses that the actual physical presence of immigrants in a given context either increases (Blumer) or weakens (Allport) ethnic prejudice. A similar argument about familiarisation can also be found regarding the presence of immigrants in the media, i. e. so-called parasocial contact (Schiappa et al., 2005). However, because the focus of the present dissertation is on discourses rather than repeated media exposure to certain ethnic characters on TV shows I will not pursue this approach any further throughout this work. 
+> 8 Many studies in this field contrast Blumer's group threat paradigm with Allport's contact paradigm (Allport, 1979: 261 ff.). They often test the competing hypotheses that the actual physical presence of immigrants in a given context either increases (Blumer) or weakens (Allport) ethnic prejudice. A similar argument about familiarisation can also be found regarding the presence of immigrants in the media, i. e. so-called parasocial contact (Schiappa et al., 2005). However, because the focus of the present dissertation is on discourses rather than repeated media exposure to certain ethnic characters on TV shows I will not pursue this approach any further throughout this work. 
 
 The underlying theoretical model consists of three main parts: I am interested in how important events are picked up by national elites who then shape macro-level discourses which, in turn, affect individual perceptions and thereby attitudes.<sup>9</sup> Epistemologically, this model is located in between the 'realistic threat' model I discussed above and philosophical 'discourse theories.' It is distinct from the former because it argues that threat perceptions often do not directly stem from actual circumstances in a country but from their mediation through public speakers and mass media. It is, however, also distinct from the latter because it still incorporates certain real-world events and developments. Much of discourse theory puts discourses in the centre of explanation as “quasi-magical powers” (Wimmer, 1997: 26) without being able to explain how discourses themselves come about or under which conditions they prevail (Wimmer, 1997). This is not my intention. While discourses certainly can be completely disconnected from social reality, I argue that their role in most cases is a mediating, yet potentially distorting, one. 
 
 Not all studies constituting this dissertation address all three aspects of this model in the same fashion. Rather, each study has a somewhat different focus and its own methodology. In this way, I aim to provide new insights which are, in combination, both broad (generalisable) and deep (accounting for particularities). 
 
-> 9Mind that this is not a strictly causal path which is universally applicable. Sometimes parts of elite discourses are the event itself (e. g., Donald Trump's Tweets) and sometimes manifestations of attitudes also shape national discourses (e. g., PEGIDA protests). 
+> 9 Mind that this is not a strictly causal path which is universally applicable. Sometimes parts of elite discourses are the event itself (e. g., Donald Trump's Tweets) and sometimes manifestations of attitudes also shape national discourses (e. g., PEGIDA protests). 
 
 ### Multi-level agenda setting 
 
@@ -245,7 +241,7 @@ But immigration is a multi-faceted issue. And according to McCombs and Ghanem (2
 
 In brief, the present dissertation starts with the first level of agenda-setting by investigating effects of general salience in chapter 2. Chapter 3 examines attitudes towards particular immigrant groups which were characterised by different levels of salience and threat perceptions. Finally, chapter 4 analyses how certain characteristics of immigrants influence their evaluation by native Germans after the sexual assaults of NYE 2015/16. Because some characteristics, such as gender and country of origin, were clearly outstanding in the particular setting they should be more important for the overall evaluation of immigrants. Hence, chapter 4 corresponds to salience on the level of attributes. 
 
-> 10Note the similarities to the concepts of priming and framing (e. g., Iyengar and Kinder, 2010). McCombs and Ghanem (2001) admit that the idea of attribute agenda setting is explicitly meant to integrate the theory to the framing approach (page 69). 
+> 10 Note the similarities to the concepts of priming and framing (e. g., Iyengar and Kinder, 2010). McCombs and Ghanem (2001) admit that the idea of attribute agenda setting is explicitly meant to integrate the theory to the framing approach (page 69). 
 
 ## 1.4 Structure of the dissertation 
 
@@ -292,7 +288,7 @@ Whereas the study in chapter 2 aims at providing a more universal effect over a 
 
 Finally, “Refugees unwelcome? Changes in the public acceptance of immigrants and refugees in Germany in the course of Europe's 'Immigration Crisis'”, which is chapter 4 of the present dissertation, zooms in closest on the relationship between national discourses and attitudes. It tests the agenda setting model's propositions on the attribute level, that is that salience of certain aspects within the immigration issue affects attitudes towards those holding these attributes. It presents a case study on the changes in the public acceptance of different kinds of immigrants during the so-called Migration Crisis. As discussed above, several Islamist terror attacks and in particular the sexual assaults and robberies during the festivities of New Year's Eve 2015/16 made immigration in general highly salient, especially with regard to male and Muslim migrants and refugees from North Africa and the Middle East (Deutsche Welle, 2016). These are, thus, the attributes which were salient within the general immigration topic during this time. 
 
-To examine how these developments, and especially their discussion by public elites, influence public opinion about immigrants, my colleague Alexander W. SchmidtCatran and I conducted a multi-factorial survey experiment on the same respondents over two waves, the first taking place at the beginning of the increasing migration inflow and the second after the assaults of New Year's Eve 2015/16, where men who were reported as having Arab and African appearance conducted several assaults of robbery and sexual harassment in different cities in Germany. In brief, this means that the same individuals evaluated the same set of hypothetical immigrants, who systematically varied on certain attributes such as country of origin, reason for migration, and religious denomination (see section 4.5 of this dissertation for more details of the design). This unique within-variation based procedure allows us to estimate the differences in the effects of each immigrant attribute between the survey waves in a causal fashion.
+To examine how these developments, and especially their discussion by public elites, influence public opinion about immigrants, my colleague Alexander W. Schmidt-Catran and I conducted a multi-factorial survey experiment on the same respondents over two waves, the first taking place at the beginning of the increasing migration inflow and the second after the assaults of New Year's Eve 2015/16, where men who were reported as having Arab and African appearance conducted several assaults of robbery and sexual harassment in different cities in Germany. In brief, this means that the same individuals evaluated the same set of hypothetical immigrants, who systematically varied on certain attributes such as country of origin, reason for migration, and religious denomination (see section 4.5 of this dissertation for more details of the design). This unique within-variation based procedure allows us to estimate the differences in the effects of each immigrant attribute between the survey waves in a causal fashion.
 
 The most striking finding of the study is that respondents were not only very positive toward refugees at the beginning of the so-called Migration Crisis, but that their acceptance actually increased during these developments. This points to strongly internalised humanitarian values, which may have been the result of philanthropic discourses surpassing threatening ones. On the other hand, the fact that the already lower acceptance of immigrants from Arab or African countries further decreased between both survey waves demonstrates potential limitations of such values when those entering Europe are not perceived as genuine refugees. Interestingly, the evaluation of Muslim immigrants did not change between the two waves. This might be because the assaults were no act of religious fundamentalism. Thus, people might actually retain differentiated views after dramatic events. 
 
@@ -318,7 +314,7 @@ Alexander W. Schmidt-Catran: conceptualising the research design; feedback and r
 
 > [12https://oxfordjournals.altmetric.com/details/27636896#score,](https://oxfordjournals.altmetric.com/details/27636896#score) checked 16 March 2018. 
 
-2 Mass media and concerns about immigration in Germany in the 21st century: Individual-level evidence over 15 years
+in Germany in the 21st century: Individual-level evidence over 15 years
 
 With Stephan Dochow (Bremen International Graduate School of Social Sciences) Published in the European Sociological Review, issue 34, volume 4: pages 381 401, available at: [https://doi.org/10.1093/esr/jcy019,](https://doi.org/10.1093/esr/jcy019) reproduced by permission of 
 
@@ -330,9 +326,7 @@ Abstract: Mass media has long been discussed as an essential determinant of the 
 
 Immigration is a re-occurring, hotly debated topic in most European countries. The past 2 years are examples with lively debates on rising numbers of migrants and refugees, immigrant integration, and terror attacks, accompanied by various, largescale anti-immigration protests. We investigate the fluctuations of media reporting on immigration and its impact on individual concerns about this issue on the example of Germany, investigating very extensive and rich data. We combine about 26,000 news articles from four major German newspapers and news magazines with panel data of 25,773 unique individuals in total and a time span of 15 years. Because we rely on yearly measures over a long time span, our period of investigation covers individual attitudinal reactions to various and diverse discursive triggers, enabling us to make more generalisable inferences about the relationship between media reporting and public opinion. 
 
-In search for contextual explanations of immigration attitudes, many sociological studies in the tradition of the group threat-paradigm (Quillian, 1995) explain attitudes towards ethnic minorities and immigration with objective demographics like the share of immigrants in a country, arguing that the presence of a sizeable ethnic minority 
-
-2.1 Introduction leads to competition for different resources which, in turn, leads to negative sentiments towards this out-group (for an overview, see Ceobanu and Escandell, 2010). However, this reasoning has been challenged by scholars who found that threat perceptions are only loosely connected to objective immigration rates (Semyonov et al., 2004; Sides and Citrin, 2007; Pottie-Sherman and Wilkes, 2017). From this perspective, it is not surprising that objective demographics often fail to be reliable predictors of migration-related attitudes (Hainmueller and Hopkins, 2014: 231).
+In search for contextual explanations of immigration attitudes, many sociological studies in the tradition of the group threat-paradigm (Quillian, 1995) explain attitudes towards ethnic minorities and immigration with objective demographics like the share of immigrants in a country, arguing that the presence of a sizeable ethnic minority leads to competition for different resources which, in turn, leads to negative sentiments towards this out-group (for an overview, see Ceobanu and Escandell, 2010). However, this reasoning has been challenged by scholars who found that threat perceptions are only loosely connected to objective immigration rates (Semyonov et al., 2004; Sides and Citrin, 2007; Pottie-Sherman and Wilkes, 2017). From this perspective, it is not surprising that objective demographics often fail to be reliable predictors of migration-related attitudes (Hainmueller and Hopkins, 2014: 231). 
 
 Therefore, it is important to empirically assess other contextual explanations for the fluctuation of threat perceptions, and ultimately of anti-immigration attitudes (Ceobanu and Escandell, 2010: 318). A potent explanation is concerned with the coverage of immigration-related issues in mass media (e. g., Blumer, 1958; Allport, 1979: 200 ff.). In the lion's share of social science literature on the formation of attitudes towards immigrants, however, the importance of mass media is often simply assumed. But with the increasing availability of large-scale quantitative media and survey data, the role of mass media has increasingly come into focus of empirical research in recent years (e. g., Boomgaarden and Vliegenthart, 2009; Schlueter and Davidov, 2013; Van Klingeren et al., 2015). 
 
@@ -342,7 +336,7 @@ Subsequently, we also investigate under which conditions effects of frequent med
 
 Germany is a very interesting case to study because it has been among the most popular destination countries in Europe since the turn of the millennium<sup>1</sup> and, accordingly, has an increasingly diverse ethnic composition.<sup>2</sup> The media attention on immigration and integration, on the other hand, has uctuated considerably (Boomgaarden and Vliegenthart, 2009). This is related to certain events such as the reform of the German immigration policy in 2005 (Bauder, 2008), several Islamist terrorist attacks in Europe (Legewie, 2013), and the emergence of the anti-immigration PEGIDA protests in 2014. Moreover, Germany has been the most important country of destination for refugees in Europe in the course of the so-called immigration crisis (Connor, 2016). Violent acts performed by individuals reported as refugees (Czymara and Schmidt-Catran, 2017) as well as performed against refugees (Jäckle and König, 2017) both lead to significant levels of media attention and started extensive national debates. Mass media will hence continue to play an important role in the formation of public opinion on immigration in the in the foreseeable future. 
 
-> 1According to the International migrant stock 2015 database of the UN as well as the Organisation for Economic Co-operation and Development (OECD) Statistics, both retrieved 6 January 2018. [2https://de.statista.com/statistik/daten/studie/28347/umfrage/zuwanderung-nach-deutschland/](https://de.statista.com/statistik/daten/studie/28347/umfrage/zuwanderung-nach-deutschland/) (retrieved 16 August 2017). 
+> 1 According to the International migrant stock 2015 database of the UN as well as the Organisation for Economic Co-operation and Development (OECD) Statistics, both retrieved 6 January 2018. [2https://de.statista.com/statistik/daten/studie/28347/umfrage/zuwanderung-nach-deutschland/](https://de.statista.com/statistik/daten/studie/28347/umfrage/zuwanderung-nach-deutschland/) (retrieved 16 August 2017). 
 
 2.2 Mass media as a source of perceived threat 
 
@@ -352,7 +346,7 @@ Germany is a very interesting case to study because it has been among the most p
 
 International migration, immigrant integration, and their social consequences are complex, multifaceted phenomena, hardly assessable by single individuals. This gives mass media considerable leeway in shaping individual opinion because they are one of the main sources providing information exceeding personal experiences (Blumer, 1958; McLaren et al., 2018). Moreover, the media can potentially transform the uncertainty surrounding immigration-related issues into threatening stereotypes (Esses et al., 2013).<sup>3</sup> Even without directly evoking negative stereotypes, increasing the visibility of immigration topics in public discourse heightens the attention given to such topics and makes information related to migration accessible in people's minds. Issue salience hence sets the terms by which the topic is evaluated, a process called priming in communication sciences (Iyengar and Kinder, 2010: 63 ff., also see Zaller, 1992). Similarly, the agenda-setting approach argues that issue salience transfers “from the mass media's pictures of the world to those in our heads” (McCombs and Ghanem, 2001: 67). In other words, what is prominent and important in the media becomes prominent in the audience. This can be reinforced further when different media outlets decide to copy what is newsworthy and what is not, also referred to as intermedia agenda-setting (McCombs and Ghanem, 2001). Both priming and agenda-setting should lead to an increased awareness of the immigration topic for natives, which can raise anti-migration sentiments or feelings of anxiety in the individual. 
 
-> 3Mass media may affect the political public negatively through primarily focusing on negative news (Robinson, 1976). However, whether Western media indeed reported immigration-related news more often in a negative tone (ter Wal et al., 2005) or in a rather balanced one (Lawlor, 2015) is far from clear. Since our study covers a large time span, it is very likely to include very different debates, topics, and sentiments. 
+> 3 Mass media may affect the political public negatively through primarily focusing on negative news (Robinson, 1976). However, whether Western media indeed reported immigration-related news more often in a negative tone (ter Wal et al., 2005) or in a rather balanced one (Lawlor, 2015) is far from clear. Since our study covers a large time span, it is very likely to include very different debates, topics, and sentiments. 
 
 Moreover, effects of media reports are not limited to direct consumers. Rather, mass media shape the information environment and the public discourses at large. The information reported in certain outlets is not only picked up by other outlets but also disseminates within the public through indirect channels such as interpersonal communication (Schmitt-Beck, 2003, also see: Boomgaarden and Vliegenthart, 2009; Schlueter and Davidov, 2013; Van Klingeren et al., 2015). 
 
@@ -370,9 +364,7 @@ Second, the impact of media reports also depends on individual receptiveness and
 
 Education correlates with political knowledge which, in turn, determines how open individuals are towards political information (Zaller, 1992; Schemer, 2012). This is because those who are less informed are likely to have less stable attitudes, are less likely to have been exposed to similar political messages before, and have less informational resources to counter arguments (Bechtel et al., 2015: 687). These individuals should hence be more prone to effects of media reporting. 
 
-> 4Based on US data, Hopkins (2010) argues that media salience is more potent under strong changes of the ethnic environment. However, given that the ethnic composition of districts in Germany is rather stable during our period of investigation, this mechanism should be less important in our case. 
-
-2.3 Hypotheses 
+> 4 Based on US data, Hopkins (2010) argues that media salience is more potent under strong changes of the ethnic environment. However, given that the ethnic composition of districts in Germany is rather stable during our period of investigation, this mechanism should be less important in our case. 
 
 ## 2.3 Hypotheses 
 
@@ -410,11 +402,9 @@ We scanned the content of all newspaper articles in our period of investigation 
 
 For our final media salience measure, we ran an exploratory factor analysis with four count variables indicating the number of articles in each of the four outlets in the past 21 days<sup>7</sup> with the single days as units of analysis and extracted the factor values. These values measure media salience on specific days, higher values implying higher media salience. The factor has an eigenvalue of 1.98. The factor loadings and 
 
-- 6The search string reads as follows (! are wildcards): (!wander! OR !migration! OR !migrant! OR !flücht! OR !flucht! 
+> 6 The search string reads as follows (! are wildcards): (!wander! OR !migration! OR !migrant! OR !flücht! OR !flucht! OR !ausländer! OR !asyl!) **AND** (deutschland OR bundesrepublik OR brd) **AND** (!integration! OR !abschieb! OR abgeschob! OR !einbürgerung! OR aufenthaltsgenehm! OR ausländerkriminalität OR (!kriminalität! w/5 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR (!kriminell! w/5 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR !fachkr! OR (!qualifi! w/3 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR (arbeit! w/3 (!wander! OR !migration! OR !flücht! OR !ausländer!)) OR (!erwerbs! w/3 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR (!beruf! w/3 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR ((!terror! OR !anschlag!) w/5 !islam!) OR zwangshochzeit OR zwangsheirat OR !parallelgesellschaft! OR !kopftuch! OR ehrenmord OR hassprediger OR !burka! OR (!islam! OR !muslim! w/5 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR mohammedkarikatur OR (mohammed w/3 karikatur!))
 
-- OR !ausländer! OR !asyl!) **AND** (deutschland OR bundesrepublik OR brd) **AND** (!integration! OR !abschieb! OR abgeschob! OR !einbürgerung! OR aufenthaltsgenehm! OR ausländerkriminalität OR (!kriminalität! w/5 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR (!kriminell! w/5 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR !fachkr! OR (!qualifi! w/3 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR (arbeit! w/3 (!wander! OR !migration! OR !flücht! OR !ausländer!)) OR (!erwerbs! w/3 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR (!beruf! w/3 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR ((!terror! OR !anschlag!) w/5 !islam!) OR zwangshochzeit OR zwangsheirat OR !parallelgesellschaft! OR !kopftuch! OR ehrenmord OR hassprediger OR !burka! OR (!islam! OR !muslim! w/5 (!wander! OR !migrant! OR !flücht! OR !ausländer!)) OR mohammedkarikatur OR (mohammed w/3 karikatur!)) 
-
-> 7While the time span of 21 days is somewhat arbitrary, it ensures that the topic was salient for long enough to be a discussed topic but short enough to be remembered at the time the interview took place. Generally, the results hold for different specifications of the chosen time span (see Robustness checks). 
+> 7 While the time span of 21 days is somewhat arbitrary, it ensures that the topic was salient for long enough to be a discussed topic but short enough to be remembered at the time the interview took place. Generally, the results hold for different specifications of the chosen time span (see Robustness checks). 
 
 uniqueness values (in brackets) of the media outlets are Die Welt: 0.78 (0.39), taz. die tageszeitung: 0.73 (0.46), Der Spiegel: 0.68 (0.54), Stern: 0.61 (0.62). 
 
@@ -428,7 +418,7 @@ Most importantly, we include the share of individuals without German citizenship
 
 To control for economic conditions, we also add local unemployment rate, number of training positions, number of students, average household income, and population density to the models (all measured on the district level). We also include monthly immigration inflow to account for possible demographic developments that could confound the relationship under study.<sup>9</sup> 
 
-> 8Source: [http://inkar.de/.](http://inkar.de/) Values for 2015 were forwarded from 2014. We also run models with a time-stable share of foreigners to rule out that artificial fluctuations affect our results (e. g., through changes in measurement in certain districts). 
+> 8 Source: [http://inkar.de/.](http://inkar.de/) Values for 2015 were forwarded from 2014. We also run models with a time-stable share of foreigners to rule out that artificial fluctuations affect our results (e. g., through changes in measurement in certain districts). 
 
 ### Individual-level variables 
 
@@ -440,7 +430,7 @@ To capture individual exposure to media salience as precise as possible, we merg
 
 This operationalisation increases the likelihood that an individual has been exposed to the assigned level of media salience at the day of the interview, either directly through individual news consumption or indirectly though information diffusion via other types of communication. As discussed above, prior research with similar scope modelled media variables as stable characteristics within surveys waves (e. g., Hopkins, 2010; Schlueter and Davidov, 2013; Van Klingeren et al., 2015). Assuming the same media environment for everyone within one wave can be critical, however, when media salience strongly fluctuates periodically in short-term intervals. Figure 2.2 indicates that this is indeed the case in our data. It is hence reasonable to employ a measure of media salience which varies between individuals who were interviewed at different days within the same survey wave (see Figure 2.1). 
 
-> 9Data on monthly migration inflows from 2006 to 2015 stems from the German Statistical Office through email contact. We imputed monthly inflows from before 2006 by dividing the available yearly inflow by 12 for each year. 
+> 9 Data on monthly migration inflows from 2006 to 2015 stems from the German Statistical Office through email contact. We imputed monthly inflows from before 2006 by dividing the available yearly inflow by 12 for each year. 
 
 ![Figure 2.1](figures/Czymara_2018_Discursive-Determinants-of-Attitudes-towards-Immigrants/figure-2.1.png)
 
@@ -450,11 +440,11 @@ Figure 2.1: Stylized research design
 
 The measure of media salience is most likely exogenous of respondent-specific characteristics in our models for two reasons. First, it is highly unlikely that the national level of media salience is influenced by individual-level characteristics that are also related to concerns about immigration. This is because the day of the interview, and thus the level of media salience a respondent is assigned to, is out of a respondent's control. Even if respondents with certain characteristics time their interviews differently than others, it is very unlikely that these characteristics affect individual concerns about immigration. Neither is it plausible that these respondents set the dates for their interviews dependent on the amount of articles on immigration in the media.<sup>10</sup> Second, we statistically account for all constant person-specific confounding influences by analysing within variation only, such as stable prejudice, social class, race, sex, and culture.<sup>11</sup> To this end, we estimate panel fixed-effects (FE) linear probability models (LPMs) which eliminate time-constant unobserved heterogeneity (Andreÿ et al., 2013).<sup>12</sup> 
 
-> 10If there is geographical variation in the timing of the interviews (for example between the regional sampling points that underlie the stratified GSOEP sampling procedure), it is highly unlikely that this geographical variation is related to the debate on immigration as captured by our media salience measure. 
+> 10 If there is geographical variation in the timing of the interviews (for example between the regional sampling points that underlie the stratified GSOEP sampling procedure), it is highly unlikely that this geographical variation is related to the debate on immigration as captured by our media salience measure. 
 
-> 11However, there may still be confounding factors on the aggregate level, that is, unmeasured period effects. See 'Is the effect of media salience causal? Considerations on reverse causality and unmeasured confounding' for a variety of strategies how we dealt with these issues. 
+> 11 However, there may still be confounding factors on the aggregate level, that is, unmeasured period effects. See 'Is the effect of media salience causal? Considerations on reverse causality and unmeasured confounding' for a variety of strategies how we dealt with these issues. 
 
-> 12We use Stata 13.1's xtreg command for our RE and FE LPMs and xtlogit command the RE logistic regression models. The use of robust standard errors did not change our results in any substantive way. The analyses including district level variables were conducted with SOEPremote, a remote access possibility offered by the DIW Berlin. All do-files are available at: http://dx.doi.org/10.17605/OSF.IO/W8UZ9 
+> 12 We use Stata 13.1's xtreg command for our RE and FE LPMs and xtlogit command the RE logistic regression models. The use of robust standard errors did not change our results in any substantive way. The analyses including district level variables were conducted with SOEPremote, a remote access possibility offered by the DIW Berlin. All do-files are available at: http://dx.doi.org/10.17605/OSF.IO/W8UZ9 
 
 ## 2.5 Results 
 
@@ -470,9 +460,7 @@ In September 2005 until the beginning of 2006, media attention increased due to 
 
 Further debates revolved around the two Eastern Enlargements of the European Union (EU), the first taking place in May 2004 (e. g., Boehnke et al., 2007) and the second in January 2007. Both EU expansions were debated in the press, dealing with 
 
-> 13For certain events, the coloured dots are not very likely to mark the actual time of the main public debate. For example, the Eastern Expansion of the EU was discussed before it legally became effective and the main debate on the Mohammed cartoons took place several months after their original publication. Moreover, we do not use these weekly totals in our statistical analysis but a measure on a daily basis. 
-
-- 2 Mass media and concerns about immigration 
+> 13 For certain events, the coloured dots are not very likely to mark the actual time of the main public debate. For example, the Eastern Expansion of the EU was discussed before it legally became effective and the main debate on the Mohammed cartoons took place several months after their original publication. Moreover, we do not use these weekly totals in our statistical analysis but a measure on a daily basis. 
 
 the potential consequences regarding immigration-related crime, and economic costs and benefits. 
 
@@ -494,11 +482,11 @@ Other events include fatal Islamist terror attacks on the staff of the satirical
 
 Hence, the information environment our media measure is meant to capture fluctuates strongly, encompassing a heterogeneous set of different discourses and aspects of the immigration issue. 
 
-Looking at the association between our media salience factor and individual immigration concerns, we clearly see a similar trend, shown in Figure 2.3: the trajectories of concerns about immigration (upper panel) and of our media salience factor (lower panel) apparently show similar patterns. This means that respondents were more likely to show higher concerns about immigration when they were interviewed on days with high media salience.<sup>14</sup> This lends initial support to the Issue SalienceHypothesis, although some debates (in terms of peaks in the time series) seem to be more influential than others. In the following, we put this relationship more rigorously to the test. 
+Looking at the association between our media salience factor and individual immigration concerns, we clearly see a similar trend, shown in Figure 2.3: the trajectories of concerns about immigration (upper panel) and of our media salience factor (lower panel) apparently show similar patterns. This means that respondents were more likely to show higher concerns about immigration when they were interviewed on days with high media salience.<sup>14</sup> This lends initial support to the Issue Salience-Hypothesis, although some debates (in terms of peaks in the time series) seem to be more influential than others. In the following, we put this relationship more rigorously to the test. 
 
 The upper panel of Figure 2.3 also shows the number of interviews per day. It clearly decreases over the year, with very few interviews taking place during the end of each year and in January. Hence, debates happening during these times are unfortunately hardly covered in our analysis. The light grey dots in the lower panel of Figure 2.3 represent the raw media salience including days when no interviews took place to capture actual trends in media salience. 
 
-> 14Note that there are seasonal fluctuations with highest concerns in winter. This is in line with research on the seasonality of depression and other negative moods (Harmatz et al., 2000) and could further reflect the yearly summer slump. We control for seasonal effects in our regression models. 
+> 14 Note that there are seasonal fluctuations with highest concerns in winter. This is in line with research on the seasonality of depression and other negative moods (Harmatz et al., 2000) and could further reflect the yearly summer slump. We control for seasonal effects in our regression models. 
 
 ![Figure 2.3](figures/Czymara_2018_Discursive-Determinants-of-Attitudes-towards-Immigrants/figure-2.3.png)
 
@@ -508,7 +496,7 @@ Figure 2.3: Locally weighted regression trends of concerns about immigration (up
 
 The association between media salience and worries about immigration in the FE models is substantial. The coefficient of media salience is 0.05 (Table 2.1), implying that a one unit increase of our media salience factor predicts an increase in the probability of being very concerned by 5 percentage points. 
 
-Respondents interviewed during periods when media salience was at its 95 per cent quantile value ( 1 _._ 65 ) have a 12.76 percentage points higher average predicted probability of being very concerned about immigration than those who were interviewed during times where immigration was not a salient issue (5 per cent quantile: _−_ 0 _._ 92 ). 
+Respondents interviewed during periods when media salience was at its 95 per cent quantile value (1 _._ 65) have a 12.76 percentage points higher average predicted probability of being very concerned about immigration than those who were interviewed during times where immigration was not a salient issue (5 per cent quantile: _−_ 0 _._ 92). 
 
 In comparison, preferring the conservative Christian Democrats increases this probability by about 3 percentage points (relative to no party preference) and being very concerned about one's own economic situation increases it by about 6 percentage points (relative to not concerned). In addition, monthly immigration rates also have a statistically significant positive association with public concerns. 
 
@@ -520,22 +508,22 @@ Table 2.1: Panel Fixed-Effects Linear Probability Models of effect of media sali
 |---|---|---|---|
 |Media salience,|0.050***|0.053***|0.052***|
 |past 21 days|(0.001)|(0.002)|(0.002)|
-|Party preference (ref.: no preferen|ce)|||
-|CDU/CSU (Christian|0.027***|0.027***|0.028***|
+|Party preference (ref.: no preference)||||
+|CDU/CSU (Christian 0.027*** 0.027*** 0.028***||||
 |Democrats)|(0.004)|(0.004)|(0.004)|
-|SPD (Social|-0.007+|-0.007+|-0.007+|
+|SPD (Social -0.007+ -0.007+ -0.007+||||
 |Democrats)|(0.004)|(0.004)|(0.004)|
 |Die Grünen|-0.012+|-0.012+|-0.019**|
 |(The Greens)|(0.007)|(0.007)|(0.007)|
 |Die Linke|-0.005|-0.006|-0.007|
 |(The Left)|(0.008)|(0.008)|(0.008)|
-|FDP (Free|0.019*|0.020*|0.019*|
+|FDP (Free 0.019* 0.020* 0.019*||||
 |Democrats)|(0.009)|(0.009)|(0.009)|
 |Others|0.015|0.015|0.014|
 |and mixed|(0.010)|(0.010)|(0.011)|
 |Radical right|0.144***|0.143***|0.143***|
 ||(0.013)|(0.013)|(0.013)|
-|Interest in politics (ref.: very stron|g)|||
+|Interest in politics (ref.: very strong)||||
 |Strong|-0.020***|-0.020***|-0.020***|
 ||(0.005)|(0.005)|(0.005)|
 |Not so strong|-0.026***|-0.026***|-0.026***|
@@ -551,14 +539,14 @@ Table 2.1: Panel Fixed-Effects Linear Probability Models of effect of media sali
 ||(0.006)|(0.006)|(0.006)|
 |high|-0.020**|-0.020**|-0.021**|
 ||(0.006)|(0.006)|(0.006)|
-|Concerns about German economy|(ref.: not conc|erned)||
+|Concerns about German economy (ref.: not concerned)||||
 |Somewhat concerned|0.037***|0.037***|0.037***|
 
 |Table 2.1|(continued)|||
 |---|---|---|---|
 ||(0.003)|(0.003)|(0.003)|
 |Very concerned<br>|0.120***<br>(0.004)<br>|0.119***<br>(0.004)<br>|0.120***<br>(0.004)|
-|Concerns about own economic situa|tion (ref.: not|concerned)||
+|Concerns about own economic situation (ref.: not concerned)||||
 |Somewhat concerned|0.019***<br>|0.019***<br>|0.019***<br>|
 ||(0.003)|(0.003)|(0.003)|
 |Very concerned|0.062***|0.062***|0.062***|
@@ -572,7 +560,7 @@ Table 2.1: Panel Fixed-Effects Linear Probability Models of effect of media sali
 ||(0.009)|(0.009)|(0.009)|
 |>65|-0.014|-0.015|-0.015|
 ||(0.011)|(0.011)|(0.011)|
-|Employment status (ref.: not worki|ng)|||
+|Employment status (ref.: not working)||||
 |In training/apprentice|-0.010|-0.009|-0.010|
 ||(0.008)|(0.008)|(0.008)|
 |Registered unemployed|-0.009|-0.009|-0.009|
@@ -605,13 +593,13 @@ Table 2.1 <u>(continued)</u>
 |Monthly|0.001***|0.001***|0.001***|
 |in-migration/1,000<br>|(0.000)|(0.000)|(0.000)|
 |(imputed before 2006)||||
-|Education _×_ media salience (ref.:|Elementary)|||
+|Education _×_ media salience (ref.: Elementary)||||
 |Secondary I||0.005<br>(0.003)||
 |Secondary II (FHR)||-0.008<br>(0.006)||
 |Secondary II (Abitur)||-0.020***<br>(0.004)||
 |Other degree/no degree||0.000<br>(0.009)||
 |In school||-0.023**<br>(0.007)||
-|Party preference _×_ media salience|(ref.: Elemen|tary)||
+|Party preference _×_ media salience (ref.: Elementary)||||
 |CDU/CSU (Christian|||0.008*|
 |Democrats)|||(0.003)|
 |SPD (Social|||-0.006+|
@@ -649,11 +637,7 @@ Figure 2.4: Marginal effect of media salience on concerns about immigration cond
 
 We also hypothesised that the effect of media salience differs with individual characteristics because media information is less important for those holding a more liberal world view or having more political knowledge. The former should apply mainly to natives with a preference for the Green or the Left Party, and the latter to those with higher education. 
 
-And indeed, the effect of media salience is substantially lower for natives who favour more liberal parties, as Figure 2.5 indicates (also see Model 2 of Table 2.1). Relative to individuals without party preference, the differences for those adhering to the Social Democrats or the Left party are moderate, but preferring the Green Party is clearly associated with a smaller effect of media salience. In contrast, the media effect is strongest for those preferring the Christian Democrats. This is in line with 
-
-- 2 Mass media and concerns about immigration 
-
-our Party-Hypothesis and with previous findings indicating that voters converge to the position of their preferred party when exposed to media information, independent of the toning of this information (Bechtel et al., 2015).<sup>15</sup> 
+And indeed, the effect of media salience is substantially lower for natives who favour more liberal parties, as Figure 2.5 indicates (also see Model 2 of Table 2.1). Relative to individuals without party preference, the differences for those adhering to the Social Democrats or the Left party are moderate, but preferring the Green Party is clearly associated with a smaller effect of media salience. In contrast, the media effect is strongest for those preferring the Christian Democrats. This is in line with our Party-Hypothesis and with previous findings indicating that voters converge to the position of their preferred party when exposed to media information, independent of the toning of this information (Bechtel et al., 2015).<sup>15</sup> 
 
 ![Figure 2.5](figures/Czymara_2018_Discursive-Determinants-of-Attitudes-towards-Immigrants/figure-2.5.png)
 
@@ -661,7 +645,7 @@ Figure 2.5: Marginal effects of media salience on concerns about immigration con
 
 Finally, the effect of media salience on individual concerns primarily holds for respondents with low or medium education, but it is close to 0 for those with higher education, as can be seen in Figure 2.6 (or Model 3 in Table 2.1). This supports our Education-Hypothesis. 
 
-> 15We refrain from making inferences about the interaction between radical right party preference and media salience because the number of observations is too small. The category is hence not included in Figure 2.5 (but it is included in the underlying model). 
+> 15 We refrain from making inferences about the interaction between radical right party preference and media salience because the number of observations is too small. The category is hence not included in Figure 2.5 (but it is included in the underlying model). 
 
 ![Figure 2.6](figures/Czymara_2018_Discursive-Determinants-of-Attitudes-towards-Immigrants/figure-2.6.png)
 
@@ -671,17 +655,13 @@ Figure 2.6: Marginal effects of media salience on concerns about immigration con
 
 We intensively tested the robustness of our findings. First, we restricted the analysis to years with similar distributions of media salience to check whether results are driven by excessively high media salience in single years. Second, we restricted the sample to oral interviews to ensure that the date of the interview is not biased due to wrong dates for postal questionnaires. Third, we checked whether our results are affected by the construction of our media salience measure, generating other versions based on 7, 14, or 28 days before each interview instead of 21. Fourth, we checked whether replacing the factor with a weighted count variable changes the results (for 
 
-- 2 Mass media and concerns about immigration 
-
 'past 21 days'-treatment: dailies divided by 18, weeklies by 3). Fifth, we ran panel random effects- (RE) and FE-ordered logistic regression models to see whether the regression link function affects results (for results of RE logistic regression model see Figure 2.7). Sixth, we included the moderate left Frankfurter Rundschau to the media salience variable.<sup>16</sup> Finally, we allowed for effect heterogeneity of media salience between years and calculated the average effect over all years. In all cases, the results are similar to the ones of our main analyses. 
 
 ![Figure 2.7](figures/Czymara_2018_Discursive-Determinants-of-Attitudes-towards-Immigrants/figure-2.7.png)
 
 Figure 2.7: Predicted probabilities from a Random-Effects ordered logistic regression. Variables set at means 
 
-> 16We did not include this outlet in our final analysis because data from the Frankfurter Rundschau is only available from 2003 onwards and because its distribution is limited. 
-
-2.6 Summary and discussion 
+> 16 We did not include this outlet in our final analysis because data from the Frankfurter Rundschau is only available from 2003 onwards and because its distribution is limited. 
 
 ## 2.6 Summary and discussion 
 
@@ -699,9 +679,7 @@ Second, we also neither differentiate topics nor aspects of our attitudinal outc
 
 Moreover, individuals differ in their media consumption habits. Although we understand our media measure as a proxy of both direct individual exposure and the indirect information environments, frequent consumption most probably increases the media effect. Unfortunately, there is no measure of individual media consumption available in the GSOEP. 
 
-Finally, we investigated the impact of print media outlets only. First, this misses the dominating medium for political news: TV. Second, with the growing supply of (free) online news, sales of print media are decreasing steadily. Social media are of increasing importance as platforms for political debates. How these developments affect public opinion and the political culture is hardly known yet, although there 
-
-2.6 Summary and discussion are pioneering studies (e. g., Bakshy et al., 2015). The increasing availability and comprehensiveness of media data provides many promising opportunities for more nuanced research regarding the impact of such media in the future.
+Finally, we investigated the impact of print media outlets only. First, this misses the dominating medium for political news: TV. Second, with the growing supply of (free) online news, sales of print media are decreasing steadily. Social media are of increasing importance as platforms for political debates. How these developments affect public opinion and the political culture is hardly known yet, although there are pioneering studies (e. g., Bakshy et al., 2015). The increasing availability and comprehensiveness of media data provides many promising opportunities for more nuanced research regarding the impact of such media in the future. 
 
 We see our study as a step towards a more fine-grained, yet generalisable understanding of mass media effects on public opinion. We aimed at developing a nuanced design that extends previous research by drawing on within individual variation and fluctuations in the media on a daily basis. Yet, our observational 'real-world' approach complicates the identification of the causal media effect (see 'Is the effect of media salience causal? Considerations on reverse causality and unmeasured confounding' in the Supplementary appendix). To obtain a picture of the impact of media, our results are, thus, ideally complemented by (quasi-)experiments (e. g., Legewie, 2013; van Klingeren et al., 2017). 
 
@@ -748,8 +726,6 @@ Table 2.2: Descriptive statistics of sample of analysis
 |Very concerned|20.58%|39,104|
 |Age|||
 |<25|7.61%|14,463|
-
-2.7 Appendix 
 
 Table 2.2 <u>(continued)</u> 
 
@@ -813,8 +789,6 @@ Table 2.2 <u>(continued)</u>
 |2015|5.74%|10,911|
 |N|190,049||
 
-2.7 Appendix 
-
 Table 2.3: Moderating effects of district level share of foreigners 
 
 |Variable|FE-LPM|FE-LPM with<br>time stable<br>contextual<br>covariates|FE-LPM with<br>categorical share<br>foreigners|
@@ -822,13 +796,13 @@ Table 2.3: Moderating effects of district level share of foreigners
 |Share foreigners|0.011***|||
 |Media salience, past 21 days|0.049***|0.058***|0.049***|
 |Share foreigners _×_ media salience|-0.001**|||
-|Share foreigners 2001 _×_ media sali|ence|-0.001***||
-|Share foreigners (categorical) (ref.:|02% – 02%|)||
+|Share foreigners 2001 _×_ media salience||-0.001***||
+|Share foreigners (categorical) (ref.: 02% – 02% )||||
 |over 02% – 06%|||0.015|
 |over 06% – 10%|||0.027*|
 |over 10% – 15%|||0.033*|
 |over 15% – 35%|||0.035*|
-|Share foreigners (cat.) _×_ media sal|ience (ref.:|00% – 02%)||
+|Share foreigners (cat.) _×_ media salience (ref.: 00% – 02%)||||
 |over 02% – 06%|||-0.005|
 |over 06% – 10%|||-0.001|
 |over 10% – 15%|||-0.012**|
@@ -909,16 +883,16 @@ Table 2.5: Possible adjustment strategies for feedback mechanisms and unmeasured
 |---|---|---|---|
 |Media salience,|0.02***|0.01***|0.02***|
 |past 21 days|(0.00)|(0.00)|(0.00)|
-|Party preference (ref.:|no preference)|||
-|CDU/CSU (Christian|0.03***|0.03***|0.03***|
+|Party preference (ref.: no preference)||||
+|CDU/CSU (Christian 0.03*** 0.03*** 0.03***||||
 |Democrats)|(0.00)|(0.00)|(0.00)|
-|SPD (Social|-0.01+|-0.01|-0.01|
+|SPD (Social -0.01+ -0.01 -0.01||||
 |Democrats)|(0.00)|(0.00)|(0.00)|
 |Die Grünen|-0.01|-0.01|-0.01|
 |(The Greens)|(0.01)|(0.01)|(0.01)|
 |Die Linke|0.00|-0.00|-0.00|
 |(The Left)|(0.01)|(0.01)|(0.01)|
-|FDP (Free|0.02*|0.03**|0.02*|
+|FDP (Free 0.02* 0.03** 0.02*||||
 |Democrats)|(0.01)|(0.01)|(0.01)|
 |Others|0.02|0.02+|0.02+|
 |and mixed|(0.01)|(0.01)|(0.01)|
@@ -942,12 +916,12 @@ Table 2.5: Possible adjustment strategies for feedback mechanisms and unmeasured
 |(0.01)|(0.01)|(0.01)|
 |high<br>-0.01*|-0.02**|-0.02**|
 |(0.01)|(0.01)|(0.01)|
-|Concerns about German economy (ref.: not c|oncerned)||
+|Concerns about German economy (ref.: not concerned)|||
 |Somewhat<br>0.03***|0.04***|0.04***|
 |concerned<br>(0.00)|(0.00)|(0.00)|
 |Very<br>0.11***|0.12***|0.11***|
 |concerned<br>(0.00)|(0.00)|(0.00)|
-|Concerns about own economic situation (ref.:|not concerned)||
+|Concerns about own economic situation (ref.: not concerned)|||
 |Somewhat<br>0.02***|0.02***|0.02***|
 |concerned<br>(0.00)|(0.00)|(0.00)|
 |Very<br>0.06***|0.06***|0.06***|
@@ -972,7 +946,7 @@ Table 2.5: Possible adjustment strategies for feedback mechanisms and unmeasured
 ||(0.01)|(0.01)|(0.01)|
 |Working|0.00|0.00|0.00|
 ||(0.01)<br>|(0.01)|(0.01)|
-|Month of interview (ref.|: January)|||
+|Month of interview (ref.: January)||||
 |Feb.|0.02*<br>|-0.00<br>|0.00<br>|
 ||(0.01)|(0.00)|(0.00)|
 |Mar.|0.02**|0.00|0.00|
@@ -1042,32 +1016,32 @@ Table 2.6: Restricting the analysis to subsets of <u>years</u> does not change t
 
 ||||Excluding|||
 |---|---|---|---|---|---|
-||Without<br>refugee crisis<br>year 2015|(Excluding<br>years with<br>most salient<br>debates<br>(2004, 06,<br>10, 15)|years with<br>most and<br>relatively<br>salient<br>debates<br>(04 to 06,<br>10, 14, 15)|Low<br>salience<br>years only<br>(2003, 11,<br>12, 13)|Restrict<br>to years<br>with 6<br>quantiles<br>of media<br>salience|
+||Without<br>refugee crisis<br>year 2015|(Excluding<br>years with<br>most salient<br>debates<br>(2004, 06,<br>10, 15) years with<br>most and<br>relatively<br>salient<br>debates<br>(04 to 06,<br>10, 14, 15) Low<br>salience<br>years only<br>(2003, 11,<br>12, 13) Restrict<br>to years<br>with 6<br>quantiles<br>of media<br>salience||||
 |Media salience,|0.05***|0.06***|0.04***|0.05***|0.04***|
 |past 21 days|(0.00)|(0.00)|(0.00)|(0.01)|(0.00)|
-|Party preference (ref.:|no preference)|||||
-|CDU/CSU (Christian|0.03***|0.03***|0.02***|0.02+|0.03***|
+|Party preference (ref.: no preference)||||||
+|CDU/CSU (Christian 0.03*** 0.03*** 0.02*** 0.02+ 0.03***||||||
 |Democrats)|(0.00)|(0.00)|(0.01)|(0.01)|(0.01)|
-|SPD (Social|-0.01+|-0.01+|-0.01|-0.00|-0.02**|
+|SPD (Social -0.01+ -0.01+ -0.01 -0.00 -0.02**||||||
 |Democrats)|(0.00)|(0.00)|(0.01)|(0.01)|(0.01)|
 |Die Grünen|-0.01|-0.01|-0.01|-0.01|-0.02|
 |(The Greens)|(0.01)|(0.01)|(0.01)|(0.01)|(0.01)|
 |Die Linke|-0.01|0.01|0.01|0.02|-0.03*|
 |(The Left)|(0.01)|(0.01)|(0.01)|(0.02)|(0.01)|
-|FDP (Free|0.02+|0.02*|0.02|-0.02|0.01|
+|FDP (Free 0.02+ 0.02* 0.02 -0.02 0.01||||||
 |Democrats)|(0.01)|(0.01)|(0.01)|(0.02)|(0.01)|
 |Others|0.02|0.02|0.02+|0.01|0.02|
 |and mixed|(0.01)|(0.01)|(0.01)|(0.02)|(0.02)|
 |Radical|0.14***|0.13***|0.15***|0.14***|0.16***|
 |right|(0.01)|(0.02)|(0.02)|(0.04)|(0.02)|
-|Interest in politics (ref.|: very strong)|||||
+|Interest in politics (ref.: very strong)||||||
 |Strong|-0.02***|-0.02***|-0.03***|-0.03**|-0.01+|
 ||(0.00)|(0.01)|(0.01)|(0.01)|(0.01)|
 |Not so strong|-0.02***|-0.03***|-0.04***|-0.03**|-0.02*|
 ||(0.01)|(0.01)|(0.01)|(0.01)|(0.01)|
 |Not at all|-0.02***|-0.03***|-0.04***|-0.05***|-0.01|
 ||(0.01)|(0.01)|(0.01)|(0.01)|(0.01)|
-|Income satisfaction (re|f.: low)|||||
+|Income satisfaction (re f.: low)||||||
 |1|-0.01*|-0.02*|-0.01+|-0.02|-0.01|
 ||(0.01)|(0.01)|(0.01)|(0.01)|(0.01)|
 |2|-0.02**|-0.02*|-0.01+|-0.02|-0.01|
@@ -1080,12 +1054,12 @@ Table 2.6 <u>(continued)</u>
 
 |(0.01)|(0.01)|(0.01)|(0.01)|(0.01)|
 |---|---|---|---|---|
-|Concerns about German economy (ref.|: not conce|rned)|||
+|Concerns about German economy (ref.: not concerned)|||||
 |Somewhat<br>0.04***|0.04***|0.03***|0.04***|0.04***|
 |concerned<br>(0.00)|(0.00)|(0.00)|(0.01)|(0.01)|
 |Very<br>0.12***|0.12***|0.10***|0.11***|0.14***|
 |concerned<br>(0.00)|(0.00)|(0.01)|(0.01)|(0.01)|
-|Concerns about own economic situatio|n (ref.: not|concerned)|||
+|Concerns about own economic situation (ref.: not concerned)|||||
 |Somewhat<br>0.02***|0.02***|0.02***|0.01*|0.02***|
 |concerned<br>(0.00)|(0.00)|(0.00)|(0.01)|(0.00)|
 |Very<br>0.06***|0.06***|0.06***|0.06***|0.07***|
@@ -1146,22 +1120,22 @@ Table 2.7: Regression models of concerns about immigration
 |---|---|---|---|
 |Media salience,|0.050***|0.428***|0.432***|
 |past 21 days|(0.002)|(0.009)|(0.009)|
-|Party preference (ref.:|no preference)|||
-|CDU/CSU (Christian|0.027***|0.236***|0.294***|
+|Party preference (ref.: no preference)||||
+|CDU/CSU (Christian 0.027*** 0.236*** 0.294***||||
 |Democrats)|(0.005)|(0.029)|(0.025)|
-|SPD (Social|-0.007|0.006|-0.136***|
+|SPD (Social -0.007 0.006 -0.136***||||
 |Democrats)|(0.004)|(0.028)|(0.025)|
 |Die Grünen|-0.012*|-0.205***|-0.919***|
 |(The Greens)|(0.006)|(0.054)|(0.048)|
 |Die Linke|-0.005|-0.013|-0.211***|
 |(The Left)|(0.009)|(0.057)|(0.056)|
-|FDP (Free|0.019*|0.145*|0.043|
+|FDP (Free 0.019* 0.145* 0.043||||
 |Democrats)|(0.009)|(0.066)|(0.063)|
 |Others|0.015|0.072|-0.052|
 |and mixed|(0.010)|(0.072)|(0.069)|
 |Radical|0.144***|1.075***|1.861***|
 
-|Table 2.7 (|cont|inued)||
+|Table 2.7 ( continued)||||
 |---|---|---|---|
 |right<br>(0.015)||(0.128)|(0.128)|
 |Interest in politics (ref.: very strong)||||
@@ -1180,12 +1154,12 @@ Table 2.7: Regression models of concerns about immigration
 |(0.007)||(0.045)|(0.046)|
 |high<br>-0.020**||-0.077+|-0.215***|
 |(0.008)||(0.046)|(0.047)|
-|Concerns about German economy (ref.:|not|concerned)||
+|Concerns about German economy (ref.: not concerned)||||
 |Somewhat<br>0.037***||0.612***|0.819***|
 |concerned<br>(0.003)||(0.026)|(0.027)|
 |Very<br>0.120***||1.091***|1.437***|
 |concerned<br>(0.004)||(0.029)|(0.032)|
-|Concerns about own economic situation|(ref|.: not concerned)||
+|Concerns about own economic situation (ref .: not concerned)||||
 |Somewhat<br>0.019***||0.270***|0.368***|
 |concerned<br>(0.003)||(0.019)|(0.018)|
 |Very<br>0.062***||0.508***|0.700***|
@@ -1212,7 +1186,7 @@ Table 2.7 <u>(continued)</u>
 ||(0.008)|(0.052)|(0.043)|
 |Working|0.001|0.046|-0.021|
 ||(0.006)|(0.039)|(0.033)|
-|Month of interview (ref|.: January)|||
+|Month of interview (ref .: January)||||
 |Feb.|0.016***<br>|0.063*<br>|0.012<br>|
 ||(0.005)|(0.026)|(0.028)|
 |Mar.|0.017***|0.083**|-0.006|
@@ -1275,8 +1249,6 @@ Abstract: Immigration policies and migrant integration were among the most vivid
 
 In recent years, immigration, asylum and the free movement of persons have increasingly become politicised topics in Western societies (Sides and Citrin, 2007) and the impact of voters' political orientation on immigration attitudes has intensified (Semyonov et al., 2006). As a consequence, debates about immigration seem to polarise the European public and significant anti-immigration discourses and active protests emerged. Recent manifestations of anti-immigration sentiments can be found in the presidential elections in Austria in 2016 and France in 2017 as well as in the Dutch general election in 2017. In all three cases, campaigns were to a large degree centred around national and European immigration and integration policies, and there has been a considerably strong right-wing populist candidate, devoting a large share of her or his campaign to anti-immigration, anti-multiculturalism, and national identity arguments. And in all three cases, combined efforts of other participating candidates were necessary to prevent the right-wing populist candidates from winning, increasingly dividing the respective electorate (cf. Harteveld et al., 2017). 
 
-3.1 Introduction 
-
 These recent examples suggest a strong correlation between public opinion and the discourses articulated by political elites. And indeed, previous studies have found that a more hostile political climate shaped by political elites is associated with more negative general attitudes towards immigration and immigrants (e. g., Bohman, 2011; Hjerm, 2007; Semyonov et al., 2008), with the public opinion on national identities (Helbling et al., 2016) and moderates the relationship of immigration attitudes and support for the welfare state (Schmidt and Spies, 2014). However, other studies report no direct correlation between political elite discourses and immigration related attitudes (Bohman and Hjerm, 2016; Careja, 2015). A possible explanation of discrepant findings is that different immigrant groups are associated with different characteristics and different levels (or kinds) of threat (Meuleman et al., 2018; Czymara and Schmidt-Catran, 2017; Hellwig and Sinno, 2017; Meeusen and Jacobs, 2017; Meeusen et al., 2017). Perceptions of ethnic groups are crucial for attitude formation (Blumer, 1958) and these perceptions are highly context dependent. Thus, the association between political elite discourses and attitudes should be strongest regarding attitudes towards those groups that are debated as being most threatening in a particular social space (Meuleman et al., 2018). In the setting investigated in this study, this should be the case for attitudes towards Muslim immigrants. This is because Muslim immigration and integration were very visible in many public debates due to an increase in the inflow of individuals from countries characterised by a predominantly Muslim culture and several Islamist terror attacks throughout Europe (see below). 
 
 If discourses mainly relate to certain immigrant groups and less to others, intermingling attitudes towards different immigrant groups, as done by previous research, leads to an underestimation of the actual relationship between political elite discourses and public opinion. Moreover, the toning of political debates is crucial for the establishment of boundaries between ethnic groups, an aspect previous quantitative research has neglected as well. How this relates to different groups, then, also is an open question. I aim at lling these gaps, as I elaborate further below.
@@ -1297,17 +1269,15 @@ A central source of subjective arguments are political elites. In his classical 
 
 Political elites shape national discourses by providing and interpreting information related to certain ethnic groups and articulating certain frames and arguments on the basis of which ethnic groups are evaluated. Discourses, in this understanding, are the sum of interpretations and articulations of political elites participating in certain debates. As such, they are an important part of a country's political climate and have a clearly contextual character. Members of the public may then either be directly exposed to discourses, for example by political news consumption, or indirectly, for example by interpersonal communication or social media (Schmitt-Beck, 2003).<sup>2</sup> 
 
-> 1Xenophobia can of course also distort the lenses through which one perceives her or his ethnic environment. 
+> 1 Xenophobia can of course also distort the lenses through which one perceives her or his ethnic environment. 
 
-> 2This corresponds to the idea of an information environment a country's residents are exposed to (cf. Czymara and Dochow, 2018; Van Klingeren et al., 2015; Schlueter and Davidov, 2013). 
+> 2 This corresponds to the idea of an information environment a country's residents are exposed to (cf. Czymara and Dochow, 2018; Van Klingeren et al., 2015; Schlueter and Davidov, 2013). 
 
 Modelling discourses as a contextual characteristic implies that, first, discourses are more than effects of direct exposure to a certain articulation and, second, they relate to the general public beyond the supporters of particular parties. On the other hand, it is also plausible that, because most parties want to attract a maximum of voters, national political elite discourses at large may follow trends of public opinion in general or that both aspects mutually influence each other. In any case, the connection between both aspects should matter beyond objective economic or demographic circumstances. 
 
 There are two main points that follow from this reasoning which I am to address in this paper. First, discourses often relate to specific targets and, thus, individuals should also distinguish between target groups when considering the information underlying such debates (Meuleman et al., 2018; Czymara and Schmidt-Catran, 2017; Meeusen and Jacobs, 2017). Put differently, political elite discourses cultivate views on specific ethnic groups of a society. This should lead to stronger correlations between discourses and public opinion for attitudes towards those ethnic groups who are in the focus of the public debates. As I will further elaborate below, in the context I am investigating in this study, this should primarily relate to Muslim immigrants. 
 
 Second, the toning of political discourses seems crucial for the direction of associations. Ethnic boundaries are an important prerequisite for negative attitudes. Political elite discourses can either reinforce such boundaries by addressing differences between ethnic groups or mitigate them by emphasising similarities (Bohman, 2011). Hence, negative attitudes should be more prevailing in an environment consisting of many narratives problematising immigration whereas such attitudes should be significantly scarcer in countries characterised by a positive, open immigration discourse (Czymara and Schmidt-Catran, 2017; Meeusen and Jacobs, 2017). 
-
-3.3 Evidence of previous research & contribution 
 
 In a more exploratory manner, I also test for the interplay of both points. This is, do inclusionary political elite discourses relate to different groups of immigrants in the same way as exclusionary political elite discourses? 
 
@@ -1345,7 +1315,7 @@ Hypothesis 3a Those who are politically interested are less (more) open to immig
 
 Finally, discourses should mainly resonate with those recipients for whom are congruent with their ideology (Careja, 2015). If there is a symmetry, this should lead to the polarisation between those on the political left and on the right for countries in which political elites address the immigration issue independent of toning. 
 
-Hypothesis 3b The difference in attitudes between those adhering to the political right and those on the political left is larger the more political elites in a country are either negative or positive about immigration. (Ideological PolarisationHypothesis) 
+Hypothesis 3b The difference in attitudes between those adhering to the political right and those on the political left is larger the more political elites in a country are either negative or positive about immigration. (Ideological Polarisation-Hypothesis) 
 
 ## 3.6 Data and setting: the European Social Survey & the European immigration discourse 
 
@@ -1353,7 +1323,7 @@ Data on attitudes towards immigrants on the individual level come from the 7th w
 
 Although the ESS7 interviews in most cases precede the so-called 'immigration crisis,' immigration and integration were present topics in many countries. This particularly refers to Muslim immigration due to, first, an increase of the European Muslim population (Pew Research Center, 2017), and perhaps more importantly, the different Islamist terror attacks in Europe: the attack on the staff of the satirical newspaper 
 
-[3http://www.europeansocialsurvey.org/data/deviations_7.html](http://www.europeansocialsurvey.org/data/deviations_7.html) 
+> 3 [http://www.europeansocialsurvey.org/data/deviations_7.html](http://www.europeansocialsurvey.org/data/deviations_7.html) 
 
 Charlie Hebdo and the related attack on a Jewish supermarket in January 2015, the attacks on a cultural centre and a Synagogue in Copenhagen in February 2015, and the series of attacks in the inner city of Paris with 130 fatalities in November 2015, as well as the cancellation of a football match between Germany and the Netherlands in Hanover due to terror threat also in November. These events made the political Islam very prominent in European debates and, thus, the relationship between political elite discourses and attitudes towards Muslims should be particularly strong. 
 
@@ -1375,9 +1345,9 @@ Respondents were asked to rate all four items on a 4-point scale ranging from 1 
 
 Measures of the national political elite discourses on immigration related issues come from the Manifesto Research on Political Representation (MARPOR) project (version 2017b).<sup>6</sup> These data are based on quantitative content analyses of party manifestos and capture the proportion of the electoral manifestos which is devoted to certain pre-defined topics (Klingemann et al., 2006), theoretically ranging from 0 percent 
 
-> 4Recent research on the measurement equivalence of these items suggests that they are comparable across countries, allowing to draw valid conclusions (Davidov et al., 2018), with the exception of France, Ireland and Slovenia. Excluding these countries from the analysis has little impact on the estimated effects of this study. 
+> 4 Recent research on the measurement equivalence of these items suggests that they are comparable across countries, allowing to draw valid conclusions (Davidov et al., 2018), with the exception of France, Ireland and Slovenia. Excluding these countries from the analysis has little impact on the estimated effects of this study. 
 
-> 5This set also includes an item on 'Gypsies.' However, I did not include this item into the analysis because debates about Sinti und Roma, arguably, are highly unequally distributed across Europe. [6https://manifestoproject.wzb.eu/](https://manifestoproject.wzb.eu/) 
+> 5 This set also includes an item on 'Gypsies.' However, I did not include this item into the analysis because debates about Sinti und Roma, arguably, are highly unequally distributed across Europe. [6https://manifestoproject.wzb.eu/](https://manifestoproject.wzb.eu/) 
 
 (issue not mentioned in a manifesto) to 100 percent (no other issues mentioned in a manifesto). Since these measures of national political elite discourses are systematically conducted across different countries, they are ideally suited for cross-national comparisons. 
 
@@ -1387,7 +1357,7 @@ Unfortunately, there is no explicit immigration item in the MARPOR data. I hence
 
 - Inclusionary discourses = multiculturalism (positive) + national way of life (negative) 
 
-> 7The correlation between inclusionary and exclusionary party discourse is surprisingly moderate (r=0.36). Hence, it seems not to be the case that some parties become more exclusionary or inclusionary primarily as a reaction to opposing statements of rival parties. 
+> 7 The correlation between inclusionary and exclusionary party discourse is surprisingly moderate (r=0.36). Hence, it seems not to be the case that some parties become more exclusionary or inclusionary primarily as a reaction to opposing statements of rival parties. 
 
 To capture the political elite discourses most directly preceding the measurement of attitudes, I take the values from the elections closest or preceding the ESS7 fieldwork period. 
 
@@ -1428,7 +1398,7 @@ Table 3.1: Descriptives
 |Quite|29,652|0.41|0.49|0|1|
 |Hardly|29,652|0.32|0.47|0|1|
 |Not at all|29,652|0.14|0.34|0|1|
-|Religious denomination (ref.: non|e)|||||
+|Religious denomination (ref.: non e)||||||
 |Christian|29,652|0.49|0.50|0|1|
 |Jew|29,652|0.00|0.03|0|1|
 |Muslim|29,652|0.02|0.13|0|1|
@@ -1444,7 +1414,7 @@ Table 3.1: Descriptives
 |Medium (avanced vocational)|29,652|0.14|0.35|0|1|
 |Medium (upper secondary)|29,652|0.36|0.48|0|1|
 |Low (lower Secondary or Less)|29,652|0.26|0.43|0|1|
-|Income satisfaction (ref.: living c|omfortab|ly)||||
+|Income satisfaction (ref.: living comfortably)||||||
 |Coping|29,652|0.46|0.50|0|1|
 |Difficult|29,652|0.14|0.35|0|1|
 |Very difficult|29,652|0.04|0.19|0|1|
@@ -1459,7 +1429,7 @@ Figure 3.1: Distributions of exclusionary & inclusionary political elite discour
 
 How this relates to differences in public opinion on different immigrant groups can be seen in Figure 3.2, which presents the bivariate relationships between attitudes towards Muslim and Jewish immigrants (country means), respectively, and the two macro-level discourse variables. 
 
-Although there is dispersion in all cases, the grey regression lines indicate a positive relationship between exclusionary discourse and attitudes towards both out-groups, although the correlation is only moderate for attitudes toward Muslim immigrants (r=0.24) and very weak for attitudes towards Jewish immigrants ( _r_ = 0 _._ 07 ). In Hungary and Estonia, politicians seem, on average, to be very nationalistic and negative about multiculturalism which is accompanied by very negative attitudes towards Muslim immigrants. However, according to this measure, politicians in the Czech Republic seem to be less negative while the public opinion on Muslims is very exclusionary. In Denmark and Austria, on the other hand, it seems that politicians are rather negative but the general public is not. 
+Although there is dispersion in all cases, the grey regression lines indicate a positive relationship between exclusionary discourse and attitudes towards both out-groups, although the correlation is only moderate for attitudes toward Muslim immigrants (r=0.24) and very weak for attitudes towards Jewish immigrants (_r_ = 0 _._ 07). In Hungary and Estonia, politicians seem, on average, to be very nationalistic and negative about multiculturalism which is accompanied by very negative attitudes towards Muslim immigrants. However, according to this measure, politicians in the Czech Republic seem to be less negative while the public opinion on Muslims is very exclusionary. In Denmark and Austria, on the other hand, it seems that politicians are rather negative but the general public is not. 
 
 ![Figure 3.2](figures/Czymara_2018_Discursive-Determinants-of-Attitudes-towards-Immigrants/figure-3.2.png)
 
@@ -1479,13 +1449,13 @@ Table 3.2: Effects on exclusionary attitudes towards . . .
 |---|---|---|---|---|
 |Individual level|||||
 |LR-scale|0.553***|0.325***|0.513***|0.352***|
-|Political interest (ref.: <br>very interested|none)<br>-0.360***|-0.415***|-0.340***|-0.351***|
+|Political interest (ref.: <br>very interested none)<br>-0.360***|-0.415***|-0.340***|-0.351***||
 |quite interested|-0.275***|-0.297***|-0.281***|-0.267***|
 |hardly interested|-0.140***|-0.150***|-0.158***|-0.143***|
 
 Table 3.2 <u>(continued)</u> 
 
-|Religious denomination|(ref.: none)||||
+|Religious denomination (ref.: none)|||||
 |---|---|---|---|---|
 |Christ|0.042***|-0.007|0.041***|-0.005|
 |Jew|0.186|-0.419***|0.290*|0.100|
@@ -1494,14 +1464,14 @@ Table 3.2 <u>(continued)</u>
 |Female|-0.011|-0.031***|-0.040***|-0.031***|
 |Age|0.666***|0.210***|0.457***|0.260***|
 |Migration background|-0.016|-0.063***|-0.040***|-0.064***|
-|Migrant friends (ref.: m|any)||||
+|Migrant friends (ref.: many)|||||
 |few|0.164***|0.117***|0.143***|0.102***|
 |None|0.378***|0.277***|0.324***|0.235***|
 |Looking for work|-0.022|-0.009|-0.004|-0.011|
 |Education (ref.: high)<br>medium high|0.202***|0.140***|0.151***|0.118***|
 |medium low|0.319***|0.274***|0.261***|0.225***|
 |low|0.374***|0.334***|0.306***|0.278***|
-|Income satisfaction (ref.|: comfortably)||||
+|Income satisfaction (ref.: comfortably)|||||
 |Coping|0.120***|0.121***|0.087***|0.107***|
 |Difficult|0.205***|0.212***|0.183***|0.198***|
 |Very difficult|0.386***|0.378***|0.286***|0.320***|
@@ -1529,7 +1499,7 @@ Table 3.3: Effects on exclusionary attitudes towards . . .
 |---|---|---|---|---|
 ||(IN.Muslim)|(IN.Jew)|(IN.diff. race)|(IN.same race)|
 |Individual level|||||
-|(highly similar to effects|reported in|Table 3.2)|||
+|(highly similar to effects reported in Table 3.2)|||||
 |Country level|||||
 |Inclusionary discourse|-0.391**|-0.363**|-0.357*|-0.341**|
 |Share foreigners|-0.155|-0.013|-0.153|-0.094|
@@ -1548,7 +1518,7 @@ Note: Standard errors in parentheses.
 
 * p < 0.05, ** p < 0.01, *** p < 0.001 (one-sided tests). All continuous variables are standardized to range from 0 to 1 
 
-I first discuss associations for theoretically relevant individual-level variables. Notably, political characteristics play an important role for one's attitudes. Across all models, individual left-right placement and political interest have strong and statistically significant effects ( _p <_ 0 _._ 001 ). Not surprisingly, respondents who adhere to the political right are more negative towards all four ethnic out-groups. This effect is the second largest of all individual level variables, exceeded only by the age effect. Comparing the most left respondents with the politically most right individuals results in an increase of 0.55 points on the 4-point scale measuring anti-Muslim attitudes and a 0.51 point increase on the same scale measuring anti-ethnically distinct immigrant attitudes. This implies a difference of almost 60 percent of a standard deviation regarding both attitudes towards Muslims ( _SD_ = 0 _._ 97 ) and attitudes towards ethnically distinct immigrants ( _SD_ = 0 _._ 87 ). This relationship is substantively weaker, however, regarding attitudes towards Jewish immigrants (beta=0.33) and those who are ethnically more similar (beta=0.35), with differences between politically most left and most right respondents resulting in a standard deviation difference for Jewish immigrants ( _SD_ = 0 _._ 9 ) of a 37 percent of and a 43 percent standard deviation difference for ethnically similar immigrants ( _SD_ = 0 _._ 83 ), respectively.
+I first discuss associations for theoretically relevant individual-level variables. Notably, political characteristics play an important role for one's attitudes. Across all models, individual left-right placement and political interest have strong and statistically significant effects (_p <_ 0 _._ 001). Not surprisingly, respondents who adhere to the political right are more negative towards all four ethnic out-groups. This effect is the second largest of all individual level variables, exceeded only by the age effect. Comparing the most left respondents with the politically most right individuals results in an increase of 0.55 points on the 4-point scale measuring anti-Muslim attitudes and a 0.51 point increase on the same scale measuring anti-ethnically distinct immigrant attitudes. This implies a difference of almost 60 percent of a standard deviation regarding both attitudes towards Muslims (_SD_ = 0 _._ 97) and attitudes towards ethnically distinct immigrants (_SD_ = 0 _._ 87). This relationship is substantively weaker, however, regarding attitudes towards Jewish immigrants (beta=0.33) and those who are ethnically more similar (beta=0.35), with differences between politically most left and most right respondents resulting in a standard deviation difference for Jewish immigrants (_SD_ = 0 _._ 9) of a 37 percent of and a 43 percent standard deviation difference for ethnically similar immigrants (_SD_ = 0 _._ 83), respectively.
 
 Second, in line with prior research, the more a respondent is politically interested the less negative she or he is towards any of the investigated out-groups, net of, among other things, education and ideology. Moreover, the differences in attitudes between the different levels of political interest, interestingly, vary little across the four immigrant groups. Regarding all four ethnic out-groups, those very interested in politics score 0.34 to 0.42 points less negative on the 4 point scales compared to those not interested in politics at all, with those who are quite or hardly interested in politics being in between these two categories. 
 
@@ -1560,9 +1530,9 @@ Figure 3.3: Coefficients plot of main effects of political elite discourse varia
 
 Note: Based on coefficients in Tables 3.2 and 3.3. 95 percent confidence intervals, one sided tests. 
 
-the latter effect is not statistically different from zero on the 5 percent level of signifi- cance. Moving from the observed minimum of exclusionary discourse to the maximum is associated with an increase of negative attitudes towards Muslims of 0.32 points on the 4-point scale and of attitudes towards ethnically distinct immigrants of 0.34 points. For attitudes towards Muslims this amounts to two thirds of a standard deviations for this towards ethnically distinct immigrants to 38 percent. Compared with other coefficients, these are substantively strong effect resembling roughly the effects of lower education or having no immigrants as friends. However, exclusionary discourses have virtually zero effect on attitudes towards ethnically similar immigrants. Accordingly, Likelihood-Ratio-Tests reveal that adding the exclusionary discourse variable increases the model t for the models Ex.Muslim ( _p_ = 0 _._ 054 ) and Ex.different race ( _p_ = 0 _._ 047 ) on the 10 percent level of significance but fail to increase the t of the model Ex.Jew ( _p_ = 0 _._ 198 ) and clearly of the model Ex.same race ( _p_ = 0 _._ 947 ). Exclusionary elite discourses, thus, seem to be rather target specific and, in this setting, related especially to Muslim and ethnically distinct immigrants.
+the latter effect is not statistically different from zero on the 5 percent level of significance. Moving from the observed minimum of exclusionary discourse to the maximum is associated with an increase of negative attitudes towards Muslims of 0.32 points on the 4-point scale and of attitudes towards ethnically distinct immigrants of 0.34 points. For attitudes towards Muslims this amounts to two thirds of a standard deviations for this towards ethnically distinct immigrants to 38 percent. Compared with other coefficients, these are substantively strong effect resembling roughly the effects of lower education or having no immigrants as friends. However, exclusionary discourses have virtually zero effect on attitudes towards ethnically similar immigrants. Accordingly, Likelihood-Ratio-Tests reveal that adding the exclusionary discourse variable increases the model t for the models Ex.Muslim (_p_ = 0 _._ 054) and Ex.different race (_p_ = 0 _._ 047) on the 10 percent level of significance but fail to increase the t of the model Ex.Jew (_p_ = 0 _._ 198) and clearly of the model Ex.same race (_p_ = 0 _._ 947). Exclusionary elite discourses, thus, seem to be rather target specific and, in this setting, related especially to Muslim and ethnically distinct immigrants.
 
-Inclusionary political elite discourse, on the other hand, has a statistically significant negative effect on attitudes towards all four immigrant groups. Adding the inclusionary discourse variable to the models increases the model fit in all four cases as the respective Likelihood-Ratio-Tests show ( _p <_ 0 _._ 05 in all four cases). Interestingly, with coefficients ranging between -0.39 and -0.34, the effect of inclusionary discourse is roughly the same size for all four outcomes and also similar to the effects of exclusionary discourse on attitudes towards Muslim or ethnically distinct immigrants. Hence, in contrast to exclusionary discourses, inclusionary discourses seem to universally promote more openness, relating to all different kinds of (potential) immigrants. Referring to the hypotheses specified above, the empirical results lend support to the Group-Specific Discourses-Hypothesis and to the Discourses-Hypothesis. 
+Inclusionary political elite discourse, on the other hand, has a statistically significant negative effect on attitudes towards all four immigrant groups. Adding the inclusionary discourse variable to the models increases the model fit in all four cases as the respective Likelihood-Ratio-Tests show (_p <_ 0 _._ 05 in all four cases). Interestingly, with coefficients ranging between -0.39 and -0.34, the effect of inclusionary discourse is roughly the same size for all four outcomes and also similar to the effects of exclusionary discourse on attitudes towards Muslim or ethnically distinct immigrants. Hence, in contrast to exclusionary discourses, inclusionary discourses seem to universally promote more openness, relating to all different kinds of (potential) immigrants. Referring to the hypotheses specified above, the empirical results lend support to the Group-Specific Discourses-Hypothesis and to the Discourses-Hypothesis. 
 
 Because the latest available party manifesto data is not from the election directly preceding the ESS but from the election before the last one in the cases of Belgium and Norway, I re-estimated the models excluding these countries. Note that this reduces the number of observation on the second level to only 17 cases. Excluding these two countries hardly changes the estimated effects. Moreover, the relationships between the discourse variables and the outcomes reported above by and large do not depend on different model specifications regarding the inclusion or exclusion of the macro-level variables. 
 
@@ -1576,14 +1546,14 @@ Table 3.4: Interaction effects on exclusionary attitudes towards Muslim immigran
 |---|---|---|---|---|
 |Individual level|||||
 |LR-scale|0.552***|0.553***|0.497***|0.472***|
-|Political interest (ref.: <br>very interested|none)<br>-0.409***|-0.329***|-0.360***|-0.357***|
+|Political interest (ref.: <br>very interested none)<br>-0.409***|-0.329***|-0.360***|-0.357***||
 |quite interested|-0.314***|-0.233***|-0.276***|-0.274***|
 |hardly interested|-0.159**|-0.110***|-0.140***|-0.139***|
 |Control variables|✓|✓|✓|✓|
 |Country level|||||
 |Discourse|0.245|-0.265*|0.243|-0.517***|
 |Control variables|✓|✓|✓|✓|
-|Discourse _×_ political i|nterest (ref.: n|one)|||
+|Discourse _×_ political interest (ref.: none)|||||
 |very interested|0.245*|-0.126*|||
 |quite interested|0.112*|-0.156**|||
 |hardly interested|0.061|-0.124*|||
@@ -1617,15 +1587,13 @@ Figure 3.5: Marginal effect of ideology on anti-Muslim immigrant attitudes, cond
 
 Note: Higher values imply stronger adherence to the political right ideology, based on the model of Table 3.4 (columns 4 and 5). 95 percent confidence intervals, one sided tests. 
 
-The main effect of left right-scale in the fourth column of Table 3.4 indicates that those who are maximum right are 0.5 points more exclusionary towards Muslim immigrants on the 4-point scale compared to those who are maximum left ( _p <_ 0 _._ 001 ) if exclusionary discourse is at its empirical minimum. Moving from the empirical minimum to the empirical maximum of exclusionary discourse, this difference between the most right and the most left further increases by 0.15 units ( _p <_ 0 _._ 05 ).
+The main effect of left right-scale in the fourth column of Table 3.4 indicates that those who are maximum right are 0.5 points more exclusionary towards Muslim immigrants on the 4-point scale compared to those who are maximum left (_p <_ 0 _._ 001) if exclusionary discourse is at its empirical minimum. Moving from the empirical minimum to the empirical maximum of exclusionary discourse, this difference between the most right and the most left further increases by 0.15 units (_p <_ 0 _._ 05).
 
-The right panel of Figure 5 (or the fifth column of Table 4) shows that the same also applies for inclusionary discourse. Here, the difference between the empirical minimum and the maximum value of inclusionary discourse increases the effect of left right-scale of 0.47 ( _p <_ 0 _._ 001 ) by more than a half (0.24 units, _p <_ 0 _._ 001 ). Comparing the left and the right panel of Figure 3.5 reveals that, interestingly, the additional increase of the effect of ideology on exclusionary attitudes towards Muslim immigrants is even greater for inclusionary discourse compared to exclusionary discourse. I will return to this finding in the discussion. Both findings support the Ideological Polarisation-Hypothesis. 
+The right panel of Figure 5 (or the fifth column of Table 4) shows that the same also applies for inclusionary discourse. Here, the difference between the empirical minimum and the maximum value of inclusionary discourse increases the effect of left right-scale of 0.47 (_p <_ 0 _._ 001) by more than a half (0.24 units, _p <_ 0 _._ 001). Comparing the left and the right panel of Figure 3.5 reveals that, interestingly, the additional increase of the effect of ideology on exclusionary attitudes towards Muslim immigrants is even greater for inclusionary discourse compared to exclusionary discourse. I will return to this finding in the discussion. Both findings support the Ideological Polarisation-Hypothesis. 
 
 ## 3.8 Summary and discussion 
 
 Discourses and the rhetoric of political elites resonate with public opinion on ethnic groups. I examined the relationship of the toning of political elite discourses and attitudes towards different immigrant subgroups. Based on Blumer's (1958) group threat-paradigm and recent developments in research on attitudes towards immigrants (Meuleman et al., 2018; Czymara and Schmidt-Catran, 2017; Meeusen and Jacobs, 2017), I have argued that political elites play a crucial role in shaping the 'public picture' of certain ethnic out-groups. This picture then translates to natives' perceptions of these groups and, ultimately, affects the individual openness towards them. In this way, perceiving out-groups as threatening is affected by the arguments making up the discourses of political elites at a particular point in time. 
-
-3.8 Summary and discussion 
 
 Because Muslim immigrants have received much attention in public discourses due to several major Islamist terror attacks and other related events taking place during the period of investigation, attitudes towards Muslim immigrants were in the centre of the present analysis. In line with the theoretical expectations, the findings suggest that political elite discourses clearly correlate with individual attitudes. In discursively more exclusionary contexts the public is, on average, more negative towards Muslim and ethnically distant immigrants but not towards ethnically similar ones. 
 
@@ -1635,9 +1603,7 @@ I identified two important moderators of this relationship. The effect of politi
 
 Second, the political elite rhetoric seems to lead to a polarisation of the electorate. The empirical evidence indicates that this holds independently of the toning of the elite discourses. If they use more immigration hostile arguments, individuals adhering to the political right can draw upon the nationalist political party statements which justify and consolidate their existing opinion. The same applies to those adhering to the political left in countries characterised by a more immigration friendly climate on the level of political elites. Interestingly, this relationship is even stronger for inclusionary discourses compared to exclusionary discourses. A possible solution to this puzzle is related to experimental evidence showing that anti-prejudice messages can increase out-group derogation (Legault et al., 2011). An explanation can be found in psychology's reactance theory according to which, individuals 'rebel' against a perceived marginalisation of their views when exposed to opposing messages (Miron and Brehm, 2006). Many debates about so-called political correctness indicate that those on the political right fear a loss of freedom of expression. Hence, they may perceive their freedom undermined when confronted with a multi-cultural friendly political environment, resulting in a “boomerang attitude change.” (Miron and Brehm, 2006: 14) It might be that adherents of the political left are less affected by such boomerang effects. While I can only speculate on this explanation in the current study, it is certainly interesting for further research.
 
-But, of course, this study has its limitations. A core interest was to investigate a setting in which a certain ethnic group is prominent because in such a setting the theoretical argument about group-specific relationships is most plausible (cf. Meuleman et al., 2018). I have argued that, for this study, this is the case for Muslim immigration because different important events related to political Islam took place in Europe during the period of investigation. While I am not aware of any crossnational direct measure of the salience of Muslim immigration in political discourses, assuming this salience seems reasonable. This has the drawback, however, that the investigation is limited to a cross-sectional design because immigration and integration of Muslims were, arguably, less prominent issues during the fieldwork periods of previous waves of the ESS, which complicates the (theoretical) definition of the intergroup context. This is crucial, however, for hypothesising about nuanced forms of (perceived) threat which relate to specific ethnic groups (cf. Meuleman et al., 2018). Even more importantly, previous waves of the ESS (and the next one) do not include 
-
-3.8 Summary and discussion the item on attitudes towards Muslim immigrants or a similar concrete group. But with cross-sectional observational data the identification of causality is complicated.
+But, of course, this study has its limitations. A core interest was to investigate a setting in which a certain ethnic group is prominent because in such a setting the theoretical argument about group-specific relationships is most plausible (cf. Meuleman et al., 2018). I have argued that, for this study, this is the case for Muslim immigration because different important events related to political Islam took place in Europe during the period of investigation. While I am not aware of any crossnational direct measure of the salience of Muslim immigration in political discourses, assuming this salience seems reasonable. This has the drawback, however, that the investigation is limited to a cross-sectional design because immigration and integration of Muslims were, arguably, less prominent issues during the fieldwork periods of previous waves of the ESS, which complicates the (theoretical) definition of the intergroup context. This is crucial, however, for hypothesising about nuanced forms of (perceived) threat which relate to specific ethnic groups (cf. Meuleman et al., 2018). Even more importantly, previous waves of the ESS (and the next one) do not include the item on attitudes towards Muslim immigrants or a similar concrete group. But with cross-sectional observational data the identification of causality is complicated. 
 
 Theoretically, it is also plausible that political parties aim at maximising their popularity and thus partly pick up the public opinion towards certain out-groups in their argumentation. A relationship of mutual response seems most likely, where both aspects are also affected by certain potentially threatening external events (e. g., Czymara and Schmidt-Catran, 2017; Legewie, 2013). I hence avoided language that is strongly related to causality. 
 
@@ -1659,11 +1625,7 @@ Abstract: Based on an innovative design, combining a multi-factorial survey expe
 
 ## 4.1 Introduction 
 
-In 2015, Europe experienced a strong increase in immigration and asylum rates, which included a disproportionate high share of young male refugees, many originating from Syria, Afghanistan, and Iraq (Connor, 2016). For these immigrants and refugees, Germany was the most popular destination (ibid.). During this time, several violent acts took place which were directly or indirectly connected to Islam or immigration from Africa and the Middle East, including the Islamist attack on the staff of the satirical newspaper Charlie Hebdo, the related attack on a Jewish supermarket (January), the fatal attacks on a cultural centre and a Synagogue in Copenhagen in February, a series of attacks in the inner city of Paris with 130 fatalities, as well as the cancelation of a football match between Germany and the Netherlands in Hannover due to terror threat in November. This series of fatal events was followed by dozens of incidents of sexual assault and robbery at the festivities in several German cities on New Year's 
-
-4.1 Introduction 
-
-Eve (NYE) 2015/2016, where the perpetrators were described to the police as men of 'Arab or North African appearance' (Deutsche Welle, 2016). Many German media reports linked the sexual violence and robbery with the sexual harassment in crowds known from the protests at Cairo's Tahrir Square at the time of the Egyptian revolution (Lutz, 2016). After the event was uncovered, the story went viral and brought into question the heretofore rather liberal German refugee policy (Spiegel Online, 2016). 
+In 2015, Europe experienced a strong increase in immigration and asylum rates, which included a disproportionate high share of young male refugees, many originating from Syria, Afghanistan, and Iraq (Connor, 2016). For these immigrants and refugees, Germany was the most popular destination (ibid.). During this time, several violent acts took place which were directly or indirectly connected to Islam or immigration from Africa and the Middle East, including the Islamist attack on the staff of the satirical newspaper Charlie Hebdo, the related attack on a Jewish supermarket (January), the fatal attacks on a cultural centre and a Synagogue in Copenhagen in February, a series of attacks in the inner city of Paris with 130 fatalities, as well as the cancelation of a football match between Germany and the Netherlands in Hannover due to terror threat in November. This series of fatal events was followed by dozens of incidents of sexual assault and robbery at the festivities in several German cities on New Year's Eve (NYE) 2015/2016, where the perpetrators were described to the police as men of 'Arab or North African appearance' (Deutsche Welle, 2016). Many German media reports linked the sexual violence and robbery with the sexual harassment in crowds known from the protests at Cairo's Tahrir Square at the time of the Egyptian revolution (Lutz, 2016). After the event was uncovered, the story went viral and brought into question the heretofore rather liberal German refugee policy (Spiegel Online, 2016). 
 
 Such (potentially) threatening events are often linked to the erosion of public acceptance of immigrants by politicians and the media. While this effect is theoretically plausible, the reasoning is often based on anecdotal evidence. Direct scientific investigations of the effects of external events are rather rare. Furthermore, most of the studies which dealt with this question assumed a universal effect shaping attitudes towards all immigrants equally (Hopkins, 2010; Finseraas and Listhaug, 2013; Legewie, 2013). It is reasonable, however, to call this assumption into question (cf. de Rooij et al., 2015). This is because natives generally tend to evaluate different groups of immigrants in different ways (Iyengar et al., 2013; Hainmueller and Hopkins, 2015; Bansak et al., 2016). Such differentiation may be even more important for the evaluation of immigrants after an external shock because such events are typically directly linked to stereotypes of specific ethnic groups, as in the case of the events on NYE 2015/2016. We argue that prior research underestimated the effect of such events because it mixed up attitudes towards various immigrant subgroups, even though most of them were not associated with the respective event. Accordingly, the effect of, for example, Islamist terror attacks on general attitudes to immigration found in previous research were modest compared with common expectations and, moreover, statistically significant in only some of the countries investigated (Finseraas et al., 2011; Legewie, 2013) or even in none (Finseraas and Listhaug, 2013). An explanation of this surprising finding is that natives understand immigration not primarily as 'Muslim immigration' and not because the events themselves are negligible. Our study allows differentiating the change in attitudes towards immigrants along various dimensions of immigrant characteristics.
 
@@ -1671,7 +1633,7 @@ We thus contribute to the literature by providing a more accurate effect of impo
 
 We base our analysis on an innovative design which combines a multi-factorial survey experiment with a longitudinal perspective: respondents rated a set of hypothetical immigrant profiles in the beginning of the so-called 'migrant crisis' and again shortly after NYE 2015/2016. We find not only that immigrants were generally rated more negatively in the second wave but also that this negative effect was almost twice as large for migrants originating from the Middle East or Africa compared with those from a European neighbour of Germany. Both areas were at the centre of the German refugee debate in general and of the discussions regarding the assaults on NYE in particular. In contrast, we find that persecuted migrants ('refugees') were accepted even more in the second wave, while changes in attitudes towards Muslim immigrants were not significant. Moreover, we show that female respondents' acceptance of male immigrants diminished over time. 
 
-4.2 The impact of external events on migration-related attitudes 
+migration-related attitudes
 
 ## 4.2 The impact of external events on 
 
@@ -1680,8 +1642,6 @@ We base our analysis on an innovative design which combines a multi-factorial su
 The determinants of migration-related attitudes have been intensively studied by social scientists who have examined the effects of individual attributes as well as contextual characteristics (Ceobanu and Escandell, 2010). Much of the recent literature indicates that sociotropic and identity-related concerns are more important than selfinterest (Hainmueller and Hopkins, 2014). The lion's share of these studies refer to Blumer's essay on group positions and collective threat perceptions, in which he argues that the dominant group of a society develops ethnic prejudices as a response to concerns about losing privileges to subordinate racial groups. Blumer particularly argues that 'big events' play a crucial role in developing a concept of the racial outgroup and are thus fundamental for the emergence of ethnic prejudice. He states: “It is the events seemingly loaded with great collective significance that are the focal points of the public discussion. The definition of these events is chiefly responsible for the development of a racial image and of the sense of group position. When this public discussion takes the form of a denunciation of the subordinate racial group, signifying that it is unfit and a threat, the discussion becomes particularly potent in shaping the sense of social position” (Blumer, 1958: 6). From this sense of group position emerge fears that immigrants “alter the prevailing way of life or the foundation of national identity” (Ceobanu and Escandell, 2010: 318). However, previous research has paid only little attention to the effects of such events. There are only a few studies investigating 'big events', often based on natural experiments. These studies exploit the fact that, in some cases, certain tragic events coincide with the field work period of large-scale survey programmes. For example, Legewie (2013) analyses the data from the European Social Survey (ESS) 2002 and Eurobarometer 2004 and draws upon the exogenous variation caused by the Islamist terror attacks in Bali on 12 October 2002 as well as the Madrid train bombings in March 2004. He finds significant effects in two of nine countries for which the fieldwork period coincided with the terror attack in Bali. Analysis of the Madrid bombings reveal an especially strong effect for Spain itself, suggesting that events closer to home have a larger effect (Legewie, 2013). In a similar vein, Finseraas and Listhaug (2013), relying on the data of the fourth wave of the ESS, find that the Islamist terror attacks in Mumbai 2008 significantly increased fear of terrorism. According to their analysis, however, this fear does neither translate into support for illiberal interrogation techniques nor to more restrictive policy preferences. Moreover, Finseraas et al. (2011) analyse the second wave of the ESS and find that the brutal assassination of the Dutch lm maker Theo van Gogh by a radical Islamist in 2004 led to more restrictive policy preferences, although the effect is comparatively small and not significant for all countries, strikingly also not for the Netherlands. Similarly, Smiley et al. (2017) find that the immigration preferences of the residents of Copenhagen area did not differ between those who were surveyed before and those surveyed after the shootings in Copenhagen 2015. However, Hopkins (2010) reports that US Americans in counties which experienced a high inflow of migrants were in fact more negative about immigrants after the 9/11 attacks (Hopkins, 2010: 51 f.).
 
 In sum, the effects of significant events were surprisingly modest in most studies. An explanation for this is that large survey programmes may not be able to sufficiently capture the central aspects of the public debates after such events. Most survey programmes typically ask rather general questions about immigration which are not tailored to specific events, since they are hardly predictable. 
-
-4.3 Germany's immigration and refugee discourse 
 
 Capturing these central aspects seems important, though, because, in Blumer's terms, public speakers define events and develop racial images by highlighting certain related aspects of ethnic out-group members, for example the aspects of origin or gender after NYE (see below). By calling attention to these aspects (and ignoring others), public speakers and the media shape which information is most easily accessible in natives' minds which, in turn, affects the criteria used for evaluating immigrants after these events (Iyengar and Kinder, 2010: 63 ff.). 
 
@@ -1695,11 +1655,9 @@ In 2015, more than 1.3 million asylum seekers first registered in European Union
 
 This strong increase in asylum applications was accompanied by fundamental, and partly violent, protests against the German immigration and asylum policy. The most prominent example is the so-called Patriotic Europeans Against the Islamisation of the West (Occident) (PEGIDA) movement. Starting as a weekly protest march in Dresden already in autumn 2014, different branches of PEGIDA formed in various cities in Germany, attracting from a few dozens to several thousands of participants every week. A significant proportion of the German civil society, however, was also characterised by a high degree of openness and willingness to help the newcomers (Knobbe et al., 2015). The German public was therefore strongly divided over the country's immigration policy in general and the question of how to deal with different kinds of (potential) immigrants in particular. As Figure 4.1 indicates, the salience of the immigration issue somewhat abated by the end of 2015. This changed abruptly in the days after NYE 2015/2016 when the circumstances of the assaults were gradually uncovered by the media. Now the attention on immigration from Arabic or (North)African as well as Islam strongly increased. The political right often explicitly framed refugees as being directly dangerous to the native population and harmful to Western values in the aftermath of these events (Meisner and Wischmeyer, 2016; 
 
-> 1Cf. [https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuch](https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuchten-nachrichtenwebsites/) [ten-nachrichtenwebsites/](https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuchten-nachrichtenwebsites/) 
+> 1 Cf. [https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuchten-nachrichtenwebsites/](https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuchten-nachrichtenwebsites/) 
 
-> 2Also mind that none of the events mentioned before took place immediately before the first wave. 
-
-4.3 Germany's immigration and refugee discourse 
+> 2 Also mind that none of the events mentioned before took place immediately before the first wave. 
 
 ![Figure 4.1](figures/Czymara_2018_Discursive-Determinants-of-Attitudes-towards-Immigrants/figure-4.1.png)
 
@@ -1715,9 +1673,7 @@ Finally, Figure 4.1 shows that the previously niche topic of immigration and sex
 
 Several important events took place between our two survey waves: the fatal attacks in the inner city of Paris, the cancellation of a football match in Germany due to terror threat (both in November 2015), and the assaults on NYE 2015/2016 in Germany. This makes the isolation of the effect of a single event impossible with our data. 
 
-> 3All statements translated by the authors. 
-
-4.4 Hypotheses 
+> 3 All statements translated by the authors. 
 
 However, given that all events were part of the broader discourse of the 'migrant crisis', we think that the effects of the later events are generally not independent of the previous ones. This is because these events all happened in relatively short time, and they share a common core they were all connected to the inflow of refugees by many public speakers. Thus, we assume that the effect of an event carries over and gets, at least partly, reactivated with each new event. This means that the effect of the most recent event of our analysis may cumulatively include parts of the events before. Since our survey was carried out in Germany, where the most recent prominent event in this chronology happened (the assaults on NYE 2015/2016), we hypothesise that general public acceptance of immigrants significantly decreased in the second wave of our survey because the events increased both safety and symbolic threat perceptions (de Rooij et al., 2015). 
 
@@ -1745,7 +1701,7 @@ In an innovative and unique design, we combine the analysis of external events (
 
 Our data come from a two-wave panel survey of a convenience online pool administered through the SoSci-Panel.<sup>4</sup> Initially, 4,991 individuals were invited of which 1,352 participated in the first wave and 738 again in wave 2. The drop-out rate hence amounts to 45.41 per cent. We tested for selection into the second wave by using a logistic regression, where drop-out after wave 1 was regressed on the mean rating of each respondent across all immigrant profiles in wave 1<sup>5</sup> as well as on a large number of covariates.<sup>6</sup> Neither a single variable nor the complete model was significant [Likelihood-Ratio-test (LR-test): _χ_<sup>2</sup> (df = 12) = 18.45, P = 0.103]. Thus, there is no evidence indicating that unit non-response was selective. 
 
-> 4Data and do-files for replication are available under the following link: [http://dx.doi.org/10.17605/OSF.IO/VEQRH.](http://dx.doi.org/10.17605/OSF.IO/VEQRH) 
+> 4 Data and do-files for replication are available under the following link: [http://dx.doi.org/10.17605/OSF.IO/VEQRH.](http://dx.doi.org/10.17605/OSF.IO/VEQRH) 
 
 ### Outcome: acceptance of immigrants 
 
@@ -1757,11 +1713,11 @@ Figure 4.2 presents the distributions of the dependent variable separately for b
 
 Each immigrant profile consists of the six attributes: gender, country of origin, reason for migrating, qualification, language skills, and religious denomination. Table 4.1 presents all six characteristics with their values. Qualification and language skills are, at least partly, indicators of economic characteristics, while country of origin and reli- 
 
-> 5The mean ratings of our outcome (the right to live in Germany) in the pre-event survey was 5.12 for those who did not drop out after the first wave and 5.24 for those who did. A simple mean comparison already indicates that the difference between both groups is not significantly different from zero at the 5 per cent level. 
+> 5 The mean ratings of our outcome (the right to live in Germany) in the pre-event survey was 5.12 for those who did not drop out after the first wave and 5.24 for those who did. A simple mean comparison already indicates that the difference between both groups is not significantly different from zero at the 5 per cent level. 
 
-> 6The other covariates include gender, education, employment status, religious denomination, having migrant friends, and coming from East Germany. 
+> 6 The other covariates include gender, education, employment status, religious denomination, having migrant friends, and coming from East Germany. 
 
-> 7Respondents were also asked to rate the immigrant profiles with respect to the right to work and the right to receive social benefits in Germany. In this paper, we analyse only respondents' ratings of the right to live in Germany because firstly, results are generally quite similar for each of the three ratings with respect to our event treatment and, secondly, given the interest in the effect of the assaults, we theoretically expect this to affect primarily the general right to enter the country and not particularly the rights to work or receive benefits in Germany. 
+> 7 Respondents were also asked to rate the immigrant profiles with respect to the right to work and the right to receive social benefits in Germany. In this paper, we analyse only respondents' ratings of the right to live in Germany because firstly, results are generally quite similar for each of the three ratings with respect to our event treatment and, secondly, given the interest in the effect of the assaults, we theoretically expect this to affect primarily the general right to enter the country and not particularly the rights to work or receive benefits in Germany. 
 
 ![Figure 4.2](figures/Czymara_2018_Discursive-Determinants-of-Attitudes-towards-Immigrants/figure-4.2.png)
 
@@ -1771,9 +1727,9 @@ Note: vertical lines indicate mean values in the first and second wave
 
 gious denomination indicate cultural distance. The reason for migrating was included to test whether respondents differentiated between those who came as refugees, i.e. fleeing from political persecution, and those who came for economic reasons. We included three countries of origin: Lebanon, Kenya, and France. While the latter is culturally similar to Germany, Lebanon, and Kenya represent one country from the Middle East and one from Africa, two culturally more distant areas. These particular countries were chosen because they were not in the centre of public debates and therefore not confounded with specific aspects like war. Furthermore, they have religiously mixed populations, making the different combinations of countries and re-ligious denominations plausible. For a detailed description of these profiles and their attributes and values also see the supplementary appendix A: Construction of immigrant profiles as well as Czymara and Schmidt-Catran (2016). Respondents were asked to rate the same set of 14 profiles in each wave, with randomised order. The 14 profiles contain a specific set of all possible combinations of attribute values. We drew a sample from all possible combinations in such a way that the values of each attribute tend to occur with the same frequency (balance) and to be uncorrelated (orthogonality).<sup>8</sup> This allows the estimation of the attributes' causal effects under the assumption that interaction effects between them are negligible (Dülmer, 2007: 386).<sup>9</sup> For two reasons our set is only approximately balanced and orthogonal: first, because it is practically impossible to divide all values for all attributes equally in 14 profiles and, secondly, because we imposed a restriction for the highly implausible combination of immigrants originating from France and migrating because of political persecution. This is no drawback, however, since 'semi-orthogonal' designs can be more efficient than perfectly orthogonal ones, e.g. in case of asymmetric numbers of values across attributes (Kuhfeld et al., 1994; Dülmer, 2016) which is true for our set. Still, our set comes very close to the ideal of perfect balance and orthogonality.<sup>10</sup> Table 4.5 (Supplementary appendix) shows the correlations between the attribute values and Table 4.2 their descriptive statistics. 
 
-|Table 4.1: Immig|rant|profile characteristics|
+|Table 4.1: Immigrant||profile characteristics|
 |---|---|---|
-|Attributes|Val|ues|
+|Attributes|Values||
 |Gender|(1) <br>(2)|Female<br> Male|
 |Reason for immigration|(1) <br>(2) <br>(3)|Prospective job in Germany<br> Better live, no prospective job<br> Political persecution|
 |Country of origin|(1) <br>(2) <br>(3)|France<br> Lebanon<br> Kenya|
@@ -1781,9 +1737,9 @@ gious denomination indicate cultural distance. The reason for migrating was incl
 |Language skills|(1) <br>(2)|Bad<br> Good|
 |Religious denomination|(1) <br>(2) <br>(2)|No religion<br> Christ<br> Muslim|
 
-> 8We drew this sample with the %Mktex macro for SAS from Kuhfeld (2010) using the Modified Federov algorithm; seed number: 819179. 
+> 8 We drew this sample with the %Mktex macro for SAS from Kuhfeld (2010) using the Modified Federov algorithm; seed number: 819179. 
 
-> 9Possible consequences of the violation of this assumption for the estimats of our main effects are discussed in Czymara and Schmidt-Catran (2018). 
+> 9 Possible consequences of the violation of this assumption for the estimats of our main effects are discussed in Czymara and Schmidt-Catran (2018). 
 
 To keep the approximate orthogonality, rating all immigrant profiles was programmed as mandatory. In total, 5.1 per cent of the respondents were excluded from the analysis because they dropped out during this part of the survey in the first wave (69 in total) and 2.57 per cent in the second wave (19 in total). Thus, item non-response in the main part of our survey is negligible. 
 
@@ -1793,7 +1749,7 @@ We rely only on the data of those respondents who rated all 14 immigrant profile
 
 Wave 1 of the survey took place in April 2015 and Wave 2 1 month after NYE. To capture changes between both waves, we generated a dummy variable t (0 = first wave, 
 
-> 10The goodness of such a design can be quantified by its D-efficiency, where a value of 100 indicates a perfectly balanced and orthogonal design (Kuhfeld et al., 1994). We were able to obtain a D-efficiency of 96.94. 
+> 10 The goodness of such a design can be quantified by its D-efficiency, where a value of 100 indicates a perfectly balanced and orthogonal design (Kuhfeld et al., 1994). We were able to obtain a D-efficiency of 96.94. 
 
 1 = second wave). As we rely on intra-individual variation for the estimation, this time effect is not correlated with unobserved heterogeneity and therefore less prone to omitted variable bias. Furthermore, since the set of immigrant profiles was identical in both waves, we can estimate how the effects of the immigrant characteristics changed after the events by accounting for an interaction between the profile characteristics and t. 
 
@@ -1813,7 +1769,7 @@ Based on the weighted multivariate distribution of age, gender, and education in
 
 We estimated three-level mixed models with the ratings at level 1, nested in the survey wave, nested in respondents. This structure accounts for the statistical dependencies of the multiple ratings by each respondent (via Level 3) and for the additional dependency of the respondents' ratings within one survey wave (via Level 2). We treat the seven-point Likert scale as quasi-metric and therefore estimate linear random effects models.<sup>11</sup> 
 
-> 11We used the mixed command in Stata 14.2 to estimate the models. 
+> 11 We used the mixed command in Stata 14.2 to estimate the models. 
 
 ## 4.6 Results 
 
@@ -1823,7 +1779,7 @@ Model M1 adds the immigrant characteristics and the wave dummy. Because both are
 
 Kenya or Lebanon are less accepted than immigrants from France, immigrants with high qualifications and good language skills are more accepted than immigrants with low ones, and Muslim immigrants are less accepted than non-religious or Christians (for a more detailed discussion of similar results, see Czymara and Schmidt-Catran, 2016). 
 
-Model M2 adds interaction effects between t and all immigrant characteristics, plotted in Figure 4.3. These interactions test how the effects of immigrant profile characteristics have changed between both waves. They can thus be understood as a test for the universality of the t effect estimated in M1 (mind that the main effect of t in M2 is now conditional for a female, non-religious migrant from France coming for a better life with low qualification and low language skills). An LR-test comparing Models M1 and M2 indicates that, overall, the effects of immigrant characteristics have indeed changed between waves ( _χ_<sup>2</sup> = 19.09, P < 0.05). 
+Model M2 adds interaction effects between t and all immigrant characteristics, plotted in Figure 4.3. These interactions test how the effects of immigrant profile characteristics have changed between both waves. They can thus be understood as a test for the universality of the t effect estimated in M1 (mind that the main effect of t in M2 is now conditional for a female, non-religious migrant from France coming for a better life with low qualification and low language skills). An LR-test comparing Models M1 and M2 indicates that, overall, the effects of immigrant characteristics have indeed changed between waves (_χ_<sup>2</sup> = 19.09, P < 0.05). 
 
 However, looking at the single coefficients of the interactions in M2, we see that only the changes in the effects of country of origin and reason for immigration are statistically significant at the 5 per cent level. The most outstanding effect relates to immigrants fleeing political prosecution who were strongly favoured over those who come for a better living in Wave 1 already (1.542, P<0.001). They are favoured even more in Wave 2 (effect at t = 2: 1.705, P < 0.001). This indicates that humanitarian needs can, at least in this hypothetical situation, by far outperform potential threats, clearly favouring H3a over H3b. 
 
@@ -1867,8 +1823,6 @@ Figure 4.6: Marginal effect of an immigrant's reason for migration, conditional 
 
 Note: point estimates and 95 percent confidence intervals, based on model M4 (Table 4.4 in the Appendix). 
 
-4.7 Summary and discussion 
-
 ## 4.7 Summary and discussion 
 
 Our results indicate that the public acceptance of immigrants in Germany decreased significantly between April 2015 and January 2016. This change can be attributed to several events: the strong increase of refugees, several fatal attacks of Islamist terrorism, and the assaults of NYE 2015/2016 happening shortly before our second survey wave. This decrease, however, does not universally relate to all immigrants in the same way. It was about twice as large for immigrants from the Middle East and Africa compared with those from France. Both areas had been specifically emphasised in the German media after NYE 2015/2016, although neither of the two countries we included in our experiment (Kenya and Lebanon) were particularly in the centre of the current European immigration debate. In fact, avoiding such confounding was the reason why we opted for these countries in the first place. Thus, effects may differ for immigrants from, for example, Syria or Iraq. 
@@ -1876,8 +1830,6 @@ Our results indicate that the public acceptance of immigrants in Germany decreas
 But the most striking finding in our eyes is that immigrants who ee from persecution were not only by far accepted the most from the beginning but that their initial lead even further increased over time. Given the strong increase in the number of asylum applications between both waves (cf. Figure 4.1), this clearly refutes explanations of exclusionary attitudes by rising out-group sizes. Be aware, however, that the effect is relative to the reference group: immigrants who come for a better living but without a prospect of a job. This also allows for the interpretation that these immigrants have become less accepted relative to refugees. Moreover, external validity may be problematic in case respondents think of actual asylum applicants not only as those 'fleeing persecution' but also as people who come 'for a better life' under the legal status of asylum seekers. We did not label either of the groups explicitly as 'refugees' or 'asylum seekers' to avoid being too suggestive. 
 
 In contrast to our expectations, the change in the acceptance of Muslims migrants between both waves was weak and statistically insignificant, though the baseline of the initial acceptance of Muslims was already low. The media coverage in the first days after NYE focused mainly on reports from witnesses, who mostly described the offenders as originating from Arab or (North-)African countries (cf. Figure 4.1). Religion was less a manifest characteristic in this context. While not overinterpreting our finding, one could derive that this reporting did not set Islam very high on the public agenda directly after NYE. Looking at men's and women's preferences separately, we observed that women tended to evaluate immigrants more based on gender than men, while men tended to discriminate more by country of origin. An obvious explanation for the finding that women's initial preference for male immigrants mostly vanished in the second wave is that women are primarily affected by sexual assaults. They may thus see male immigrants after NYE not only as a threat to the collective, and somewhat more abstract, security but also as threatening their concrete individual safety. It is far less clear why male respondents rejected immigrants from the Middle East and Africa even more in the second wave, while this pattern was far less observable for women. Since we are not able to perfectly disentangle individual and collective safety threats and symbolic threats with our design, a clearer distinction between these three sources of threat might be helpful to explain this finding in future research. Another weakness of our design is that it does not allow the estimation of interaction effects between immigrant characteristics. In fact, we assume that such interaction effects are negligible for the estimation of their main effects. This is a drawback of our within variation design, where all respondents rated the same set of immigrants in both waves. However, it would be interesting to investigate whether, for example, refugees were rated less positively in the second wave if they were Muslim, also because such interactions may partly be confounded with main effects (cf. 
-
-4.7 Summary and discussion 
 
 Dülmer, 2007: 386). Keep in mind though that our main interest in this study was not in the main effects but in the changes of effects over time. Finally, we assume that the effect of salient events gets (partly) reactivated with each new 'similar' event happening soon after. It may also be possible, however, that the effects wear off with each new event, as the public 'gets more used' to such tragic events. 
 
@@ -1889,41 +1841,39 @@ Table 4.2: Descriptive statistics of all variables
 
 |Variable|N|Mean|Standard deviation|Min.|Max.|
 |---|---|---|---|---|---|
-|Immigrant profile charact|eristics|||||
+|Immigrant profile characteristics||||||
 |Gender (male: 1; female: 0)|18,032|0.50|0.50|0|1|
-|Country of origin (ref.: Franc|e)|||||
+|Country of origin (ref.: Franc e)||||||
 |Lebanon|18,032|0.29|0.45|0|1|
 |Kenya|18,032|0.43|0.49|0|1|
-|Reason for immigration (ref.:|better li|fe)||||
+|Reason for immigration (ref.: better li fe)||||||
 |pol. persecution|18,032|0.29|0.45|0|1|
 |job|18,032|0.43|0.49|0|1|
 |Qualification (high: 1)|18,032|0.50|0.50|0|1|
 |Lang. skills (high: 1)|18,032|0.50|0.50|0|1|
-|Religious denomination (ref.:|none)|||||
+|Religious denomination (ref.: none)||||||
 |Christian|18,032|0.29|0.45|0|1|
 |Muslim|18,032|0.43|0.49|0|1|
 |Respondent characteristic|s at t =|0||||
 |Gender (male: 1; female: 0)|644|0.49|0.50|0|1|
-|Employment status (ref.: not|in labou|r force)||||
+|Employment status (ref.: not in labour force)||||||
 |full-time employed|644|0.43|0.50|0|1|
 |part-time employed|644|0.23|0.42|0|1|
 |unemployed|644|0.11|0.32|0|1|
 |Education (ref.: low)||||||
 |medium|644|0.51|0.50|0|1|
 |high|644|0.43|0.50|0|1|
-|Religious denomination (ref.:|none)|||||
+|Religious denomination (ref.: none)||||||
 |Christian|644|0.51|0.50|0|1|
 |other|644|0.05|0.21|0|1|
 |Age|644|45.95|15.22|17|80|
-|Region (East : 1, West: 0)|(East|0.25|0.43|0|1|
+|Region (East: 1, West: 0)|(East 0.25 0.43 0 1|||||
 |Migrant friends (ref.: none)||||||
 |many|644|0.08|0.28|0|1|
 |some|644|0.31|0.46|0|1|
 |few|644|0.32|0.47|0|1|
 
 Note: Immigrant profile-level statistics are based on 28 observations per respondent (2 waves _×_ 14 immigrant profiles), while respondent-level statistics are based on the 644 single respondents. 
-
-4.8 Appendix 
 
 Table 4.3: Comparison of our sample's socio-demographic composition with population 
 
@@ -1938,7 +1888,7 @@ Table 4.3: Comparison of our sample's socio-demographic composition with populat
 |30 – 44 years (per cent)|21.67|23.60|
 |45 – 59 years (per cent)|27.32|35.71|
 |60 – 74 years (per cent)|20.28|18.94|
-|75 and older (per cent|12.89|1.86|
+|75 and older (per cent 12.89 1.86|||
 |Mean (st. dev.)|50.21 (19.09)|45.95 (15.22)|
 |Education|||
 |low (per cent)|16.03|30.75|
@@ -1960,7 +1910,7 @@ Table 4.4: Full regression models
 |Lebanon|-0.300***<br>(-10.67)|-0.230***<br>(-5.79)|-0.230***<br>(-5.79)|-0.0811<br>(-1.46)|
 |Kenya|-0.336***|-0.263***|-0.263***|-0.124*|
 ||(-13.28)|(-7.35)|(-7.35)|(-2.49)|
-|Reason for immigration (ref.: better|life)||||
+|Reason for immigration (ref.: better life)|||||
 |pol. persecution|1.624***|1.542***|1.542***|1.537***|
 ||(57.80)|(38.85)|(38.85)|(27.74)|
 |job|1.062***|1.050***|1.050***|1.167***|
@@ -1979,7 +1929,7 @@ Table 4.4: Full regression models
 |||(-2.48)|(-2.48)|(-0.42)|
 |Kenya||-0.146**|-0.146**|-0.0298|
 |||(-2.89)|(-2.89)|(-0.42)|
-|Reason for immigration (ref.: better|life)||||
+|Reason for immigration (ref.: better life)|||||
 |pol. persecution||0.162**|0.162**|0.180*|
 |||(2.89)|(2.89)|(2.30)|
 |job||0.0234|0.0234|0.0312|
@@ -1987,9 +1937,7 @@ Table 4.4: Full regression models
 |High qualification (ref.: low)||0.0589|0.0589|0.0657|
 |||(1.51)|(1.51)|(1.20)|
 
-4.8 Appendix 
-
-|Table 4.4 (cont|inued)|||
+|Table 4.4 (continued)||||
 |---|---|---|---|
 |High lang. skills (ref.: low)|-0.0425|-0.0425|-0.0308|
 ||(-1.09)|(-1.09)|(-0.56)|
@@ -2020,7 +1968,7 @@ Table 4.4: Full regression models
 |||(-0.04)|(-0.03)|
 |Age||-0.0108**|-0.0108**|
 |||(-2.87)|(-2.87)|
-|Region (East : 1, West: 0)||-0.106|-0.107|
+|Region (East: 1, West: 0)||-0.106|-0.107|
 |||(-0.83)|(-0.84)|
 |Migrant friends (ref.: none)||||
 |many||0.642***|0.634***|
@@ -2029,7 +1977,7 @@ Table 4.4: Full regression models
 |||(4.27)|(4.25)|
 |few||0.167|0.164|
 |||(1.90)|(1.87)|
-|Immigrant profile characteristics _×_ male r|espondent|||
+|Immigrant profile characteristics _×_ male respondent||||
 |Male (ref.: female)|||-0.0778|
 ||||(-1.41)|
 
@@ -2185,19 +2133,13 @@ So, on the one hand, general salience affects general concerns (cf. chapter 2). 
 
 Deeper analyses reveal that, throughout all studies presented in this dissertation, discourse and salience effects are significantly stronger for certain individuals than for others. Among those whose attitudes are especially affected by the discursive context are individuals with conservative ideology, lower education, or few daily experiences with foreigners. Perhaps problematically, these individuals are more likely to be among the readers of 'alternative' internet news outlets, which more often put forward opinions with a more radical slant and rumours. Such free online news are steadily gaining ground as alternatives to the 'classical', proofread media, whose readership is declining. It is an open question how these developments affect the dissemination of political information and news. However, it is not unlikely that independent online outlets report more sensationalistically as there is far less reviewing and it is easier to reach target groups which demand more radical opinions. Consequently, topics related to immigration and integration may become increasingly difficult to debate in a rational, facts-based manner which, in turn, is likely to lead to a further divide of Western societies. 
 
-5 Concluding remarks 
-
 But the divergence of societies is not the only problematic consequence of an increasingly hostile immigration discourse. It also re-defines the semantic space in which future discussions take place. This, in turn, can influence on policy evaluations and political practice (Flores, 2017). In this way, the discursive context is more than a soft characteristic. It has real and profound consequences for the individuals at whom certain policies are targeted and can result, for example, in criminalisation or deportation. Tighter borders and stricter asylum policies are among the key demands put forward in anti-immigration discourses. From a strictly economic point of view, such policies seem irrational as evidence suggests that, on the long run, the inflow of asylum seekers is likely to pay off for Western countries (D'Albis et al., 2018, also see Marbach et al., 2018). Moreover, since empirical evidence suggests that total immigration actually decreases the risk of terrorist attacks (Bove and Böhmelt, 2016), general restrictions is also unlikely to have the desired impact regarding public safety. However, one must also note that, globally, things look different regarding immigration from terrorist-prone countries of origin (ibid.). Avoiding border control is hence also no panacea. 
 
 ## 5.2 Shoot the messenger? Chances and limitations 
 
 ## of tackling the misperceptions causing ethnic prejudice 
 
-Freedom of the press and of speech are fundamental parts of democracy. Moreover, ignoring certain developments and events would not be a solution to the underlying social problems. However, there are aspects in the way the media, public speakers and political elites portray reality that can be regarded problematic. First, there is 
-
-5.2 Shoot the messenger? 
-
-a clear preference for novelty over regularity (Patterson, 2008). As indicated by the term itself, news concentrate on fresh stories, breaking developments and events. The problem is that many social issues are rather static and slow. Put differently, “[m]ost of society's problems look the same today as they did yesterday – a monotonous sameness that reduces their news value.” (Patterson, 2008: 37) For example, immigrants may take many years, sometimes generations, to integrate fully into the host society. This means that social inequality may persist over decades. Selectively focussing on 'newsworthy' developments is thus likely to underestimate the importance of chronic conditions. This, in turn, can result in a severely distorted picture of reality. Moreover, the special focus on certain key events like New Year's Eve 2015/16 further increases such disparities between 'social reality' and 'news reality.' This is because such key events are rather anecdotes than systematic observations (Patterson, 2008). Even more problematically is that most abrupt events are of negative nature, such as terror attacks, whereas positive aspects often unfold over longer periods of time, such as successful integration. In the logic of the media market, positive matters are thus less newsworthy compared to negative ones (also see Soroka, 2014). With the focus of mass media reporting on salient (and negative) events, it does no longer apply that what is perceived more often also actually happens more often. 
+Freedom of the press and of speech are fundamental parts of democracy. Moreover, ignoring certain developments and events would not be a solution to the underlying social problems. However, there are aspects in the way the media, public speakers and political elites portray reality that can be regarded problematic. First, there is a clear preference for novelty over regularity (Patterson, 2008). As indicated by the term itself, news concentrate on fresh stories, breaking developments and events. The problem is that many social issues are rather static and slow. Put differently, “[m]ost of society's problems look the same today as they did yesterday – a monotonous sameness that reduces their news value.” (Patterson, 2008: 37) For example, immigrants may take many years, sometimes generations, to integrate fully into the host society. This means that social inequality may persist over decades. Selectively focussing on 'newsworthy' developments is thus likely to underestimate the importance of chronic conditions. This, in turn, can result in a severely distorted picture of reality. Moreover, the special focus on certain key events like New Year's Eve 2015/16 further increases such disparities between 'social reality' and 'news reality.' This is because such key events are rather anecdotes than systematic observations (Patterson, 2008). Even more problematically is that most abrupt events are of negative nature, such as terror attacks, whereas positive aspects often unfold over longer periods of time, such as successful integration. In the logic of the media market, positive matters are thus less newsworthy compared to negative ones (also see Soroka, 2014). With the focus of mass media reporting on salient (and negative) events, it does no longer apply that what is perceived more often also actually happens more often. 
 
 This leads to a second important point: The demand side the media's negativity bias (cf. Trussler and Soroka, 2014; Hrbková et al., 2017). Not only are negative events considered as more newsworthy, but negative news also often sell better and receive more public attention (cf., e. g., Soroka and McAdams, 2015; Soroka, 2014; Lengauer et al., 2012). There is strong evidence coming from cognition psychology that humans in general react more to negative than to positive information (Tversky and Kahneman, 1973), which also holds true regarding negative political news (Soroka, 2006; Ito et al., 1998). This 'bad news are good news' logic can lead to general pessimism and fatalism with unintended negative consequences. For example, critical reporting on political elites is certainly an important aspect of a well-functioning democracy. However, focussing on negative aspects only can lead to the erosion of trust in political institutions in the general public. This, in turn, is a fruitful ground for 'anti-establishment' populists with easy answers to complex questions, as many of the recent elections in Western countries, most prominently in the US, have shown.<sup>1</sup>
 
@@ -2207,9 +2149,7 @@ Political elites also have a responsibility since they have the power to create 
 
 But even if news did reflect social reality perfectly, there is reason to assume that individual misperceptions would persist, at least to a certain extent. This is because such misperceptions in many cases are more than random ignorance, as indicated, 
 
-> 1Similarly, there is evidence that viewers of political comedy in the US exhibit higher levels of political cynicism while simultaneously reporting higher self-rated levels of political sophistication, also known as The Daily Show Effect (Baumgartner and Morris, 2006). 
-
-5.2 Shoot the messenger? 
+> 1 Similarly, there is evidence that viewers of political comedy in the US exhibit higher levels of political cynicism while simultaneously reporting higher self-rated levels of political sophistication, also known as The Daily Show Effect (Baumgartner and Morris, 2006). 
 
 for example, by the fact that they correlate with the perception of immigration as culturally threatening (Herda, 2015). 
 
@@ -2217,15 +2157,11 @@ Herda (2010) distinguishes two different reasons for such misperceptions which b
 
 The stability of individual prejudice is corroborated by scholars who suggest that changes in the discursive social climate after key events are less caused by attitudinal changes of the public's majority at large but rather by the changed behaviour of certain individuals. That is, those with a priori hostile attitudes towards immigrants become more active and thereby shift public discourse on the macro-level in their direction (Flores, 2017). While the evidence presented in the present dissertation suggests that attitudes can become more negative due to prevailing discourses, it does not deny stable forms of prejudice and it certainly does not reject the possibility that, additionally, individuals with more initial resentment become more active in public discussions after dramatic events related to immigration. Reaching these individuals could become a very difficult task. 
 
-5 Concluding remarks 
-
 ## 5.3 Suggestions for future research 
 
 In the present dissertation, I analysed discourses as contextual sources of hostile attitudes towards immigrants in a quantitative manner. But measuring discourses is neither trivial nor easy. First and foremost, this is because of the latent character of the concept of discourse. Moreover, there is also no consensus or clear definition of what should be included in a discourse measure and what should not (cf. the discussion in section 2.8). 
 
-To account for the heterogeneous nature of the discourse concept, as well as for the variety of potential sources and messengers, I employed different operationalisations throughout the studies presented in this dissertation. However, none of these is perfect. In fact, the main explanatory variable in chapter 2 is not a measure of discourse but of salience, using a count variable of the number of articles each day which address immigration related issues. Our goal with this study was to provide a general effect of media salience, averaged over a large set of discourses, precisely to be independent of idiosyncratic debates. This operationalisation is well suited for our propose. Other more differentiated approaches, however, would be highly interesting, too. The discourse variables employed in chapter 3 are quantifications of party manifestos in various European countries. These quantifications are based on manual coding conducted by a large number of people which is not only highly cost and labour intensive but might potentially be prone to subjective decisions of individual coders (although the Manifesto Research on Political Representation project puts much effort into maximising the quality of data, Klingemann et al., 2006). Clearly, such a procedure is not feasible for single researchers or small research groups. Moreover, the data are by design restricted to times of elections. In chapter 4 the quantitative and qualitative indicators of discourse actually do not enter the final model due to the fact 
-
-5.3 Suggestions for future research that, in this research design, there is no one who is not receiving the treatment (who is not exposed to the national discourses of the event). Still, I am convinced that all three studies have socially and politically relevant findings and also fill important gaps in the existing body of literature.
+To account for the heterogeneous nature of the discourse concept, as well as for the variety of potential sources and messengers, I employed different operationalisations throughout the studies presented in this dissertation. However, none of these is perfect. In fact, the main explanatory variable in chapter 2 is not a measure of discourse but of salience, using a count variable of the number of articles each day which address immigration related issues. Our goal with this study was to provide a general effect of media salience, averaged over a large set of discourses, precisely to be independent of idiosyncratic debates. This operationalisation is well suited for our propose. Other more differentiated approaches, however, would be highly interesting, too. The discourse variables employed in chapter 3 are quantifications of party manifestos in various European countries. These quantifications are based on manual coding conducted by a large number of people which is not only highly cost and labour intensive but might potentially be prone to subjective decisions of individual coders (although the Manifesto Research on Political Representation project puts much effort into maximising the quality of data, Klingemann et al., 2006). Clearly, such a procedure is not feasible for single researchers or small research groups. Moreover, the data are by design restricted to times of elections. In chapter 4 the quantitative and qualitative indicators of discourse actually do not enter the final model due to the fact that, in this research design, there is no one who is not receiving the treatment (who is not exposed to the national discourses of the event). Still, I am convinced that all three studies have socially and politically relevant findings and also fill important gaps in the existing body of literature. 
 
 But of course, these approaches could be improved further. As the amount of digitally available media data has increased sharply in recent years, machine-based methods could ideally complement my approaches (for overviews of such methods see, for example, Boumans and Trilling, 2016; Grimmer and Stewart, 2013). McLaren et al. (2018) and Flores (2017) are examples of different steps towards this direction. Developments and achievements in communication sciences, and the rapidly growing elds of computational social sciences and digital humanities are perfectly suited to extending the methodology of established quantitative social science research. The canonical paradigms that the past decades of survey research have established are likely to gain important additional facets by the application of the rapidly advancing methodology which large-scale quantitative content analysis has to offer. 
 
@@ -2245,8 +2181,6 @@ But of course, these approaches could be improved further. As the amount of digi
 
 - Bauder, H. (2008). Media Discourse and the New German Immigration Law. Journal of Ethnic and Migration Studies, 34(1):95–112. 
 
-Bibliography 
-
 - Baumgartner, J. and Morris, J. S. (2006). The Daily Show Effect. American Politics Research, 34(3):341–367. 
 
 - Bechtel, M. M., Hainmueller, J., Hangartner, D., and Helbling, M. (2015). Reality Bites: The Limits of Framing Effects for Salient and Contested Policy Issues. Political Science Research and Methods, 3(3):683–695. 
@@ -2265,13 +2199,11 @@ Bibliography
 
 - Boehnke, K., Kindervater, A., Baier, D., and Rippl, S. (2007). Social Change As a Source of Macrosocial Stress: Does It Enhance Nationalistic Attitudes? European Societies, 9(1):65–90. 
 
-Bibliography 
-
 - Bohman, A. (2011). Articulated antipathies: Political influence on anti-immigrant attitudes. International Journal of Comparative Sociology, 52(6):457–477. 
 
 - Bohman, A. and Hjerm, M. (2016). In the wake of radical right electoral success: A cross-country comparative study of anti-immigration attitudes over time. Journal of Ethnic and Migration Studies, 42(11):1729–1747. 
 
-- Boomgaarden, H. G. and Vliegenthart, R. (2007). Explaining the rise of antiimmigrant parties: The role of news media content. Electoral Studies, 26(2):404– 417. 
+- Boomgaarden, H. G. and Vliegenthart, R. (2007). Explaining the rise of anti-immigrant parties: The role of news media content. Electoral Studies, 26(2):404– 417. 
 
 - Boomgaarden, H. G. and Vliegenthart, R. (2009). How news content influences antiimmigration attitudes: Germany, 1993-2005. European Journal of Political Research, 48(4):516–542. 
 
@@ -2282,8 +2214,6 @@ Bibliography
 - Bove, V. and Böhmelt, T. (2016). Does Immigration Induce Terrorism? The Journal of Politics, 78(2):572–588. 
 
 - Breen, R., Karlson, K. B., and Holm, A. (2018). Interpreting and Understanding Logits, Probits, and Other Non-Linear Probability Models. Annual Review of Sociology, 44(1):annurev–soc–073117–041429. 
-
-Bibliography 
 
 - Careja, R. (2015). Party Discourse and Prejudiced Attitudes Toward Migrants in Western Europe at the Beginning of 2000s. International Migration Review, 50(3):599–627. 
 
@@ -2301,8 +2231,6 @@ Bibliography
 
 - Czymara, C. S. and Schmidt-Catran, A. W. (2017). Refugees Unwelcome? Changes in the Public Acceptance of Immigrants and Refugees in Germany in the Course of Europe's `Immigration Crisis'. European Sociological Review, 33(6):735–751. 
 
-Bibliography 
-
 - Czymara, C. S. and Schmidt-Catran, A. W. (2018). Konfundierungen in Vignettenanalysen mit einzelnen d-effizienten Vignettenstichproben. Kölner Zeitschrift für Soziologie und Sozialpsychologie, 70(1):93–103. 
 
 - D'Albis, H., Boubtane, E., and Coulibaly, D. (2018). Macroeconomic evidence suggests that asylum seekers are not a “burden” for Western European countries. Science Advances, 4(6):3–8. 
@@ -2319,8 +2247,6 @@ Bibliography
 
 - Deutsche Welle (2018). Migration 'mother of all political problems,' says German Interior Minister Horst Seehofer, https://www.dw.com/en/migration-mother-ofall-political-problems-says-german-interior-minister-horst-seehofer/a-45378092, accessed: 2018-09-06. 
 
-Bibliography 
-
 - Diehl, C., Koenig, M., and Ruckdeschel, K. (2009). Religiosity and gender equality: Comparing natives and Muslim migrants in Germany. Ethnic and Racial Studies, 32(2):278–301. 
 
 - Dülmer, H. (2007). Experimental Plans in Factorial Surveys Random or Quota Design? Sociological Methods & Research, 35(3):382–409. 
@@ -2329,7 +2255,7 @@ Bibliography
 
 - DuMouchel, W. H. and Duncan, G. J. (1983). Using sample survey weights in multiple regression analyses of stratified samples. Journal of the American Statistical Association, 78:535-543. 
 
-- Esposito, L. and Murphy, J. W. (1999). Desensitizing Herbert Blumer ' s Work on Race Relations : Recent Applications of His Group Position Theory to the Study of Contemporary Race Prejudice. The Sociological Quarterly, 40(3):397–410. 
+- Esposito, L. and Murphy, J. W. (1999). Desensitizing Herbert Blumer ' s Work on Race Relations: Recent Applications of His Group Position Theory to the Study of Contemporary Race Prejudice. The Sociological Quarterly, 40(3):397–410. 
 
 - Esses, V. M., Medianu, S., and Lawson, A. S. (2013). Uncertainty, Threat, and the Role of the Media in Promoting the Dehumanization of Immigrants and Refugees. Journal of Social Issues, 69(3):518–536. 
 
@@ -2338,8 +2264,6 @@ Bibliography
 - Finseraas, H., Jakobsson, N., and Kotsadam, A. (2011). Did the Murder of Theo van Gogh Change Europeans' Immigration Policy Preferences? Kyklos, 64(3):396–409. 
 
 - Finseraas, H. and Listhaug, O. (2013). It can happen here: The impact of the Mumbai terror attacks on public opinion in Western Europe. Public Choice, 156(1-2):213– 228. 
-
-Bibliography 
 
 - Flores, R. D. (2017). Do Anti-Immigrant Laws Shape Public Sentiment? A Study of Arizona's SB 1070 Using Twitter Data. American Journal of Sociology, 123(2):333– 384. 
 
@@ -2357,9 +2281,7 @@ Bibliography
 
 - Hainmueller, J. and Hopkins, D. J. (2015). The Hidden American Immigration Consensus: A Conjoint Analysis of Attitudes toward Immigrants. American Journal of Political Science, 59(3):529–548. 
 
-- Harmatz, M. G., Well, A. D., Overtree, C. E., Kawamura, K. Y., Rosal, M., and Ock- 
-
-Bibliography ene, I. S. (2000). Seasonal variation of depression and other moods: A longitudinal approach. Journal of Biological Rhythms, 15(4):344–350.
+- Harmatz, M. G., Well, A. D., Overtree, C. E., Kawamura, K. Y., Rosal, M., and Ockene, I. S. (2000). Seasonal variation of depression and other moods: A longitudinal approach. Journal of Biological Rhythms, 15(4):344–350. 
 
 - Harteveld, E., Kokkonen, A., and Dahlberg, S. (2017). Adapting to party lines: the effect of party affiliation on attitudes to immigration. West European Politics, 40(6):1177–1197. 
 
@@ -2377,11 +2299,9 @@ Bibliography ene, I. S. (2000). Seasonal variation of depression and other moods
 
 - Hjerm, M. (2007). Do Numbers Really Count? Group Threat Theory Revisited. Journal of Ethnic and Migration Studies, 33(8):1253–1275. 
 
-Bibliography 
-
 - Hopkins, D. J. (2010). Politicized Places: Explaining Where and When Immigrants Provoke Local Opposition. American Political Science Review, 104(1):40–60. 
 
-- Hrbková, L., Zagrapan, J., and Chytilek, R. (2017). The Demand Side of Negativity and Privatization in News: Experimental Study of News Consumer Habits. In Hošková-Mayerová, Š., Maturo, F., and Kacprzyk, J., editors, MathematicalStatistical Models and Qualitative Theories for Economic and Social Sciences, pages 55–69. Springer, Cham. 
+- Hrbková, L., Zagrapan, J., and Chytilek, R. (2017). The Demand Side of Negativity and Privatization in News: Experimental Study of News Consumer Habits. In Hošková-Mayerová, Š., Maturo, F., and Kacprzyk, J., editors, Mathematical-Statistical Models and Qualitative Theories for Economic and Social Sciences, pages 55–69. Springer, Cham. 
 
 - Ito, T. A., Larsen, J. T., Kyle, Smith, N., and Cacioppo, J. T. (1998). Negative information weighs more heavily on the brain: the negativity bias in evaluative categorizations. Journal of personality and social psychology, 75(4):887–900. 
 
@@ -2394,8 +2314,6 @@ Bibliography
 - Jungkunz, S., Helbling, M., and Schwemmer, C. (2018). Xenophobia before and after the Paris 2015 attacks: Evidence from a natural experiment. Ethnicities. 
 
 - King, G., Schneer, B., and White, A. (2017). How the news media activate public expression and influence national agendas. Science, 358(6364):776–780. 
-
-Bibliography 
 
 - Klingemann, H.-D., Volkens, A., Bara, J., Budge, I., and McDonald, M. D. (2006). Mapping Policy Preferences II: Estimates for Parties, Electors and Governments in Central and Eastern Europe, European Union and OECD 1990-2003. Oxford University Press, New York. 
 
@@ -2413,8 +2331,6 @@ Bibliography
 
 - Lancee, B. and Pardos-Prado, S. (2013). Group Conflict Theory in a Longitudinal Perspective: Analyzing the Dynamic Side of Ethnic Competition. International Migration Review, 47(1):106–131. 
 
-Bibliography 
-
 - Lancee, B. and Schaeffer, M. (2015). Moving to Diversity. Residential Mobility, Changes in Ethnic Diversity, and Concerns about Immigration. In Koopmans, R., Schaeffer, M., and Lancee, B., editors, Social Cohesion and Immigration in Europe and North America: Mechanisms, Conditions, and Causality, pages 38–55. Routledge, London. 
 
 - Lawlor, A. (2015). Local and National Accounts of Immigration Framing in a CrossNational Perspective. Journal of Ethnic and Migration Studies, 41(6):918–941. 
@@ -2431,8 +2347,6 @@ Bibliography
 
 - Marbach, M., Hainmueller, J., and Hangartner, D. (2018). The Long-Term Impact of Employment Bans on the Economic Integration of Refugees. Science Advances, (September):1–7. 
 
-Bibliography 
-
 - Marks, G., Hooghe, L., Steenbergen, M. R., and Bakker, R. (2007). Crossvalidating data on party positioning on European integration. Electoral Studies, 26(1):23–38. 
 
 - McCombs, M. E. and Ghanem, S. I. (2001). The convergence of agenda setting and framing. In Reese, S. D., Gandy Jr., O. H., and Grant, A. E., editors, Framing public life: Perspectives on media and our understanding of the social world, chapter 2, pages 67–81. Lawrence Erlbaum Associates, Mahwah, NJ. 
@@ -2448,8 +2362,6 @@ Bibliography
 - Meeusen, C. and Jacobs, L. (2017). Television News Content of Minority Groups as an Intergroup Context Indicator of Differences Between Target-Specific Prejudices. Mass Communication and Society, 20(2):213–240. 
 
 - Meisner, M. and Wischmeyer, N. (2016). Rechtsextreme nutzen Köln für rassistische Hetze, http://www.tagesspiegel.de/politik/nach-der-silvesternacht-rechtsextremenutzen-koeln-fuer-rassistische-hetze/12790838.html, accessed: 2016-11-02. 
-
-Bibliography 
 
 - Meuleman, B., Abts, K., Slootmaeckers, K., and Meeusen, C. (2018). Differentiated Threat and the Genesis of Prejudice: Group-Specific Antecedents of Homonegativity, Islamophobia, Anti-Semitism, and Anti-Immigrant Attitudes. Social Problems. 
 
@@ -2469,8 +2381,6 @@ Bibliography
 
 - Pardos-Prado, S., Lancee, B., and Sagarzazu, I. (2014). Immigration and Electoral Change in Mainstream Political Space. Political Behavior, 36(4):847–875. 
 
-Bibliography 
-
 - Patterson, T. E. (2008). The News as a Reflection of Public Opinion. In Traugott, M. W. and Donsbach, W., editors, The SAGE Handbook of Public Opinion Research, pages 34–40. SAGE Publications Ltd., London. 
 
 - Pettigrew, T. F. and Tropp, L. R. (2006). A meta-analytic test of intergroup contact theory. Journal of Personality and Social Psychology, 90(5):751–783. 
@@ -2489,8 +2399,6 @@ Bibliography
 
 - Sarrasin, O., Green, E. G. T., Fasel, N., and Davidov, E. (2015). Does survey respondents' immigrant background affect the measurement and prediction of immigration attitudes? An illustration in two steps. International Journal of Public Opinion Research, 27(2):264–276. 
 
-Bibliography 
-
 - Schemer, C. (2012). The Influence of News Media on Stereotypic Attitudes Toward Immigrants in a Political Campaign. Journal of Communication, 62(5):739–757. 
 
 - Schiappa, E., Gregg, P. B., and Hewes, D. E. (2005). The parasocial contact hypothesis. Communication Monographs, 72(1):92–115. 
@@ -2503,13 +2411,11 @@ Bibliography
 
 - Schneider, S. L. (2008). Anti-immigrant attitudes in Europe: Outgroup size and perceived ethnic threat. European Sociological Review, 24(1):53–67. 
 
-- Semyonov, M., Raijman, R., and Gorodzeisky, A. (2006). The Rise of Antiforeigner Sentiment in European Societies, 1988-2000. American Sociological Review, 71(3):1988–2000. 
+- Semyonov, M., Raijman, R., and Gorodzeisky, A. (2006). The Rise of Anti-foreigner Sentiment in European Societies, 1988-2000. American Sociological Review, 71(3):1988–2000. 
 
 - Semyonov, M., Raijman, R., and Gorodzeisky, A. (2008). Foreigners' Impact on European Societies: Public Views and Perceptions in a Cross-National Comparative Perspective. International Journal of Comparative Sociology, 49(1):5–29. 
 
-- Semyonov, M., Raijman, R., Tov, A. Y., and Schmidt, P. (2004). Population size, 
-
-Bibliography perceived threat, and exclusion: A multiple-indicators analysis of attitudes toward foreigners in Germany. Social Science Research, 33(4):681–701.
+- Semyonov, M., Raijman, R., Tov, A. Y., and Schmidt, P. (2004). Population size, perceived threat, and exclusion: A multiple-indicators analysis of attitudes toward foreigners in Germany. Social Science Research, 33(4):681–701. 
 
 - Sides, J. and Citrin, J. (2007). European Opinion About Immigration: The Role of Identities, Interests and Information. British Journal of Political Science, 37(3):477–502. 
 
@@ -2527,8 +2433,6 @@ Bibliography perceived threat, and exclusion: A multiple-indicators analysis of 
 
 - Spiegel Online (2016). De Maizière nennt Kölner Silvesternacht “Wendepunkt”, http://www.spiegel.de/panorama/gesellschaft/thomas-de-maiziere-nennt-koelnersilvesternacht-wendepunkt-a-1118162.html, accessed: 2016-11-02. 
 
-Bibliography 
-
 - ter Wal, J., D'Haenens, L., and Koeman, J. (2005). (Re)presentation of ethnicity in EU and Dutch domestic news: a quantitative analysis. Media, Culture & Society, 27(6):937–950. 
 
 - Trussler, M. and Soroka, S. N. (2014). Consumer Demand for Cynical and Negative News Frames. International Journal of Press/Politics, 19(3):360–379. 
@@ -2545,8 +2449,6 @@ Bibliography
 
 - Vergeer, M., Lubbers, M., and Scheepers, P. (2000). Exposure to Newspapers and Attitudes toward Ethnic Minorities: A Longitudinal Analysis. Howard Journal of Communications, 11(2):127–143. 
 
-Bibliography 
-
 - Voci, a. and Hewstone, M. (2003). Intergroup Contact and Prejudice Toward Immigrants in Italy: The Mediational Role of Anxiety and the Moderational Role of Group Salience. Group Processes & Intergroup Relations, 6(1):37–54. 
 
 - Vorländer, H., Herold, M., and Schäller, S. (2015). PEGIDA: Entwicklung, Zusammensetzung und Deutung einer Empörungsbewegung. Springer-Verlag, Berlin, Heidelberg. 
@@ -2562,8 +2464,6 @@ Bibliography
 - Weiland, S. (2016). Wie die AfD die Übergriffe von Köln instrumentalisiert,http://www.spiegel.de/politik/deutschland/koeln-afdinstrumentalisiert-uebergriffe-politisch-a-1070895.html, accessed: 2011-11-02. 
 
 - Wimmer, A. (1997). Explaining xenophobia and racism: A critical review of current research approaches. Ethnic and Racial Studies, 20(1):17–41. 
-
-Bibliography 
 
 - Wlezien, C. (2005). On the salience of political issues: The problem with 'most important problem'. Electoral Studies, 24(4):555–579. 
 

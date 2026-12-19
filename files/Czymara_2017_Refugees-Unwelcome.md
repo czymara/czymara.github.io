@@ -14,7 +14,7 @@ Czymara, C. S. & Schmidt-Catran, A. W. (2017). *European Sociological Review*, 3
 
 ## Christian S. Czymara<sup>1,</sup> * and Alexander W. Schmidt-Catran<sup>2</sup> 
 
-> 1Cologne Graduate School in Management, Economics and Social Sciences, University of Cologne, Universita¨tsstr. 22a, Ko¨ln 50937, Germany and<sup>2</sup> School of Social Sciences, University of Mannheim, A 5, 6, Mannheim 68131, Germany 
+> 1 Cologne Graduate School in Management, Economics and Social Sciences, University of Cologne, Universitätsstr. 22a, Köln 50937, Germany and<sup>2</sup> School of Social Sciences, University of Mannheim, A 5, 6, Mannheim 68131, Germany 
 
 ### Abstract 
 
@@ -74,7 +74,7 @@ Deriving a hypothesis regarding changes in the acceptance of refugees between bo
 
 Moreover, evidence indicates that respondents who primarily have asylum seekers in mind when thinking about ‘immigrants’ tend to be more restrictionist (Blinder, 2015). On the other hand, several studies found that people were more positive towards immigrants if the reasons of forced migration, such as repression or persecution, were made explicit or emphasized (Newman et al., 2013; Hainmueller and Hopkins, 2015; Bansak et al., 2016). With rising refugee rates, the media also increasingly focused on the war in Syria, other humanitarian crises in the refugees’ countries of origin, and the dramatically large number of migrants who died trying to cross the Mediterranean Sea. Such shocking information may also increase natives’ readiness to help. 
 
-Our study is the first to test whether the perceived threat caused by external events outperforms the humanitarian concerns which generally determine attitudes towards persecuted immigrants. Since both effects are plausible, we formulate two competing hypotheses: H3a: Immigrants who want to enter Germany because they are fleeing from persecution are less accepted in the second than in the first wave. (Refugee ThreatHypothesis) 
+Our study is the first to test whether the perceived threat caused by external events outperforms the humanitarian concerns which generally determine attitudes towards persecuted immigrants. Since both effects are plausible, we formulate two competing hypotheses: H3a: Immigrants who want to enter Germany because they are fleeing from persecution are less accepted in the second than in the first wave. (Refugee Threat-Hypothesis) 
 
 H3b: Immigrants who want to enter Germany because they are fleeing from persecution are more accepted in the second than in the first wave. (Humanitarian NeedsHypothesis) 
 
@@ -115,7 +115,7 @@ Table 1. Immigrant profile characteristics
 |Language skills|(1) Bad<br>(2) Good|
 |Religion|(1) No religion<br>(2) Christ<br>(3) Muslim|
 
-Respondents were asked to rate the same set of 14 profiles in each wave, with randomized order. The 14 profiles contain a specific set of all possible combinations of attribute values. We drew a sample from all possible combinations in such a way that the values of each attribute tend to occur with the same frequency (balance) and to be uncorrelated (orthogonality).<sup>8</sup> This allows the estimation of the attributes’ causal effects under the assumption that interaction effects between them are negligible (Du¨lmer, 2007: p. 386). For two reasons our set is only approximately balanced and orthogonal: first, because it is practically impossible to divide all values for all attributes equally in 14 profiles and, secondly, because we imposed a restriction for the highly implausible combination of immigrants originating from France and migrating because of political persecution. This is no drawback, however, since ‘semi-orthogonal’ designs can be more efficient than perfectly orthogonal ones, e.g. in case of asymmetric numbers of values across attributes (Kuhfeld et al., 1994; Du¨lmer, 2016)—which is true for our set. Still, our set comes very close to the ideal of perfect balance and orthogonality.<sup>9</sup> [Supplementary](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcx071#supplementary-data) Table SA1 [(Supplementary](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcx071#supplementary-data) Appendix) shows the correlations between the attribute values and Table A1 their descriptive statistics. 
+Respondents were asked to rate the same set of 14 profiles in each wave, with randomized order. The 14 profiles contain a specific set of all possible combinations of attribute values. We drew a sample from all possible combinations in such a way that the values of each attribute tend to occur with the same frequency (balance) and to be uncorrelated (orthogonality).<sup>8</sup> This allows the estimation of the attributes’ causal effects under the assumption that interaction effects between them are negligible (Dülmer, 2007: p. 386). For two reasons our set is only approximately balanced and orthogonal: first, because it is practically impossible to divide all values for all attributes equally in 14 profiles and, secondly, because we imposed a restriction for the highly implausible combination of immigrants originating from France and migrating because of political persecution. This is no drawback, however, since ‘semi-orthogonal’ designs can be more efficient than perfectly orthogonal ones, e.g. in case of asymmetric numbers of values across attributes (Kuhfeld et al., 1994; Dülmer, 2016)—which is true for our set. Still, our set comes very close to the ideal of perfect balance and orthogonality.<sup>9</sup> [Supplementary](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcx071#supplementary-data) Table SA1 [(Supplementary](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcx071#supplementary-data) Appendix) shows the correlations between the attribute values and Table A1 their descriptive statistics. 
 
 To keep the approximate orthogonality, rating all immigrant profiles was programmed as mandatory. In total, 5.1 per cent of the respondents were excluded from the analysis because they dropped out during this part of the survey in the first wave (69 in total) and 2.57 per cent in the second wave (19 in total). Thus, item non-response in the main part of our survey is negligible.
 
@@ -165,7 +165,7 @@ The most outstanding effect relates to immigrants fleeing political prosecution�
 ||_Origin (ref.: France)_||||
 |**)**|Libanon||||
 |**t**|Kenia||||
-|**(X**|_Reason (ref.: better life)_||||
+|**(X** _Reason (ref.: better life)_|||||
 |**ns**|persecution||||
 |**o**|work||||
 |**acti**|high<br>_Qualification (ref.: low)_||||
@@ -213,7 +213,7 @@ Note: Point estimates and 95 per cent confidence intervals, based on Model M4 (T
 
 and collective safety threats and symbolic threats with our design, a clearer distinction between these three sources of threat might be helpful to explain this finding in future research. 
 
-Another weakness of our design is that it does not allow the estimation of interaction effects between immigrant characteristics. In fact, we assume that such interaction effects are negligible for the estimation of their main effects. This is a drawback of our withinvariation design, where all respondents rated the same set of immigrants in both waves. However, it would be interesting to investigate whether, for example, refugees were rated less positively in the second wave if they were Muslim, also because such interactions may partly be confounded with main effects (cf. Du¨lmer, 2007: 386). Keep in mind though that our main interest in this study was not in the main effects but in the changes of effects over time. 
+Another weakness of our design is that it does not allow the estimation of interaction effects between immigrant characteristics. In fact, we assume that such interaction effects are negligible for the estimation of their main effects. This is a drawback of our withinvariation design, where all respondents rated the same set of immigrants in both waves. However, it would be interesting to investigate whether, for example, refugees were rated less positively in the second wave if they were Muslim, also because such interactions may partly be confounded with main effects (cf. Dülmer, 2007: 386). Keep in mind though that our main interest in this study was not in the main effects but in the changes of effects over time. 
 
 Finally, we assume that the effect of salient events gets (partly) reactivated with each new ‘similar’ event happening soon after. It may also be possible, however, that the effects wear off with each new event, as the public ‘gets more used’ to such tragic events. 
 
@@ -221,15 +221,13 @@ In sum, our findings point to a paradoxical situation: On the one hand, people a
 
 Tackling this paradox can be the key to securing social cohesion in Germany and Europe in general. 
 
-   - employment status, religious denomination, having migrant friends, and coming from East Germany. 
+> 7 Respondents were also asked to rate the immigrant profiles with respect to the right to work and the right to receive social benefits in Germany. In this article, we analyse only respondents’ ratings of the right to live in Germany because, first, results are generally quite similar for each of the three ratings with respect to our event treatment, and, secondly, given the interest in the effect of the assaults, we theoretically expect this to affect primarily the general right to enter the country and not particularly the rights to work or receive benefits in Germany. 
 
-- 7 Respondents were also asked to rate the immigrant profiles with respect to the right to work and the right to receive social benefits in Germany. In this article, we analyse only respondents’ ratings of the right to live in Germany because, first, results are generally quite similar for each of the three ratings with respect to our event treatment, and, secondly, given the interest in the effect of the assaults, we theoretically expect this to affect primarily the general right to enter the country and not particularly the rights to work or receive benefits in Germany. 
+> 8 We drew this sample with the per cent Mktex macro for SAS from Kuhfeld (2010) using the modified Federov algorithm; seed number: 819179. 
 
-- 8 We drew this sample with the per cent Mktex macro for SAS from Kuhfeld (2010) using the modified Federov algorithm; seed number: 819179. 
+> 9 The goodness of such a design can be quantified by its D-efficiency, where a value of 100 indicates a perfectly balanced and orthogonal design (Kuhfeld et al., 1994). We were able to obtain a D-efficiency of 96.94. 
 
-- 9 The goodness of such a design can be quantified by its D-efficiency, where a value of 100 indicates a perfectly balanced and orthogonal design (Kuhfeld et al., 1994). We were able to obtain a D-efficiency of 96.94. 
-
-- 10 We used the mixed command in Stata 14.2 to estimate the models. 
+> 10 We used the mixed command in Stata 14.2 to estimate the models. 
 
 ### Supplementary Data 
 
@@ -237,17 +235,17 @@ Tackling this paradox can be the key to securing social cohesion in Germany and 
 
 ### Notes 
 
-- 1 Cf. [https://de.statista.com/statistik/daten/studie/16](https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuchten-nachrichtenwebsites/) [5258/umfrage/reichweite-der-meistbesuchten-nachr](https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuchten-nachrichtenwebsites/) [ichtenwebsites/](https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuchten-nachrichtenwebsites/) 
+> 1 Cf. [https://de.statista.com/statistik/daten/studie/16 5258/umfrage/reichweite-der-meistbesuchten-nachr ichtenwebsites/](https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuchten-nachrichtenwebsites/) 
 
-- 2 Also mind that none of the events mentioned before took place immediately before the first wave. 
+> 2 Also mind that none of the events mentioned before took place immediately before the first wave. 
 
-- 3 All statements translated by the authors. 
+> 3 All statements translated by the authors. 
 
-- 4 Data and do-files for replication are available in the online appendix under the following link: [www.schmidt-catran.de/refugees.html](http://www.schmidt-catran.de/refugees.html) 
+> 4 Data and do-files for replication are available in the online appendix under the following link: [www.schmidt-catran.de/refugees.html](http://www.schmidt-catran.de/refugees.html) 
 
-- 5 The mean ratings of our outcome (the right to live in Germany) in the pre-event survey was 5.12 for those who did not dropout after the first wave and 5.24 for those who did. A simple mean comparison already indicates that the difference between both groups is not significantly different from zero at the 5 per cent level. 
+> 5 The mean ratings of our outcome (the right to live in Germany) in the pre-event survey was 5.12 for those who did not dropout after the first wave and 5.24 for those who did. A simple mean comparison already indicates that the difference between both groups is not significantly different from zero at the 5 per cent level. 
 
-- 6 The other covariates include gender, education, 
+> 6 The other covariates include gender, education, employment status, religious denomination, having migrant friends, and coming from East Germany. 
 
 ### References 
 
@@ -259,21 +257,19 @@ Tackling this paradox can be the key to securing social cohesion in Germany and 
 
 - Ceobanu, A. M. and Escandell, X. (2010). Comparative analyses of public attitudes toward immigrants and immigration using multinational survey data: a review of theories and research. Annual Review of Sociology, 36, 309–328. 
 
-- Connor, P. (2016). Number of refugees to Europe surges to [record 1.3 million in 2015. Available from: <http://www.pew](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) [global.org/2016/08/02/number-of-refugees-to-europe-surges-](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) [to-record-1-3-million-in-2015/ > [accessed 26 April 2017].](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) 
+- Connor, P. (2016). Number of refugees to Europe surges to [record 1.3 million in 2015. Available from: <http://www.pew global.org/2016/08/02/number-of-refugees-to-europe-surges-](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) [to-record-1-3-million-in-2015/ > [accessed 26 April 2017].](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) 
 
-- Czymara, C. S. and Schmidt-Catran, A. W. (2016). Wer Ist in Deutschland Willkommen? Eine Vignettenanalyse Zur 
-
-Akzeptanz von Einwanderern. Ko¨lner Zeitschrift Fu¨r Soziologie Und Sozialpsychologie, 68, 193–227. 
+- Czymara, C. S. and Schmidt-Catran, A. W. (2016). Wer Ist in Deutschland Willkommen? Eine Vignettenanalyse Zur Akzeptanz von Einwanderern. Kölner Zeitschrift Für Soziologie Und Sozialpsychologie, 68, 193–227. 
 
 - de Rooij, E. A., Goodwin, M. J. and Pickup, M. (2015). Threat, prejudice and the impact of the riots in England. Social Science Research, 51, 369–383. 
 
-- Du¨lmer, H. (2007). Experimental plans in factorial surveys. Random or quota design? Sociological Methods and Research, 35, 382–409. 
+- Dülmer, H. (2007). Experimental plans in factorial surveys. Random or quota design? Sociological Methods and Research, 35, 382–409. 
 
-- Du¨lmer, H. (2016). The factorial survey: design selection and its impact on reliability and internal validity. Sociological Methods and Research, 45, 304–347. 
+- Dülmer, H. (2016). The factorial survey: design selection and its impact on reliability and internal validity. Sociological Methods and Research, 45, 304–347. 
 
 - DuMouchel, W. H. and Duncan, G. J. (1983). Using sample survey weights in multiple regression analyses of stratified samples. Journal of the American Statistical Association, 78, 535–543. 
 
-- DW. (2016). String of New Year’s Eve sexual assaults outrages Cologne. Available from: [<http://www.dw.com/en/string-of-](http://www.dw.com/en/string-of-new-years-eve-sexual-assaults-outrages-cologne/a-18958334) [new-years-eve-sexual-assaults-outrages-cologne/a-18958334](http://www.dw.com/en/string-of-new-years-eve-sexual-assaults-outrages-cologne/a-18958334) > [accessed 2 February 2016]. 
+- DW. (2016). String of New Year’s Eve sexual assaults outrages Cologne. Available from: [<http://www.dw.com/en/string-of-new-years-eve-sexual-assaults-outrages-cologne/a-18958334](http://www.dw.com/en/string-of-new-years-eve-sexual-assaults-outrages-cologne/a-18958334) > [accessed 2 February 2016]. 
 
 - Finseraas, H., Jakobsson, N. and Kotsadam, A. (2011). Did the murder of Theo van Gogh change Europeans’ immigration policy preferences? Kyklos, 64, 396–409. 
 
@@ -289,7 +285,7 @@ Akzeptanz von Einwanderern. Ko¨lner Zeitschrift Fu¨r Soziologie Und Sozialpsyc
 
 - Iyengar, S. and Kinder, D. R. (2010). News that Matters: Television and American Opinion. Chicago: University of Chicago Press. 
 
-- Knobbe, M. et al. (2015). Locals step in to help refugees in need. Available from: [<http://www.spiegel.de/international/germany/](http://www.spiegel.de/international/germany/refugees-encounter-willing-helpers-in-germany-a-1048536.html) [refugees-encounter-willing-helpers-in-germany-a-1048536.html](http://www.spiegel.de/international/germany/refugees-encounter-willing-helpers-in-germany-a-1048536.html) > [accessed 21 October 2016]. 
+- Knobbe, M. et al. (2015). Locals step in to help refugees in need. Available from: [<http://www.spiegel.de/international/germany/ refugees-encounter-willing-helpers-in-germany-a-1048536.html](http://www.spiegel.de/international/germany/refugees-encounter-willing-helpers-in-germany-a-1048536.html) > [accessed 21 October 2016]. 
 
 - Kuhfeld, W. F. (2010). Marketing Research Methods in SAS. Experimental Design, Choice, Conjoint and Graphical Techniques. Cary: SAS-Institute TS-722. 
 
@@ -297,9 +293,9 @@ Akzeptanz von Einwanderern. Ko¨lner Zeitschrift Fu¨r Soziologie Und Sozialpsyc
 
 - Legewie, J. (2013). Terrorist events and attitudes toward immigrants: a natural experiment. American Journal of Sociology, 118, 1199–1245. 
 
-- Lutz, M. (2016). Das Pha¨nomen ,,taharrush gamea “ist in [Deutschland angekommen. Available from: <https://www.welt.](https://www.welt.de/politik/deutschland/article150813517/Das-Phaenomen-taharrush-gamea-ist-in-Deutschland-angekommen.html#) [de/politik/deutschland/article150813517/Das-Phaenomen-tahar](https://www.welt.de/politik/deutschland/article150813517/Das-Phaenomen-taharrush-gamea-ist-in-Deutschland-angekommen.html#) [rush-gamea-ist-in-Deutschland-angekommen.html# > [accessed](https://www.welt.de/politik/deutschland/article150813517/Das-Phaenomen-taharrush-gamea-ist-in-Deutschland-angekommen.html#) 8 November 2016]. 
+- Lutz, M. (2016). Das Phänomen ,,taharrush gamea “ist in [Deutschland angekommen. Available from: <https://www.welt. de/politik/deutschland/article150813517/Das-Phaenomen-tahar rush-gamea-ist-in-Deutschland-angekommen.html# > [accessed](https://www.welt.de/politik/deutschland/article150813517/Das-Phaenomen-taharrush-gamea-ist-in-Deutschland-angekommen.html#) 8 November 2016]. 
 
-- Meisner, M. and Wischmeyer, N. (2016). Rechtsextreme nutzen Ko¨ln fu¨r rassistische Hetze. Available from: [<http://www.](http://www.tagesspiegel.de/politik/nach-der-silvesternacht-rechtsextreme-nutzen-koeln-fuer-rassistische-hetze/12790838.html) [tagesspiegel.de/politik/nach-der-silvesternacht-rechtsextreme-](http://www.tagesspiegel.de/politik/nach-der-silvesternacht-rechtsextreme-nutzen-koeln-fuer-rassistische-hetze/12790838.html) [nutzen-koeln-fuer-rassistische-hetze/12790838.](http://www.tagesspiegel.de/politik/nach-der-silvesternacht-rechtsextreme-nutzen-koeln-fuer-rassistische-hetze/12790838.html) [html > [accessed 2 November 2016].](http://www.tagesspiegel.de/politik/nach-der-silvesternacht-rechtsextreme-nutzen-koeln-fuer-rassistische-hetze/12790838.html) 
+- Meisner, M. and Wischmeyer, N. (2016). Rechtsextreme nutzen Köln für rassistische Hetze. Available from: [<http://www. tagesspiegel.de/politik/nach-der-silvesternacht-rechtsextreme- nutzen-koeln-fuer-rassistische-hetze/12790838.](http://www.tagesspiegel.de/politik/nach-der-silvesternacht-rechtsextreme-nutzen-koeln-fuer-rassistische-hetze/12790838.html) [html > [accessed 2 November 2016].](http://www.tagesspiegel.de/politik/nach-der-silvesternacht-rechtsextreme-nutzen-koeln-fuer-rassistische-hetze/12790838.html) 
 
 - Navarrete, C. D. et al. (2010). Prejudice at the nexus of race and gender: an outgroup male target hypothesis. Journal of Personality and Social Psychology, 98, 933–945. 
 
@@ -307,11 +303,11 @@ Akzeptanz von Einwanderern. Ko¨lner Zeitschrift Fu¨r Soziologie Und Sozialpsyc
 
 - Smiley, K. T., Emerson, M. O. and Markussen, J. W. (2017). Immigration attitudes before and after tragedy in Copenhagen: the importance of political affiliation and safety concerns. Sociological Forum, 32, 321–338. 
 
-- Spiegel Online. (2016). De Maizie`re nennt Ko¨lner Silvesternacht “Wendepunkt”. Available from: [<http://www.spiegel.de/panor](http://www.spiegel.de/panorama/gesellschaft/thomas-de-maiziere-nennt-koelner-silvesternacht-wendepunkt-a-1118162.html) [ama/gesellschaft/thomas-de-maiziere-nennt-koelner-silvesternacht-](http://www.spiegel.de/panorama/gesellschaft/thomas-de-maiziere-nennt-koelner-silvesternacht-wendepunkt-a-1118162.html) [wendepunkt-a-1118162.html](http://www.spiegel.de/panorama/gesellschaft/thomas-de-maiziere-nennt-koelner-silvesternacht-wendepunkt-a-1118162.html) > [accessed 2 November 2016]. 
+- Spiegel Online. (2016). De Maizière nennt Kölner Silvesternacht “Wendepunkt”. Available from: [<http://www.spiegel.de/panor ama/gesellschaft/thomas-de-maiziere-nennt-koelner-silvesternacht- wendepunkt-a-1118162.html](http://www.spiegel.de/panorama/gesellschaft/thomas-de-maiziere-nennt-koelner-silvesternacht-wendepunkt-a-1118162.html) > [accessed 2 November 2016]. 
 
-- Weiland, S. (2016). Wie die AfD die U<sup>¨</sup> bergriffe von Ko¨ln instrumentalisiert. Available from: [<http://www.spiegel.de/politik/](http://www.spiegel.de/politik/deutschland/koeln-afd-instrumentalisiert-uebergriffe-politisch-a-1070895.html) [deutschland/koeln-afd-instrumentalisiert-uebergriffe-polit](http://www.spiegel.de/politik/deutschland/koeln-afd-instrumentalisiert-uebergriffe-politisch-a-1070895.html) [isch-a-1070895.html > [accessed 2 November 2016].](http://www.spiegel.de/politik/deutschland/koeln-afd-instrumentalisiert-uebergriffe-politisch-a-1070895.html) 
+- Weiland, S. (2016). Wie die AfD die Übergriffe von Köln instrumentalisiert. Available from: [<http://www.spiegel.de/politik/ deutschland/koeln-afd-instrumentalisiert-uebergriffe-polit](http://www.spiegel.de/politik/deutschland/koeln-afd-instrumentalisiert-uebergriffe-politisch-a-1070895.html) [isch-a-1070895.html > [accessed 2 November 2016].](http://www.spiegel.de/politik/deutschland/koeln-afd-instrumentalisiert-uebergriffe-politisch-a-1070895.html) 
 
-Christian S. Czymara is a PhD fellow at the Cologne Graduate School in Management, Economics and Social Sciences at the University of Cologne. His research focuses on attitudes towards immigrants and their various individual and contextual determinants. He recently published a paper on the acceptance of immigrants in the Ko¨lner Zeitschrift fu¨r Soziologie und Sozialpsychologie. 
+Christian S. Czymara is a PhD fellow at the Cologne Graduate School in Management, Economics and Social Sciences at the University of Cologne. His research focuses on attitudes towards immigrants and their various individual and contextual determinants. He recently published a paper on the acceptance of immigrants in the Kölner Zeitschrift für Soziologie und Sozialpsychologie. 
 
 Alexander W. Schmidt-Catran is a Professor at the School of Social Sciences at the University of Mannheim. His research focuses on immigration and welfare states. He recently published related articles in the American Sociological Review, the Journal of European Social Policy and Comparative Political Studies. He also publishes on methodological issues in journals like Demography or the European Sociological Review. He is author of a text book on the analysis of panel data. 
 

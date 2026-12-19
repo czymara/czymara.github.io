@@ -10,17 +10,17 @@ May, A. C., & Czymara, C. S. (2024). *Nations and Nationalism*, 30, 90–109.
 ---
 
 
-### A R T I C L E 
+### ARTICLE 
 
 # Careless whisper: Political elite discourses activate national identities for far-right voting preferences 
 
 Antonia C May<sup>1</sup> | Christian S Czymara<sup>2,3</sup> 
 
-1Department of Survey Data Curation, GESIS – Leibniz Institute for the Social Sciences, Cologne, Germany 
+1 Department of Survey Data Curation, GESIS – Leibniz Institute for the Social Sciences, Cologne, Germany 
 
-2Department of Sociology and Anthropology, Tel-Aviv University, Tel-Aviv, Israel 
+2 Department of Sociology and Anthropology, Tel-Aviv University, Tel-Aviv, Israel 
 
-3Department of Sociology, Goethe University Frankfurt, Frankfurt am Main, Germany 
+3 Department of Sociology, Goethe University Frankfurt, Frankfurt am Main, Germany 
 
 ##### Correspondence 
 
@@ -34,7 +34,7 @@ Deutsche Forschungsgemeinschaft, Grant/Award Number: 491156185
 
 While exclusionary national identities are widespread among Europeans, relatively few people vote for the far right in most countries. Thus, an exclusionary identity in many cases does not lead to voting for the most nativist types of parties. We explain this empirical puzzle by showing that these identities need to be activated to become behaviourally relevant. To this end, we analyse longitudinal comparative data of over 135,000 individuals across more than 26 years and 26 countries combining different survey programmes and manifesto data. We use latent class analysis to show that over half of respondents hold exclusionary conceptions of nationhood. Moreover, this type of national identity predicts voting far right. Using multi-level modelling and within-country estimators, we further demonstrate that this relationship is significantly stronger when a country's political elites across all parties become more exclusionary. Taking the activation hypothesis to the test in a European context, we conclude that the effect of national identity is conditional on its prior activation. 
 
-##### K E Y W O R D S 
+##### KEYWORDS 
 
 elite discourses, far right, longitudinal analysis, national identity, voting behaviour 
 
@@ -114,7 +114,7 @@ To capture an exclusionary political elite discourse, we use data from the Compa
 
 TABLE 1 Item availability across study waves. 
 
-|Some people say that the following things are important f<br>important.|or being trul|y [NATIONA|LITY]. Other|s say they ar|e not|
+|Some people say that the following things are important f<br>important.|or being truly|[NATIONA|LITY]. Other|s say they ar|e not|
 |---|---|---|---|---|---|
 |How important do you think each of the following is…||||||
 ||ISSP|ISSP|ISSP|EVS|EVS|
@@ -207,8 +207,6 @@ The results of the fixed effects models are shown in Table 3. Model M1 includes 
 
 FIGURE 2 Trends in exclusionary political elite discourses. 
 
-~~wt~~ MAY and CZYMARA ~~<mark>tE</mark> Y~~ 101 
-
 ![Figure 3](figures/May-Czymara_2024_Careless-whisper-Political-elite-discourses-activate-national-identities-for-far-right-voting-preferences/figure-3.png)
 
 FIGURE 3 Far-right voting preferences and political elite discourses in Europe. 
@@ -234,9 +232,9 @@ TABLE 3 Fixed effects models.
 
 Note: Standard errors in parentheses. *p < .05, **p < .01, and ***p < .001. 
 
-conceptions of the national in-group is associated with a 4-percentage point increase of the probability of voting preference for a far-right party (p < .001). Similarly, an increase of one standard deviation of the exclusionary political discourse variable is associated with a 5% increase of far-right voting probability ( p < .001). Adding country-level controls reduces the within effect of political elite discourse to 4 points, while the difference between those with an exclusionary national identity and others remains similar, as model M2 shows. In model M3, adding control variables on the individual level does not change these coefficients at all. Table S2 includes the coefficients of all variables. 
+conceptions of the national in-group is associated with a 4-percentage point increase of the probability of voting preference for a far-right party (p < .001). Similarly, an increase of one standard deviation of the exclusionary political discourse variable is associated with a 5% increase of far-right voting probability (p < .001). Adding country-level controls reduces the within effect of political elite discourse to 4 points, while the difference between those with an exclusionary national identity and others remains similar, as model M2 shows. In model M3, adding control variables on the individual level does not change these coefficients at all. Table S2 includes the coefficients of all variables. 
 
-To test whether the effect of exclusionary political elites differs for exclusionary national identity, we estimated the respective cross-level interaction. Figure 4 plots the results of the interaction by showing the association between political elite discourses and the predicted probability of far-right voting preferences depending on national identity. Even after netting out unobserved effect heterogeneity on the country level, there is a strong and statistically significant interaction effect of 2.2 percentage points ( p < .001). There are practically no differences in the probability of far-right voting preferences between exclusionary identities and non-exclusionary identities in country-years with little exclusionary political elites. The predicted differences amount to merely 1.4 points ( p = .019) when elite discourses are at their minimum value (−1). This difference strongly increases when political elites are very exclusionary (6): For the maximum value of political elite discourse, the difference predicted by the model is 15.9 percentage points and clearly significant ( p < .001, although the confidence intervals are widened due to a smaller number of observations for these levels, as shown in Figure 4). 
+To test whether the effect of exclusionary political elites differs for exclusionary national identity, we estimated the respective cross-level interaction. Figure 4 plots the results of the interaction by showing the association between political elite discourses and the predicted probability of far-right voting preferences depending on national identity. Even after netting out unobserved effect heterogeneity on the country level, there is a strong and statistically significant interaction effect of 2.2 percentage points (p < .001). There are practically no differences in the probability of far-right voting preferences between exclusionary identities and non-exclusionary identities in country-years with little exclusionary political elites. The predicted differences amount to merely 1.4 points (p = .019) when elite discourses are at their minimum value (−1). This difference strongly increases when political elites are very exclusionary (6): For the maximum value of political elite discourse, the difference predicted by the model is 15.9 percentage points and clearly significant (p < .001, although the confidence intervals are widened due to a smaller number of observations for these levels, as shown in Figure 4). 
 
 ![Figure 4](figures/May-Czymara_2024_Careless-whisper-Political-elite-discourses-activate-national-identities-for-far-right-voting-preferences/figure-4.png)
 
@@ -246,17 +244,17 @@ In sum, both exclusionary national identity conceptions and exclusionary politic
 
 ## 4.3 | Robustness checks<sup>2</sup> 
 
-Figures 2 and 3 show that Hungary has very high values regarding both our dependent and independent variables and could thus be viewed as an outlier. Although we believe that such strong cases also provide important information on the association of interest, we re-estimated the interaction model without Hungary to test the robustness of our findings. Interestingly, the interaction difference becomes slightly more pronounced when Hungary is excluded, amounting to 20 points ( p < .001). Thus, we conclude that Hungary is indeed an influential case in our data but that it is not driving our results. 
+Figures 2 and 3 show that Hungary has very high values regarding both our dependent and independent variables and could thus be viewed as an outlier. Although we believe that such strong cases also provide important information on the association of interest, we re-estimated the interaction model without Hungary to test the robustness of our findings. Interestingly, the interaction difference becomes slightly more pronounced when Hungary is excluded, amounting to 20 points (p < .001). Thus, we conclude that Hungary is indeed an influential case in our data but that it is not driving our results. 
 
 A major objection against the theoretical model we proposed to explain the correlation between elite discourses and voting is reverse causality. It is also plausible that parties change their rhetoric in response to prior shifts in public opinion (although our discourse variable is constructed such that it always precedes our voting measure). If this is true, our choice to weight discourses by party success might be particularly problematic, because electoral success is the result of public opinion. To counter this objection, we ran the models with an unweighted discourse measure in which each party's stance contributes equally to the national context variable. While we are convinced that the weighted version of the variable is better suited to capturing the actual political climate in a given context, we obtain similar results if we use the unweighted measure. Similar to our findings above, the interaction remains significant, with an interaction difference of 20 points (p < .001) and an overall interaction effect of 2.1 percentage points. 
 
-Third, one can argue that far-right voting preferences are mainly possible in contexts in which a far-right party exists in the first place. Accounting for this in our dataset is complex because survey waves do not always overlap with elections and because our outcome includes questions on prospective voting and questions on general party preferences. To proxy the existence of a far-right party for a country at a given point in time, we re-estimated the models including only country-waves where at least one respondent chose a far-right party, assuming that if there was a far-right party, at least one surveyed person would choose it. Two-thirds of our respondents belong to a country-wave where at least one respondent exhibited a far-right voting preference. However, this strategy is likely overly conservative because the number of far-right voters might be too low in several countries to be included in the surveyed population by chance. Far-right voting is not very common overall and is additionally subject to social desirability bias. In any case, the results reported above are stable to this sample decision: Both the individual-level national identity effect and the macro-level exclusionary discourse within effect remain similar in size and statistically significant at p < .001. The same is true for the interaction, which remains at roughly 15 points ( p < .000). As an even more conservative test, we experimented with models that drop contexts in which fewer than 100 respondents voted far right. This dramatically reduced our number of cases, as it drops 80 country-waves. Even in this extreme case, however, our results remain similar: The interaction term ranges from 0.021 to 0.024 and is always significant at least p < .01.
+Third, one can argue that far-right voting preferences are mainly possible in contexts in which a far-right party exists in the first place. Accounting for this in our dataset is complex because survey waves do not always overlap with elections and because our outcome includes questions on prospective voting and questions on general party preferences. To proxy the existence of a far-right party for a country at a given point in time, we re-estimated the models including only country-waves where at least one respondent chose a far-right party, assuming that if there was a far-right party, at least one surveyed person would choose it. Two-thirds of our respondents belong to a country-wave where at least one respondent exhibited a far-right voting preference. However, this strategy is likely overly conservative because the number of far-right voters might be too low in several countries to be included in the surveyed population by chance. Far-right voting is not very common overall and is additionally subject to social desirability bias. In any case, the results reported above are stable to this sample decision: Both the individual-level national identity effect and the macro-level exclusionary discourse within effect remain similar in size and statistically significant at p < .001. The same is true for the interaction, which remains at roughly 15 points (p < .000). As an even more conservative test, we experimented with models that drop contexts in which fewer than 100 respondents voted far right. This dramatically reduced our number of cases, as it drops 80 country-waves. Even in this extreme case, however, our results remain similar: The interaction term ranges from 0.021 to 0.024 and is always significant at least p < .01.
 
-Fourth, one might argue that activation results from general issue salience, not exclusionary rhetoric only. When using mere issue salience as our predictor (defined as the sum of weighted exclusionary and inclusionary discourses), the estimate is positive and significant. Even though the effects of exclusionary and inclusionary discourses go in opposite directions, an increase in issue salience may activate reflections about the national in-group with different effects for types of national identity. However, the salience measure is composed of weighted inclusionary and exclusionary positions, with inclusionary positions taking up much less space within the party manifestos. The salience effect is thus largely driven by exclusionary stances. When exclusionary and inclusionary discourses are modelled as separate variables in the same model, the estimate of exclusionary discourses is positive and significant ( p < .001), while the estimate for inclusionary discourse is negative but not statistically significant ( p = .451). Hence, it is mainly exclusionary political elite discourses that play a role, not inclusionary ones. 
+Fourth, one might argue that activation results from general issue salience, not exclusionary rhetoric only. When using mere issue salience as our predictor (defined as the sum of weighted exclusionary and inclusionary discourses), the estimate is positive and significant. Even though the effects of exclusionary and inclusionary discourses go in opposite directions, an increase in issue salience may activate reflections about the national in-group with different effects for types of national identity. However, the salience measure is composed of weighted inclusionary and exclusionary positions, with inclusionary positions taking up much less space within the party manifestos. The salience effect is thus largely driven by exclusionary stances. When exclusionary and inclusionary discourses are modelled as separate variables in the same model, the estimate of exclusionary discourses is positive and significant (p < .001), while the estimate for inclusionary discourse is negative but not statistically significant (p = .451). Hence, it is mainly exclusionary political elite discourses that play a role, not inclusionary ones. 
 
 Fifth, one might question the CMP as a proxy for exclusionary discourses. Dancygier and Margalit (2020) provide an alternative operationalisation that explicitly codes party manifesto positions on immigration issues and thus offers measures that are closer to exclusionary discourses. Re-running our analysis with these data yields similar conclusions to our main analysis: Again, exclusionary party positions correlate with far-right preferences, and again, this is particularly strong for respondents with an exclusionary identity (interaction = 0.32, p = .001). Despite the great benefit of being directly connected to immigration, we ultimately decided against this dataset after careful consideration, because its coverage of parties and elections is much more fragmentary than the CMP data. Concretely, using the data of Dancygier and Margalit (2020) would mean that, after listwise deletion, we would be left with less than half of countries (11 vs. 26), a third of country-years (36 vs. 102) and merely 12% of parties (190 vs. 1603). Yet, the fact that our main argument replicates with this data source that has been coded completely independently from the CMP increases our confidence in our findings. 
 
-Sixth, we estimated linear probability models for our binary outcome. Re-estimating models with logistic regression leads to the same conclusions: With an odds ratio of 1.07, the interaction is substantial and statistically significant ( p = .006). Thus, the link function does not affect our conclusion. 
+Sixth, we estimated linear probability models for our binary outcome. Re-estimating models with logistic regression leads to the same conclusions: With an odds ratio of 1.07, the interaction is substantial and statistically significant (p = .006). Thus, the link function does not affect our conclusion. 
 
 Finally, the classification of far-right parties is not always perfectly clear. As an alternative measure, we use the ParlGov database (Döring & Manow, 2021) classification scheme for our outcome (however, there is a 96.3% overlap between both classifications in our data). ParlGov categorises parties as ‘right-wing’ based on their position in the classical two-dimensional economic (state/market) versus cultural (liberty/authority) left–right scheme. The coefficients are smaller with this outcome (national identity effect = 2.2 points and exclusionary discourse effect = 1 point), but both remain positive and statistically significant at p < .001. The interaction term also remains statistically significant at p = .004. 
 
@@ -278,15 +276,15 @@ We gratefully thank the two anonymous reviewers and the editors of Nations and N
 
 - 1 [All code is freely accessible at https://www.doi.org/10.17605/OSF.IO/NTEXG.](https://www.doi.org/10.17605/OSF.IO/NTEXG) 
 
-- 2 For all robustness checks, regression tables are available in Appendix S1. 
+> 2 For all robustness checks, regression tables are available in Appendix S1. 
 
-- 3 Although there are of course other aspects that influence voting decisions, not everyone with an exclusionary identity becomes activated in an exclusionary discursive context. 
+> 3 Although there are of course other aspects that influence voting decisions, not everyone with an exclusionary identity becomes activated in an exclusionary discursive context. 
 
 #### REFERENCES 
 
-Abou-Chadi, T., Cohen, D., & Wagner, M. (2022). The centre-right versus the radical right: The role of migration issues and [economic grievances. Journal of Ethnic and Migration Studies, 48(2), 366–384. https://doi.org/10.1080/1369183X.2020.](https://doi.org/10.1080/1369183X.2020.1853903) [1853903](https://doi.org/10.1080/1369183X.2020.1853903) 
+Abou-Chadi, T., Cohen, D., & Wagner, M. (2022). The centre-right versus the radical right: The role of migration issues and [economic grievances. Journal of Ethnic and Migration Studies, 48(2), 366–384. https://doi.org/10.1080/1369183X.2020. 1853903](https://doi.org/10.1080/1369183X.2020.1853903) 
 
-- Alemán, J., & Woods, D. (2018). Inductive constructivism and national identities: Letting the data speak. Nations and Nation- [alism, 24(4), 1023–1045. https://doi.org/10.1111/nana.12320](https://doi.org/10.1111/nana.12320) 
+- Alemán, J., & Woods, D. (2018). Inductive constructivism and national identities: Letting the data speak. Nations and Nationalism, [24(4), 1023–1045. https://doi.org/10.1111/nana.12320](https://doi.org/10.1111/nana.12320) 
 
 - Almond, G. A., & Verba, S. (1963). The civic culture. Political attitudes and democracy in five nations. Princeton University [Press. https://doi.org/10.1515/9781400874569](https://doi.org/10.1515/9781400874569) 
 
@@ -302,35 +300,33 @@ Abou-Chadi, T., Cohen, D., & Wagner, M. (2022). The centre-right versus the radi
 
 - Bail, C. A., Argyle, L. P., Brown, T. W., Bumpus, J. P., Chen, H., Hunzaker, M. B. F., Lee, J., Mann, M., Merhout, F., & Volfovsky, A. (2018). Exposure to opposing views on social media can increase political polarization. Proceedings of the [National Academy of Sciences, 115(37), 9216–9221. https://doi.org/10.1073/pnas.1804840115](https://doi.org/10.1073/pnas.1804840115) 
 
-- Bell, A., Fairbrother, M., & Jones, K. (2019). Fixed and random effects models: Making an informed choice. Quality and Quan- [tity, 53(2), 1051–1074. https://doi.org/10.1007/s11135-018-0802-x](https://doi.org/10.1007/s11135-018-0802-x) 
+- Bell, A., Fairbrother, M., & Jones, K. (2019). Fixed and random effects models: Making an informed choice. Quality and Quantity, [53(2), 1051–1074. https://doi.org/10.1007/s11135-018-0802-x](https://doi.org/10.1007/s11135-018-0802-x) 
 
 - Berg, L., & Hjerm, M. (2010). National identity and political trust. Perspectives on European Politics and Society, 11(4), 390– [407. https://doi.org/10.1080/15705854.2010.524403](https://doi.org/10.1080/15705854.2010.524403) 
 
-- Bohman, A. (2011). Articulated antipathies: Political influence on anti-immigrant attitudes. International Journal of Compara- [tive Sociology, 52(6), 457–477. https://doi.org/10.1177/0020715211428182](https://doi.org/10.1177/0020715211428182) 
+- Bohman, A. (2011). Articulated antipathies: Political influence on anti-immigrant attitudes. International Journal of Comparative [Sociology, 52(6), 457–477. https://doi.org/10.1177/0020715211428182](https://doi.org/10.1177/0020715211428182) 
 
-- Bohman, A., & Hjerm, M. (2016). In the wake of radical right electoral success: A cross-country comparative study of antiimmigration attitudes over time. Journal of Ethnic and Migration Studies, 42(11), 1729–1747. [https://doi.org/10.1080/](https://doi.org/10.1080/1369183X.2015.1131607) [1369183X.2015.1131607](https://doi.org/10.1080/1369183X.2015.1131607) 
+- Bohman, A., & Hjerm, M. (2016). In the wake of radical right electoral success: A cross-country comparative study of antiimmigration attitudes over time. Journal of Ethnic and Migration Studies, 42(11), 1729–1747. [https://doi.org/10.1080/1369183X.2015.1131607](https://doi.org/10.1080/1369183X.2015.1131607) 
 
-- Bonikowski, B. (2017). Ethno-nationalist populism and the mobilization of collective resentment. The British Journal of Sociol- [ogy, 68(S1), S181–S213. https://doi.org/10.1111/1468-4446.12325](https://doi.org/10.1111/1468-4446.12325) 
+- Bonikowski, B. (2017). Ethno-nationalist populism and the mobilization of collective resentment. The British Journal of Sociology, [68(S1), S181–S213. https://doi.org/10.1111/1468-4446.12325](https://doi.org/10.1111/1468-4446.12325) 
 
 - Bonikowski, B., & DiMaggio, P. (2016). Varieties of American popular nationalism. American Sociological Review, 81(5), 949– [980. https://doi.org/10.1177/0003122416663683](https://doi.org/10.1177/0003122416663683) 
 
 - Bonikowski, B., & DiMaggio, P. (2022). Mapping culture with latent class analysis: A response to Eger and Hjerm. Nations [and Nationalism, 28(1), 353–365. https://doi.org/10.1111/nana.12756](https://doi.org/10.1111/nana.12756) 
 
-- Bonikowski, B., Feinstein, Y., & Bock, S. (2021). The partisan sorting of “America”: How nationalist cleavages shaped the 
-
-   - 2016 U.S. presidential election. American Journal of Sociology, 127(2), 492–561. 
+- Bonikowski, B., Feinstein, Y., & Bock, S. (2021). The partisan sorting of “America”: How nationalist cleavages shaped the 2016 U.S. presidential election. American Journal of Sociology, 127(2), 492–561. 
 
 - Brubaker, R. (1994). Citizenship and nationhood in France in Germany (2nd ed.). Harvard University Press. 
 
 - Careja, R. (2015). Party discourse and prejudiced attitudes toward migrants in Western Europe at the beginning of 2000s. International Migration Review, 50(3), 599–627. 
 
-- Carter, M. J. (2013). Advancing identity theory: Examining the relationship between activated identities and behavior in dif- [ferent social contexts. Social Psychology Quarterly, 76(3), 203–223. https://doi.org/10.1177/0190272513493095](https://doi.org/10.1177/0190272513493095) 
+- Carter, M. J. (2013). Advancing identity theory: Examining the relationship between activated identities and behavior in different [social contexts. Social Psychology Quarterly, 76(3), 203–223. https://doi.org/10.1177/0190272513493095](https://doi.org/10.1177/0190272513493095) 
 
 - Chong, D., & Druckman, J. N. (2007). A theory of framing and opinion formation in competitive elite environments. Journal of Communication, 57(1), 99–118. 
 
 - Citrin, J., Wong, C. J., & Duff, B. (2001). The meaning of American national identity: Patterns of ethnic conflict and consensus. In R. D. Ashmore, L. Jussim, & D. Wilder (Eds.), Social identity, intergroup conflict, and conflict reduction. Oxford University Press. 
 
-- Czymara, C. S. (2020). Propagated preferences? Political elite discourses and Europeans' openness toward Muslim immi- [grants. International Migration Review, 54(4), 1212–1237. https://doi.org/10.1177/0197918319890270](https://doi.org/10.1177/0197918319890270) 
+- Czymara, C. S. (2020). Propagated preferences? Political elite discourses and Europeans' openness toward Muslim immigrants. [International Migration Review, 54(4), 1212–1237. https://doi.org/10.1177/0197918319890270](https://doi.org/10.1177/0197918319890270) 
 
 - Czymara, C. S. (2021). Attitudes toward refugees in contemporary Europe: A longitudinal perspective on cross-national differences. Social Forces, 99(3), 1306–1333. 
 
@@ -344,7 +340,7 @@ Abou-Chadi, T., Cohen, D., & Wagner, M. (2022). The centre-right versus the radi
 
 - Fairbrother, M. (2014). Two multilevel modeling techniques for analyzing comparative longitudinal survey datasets. Political [Science Research and Methods, 2(01), 119–140. https://doi.org/10.1017/psrm.2013.24](https://doi.org/10.1017/psrm.2013.24) 
 
-- Filsinger, M., Wamsler, S., Erhardt, J., & Freitag, M. (2021). National identity and populism: The relationship between conceptions of nationhood and populist attitudes. Nations and Nationalism, 27(3), 656–672. [https://doi.org/10.1111/nana.](https://doi.org/10.1111/nana.12689) [12689](https://doi.org/10.1111/nana.12689) 
+- Filsinger, M., Wamsler, S., Erhardt, J., & Freitag, M. (2021). National identity and populism: The relationship between conceptions of nationhood and populist attitudes. Nations and Nationalism, 27(3), 656–672. [https://doi.org/10.1111/nana.12689](https://doi.org/10.1111/nana.12689) 
 
 - Flores, R. D. (2018). Can elites shape public attitudes toward immigrants?: Evidence from the 2016 US presidential election. [Social Forces, 96(4), 1649–1690. https://doi.org/10.1093/sf/soy001](https://doi.org/10.1093/sf/soy001) 
 
@@ -352,11 +348,11 @@ Abou-Chadi, T., Cohen, D., & Wagner, M. (2022). The centre-right versus the radi
 
 - Giesselmann, M., & Schmidt-Catran, A. W. (2019). Getting the within estimator of cross-level interactions in multilevel models with pooled cross-sections: Why country dummies (sometimes) do not do the job. Sociological Methodology, [49(1), 190–219. https://doi.org/10.1177/0081175018809150](https://doi.org/10.1177/0081175018809150) 
 
-- Golder, M. (2016). Far right parties in Europe. Annual Review of Political Science, 19(1), 477–497. [https://doi.org/10.1146/](https://doi.org/10.1146/annurev-polisci-042814-012441) [annurev-polisci-042814-012441](https://doi.org/10.1146/annurev-polisci-042814-012441) 
+- Golder, M. (2016). Far right parties in Europe. Annual Review of Political Science, 19(1), 477–497. [https://doi.org/10.1146/annurev-polisci-042814-012441](https://doi.org/10.1146/annurev-polisci-042814-012441) 
 
-- Hadler, M., & Flesken, A. (2018). Political rhetoric and attitudes toward nationhood: A time-comparative and cross-national analysis of 39 countries. International Journal of Comparative Sociology, 59(5–6), 362–382. [https://doi.org/10.1177/](https://doi.org/10.1177/0020715218810331) [0020715218810331](https://doi.org/10.1177/0020715218810331) 
+- Hadler, M., & Flesken, A. (2018). Political rhetoric and attitudes toward nationhood: A time-comparative and cross-national analysis of 39 countries. International Journal of Comparative Sociology, 59(5–6), 362–382. [https://doi.org/10.1177/0020715218810331](https://doi.org/10.1177/0020715218810331) 
 
-- Heizmann, B., & Huth, N. (2021). Economic conditions and perceptions of immigrants as an economic threat in Europe: Tem- [poral dynamics and mediating processes. International Journal of Comparative Sociology, 62(1), 56–82. https://doi.org/10.](https://doi.org/10.1177/0020715221993529) [1177/0020715221993529](https://doi.org/10.1177/0020715221993529) 
+- Heizmann, B., & Huth, N. (2021). Economic conditions and perceptions of immigrants as an economic threat in Europe: Temporal [dynamics and mediating processes. International Journal of Comparative Sociology, 62(1), 56–82. https://doi.org/10. 1177/0020715221993529](https://doi.org/10.1177/0020715221993529) 
 
 - Helbling, M., Reeskens, T., & Wright, M. (2016). The mobilisation of identities: A study on the relationship between elite rhetoric and public opinion on national identity in developed democracies. Nations and Nationalism, 22(4), 744–767. https://doi.org/10.1111/nana.12235 
 
@@ -372,23 +368,19 @@ Abou-Chadi, T., Cohen, D., & Wagner, M. (2022). The centre-right versus the radi
 
 - Jones, F. L., & Smith, P. (2001). Diversity and commonality in national identities: An exploratory analysis of cross-national [patterns. Journal of Sociology, 37(1), 45–63. https://doi.org/10.1177/144078301128756193](https://doi.org/10.1177/144078301128756193) 
 
-- Klingemann, H.-D., Volkens, A., Bara, J., Budge, I., & McDonald, M. D. (2006). Mapping policy preferences II: Estimates for parties, 
-
-   - electors and governments in Central and Eastern Europe, European Union and OECD 1990–2003. Oxford University Press. 
+- Klingemann, H.-D., Volkens, A., Bara, J., Budge, I., & McDonald, M. D. (2006). Mapping policy preferences II: Estimates for parties, electors and governments in Central and Eastern Europe, European Union and OECD 1990–2003. Oxford University Press. 
 
 - Klüver, H., & Spoon, J.-J. (2016). Who responds? Voters, parties and issue attention. British Journal of Political Science, 46(3), 633–654. 
 
 - Kohn, H. (2005). In C. Calhoun (Ed.), The idea of nationalism. A study in its origins and background. With a new introduction by [Craig Calhoun (1st ed.). Routledge. https://doi.org/10.4324/9781315132556-1](https://doi.org/10.4324/9781315132556-1) 
 
-- Krause, W., Cohen, D., & Abou-Chadi, T. (2023). Does accommodation work? Mainstream party strategies and the success 
-
-   - [of radical right parties. Political Science Research and Methods, 11(1), 172–179. https://doi.org/10.1017/psrm.2022.8](https://doi.org/10.1017/psrm.2022.8) 
+- Krause, W., Cohen, D., & Abou-Chadi, T. (2023). Does accommodation work? Mainstream party strategies and the success [of radical right parties. Political Science Research and Methods, 11(1), 172–179. https://doi.org/10.1017/psrm.2022.8](https://doi.org/10.1017/psrm.2022.8) 
 
 - Kunovich, R. M. (2009). The sources and consequences of national identification. American Sociological Review, 74(4), 573– [593. https://doi.org/10.1177/000312240907400404](https://doi.org/10.1177/000312240907400404) 
 
 - Lamont, M., & Molnár, V. (2002). The study of boundaries in the social sciences. Annual Review of Sociology, 28(1), 167–195. https://doi.org/10.1146/annurev.soc.28.110601.141107 
 
-- Lochocki, T. (2018). The rise of populism in Western Europe. Springer International Publishing. [https://doi.org/10.1007/978-](https://doi.org/10.1007/978-3-319-62855-4) [3-319-62855-4](https://doi.org/10.1007/978-3-319-62855-4) 
+- Lochocki, T. (2018). The rise of populism in Western Europe. Springer International Publishing. [https://doi.org/10.1007/978-3-319-62855-4](https://doi.org/10.1007/978-3-319-62855-4) 
 
 - Lubbers, M., & Coenders, M. (2017). Nationalistic attitudes and voting for the radical right in Europe. European Union Politics, [18(1), 98–118. https://doi.org/10.1177/1465116516678932](https://doi.org/10.1177/1465116516678932) 
 
@@ -396,9 +388,7 @@ Abou-Chadi, T., Cohen, D., & Wagner, M. (2022). The centre-right versus the radi
 
 - Mader, M., & Schoen, H. (2023). Stability of national-identity content: Level, predictors, and implications. Political Psychology, [44, 871–891. https://doi.org/10.1111/pops.12888](https://doi.org/10.1111/pops.12888) 
 
-- Marks, G., Hooghe, L., Steenbergen, M. R., & Bakker, R. (2007). Crossvalidating data on party positioning on European inte- 
-
-   - [gration. Electoral Studies, 26(1), 23–38. https://doi.org/10.1016/j.electstud.2006.03.007](https://doi.org/10.1016/j.electstud.2006.03.007) 
+- Marks, G., Hooghe, L., Steenbergen, M. R., & Bakker, R. (2007). Crossvalidating data on party positioning on European integration. [Electoral Studies, 26(1), 23–38. https://doi.org/10.1016/j.electstud.2006.03.007](https://doi.org/10.1016/j.electstud.2006.03.007) 
 
 - Mason, L., Wronski, J., & Kane, J. V. (2021). Activating animus: The uniquely social roots of trump support. American Political [Science Review, 115(4), 1508–1516. https://doi.org/10.1017/S0003055421000563](https://doi.org/10.1017/S0003055421000563) 
 
@@ -406,33 +396,31 @@ Abou-Chadi, T., Cohen, D., & Wagner, M. (2022). The centre-right versus the radi
 
 - Meinecke, F. (1970). Cosmopolitanism and the national state. Princeton University Press. 
 
-- Meltzer, C. E., Eberl, J. M., Theorin, N., Heidenreich, T., Strömbäck, J., Boomgaarden, H. G., & Schemer, C. (2020). Media 
-
-   - effects on policy preferences toward free movement: Evidence from five EU member states. Journal of Ethnic and Migration Studies, 0(0), 1–19. 
+- Meltzer, C. E., Eberl, J. M., Theorin, N., Heidenreich, T., Strömbäck, J., Boomgaarden, H. G., & Schemer, C. (2020). Media effects on policy preferences toward free movement: Evidence from five EU member states. Journal of Ethnic and Migration Studies, 0(0), 1–19. 
 
 - Merz, N. (2017). Gaining voice in the mass media: The effect of parties' strategies on party–issue linkages in election news coverage. Acta Politica, 52(4), 436–460. 
 
-- Mitchell, J. (2021). Social trust and anti-immigrant attitudes in Europe: A longitudinal multi-level analysis. Frontiers in Sociol- [ogy, 6, 604884. https://doi.org/10.3389/fsoc.2021.604884](https://doi.org/10.3389/fsoc.2021.604884) 
+- Mitchell, J. (2021). Social trust and anti-immigrant attitudes in Europe: A longitudinal multi-level analysis. Frontiers in Sociology, [6, 604884. https://doi.org/10.3389/fsoc.2021.604884](https://doi.org/10.3389/fsoc.2021.604884) 
 
 - Mosimann, N., Rennwald, L., & Zimmermann, A. (2019). The radical right, the labour movement and the competition for the [workers' vote. Economic and Industrial Democracy, 40(1), 65–90. https://doi.org/10.1177/0143831X18780317](https://doi.org/10.1177/0143831X18780317) 
 
-- Mudde, C. (2007). Populist radical right parties in Europe. Cambridge University Press. [https://doi.org/10.1017/](https://doi.org/10.1017/CBO9780511492037) [CBO9780511492037](https://doi.org/10.1017/CBO9780511492037) 
+- Mudde, C. (2007). Populist radical right parties in Europe. Cambridge University Press. [https://doi.org/10.1017/CBO9780511492037](https://doi.org/10.1017/CBO9780511492037) 
 
-- Netjes, C. E., & Binnema, H. A. (2007). The salience of the European integration issue: Three data sources compared. Elec- [toral Studies, 26(1), 39–49. https://doi.org/10.1016/j.electstud.2006.04.007](https://doi.org/10.1016/j.electstud.2006.04.007) 
+- Netjes, C. E., & Binnema, H. A. (2007). The salience of the European integration issue: Three data sources compared. Electoral [Studies, 26(1), 39–49. https://doi.org/10.1016/j.electstud.2006.04.007](https://doi.org/10.1016/j.electstud.2006.04.007) 
 
 - O'Grady, T., & Abou-Chadi, T. (2019). Not so responsive after all: European parties do not respond to public opinion shifts across [multiple issue dimensions. Research & Politics, 6(4), 205316801989138. https://doi.org/10.1177/2053168019891380](https://doi.org/10.1177/2053168019891380) 
 
-- Pesthy, M., Mader, M., & Schoen, H. (2021). Why is the AfD so successful in eastern Germany? An analysis of the ideational [foundations of the AfD vote in the 2017 federal election. Politische Vierteljahresschrift, 62(1), 69–91. https://doi.org/10.](https://doi.org/10.1007/s11615-020-00285-9) [1007/s11615-020-00285-9](https://doi.org/10.1007/s11615-020-00285-9) 
+- Pesthy, M., Mader, M., & Schoen, H. (2021). Why is the AfD so successful in eastern Germany? An analysis of the ideational [foundations of the AfD vote in the 2017 federal election. Politische Vierteljahresschrift, 62(1), 69–91. https://doi.org/10. 1007/s11615-020-00285-9](https://doi.org/10.1007/s11615-020-00285-9) 
 
-- Reeskens, T., & Hooghe, M. (2010). Beyond the civic–ethnic dichotomy: Investigating the structure of citizenship concepts across thirty-three countries. Nations and Nationalism, 16(4), 579–597. [https://doi.org/10.1111/j.1469-8129.2010.](https://doi.org/10.1111/j.1469-8129.2010.00446.x) [00446.x](https://doi.org/10.1111/j.1469-8129.2010.00446.x) 
+- Reeskens, T., & Hooghe, M. (2010). Beyond the civic–ethnic dichotomy: Investigating the structure of citizenship concepts across thirty-three countries. Nations and Nationalism, 16(4), 579–597. [https://doi.org/10.1111/j.1469-8129.2010.00446.x](https://doi.org/10.1111/j.1469-8129.2010.00446.x) 
 
-- Reijerse, A., Van Acker, K., Vanbeselaere, N., Phalet, K., & Duriez, B. (2013). Beyond the ethnic-civic dichotomy: Cultural citizenship as a new way of excluding immigrants. Political Psychology, 34(4), 611–630. [https://doi.org/10.1111/j.1467-](https://doi.org/10.1111/j.1467-9221.2012.00920.x) [9221.2012.00920.x](https://doi.org/10.1111/j.1467-9221.2012.00920.x) 
+- Reijerse, A., Van Acker, K., Vanbeselaere, N., Phalet, K., & Duriez, B. (2013). Beyond the ethnic-civic dichotomy: Cultural citizenship as a new way of excluding immigrants. Political Psychology, 34(4), 611–630. [https://doi.org/10.1111/j.1467-9221.2012.00920.x](https://doi.org/10.1111/j.1467-9221.2012.00920.x) 
 
-- Schmidt, A. W., & Spies, D. C. (2014). Do parties “playing the race card” undermine natives' support for redistribution? Evi- [dence from Europe. Comparative Political Studies, 47(4), 519–549. https://doi.org/10.1177/0010414013488542](https://doi.org/10.1177/0010414013488542) 
+- Schmidt, A. W., & Spies, D. C. (2014). Do parties “playing the race card” undermine natives' support for redistribution? Evidence [from Europe. Comparative Political Studies, 47(4), 519–549. https://doi.org/10.1177/0010414013488542](https://doi.org/10.1177/0010414013488542) 
 
 - Schmidt-Catran, A. W., & Czymara, C. S. (2023). Political elite discourses polarize attitudes toward immigration along ideological lines. A comparative longitudinal analysis of Europe in the twenty-first century. Journal of Ethnic and Migration [Studies, 49(1), 85–109. https://doi.org/10.1080/1369183X.2022.2132222](https://doi.org/10.1080/1369183X.2022.2132222) 
 
-- Schmidt-Catran, A. W., Fairbrother, M., & Andreß, H. J. (2019). Multilevel models for the analysis of comparative survey data: Common problems and some solutions. Kölner Zeitschrift Fur Soziologie Und Sozialpsychologie, 71, 99–128. [https://](https://doi.org/10.1007/s11577-019-00607-9) [doi.org/10.1007/s11577-019-00607-9](https://doi.org/10.1007/s11577-019-00607-9) 
+- Schmidt-Catran, A. W., Fairbrother, M., & Andreß, H. J. (2019). Multilevel models for the analysis of comparative survey data: Common problems and some solutions. Kölner Zeitschrift Fur Soziologie Und Sozialpsychologie, 71, 99–128. [https://doi.org/10.1007/s11577-019-00607-9](https://doi.org/10.1007/s11577-019-00607-9) 
 
 - Schmitt-Beck, R. (2003). Mass communication, personal communication and vote choice: The filter hypothesis of media influence in comparative perspective. British Journal of Political Science, 33(02), 233–259. 
 
@@ -440,9 +428,7 @@ Abou-Chadi, T., Cohen, D., & Wagner, M. (2022). The centre-right versus the radi
 
 - Sides, J., Tesler, M., & Vavreck, L. (2019). Identity crisis: The 2016 presidential campaign and the battle for the meaning of [America. First paperback edition edn. Princeton University Press. https://doi.org/10.2307/j.ctvktrvp5](https://doi.org/10.2307/j.ctvktrvp5) 
 
-- Siegers, P., & Jedinger, A. (2021). Religious immunity to populism: Christian religiosity and public support for the alternative 
-
-[for Germany. German Politics, 30(2), 149–169. https://doi.org/10.1080/09644008.2020.1723002](https://doi.org/10.1080/09644008.2020.1723002) 
+- Siegers, P., & Jedinger, A. (2021). Religious immunity to populism: Christian religiosity and public support for the alternative [for Germany. German Politics, 30(2), 149–169. https://doi.org/10.1080/09644008.2020.1723002](https://doi.org/10.1080/09644008.2020.1723002) 
 
 - Smith, A. D. (1987). The ethnic origins of nations. B. Blackwell. 
 
@@ -454,7 +440,7 @@ Smith, A. D. (1991). National identity. University of Nevada Press.
 
 - Stockemer, D., Halikiopoulou, D., & Vlandas, T. (2021). “Birds of a feather”? Assessing the prevalence of anti-immigration attitudes among the far right electorate. Journal of Ethnic and Migration Studies, 47(15), 3409–3436. 
 
-- Stockemer, D., Lentz, T., & Mayer, D. (2018). Individual predictors of the radical right-wing vote in Europe: A meta-analysis of articles in peer-reviewed journals (1995–2016). Government and Opposition, 53(3), 569–593. [https://doi.org/10.](https://doi.org/10.1017/gov.2018.2) [1017/gov.2018.2](https://doi.org/10.1017/gov.2018.2) 
+- Stockemer, D., Lentz, T., & Mayer, D. (2018). Individual predictors of the radical right-wing vote in Europe: A meta-analysis of articles in peer-reviewed journals (1995–2016). Government and Opposition, 53(3), 569–593. [https://doi.org/10.1017/gov.2018.2](https://doi.org/10.1017/gov.2018.2) 
 
 - Stryker, S. (1980). Symbolic Interactionism: A Social Structural Version. Caldwell, N.J: Blackburn Press. 
 
@@ -496,12 +482,12 @@ Smith, A. D. (1991). National identity. University of Nevada Press.
 
 - UNHCR. (2021). Population figures. https://www.unhcr.org/refugee-statistics/download/?url=1wI4tG (Accessed November 17, 2021). 
 
-- Volkens, A., Burst, T., Krause, W., Lehmann, P., Matthieß, T., Regel, S., Weßels, B., & Zehnter, L. (2021a). The Manifesto Project Dataset—Codebook. Manifesto Project (MRG/CMP/MARPOR). Version 2021a. Retrieved from [https://doi.org/10.](https://doi.org/10.25522/MANIFESTO.MPDS.2021A) [25522/MANIFESTO.MPDS.2021A](https://doi.org/10.25522/MANIFESTO.MPDS.2021A) 
+- Volkens, A., Burst, T., Krause, W., Lehmann, P., Matthieß, T., Regel, S., Weßels, B., & Zehnter, L. (2021a). The Manifesto Project Dataset—Codebook. Manifesto Project (MRG/CMP/MARPOR). Version 2021a. Retrieved from [https://doi.org/10.25522/MANIFESTO.MPDS.2021A](https://doi.org/10.25522/MANIFESTO.MPDS.2021A) 
 
-- World Bank Data. (2021). World development indicators. [https://databank.worldbank.org/source/world-development-](https://databank.worldbank.org/source/world-development-indicators) [indicators. (Accessed November 17, 2021).](https://databank.worldbank.org/source/world-development-indicators) 
+- World Bank Data. (2021). World development indicators. [https://databank.worldbank.org/source/world-development-indicators. (Accessed November 17, 2021).](https://databank.worldbank.org/source/world-development-indicators) 
 
 #### SUPPORTING INFORMATION 
 
 Additional supporting information can be found online in the Supporting Information section at the end of this article. 
 
-How to cite this article: May, A. C., & Czymara, C. S. (2024). Careless whisper: Political elite discourses activate national identities for far-right voting preferences. Nations and Nationalism, 30(1), 90–109. [https://](https://doi.org/10.1111/nana.12985) [doi.org/10.1111/nana.12985](https://doi.org/10.1111/nana.12985)
+How to cite this article: May, A. C., & Czymara, C. S. (2024). Careless whisper: Political elite discourses activate national identities for far-right voting preferences. Nations and Nationalism, 30(1), 90–109. [https://doi.org/10.1111/nana.12985](https://doi.org/10.1111/nana.12985)

@@ -41,7 +41,7 @@ Hypotheses 1 and 2 deal with changes related to ethnic insulting, based on the i
 
 - . Hypothesis 3a: Individual commenters post more ethnically insulting comments following a terror attack. (Behavioural Change-Hypothesis) 
 
-- . Hypothesis 3b: New commenters, who post more ethnically insulting comments, enter the comment sections following a terror attack. (Compositional ChangeHypothesis) 
+- . Hypothesis 3b: New commenters, who post more ethnically insulting comments, enter the comment sections following a terror attack. (Compositional Change-Hypothesis) 
 
 ## Analysed terror attacks 
 
@@ -74,7 +74,7 @@ We retrieved all available comments from each video using the VosonSML package (
 
 Table 2. Most frequent terms in titles of analysed videos <u>(n = total</u> number of videos). 
 
-|UK (n|= 271)|Germany(|n= 209)|France (n=|366)|
+|UK (n = 271)|Germany( n= 209)|France (n= 366)||||
 |---|---|---|---|---|---|
 |Term|Frequency|Term|Frequency|Term|Frequency|
 |Debate|37|Germany|32|Debate|73|
@@ -111,7 +111,7 @@ Compared to the overall rise in commenting, the share of insulting comments incr
 
 ## Regression models 
 
-The descriptive findings from Figure 1 are largely supported by the results obtained from linear probability models. Overall, we find that attacks have a combined positive effect on the probability of a comment to contain ethnic insults (β = 0.03, SE = 0.00, two-sided p- value <0.001). Furthermore, examining the effects of attacks separately reveals that the chance of a comment to contain ethnic insults increased significantly after four out of six attacks (Figure 2). Consistent with the results from Figure 1 (right panel), the effects are found to be largest for the Brussels bombings and the Berlin attack, smallest for the Manchester Arena bombing and in between for the Nice truck attack. In contrast to what we see in Figure 1, however, we do not find a statistically significant effect for the Charlie Hebdo shootings. Finally, the probability of insulting comments decreased after the Paris attacks, which again validates our previous observations from Figure 1 (right panel). Overall, the results point to a significant increase in the share of insulting comments after most (but not all) attacks and provide partial support for our CommentingHypothesis. 
+The descriptive findings from Figure 1 are largely supported by the results obtained from linear probability models. Overall, we find that attacks have a combined positive effect on the probability of a comment to contain ethnic insults (β = 0.03, SE = 0.00, two-sided p-value <0.001). Furthermore, examining the effects of attacks separately reveals that the chance of a comment to contain ethnic insults increased significantly after four out of six attacks (Figure 2). Consistent with the results from Figure 1 (right panel), the effects are found to be largest for the Brussels bombings and the Berlin attack, smallest for the Manchester Arena bombing and in between for the Nice truck attack. In contrast to what we see in Figure 1, however, we do not find a statistically significant effect for the Charlie Hebdo shootings. Finally, the probability of insulting comments decreased after the Paris attacks, which again validates our previous observations from Figure 1 (right panel). Overall, the results point to a significant increase in the share of insulting comments after most (but not all) attacks and provide partial support for our Commenting-Hypothesis. 
 
 Alternative approaches analysing the insulting comments in weekly intervals provide consistent results (Figure A1 in online Appendix A). These analyses reveal that the effects of most attacks peak after some days after they occur. In addition, we find elevated levels of insulting activity in one week before the Charlie Hebdo and Berlin attacks, and in two weeks before the Manchester Arena bombing. While these swings might have been caused by some events other than the attacks per se, given the collection of our videos we expect the effects of such unobserved events to be present both before and after the attacks. 
 
@@ -164,7 +164,7 @@ Notwithstanding these limitations, our empirical approach showcases several impo
 ## Notes 
 
 1. We thank Pamina Noack, Theodora Benesch, Jannik Track, and Margherita Cusmano for helpful research assistance as well as Paul Statham and the JEMS reviewers for insightful comments on earlier versions of this manuscript. We also thank the Volkswagen Foundation, Emanuel Deutschmann, Jan Lorenz and other organizers of the BIGSSS-Computational Social Science Summer School on Migration for bringing us all together in Sardinia in June 2019.
-2. We did all data preprocessing and analysis in R. Code is available at [https://doi.org/](https://doi.org/10.17605/OSF.IO/MXNCQ) [10.17605/OSF.IO/MXNCQ.](https://doi.org/10.17605/OSF.IO/MXNCQ) 
+2. We did all data preprocessing and analysis in R. Code is available at [https://doi.org/10.17605/OSF.IO/MXNCQ.](https://doi.org/10.17605/OSF.IO/MXNCQ) 
 
 3. While we include an attack that took place in Belgium in our analyses, we did not query for videos by adding a ‘discussion Belgium’ search string. We added the attack in Belgium because it was particularly deadly and to study potential diffusion across national borders documented in prior work (Böhmelt, Bove, and Nussio 2019; Jäckle and König 2018). Second, we used multiple computers for our YouTube searches and different day times (but same search string and location). We cannot be certain that this did not affect our search, though any effect on the results should be negligible. 
 
@@ -234,13 +234,13 @@ Code for all analyses is made available at [https://doi.org/10.17605/OSF.IO/MXNC
 
 - Giani, Marco, and Luca Paolo Merlino. 2020. “Terrorist Attacks and Minority Perceived Discrimination.” The British Journal of Sociology 72: 1468–4446.12799. 
 
-- Golder, Scott A., and Michael W. Macy. 2014. “Digital Footprints: Opportunities and Challenges [for Online Social Research.” Annual Review of Sociology 40 (1): 129–152. doi:10.1146/annurev-](https://doi.org/10.1146/annurev-soc-071913-043145) [soc-071913-043145.](https://doi.org/10.1146/annurev-soc-071913-043145) 
+- Golder, Scott A., and Michael W. Macy. 2014. “Digital Footprints: Opportunities and Challenges [for Online Social Research.” Annual Review of Sociology 40 (1): 129–152. doi:10.1146/annurev- soc-071913-043145.](https://doi.org/10.1146/annurev-soc-071913-043145) 
 
-- Google. 2020. “Transparency Report”. Retrieved April 2021. [https://transparencyreport.google.](https://transparencyreport.google.com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:%26lu=content_by_flag) [com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:&lu=](https://transparencyreport.google.com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:%26lu=content_by_flag) [content_by_flag.](https://transparencyreport.google.com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:%26lu=content_by_flag) 
+- Google. 2020. “Transparency Report”. Retrieved April 2021. [https://transparencyreport.google. com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:&lu= content_by_flag.](https://transparencyreport.google.com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:%26lu=content_by_flag) 
 
 - Google. 2021a. “About the API”. [https://support.perspectiveapi.com/s/about-the-api.](https://support.perspectiveapi.com/s/about-the-api) 
 
-- [Google. 2021b. “Best Practices & Risks”. https://support.perspectiveapi.com/s/about-the-api-best-](https://support.perspectiveapi.com/s/about-the-api-best-practices-risks) [practices-risks.](https://support.perspectiveapi.com/s/about-the-api-best-practices-risks) 
+- [Google. 2021b. “Best Practices & Risks”. https://support.perspectiveapi.com/s/about-the-api-best-practices-risks.](https://support.perspectiveapi.com/s/about-the-api-best-practices-risks) 
 
 - Graham, Timothy, Ackland, Robert, Chan, Chung-hong and Bryan Gertzel. 2020. “vosonSML: Collecting Social Media Data and Generating Networks for Analysis.” R package version 0.29.10. [https://CRAN.R-project.org/package=vosonSML.](https://CRAN.R-project.org/package=vosonSML) 
 
@@ -262,7 +262,7 @@ Code for all analyses is made available at [https://doi.org/10.17605/OSF.IO/MXNC
 
 - Kaakinen, Markus, Atte Oksanen, and Pekka Räsänen. 2018. “Did the Risk of Exposure to Online Hate Increase After the November 2015 Paris Attacks? A Group Relations Approach.” Computers in Human Behavior 78: 90–97. 
 
-- Kaminski, Matthew. 2015. “All the Terrorists Are Migrants”. [https://www.Politico.Eu/Article/](https://www.Politico.Eu/Article/Viktor-Orban-Interview-Terrorists-Migrants-Eu-Russia-Putin-Borders-Schengen/) [Viktor-Orban-Interview-Terrorists-Migrants-Eu-Russia-Putin-Borders-Schengen/.](https://www.Politico.Eu/Article/Viktor-Orban-Interview-Terrorists-Migrants-Eu-Russia-Putin-Borders-Schengen/) 
+- Kaminski, Matthew. 2015. “All the Terrorists Are Migrants”. [https://www.Politico.Eu/Article/Viktor-Orban-Interview-Terrorists-Migrants-Eu-Russia-Putin-Borders-Schengen/.](https://www.Politico.Eu/Article/Viktor-Orban-Interview-Terrorists-Migrants-Eu-Russia-Putin-Borders-Schengen/) 
 
 - Kelling, Claire, and Burt Monroe. 2023. “Analyzing Community Reaction to Refugees Through Text Analysis of Social Media Data.” Journal of Ethnic and Migration Studies 49 (2): 492–534. [doi:10.1080/1369183X.2022.2100551.](https://doi.org/10.1080/1369183X.2022.2100551) 
 
@@ -270,7 +270,7 @@ Code for all analyses is made available at [https://doi.org/10.17605/OSF.IO/MXNC
 
 - King, Ryan D., and Gretchen M. Sutton. 2013. “High Times for Hate Crimes: Explaining the Temporal Clustering of Hate-Motivated Offending.” Criminology; An Interdisciplinary Journal 51: 871–894. 
 
-- Kustov, Alexander, Dillon Laaker, and Cassidy Reller. 2021. “The Stability of Immigration Attitudes: Evidence and Implications.” Journal of Politics 83 (4): 1478–1494. [doi:10.1086/](https://doi.org/10.1086/715061) [715061.](https://doi.org/10.1086/715061) 
+- Kustov, Alexander, Dillon Laaker, and Cassidy Reller. 2021. “The Stability of Immigration Attitudes: Evidence and Implications.” Journal of Politics 83 (4): 1478–1494. [doi:10.1086/ 715061.](https://doi.org/10.1086/715061) 
 
 - Larsen, Erik Gahner, David Cutts, and Matthew J. Goodwin. 2019. “Do Terrorist Attacks Feed Populist Eurosceptics? Evidence from Two Comparative Quasi-Experiments.” European Journal of Political Research 59 (1): 182–205. 
 
@@ -286,7 +286,7 @@ Code for all analyses is made available at [https://doi.org/10.17605/OSF.IO/MXNC
 
 - Oksanen, Atte, Markus Kaakinen, Jaana Minkkinen, Pekka Räsänen, Bernard Enjolras, and Kari Steen-Johnsen. 2018. “Perceived Societal Fear and Cyberhate After the November 2015 Paris Terrorist Attacks.” Terrorism and Political Violence 6553 (November 2015): 1–20. 
 
-- Pew Research Center. 2017. Muslim population growth in Europe. Pew Research Center’s Religion [& Public Life Project. Accessed May 12, 2020. https://www.pewforum.org/2017/11/29/europes-](https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/) [growing-muslim-population/.](https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/) 
+- Pew Research Center. 2017. Muslim population growth in Europe. Pew Research Center’s Religion [& Public Life Project. Accessed May 12, 2020. https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/.](https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/) 
 
 - Piekut, Aneta. 2021. “Survey Nonresponse in Attitudes Towards Immigration in Europe.” Journal of Ethnic and Migration Studies 47 (5): 1136–1161. 
 
@@ -296,9 +296,7 @@ Code for all analyses is made available at [https://doi.org/10.17605/OSF.IO/MXNC
 
 - Schwemmer, Carsten. 2018. “Social Media Strategies of Right-Wing Movements-The Radicalization of Pegida.” SocArXiv. 
 
-- Sniderman, Paul M., Michael Bang Petersen, Rune Slothuus, Rune Stubager, and Philip Petrov. 
-
-2019. “Reactions to Terror Attacks: A Heuristic Model.” Political Psychology 40 (S1): 245–258. 
+- Sniderman, Paul M., Michael Bang Petersen, Rune Slothuus, Rune Stubager, and Philip Petrov. 2019. “Reactions to Terror Attacks: A Heuristic Model.” Political Psychology 40 (S1): 245–258. 
 
 - Sood, Gaurav. 2019. “Tuber: Access YouTube from R.” R package version 0.9.8. 
 
@@ -306,4 +304,4 @@ Code for all analyses is made available at [https://doi.org/10.17605/OSF.IO/MXNC
 
 - Vasilopoulos, Pavlos, George E. Marcus, and Martial Foucault. 2018. “Emotional Responses to the Charlie Hebdo Attacks: Addressing the Authoritarianism Puzzle.” Political Psychology 39 (3): 557–575. 
 
-- Votta, Fabio. 2020. “peRspective: Interface to the ‘Perspective’ API.” R package version 0.1.0. Waterfield, Bruno. 2015. “Greece’s Defence Minister Threatens to Send Migrants Including Jihadists to Western Europe”. [https://www.telegraph.co.uk/news/worldnews/islamic-](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html) [state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html) [Western-Europe.html](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html)
+- Votta, Fabio. 2020. “peRspective: Interface to the ‘Perspective’ API.” R package version 0.1.0. Waterfield, Bruno. 2015. “Greece’s Defence Minister Threatens to Send Migrants Including Jihadists to Western Europe”. [https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html)

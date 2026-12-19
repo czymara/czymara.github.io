@@ -3,12 +3,38 @@ title: "Paper"
 permalink: /read/
 author_profile: false
 sitemap: false
+sticky_headings: false
 ---
 
 <style>
-.paper-tools { margin: 0 0 1.5em 0; padding: 0.6em 1em; background: var(--global-box-bg-color); border-left: 3px solid var(--global-base-color); font-size: 0.8em; }
-.paper-tools a { color: var(--global-link-color); text-decoration: none; margin-right: 14px; }
-.paper-tools a:hover { text-decoration: underline; }
+/* the paper header below replaces the page's own "Paper" title */
+.page__inner-wrap > header { display: none; }
+
+.paper-head { text-align: center; margin: 0 0 2em 0; }
+.paper-head[hidden] { display: none; }
+.paper-back { display: block; text-align: left; font-size: 0.75em; margin-bottom: 1.5em; color: var(--global-text-color); opacity: 0.7; text-decoration: none; }
+.paper-back:hover { opacity: 1; }
+.paper-kicker { font-size: 0.72em; letter-spacing: 0.08em; text-transform: uppercase; color: var(--global-base-color); }
+.paper-head h1.paper-title { font-size: 1.75em; line-height: 1.25; margin: 0.4em auto 0.5em auto; max-width: 30em; border: none; padding: 0; }
+.paper-authors { font-size: 1em; }
+.paper-authors u { text-underline-offset: 3px; }
+.paper-meta { font-size: 0.8em; opacity: 0.7; margin-top: 0.2em; }
+.paper-rule { width: 40px; height: 2px; background: var(--global-base-color); margin: 1.2em auto; border: none; }
+.paper-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5em; }
+.paper-btn { display: inline-flex; align-items: center; gap: 0.4em; font-size: 0.78em; line-height: 1; padding: 0.55em 1em; border-radius: 999px; border: 1px solid var(--global-box-border-color, var(--global-border-color)); color: var(--global-text-color) !important; background: transparent; text-decoration: none !important; cursor: pointer; font-family: inherit; transition: background 0.15s, border-color 0.15s; }
+.paper-btn:hover { border-color: var(--global-base-color); }
+.paper-btn--main { background: var(--global-base-color); border-color: var(--global-base-color); color: #fff !important; }
+.paper-btn--main:hover { filter: brightness(0.92); }
+.paper-alt { display: inline-block; margin-left: 0.3em; line-height: 0; }
+.paper-abstract { text-align: left; margin: 1.6em 0 0 0; padding: 1em 1.2em; border-radius: 8px; background: var(--global-box-bg-color); }
+.paper-abstract h2 { font-size: 0.75em; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 0.5em 0; padding: 0; border: none; opacity: 0.7; }
+.paper-abstract p { font-size: 0.88em; line-height: 1.6; margin: 0; }
+.paper-abstract.is-clamped p { display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+.paper-more { background: none; border: none; padding: 0; margin-top: 0.4em; font-size: 0.8em; color: var(--global-base-color); cursor: pointer; font-family: inherit; }
+.paper-note { font-size: 0.75em; font-style: italic; opacity: 0.7; margin: 1.6em 0 0 0; padding-top: 1em; border-top: 1px solid var(--global-box-border-color, var(--global-border-color)); }
+.paper-note a { color: inherit; }
+@media (max-width: 600px) { .paper-head h1.paper-title { font-size: 1.4em; } }
+
 #paper { line-height: 1.6; }
 #paper h1 { font-size: 1.6em; margin-top: 0; }
 #paper img { display: block; max-width: 100%; height: auto; margin: 1.2em auto 0.4em auto; border: 1px solid var(--global-box-border-color); }
@@ -17,18 +43,18 @@ sitemap: false
 #paper tr:nth-child(even) td { background: var(--global-box-bg-color); }
 #paper blockquote { font-size: 0.9em; }
 #paper pre { white-space: pre-wrap; }
-.paper-note { font-size: 0.8em; opacity: 0.75; }
-#paper blockquote.paper-note { margin: 0.5em 0 1em 0; padding: 0; border: none; font-style: italic; }
+#paper .paper-loading { font-size: 0.8em; opacity: 0.75; }
 </style>
 
-<div class="paper-tools" id="paper-tools" hidden></div>
-<div id="paper"><p class="paper-note">Loading…</p></div>
+<div class="paper-head" id="paper-head" hidden></div>
+<div id="paper"><p class="paper-loading">Loading…</p></div>
 
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
 <script>
 (function () {
   var box = document.getElementById('paper');
+  var head = document.getElementById('paper-head');
   var slug = new URLSearchParams(location.search).get('paper') || '';
   /* only names of the Markdown files in /files/ are accepted */
   if (!/^[A-Za-z0-9_-]+$/.test(slug)) {
@@ -36,11 +62,200 @@ sitemap: false
     return;
   }
   var src = '/files/' + slug + '.md';
+  function esc(s) { var d = document.createElement('div'); d.textContent = s == null ? '' : s; return d.innerHTML; }
+
   var load = window.PAPER_MD !== undefined ? Promise.resolve(window.PAPER_MD)
     : fetch(src).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); });
-  load.then(function (md) {
+  /* the paper's entry on the publications page supplies the abstract, authors, materials and Altmetric DOI;
+     if it cannot be found, the header is built from the Markdown file alone */
+  var entry = fetch('/publications/').then(function (r) { return r.ok ? r.text() : ''; }).then(function (html) {
+    if (!html) return null;
+    var doc = new DOMParser().parseFromString(html, 'text/html');
+    var a = [].slice.call(doc.querySelectorAll('a[href*="paper="]')).filter(function (l) {
+      return new URL(l.getAttribute('href'), location.origin).searchParams.get('paper') === slug;
+    })[0];
+    return a ? a.closest('.pub-entry') : null;
+  }).catch(function () { return null; });
+
+  Promise.all([load, entry]).then(function (res) {
+    var md = res[0], pub = res[1];
+
+    /* header facts from the top of the Markdown file */
+    var title = ((md.match(/^# (.+)$/m) || [])[1] || '').trim();
+    var cite = '';
+    var lines = md.split('\n');
+    for (var i = 0; i < lines.length; i++) { if (/\(\d{4}\)\./.test(lines[i])) { cite = lines[i].trim(); break; } }
+    /* "Authors (Year). [In Editors (eds.), ]*Venue*, details." */
+    var cm = cite.match(/^(.*?)\s*\((\d{4})\)\.\s*(.*?)\*(.+?)\*\.?,?\s*(.*?)\.?$/) || [];
+    var authors = cm[1] || '', year = cm[2] || '', inEds = (cm[3] || '').trim(), venueRaw = cm[4] || '',
+        venue = venueRaw.replace(/^In:\s*/, ''), details = cm[5] || '';
+    var meta = [inEds.replace(/,$/, ''), details].filter(Boolean).join(' · ');
+    var pdf = (md.match(/^- PDF: (\S+)/m) || [])[1];
+    var doiUrl = (md.match(/^- Published version: (\S+)/m) || [])[1];
+
+    /* extras from the publications page */
+    var authorsHtml = '', abstract = '', materials = '', altDoi = '', altId = '';
+    if (pub) {
+      var pa = pub.querySelector('.pub-authors');
+      if (pa) authorsHtml = DOMPurify.sanitize(pa.innerHTML, { ALLOWED_TAGS: ['u', 'em', 'i', 'strong', 'b'] });
+      var ab = pub.querySelector('.pub-abstract');
+      if (ab) abstract = ab.textContent.trim();
+      [].slice.call(pub.querySelectorAll('.pub-links a')).forEach(function (l) {
+        if (/materials/i.test(l.textContent)) materials = l.getAttribute('href');
+      });
+      var alt = pub.querySelector('.altmetric-embed');
+      if (alt) { altDoi = alt.getAttribute('data-doi') || ''; altId = alt.getAttribute('data-altmetric-id') || ''; }
+    }
+    if (!authorsHtml) authorsHtml = esc(authors).replace(/Czymara/, '<u>Czymara</u>');
+
+    /* the reference for the Cite button, in APA style */
+    var sep = inEds ? '. ' : ', ';
+    var tail = (details ? sep + details : '') + '.' + (doiUrl ? ' ' + doiUrl : '');
+    var lead = authors + ' (' + year + '). ' + title + '. ' + (inEds ? inEds + ' ' : '');
+    var refText = lead + venueRaw + tail;
+    var refHtml = esc(lead) + '<i>' + esc(venueRaw) + '</i>' + esc(tail);
+
+    var h = '<a class="paper-back" href="/publications/">← Publications</a>';
+    if (venue || year) h += '<div class="paper-kicker">' + esc([venue, year].filter(Boolean).join(' · ')) + '</div>';
+    h += '<h1 class="paper-title">' + esc(title) + '</h1>';
+    if (authorsHtml) h += '<div class="paper-authors">' + authorsHtml + '</div>';
+    if (meta) h += '<div class="paper-meta">' + esc(meta) + '</div>';
+    h += '<hr class="paper-rule">';
+    h += '<div class="paper-actions">';
+    if (doiUrl) h += '<a class="paper-btn paper-btn--main" href="' + esc(doiUrl) + '" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Published version</a>';
+    if (pdf) h += '<a class="paper-btn" href="' + esc(pdf) + '" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>';
+    if (materials) h += '<a class="paper-btn" href="' + esc(materials) + '" target="_blank" rel="noopener"><i class="ai ai-osf"></i> Materials</a>';
+    if (authors && year) h += '<button type="button" class="paper-btn" id="paper-cite"><i class="fas fa-quote-right"></i> <span>Cite</span></button>';
+    if (altDoi || altId) h += '<span class="paper-alt"><span class="altmetric-embed" data-badge-type="donut" data-badge-popover="bottom" data-hide-no-mentions="true"'
+      + (altDoi ? ' data-doi="' + esc(altDoi) + '"' : ' data-altmetric-id="' + esc(altId) + '"') + '></span></span>';
+    h += '</div>';
+    if (abstract) h += '<div class="paper-abstract is-clamped" id="paper-abstract"><h2>Abstract</h2><p>' + esc(abstract) + '</p>'
+      + '<button type="button" class="paper-more" id="paper-more" hidden>Show more</button></div>';
+    h += '<p class="paper-note">This is a plain-text version of the paper for search engines and AI tools. Text, tables and figures were extracted automatically and may contain errors. Please read and cite the published version. <a href="' + esc(src) + '">Raw Markdown</a></p>';
+    head.innerHTML = h;
+    head.hidden = false;
+    if (title) document.title = title + ' | Christian S. Czymara';
+
+    /* show the "Show more" link only when the abstract is actually cut off */
+    var absBox = document.getElementById('paper-abstract'), more = document.getElementById('paper-more');
+    if (absBox) {
+      var p = absBox.querySelector('p');
+      if (p.scrollHeight > p.clientHeight + 2) more.hidden = false;
+      else absBox.classList.remove('is-clamped');
+      more.addEventListener('click', function () {
+        var open = absBox.classList.toggle('is-clamped') === false;
+        more.textContent = open ? 'Show less' : 'Show more';
+      });
+    }
+
+    var citeBtn = document.getElementById('paper-cite');
+    if (citeBtn) citeBtn.addEventListener('click', function () {
+      var label = citeBtn.querySelector('span');
+      function done(ok) { label.textContent = ok ? 'Copied' : 'Copy failed'; setTimeout(function () { label.textContent = 'Cite'; }, 2000); }
+      if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+        navigator.clipboard.write([new ClipboardItem({
+          'text/plain': new Blob([refText], { type: 'text/plain' }),
+          'text/html': new Blob([refHtml], { type: 'text/html' })
+        })]).then(function () { done(true); }, function () {
+          navigator.clipboard.writeText(refText).then(function () { done(true); }, function () { done(false); });
+        });
+      } else if (navigator.clipboard) {
+        navigator.clipboard.writeText(refText).then(function () { done(true); }, function () { done(false); });
+      } else { done(false); }
+    });
+
+    if (typeof window._altmetric_embed_init === 'function') window._altmetric_embed_init();
+
+    /* the paper text: everything above the first horizontal rule is the header, now shown above */
     var html = DOMPurify.sanitize(marked.parse(md, { gfm: true }));
     box.innerHTML = html;
+    var hr = box.querySelector(':scope > hr');
+    if (hr) { while (box.firstChild && box.firstChild !== hr) box.removeChild(box.firstChild); hr.remove(); }
+    /* the extracted text repeats the title, authors, abstract and keywords (often twice, in two languages):
+       start at the introduction if it comes early; longer front matter (the dissertation) is kept */
+    var kids = [].slice.call(box.children), intro = null;
+    for (var k = 0; k < Math.min(kids.length, 40); k++) {
+      if (/^H[1-6]$/.test(kids[k].tagName) &&
+          /^\s*(\d+(\.\d+)?\.?\s*\|?\s*)?(introduction|einleitung|inleiding)\s*$/i.test(kids[k].textContent)) { intro = kids[k]; break; }
+    }
+    if (intro) { while (box.firstChild && box.firstChild !== intro) box.removeChild(box.firstChild); }
+    else {
+      /* a book-length text (the dissertation) starts at chapter 1, after acknowledgements and contents;
+         a short piece without an introduction starts at its first section heading, if it follows a short opening */
+      var ch1 = kids.filter(function (e) { return /^H[12]$/.test(e.tagName) && /^\s*1\s+\S/.test(e.textContent); })[0];
+      var sec = ch1 || kids.slice(1, 12).filter(function (e) { return e.tagName === 'H2'; })[0];
+      if (sec) { while (box.firstChild && box.firstChild !== sec) box.removeChild(box.firstChild); }
+      /* and drop a repeated title at the top */
+      var first = box.firstElementChild, norm = function (t) { return t.toLowerCase().replace(/[^a-z0-9]+/g, ''); };
+      if (first && /^H[1-6]$/.test(first.tagName) && norm(first.textContent) === norm(title)) first.remove();
+    }
+    /* end matter: lists of figures and tables, declarations and CVs go, from their heading to the end */
+    var endm = [].slice.call(box.children).filter(function (e) {
+      return /^H[1-6]$/.test(e.tagName) && /^\s*(list of (figures|tables)|abbildungsverzeichnis|tabellenverzeichnis|(eidesstattliche )?erkl(ä|ae)rung|curriculum vitae|lebenslauf)\b/i.test(e.textContent);
+    })[0];
+    if (endm) { while (endm.nextSibling) endm.parentNode.removeChild(endm.nextSibling); endm.remove(); }
+    /* running page headers caught in the extraction, such as a lone "Bibliography" between references */
+    [].slice.call(box.querySelectorAll(':scope > p')).forEach(function (e) {
+      if (/^\s*(bibliography|references|literatur(verzeichnis)?)\s*$/i.test(e.textContent)) e.remove();
+    });
+    /* in the PDF, a figure or table (with caption and notes), or a page header or footer, can sit in the middle
+       of a paragraph. When a paragraph stops mid-sentence and goes on after such blocks, join its two parts and
+       put the figures and tables after it; the page headers and footers are dropped */
+    var CAP = /^\s*(figure|fig\.|table|tab\.|tabelle|abb\.|abbildung|figuur|tabel)\s*[A-Z]?\.?\s*\d/i,
+        NOTE = /^\s*(\[?\s*(notes?|sources?|quelle|anmerkung(en)?|bron|noten)\s*[:.]|[*+]+\s*_?p_?\s*<|_?p_?\s*<\s*0?\.\d)/i;
+    function plain(el) { var c = el.cloneNode(true); c.querySelectorAll('sup').forEach(function (x) { x.remove(); }); return c.textContent.replace(/\s+/g, ' ').trim(); }
+    function isFurniture(el) {
+      /* a page number, "Page 3 of 19" or an all-capitals running head with a page number; never anything with a link */
+      if (el.tagName !== 'P' || el.querySelector('img, a') || /https?:\/\//.test(el.textContent)) return false;
+      var t = plain(el);
+      return t.length <= 70 && (/^\d{1,4}$/.test(t) || /\bpage \d+ of \d+\b/i.test(t) ||
+             (/\d/.test(t) && /^[^a-z]*$/.test(t) && /[A-Z]{3,}/.test(t)));
+    }
+    function isInsert(el) {
+      if (/^(TABLE|PRE|FIGURE)$/.test(el.tagName)) return true;
+      /* footnotes from the bottom of a PDF page: a quote, or a one-item list, starting with the note's number */
+      var FN = /^\s*\d{1,2}\s*\S/;
+      if (el.tagName === 'BLOCKQUOTE') return NOTE.test(el.textContent) || FN.test(el.textContent);
+      if (el.tagName === 'UL' && el.children.length === 1 && (/^\s*\d{1,2}\s*[A-Z]/.test(el.textContent) || /^\s*[*+]*\s*p\s*<\s*0?\.\d/i.test(el.textContent))) return true;
+      if (el.tagName === 'P' && !el.textContent.trim() && !el.querySelector('img')) return true;
+      if (el.tagName !== 'P') return false;
+      if (el.querySelector('img') && !plain(el)) return true;
+      var t = plain(el), f = el.firstElementChild;
+      /* a caption has its label in bold or italics, or is short; "Table 2 presents ..." is body text */
+      var lab = t.match(/^\s*(figure|fig\.|table|tab\.|tabelle|abb\.|abbildung|figuur|tabel)\s*[A-Z]?\.?\s*\d+[a-z]?(\.\d+)*/i);
+      /* after "Figure 2" a caption goes on with punctuation or a capital ("Figure 2. Trends", "FIGURE 2 | Word"),
+         body text with a verb ("Figure 2 displays", "Abb. 4 basiert") */
+      var isCap = !!lab && ((f && /^(STRONG|B|EM|I)$/.test(f.tagName) && t.indexOf(f.textContent.trim()) === 0 && CAP.test(f.textContent)) ||
+                            (t.length <= 300 && /^(\s*[.:|]|\s*$|\s*\(?[A-ZÄÖÜ0-9„“"(]|[A-Z])/.test(t.slice(lab[0].length))));
+      var isNoteLabel = f && /^(STRONG|B|EM|I)$/.test(f.tagName) && t.indexOf(f.textContent.trim()) === 0 && /^\s*(notes?|sources?)\s*$/i.test(f.textContent);
+      return isCap || isNoteLabel || NOTE.test(t) || isFurniture(el);
+    }
+    function isText(el) { return el && el.tagName === 'P' && !isInsert(el) && !el.querySelector('img') && plain(el).length > 0; }
+    var kidsNow = [].slice.call(box.children);
+    /* reference lists are left as they are */
+    var refStart = kidsNow.findIndex(function (e) { return /^H[1-6]$/.test(e.tagName) && /^\s*(references|bibliography|literatur(e|verzeichnis)?|literatuur|referenties)\s*:?\s*$/i.test(e.textContent); });
+    var stop = refStart < 0 ? kidsNow.length : refStart;
+    for (var a = 1; a < stop; a++) {
+      if (!isInsert(kidsNow[a])) continue;
+      var b = a; while (b < kidsNow.length && isInsert(kidsNow[b])) b++;
+      var before = kidsNow[a - 1], after = kidsNow[b];
+      var bt = isText(before) ? plain(before) : '';
+      if (bt && isText(after) && !/[.!?:;"”’»)\]]$/.test(bt)) {
+        var joinTight = /[A-Za-zÀ-ÿ]-$/.test(bt) && /^[a-zà-ÿ]/.test(plain(after));
+        if (joinTight) before.innerHTML = before.innerHTML.replace(/-\s*$/, '');
+        else before.innerHTML = before.innerHTML.replace(/\s+$/, '') + ' ';
+        while (after.firstChild) before.appendChild(after.firstChild);
+        after.remove();
+        /* the blocks now follow the whole paragraph; page headers and footers go */
+        for (var c = a; c < b; c++) if (isFurniture(kidsNow[c])) kidsNow[c].remove();
+        kidsNow = [].slice.call(box.children);
+        stop = refStart < 0 ? kidsNow.length : kidsNow.findIndex(function (e) { return /^H[1-6]$/.test(e.tagName) && /^\s*(references|bibliography|literatur(e|verzeichnis)?|literatuur|referenties)\s*:?\s*$/i.test(e.textContent); });
+        if (stop < 0) stop = kidsNow.length;
+        a = kidsNow.indexOf(before);   /* the joined paragraph may be cut again further on */
+        continue;
+      }
+      a = b;
+    }
     /* figures are stored next to the Markdown files */
     box.querySelectorAll('img').forEach(function (img) {
       var s = img.getAttribute('src') || '';
@@ -48,28 +263,6 @@ sitemap: false
       img.setAttribute('loading', 'lazy');
     });
     box.querySelectorAll('a[href^="http"]').forEach(function (a) { a.target = '_blank'; a.rel = 'noopener'; });
-    /* the paper's title becomes the page heading */
-    var h1 = box.querySelector('h1');
-    if (h1) {
-      var t = h1.textContent.trim();
-      document.title = t + ' | Christian S. Czymara';
-      var pt = document.querySelector('.page__title');
-      if (pt) pt.textContent = t;
-      h1.remove();
-    }
-    /* the header's link list is replaced by the bar above the text */
-    var ul = box.querySelector('ul');
-    if (ul && /PDF:/.test(ul.textContent)) ul.remove();
-    var note = box.querySelector('blockquote');
-    if (note) note.className = 'paper-note';
-    var pdf = (md.match(/^- PDF: (\S+)/m) || [])[1];
-    var pub = (md.match(/^- Published version: (\S+)/m) || [])[1];
-    var tools = document.getElementById('paper-tools');
-    tools.innerHTML = '<a href="/publications/">← Publications</a>'
-      + (pub ? '<a href="' + pub + '" target="_blank" rel="noopener">Published version</a>' : '')
-      + (pdf ? '<a href="' + pdf + '" target="_blank" rel="noopener">PDF</a>' : '')
-      + '<a href="' + src + '">Raw Markdown</a>';
-    tools.hidden = false;
   }).catch(function () {
     box.innerHTML = '<p>This paper could not be loaded. See the <a href="/publications/">publications</a>.</p>';
   });

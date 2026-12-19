@@ -10,7 +10,7 @@ Czymara, C. S., & Leszczensky, L. (2026). *Kölner Zeitschrift für Soziologie u
 ---
 
 
-<mark>RESEARCH ARTICLE</mark> 
+RESEARCH ARTICLE 
 
 # **Attitudes Toward Jews Among Muslim Youths in Germany: The Diverging Roles of German, Origin, and Religious Identification** 
 
@@ -40,7 +40,7 @@ Existing studies indicate that antisemitic and anti-Jewish attitudes tend to be 
 
 This has implications for research on youths. High immigration rates have created increasing ethnic and religious diversity in Europe in general and in Germany in particular (Eurostat 2025). This is especially true for the younger population, with 42% of those younger than 20 years in Germany having a migration background (Mediendienst Integration 2025). Increasingly, students originating from countries with different cultural heritages, family experiences, and religious orientations attend schools in Germany, making them an important case for the study of anti-Jewish sentiments. 
 
-The families of Muslim students often come from contexts in which anti-Jewish conspiracy theories are widespread and often politically instrumentalized (Nyhan and Zeitzoff 2018), potentially shaping attitudes passed from generation to generation. Moreover, many migrant and minority students have complex _social identifications_ relating to their host country, origin, or religion, all of which can affect their attitude formation (Fleischmann et al. 2019). On the one hand, youths may develop a _national identification_ , which captures a sense of belonging to their country of residence (Germany in the present case),<sup>1</sup> where many of them were born and raised (Verkuyten and Martinovic 2012). On the other hand, youths from families with a migration history may form or retain an _origin identification_ relating to their own or their parents’ or even their grandparents’ countries of origin (Umaña-Taylor et al. 2014). Finally, for many Muslim youths, _religious identification_ is an important aspect of their lives, with Muslim youths exhibiting higher levels than their non-Muslim peers in Western contexts (Simsek et al. 2019). Their religion is often strongly connected with migrants’ origins and forms a central element of the culture that migrant parents aim to transmit to their children (Phalet et al. 2018; Verkuyten and Thijs 2010).
+The families of Muslim students often come from contexts in which anti-Jewish conspiracy theories are widespread and often politically instrumentalized (Nyhan and Zeitzoff 2018), potentially shaping attitudes passed from generation to generation. Moreover, many migrant and minority students have complex _social identifications_ relating to their host country, origin, or religion, all of which can affect their attitude formation (Fleischmann et al. 2019). On the one hand, youths may develop a _national identification_, which captures a sense of belonging to their country of residence (Germany in the present case),<sup>1</sup> where many of them were born and raised (Verkuyten and Martinovic 2012). On the other hand, youths from families with a migration history may form or retain an _origin identification_ relating to their own or their parents’ or even their grandparents’ countries of origin (Umaña-Taylor et al. 2014). Finally, for many Muslim youths, _religious identification_ is an important aspect of their lives, with Muslim youths exhibiting higher levels than their non-Muslim peers in Western contexts (Simsek et al. 2019). Their religion is often strongly connected with migrants’ origins and forms a central element of the culture that migrant parents aim to transmit to their children (Phalet et al. 2018; Verkuyten and Thijs 2010).
 
 This study examines the connection between social identifications and anti-Jewish attitudes among Muslim youths based on survey data from over 1600 youths in ten religiously diverse secondary schools in Germany (Leszczensky et al. 2022). Our results show that Muslim youths, on average, view Jews more negatively than their Christian or nonreligious counterparts do. Origin effects explain a substantial part of these differences between religions. Yet about half of the differences in attitudes cannot be explained by demographic, economic, or cultural characteristics. Moreover, we find that Muslim youths who identify more strongly with Germany are more positive about Jews, whereas those who identify more with their country of origin are more negative. Similarly, Muslims’ religious identification and religious practice both correlate with more negative attitudes toward Jews. When all identifications are considered simultaneously, German and religious identification remain statistically significant, whereas origin identification and religious practice do not (because both strongly correlate with religious identification). Thus, different identifications connect to attitudes toward Jews in different ways. This indicates that identification with a country can buffer against antisemitism when referring to contexts in which norms usually condemn antisemitism but can boost antisemitism when such norms are weak(er). Some identifications thus have the potential to counteract anti-Jewish sentiments threatening Jewish life and social cohesion at large. 
 
@@ -104,11 +104,11 @@ _Frequency of Praying_ Students who indicated a religious affiliation were asked
 
 _Religious Service Attendance_ Students with a religious affiliation were asked how often they attended a place of religious worship, such as a mosque or church. The answer categories were “Never,” “A few times a year,” “At least once a month,” “At least once a week,” and “Every day.” Again, we assigned students without religious affiliation the value “Never.” 
 
-_Country of Origin_ To account for confounding origin effects, we distinguished four national contexts: _Turkey_ ( _n_ = 385; 23.8% of the sample), which is by far the most frequent country of origin of German Muslims; the broader _MENA_ ( _n_ = 98; 6.0%), which includes Muslim-majority countries such as Afghanistan, Algeria, Iran, Iraq, Lebanon, and Syria; _Europe_ ( _n_ = 1052; 64.9% of the sample), which includes all 
+_Country of Origin_ To account for confounding origin effects, we distinguished four national contexts: _Turkey_ (_n_ = 385; 23.8% of the sample), which is by far the most frequent country of origin of German Muslims; the broader _MENA_ (_n_ = 98; 6.0%), which includes Muslim-majority countries such as Afghanistan, Algeria, Iran, Iraq, Lebanon, and Syria; _Europe_ (_n_ = 1052; 64.9% of the sample), which includes all 
 
-**<mark>Table 1</mark>** <mark>Descriptive statistics for the complete pooled sample and for Muslims only</mark> 
+**Table 1** Descriptive statistics for the complete pooled sample and for Muslims only 
 
-||Complete sa|mple (_n_= 1621)|Muslims|(_n_= 507)|
+||Complete sample|(_n_= 1621)|Muslims|(_n_= 507)|
 |---|---|---|---|---|
 ||Mean|SD|Mean|SD|
 |_Attitudes toward Jews (1–5)_|3.01|1.23|2.54|1.29|
@@ -131,7 +131,7 @@ _Country of Origin_ To account for confounding origin effects, we distinguished 
 
 _SD_ standard deviation, _MENA_ Middle East and North Africa, _SES_ socioeconomic status, _ISEI_ International Socio-Economic Index of Occupational Status 
 
-European countries except for Turkey and includes Germany<sup>2</sup> ; and _other_ ( _n_ = 86; 5.3% of the sample), which includes the rest of the world. The assignment is based on students’ own, their parents’, and their grandparents’ countries of birth and thus covers up to three generations. For example, the country of origin of the family of a German-born child with German-born parents and Turkish-born grandparents would be Turkey. 
+European countries except for Turkey and includes Germany<sup>2</sup> ; and _other_ (_n_ = 86; 5.3% of the sample), which includes the rest of the world. The assignment is based on students’ own, their parents’, and their grandparents’ countries of birth and thus covers up to three generations. For example, the country of origin of the family of a German-born child with German-born parents and Turkish-born grandparents would be Turkey. 
 
 _Socioeconomic Status_ Socioeconomic status was measured using the International Socio-Economic Index of Occupational Status (ISEI; Ganzeboom et al., 1992), running from 16 (least prestigious) through 90 (most prestigious). Students were asked for their parents’ occupation; their answers were coded according to the ISEI conventions and averaged across both parents. 
 
@@ -145,7 +145,7 @@ Table 1 summarizes all variables, first, for the full sample of analysis (includ
 
 ### 3.2 Analytic Strategy 
 
-Our analysis proceeded in four steps. In the first step, we established differences in attitudes toward Jews among Muslim, Christian, and nonreligious youths. Next, we sought to explain Muslim youths’ attitudes toward Jews based on the characteristics discussed above. For this purpose, we estimated a series of regression models for youths across all religious groups, subsequently adding explanatory factors and focusing on whether these factors reduced differences between Muslim and nonMuslim youths in their attitudes toward Jews. Model 1 (M1) includes religious affiliation only, model 2 (M2) adds demographic variables (family country of origin, gender, and age), model 3 (M3) adds socioeconomic status and number of books, model 4 (M4) adds German identification, and model 5 (M5) adds frequency of praying.<sup>3</sup> Any remaining gap in anti-Jewish attitudes after controlling for these variables is likely rooted in religion-specific causes. 
+Our analysis proceeded in four steps. In the first step, we established differences in attitudes toward Jews among Muslim, Christian, and nonreligious youths. Next, we sought to explain Muslim youths’ attitudes toward Jews based on the characteristics discussed above. For this purpose, we estimated a series of regression models for youths across all religious groups, subsequently adding explanatory factors and focusing on whether these factors reduced differences between Muslim and non-Muslim youths in their attitudes toward Jews. Model 1 (M1) includes religious affiliation only, model 2 (M2) adds demographic variables (family country of origin, gender, and age), model 3 (M3) adds socioeconomic status and number of books, model 4 (M4) adds German identification, and model 5 (M5) adds frequency of praying.<sup>3</sup> Any remaining gap in anti-Jewish attitudes after controlling for these variables is likely rooted in religion-specific causes. 
 
 In the third step, we focused on Muslim youths only, estimating separate regression models to identify how German, origin, and religious identification, as well as frequency of praying and mosque attendance, relate to the attitudes of Muslim youths toward Jews. These analyses thus address our hypotheses. 
 
@@ -197,7 +197,7 @@ The full models in Tables 3 and 4 in the appendix show that, in contrast to the 
 
 **Fig. 3** Contrasting roles of origin and German identifications for Muslim youths’ attitudes toward Jews. _M_ model 
 
-- _4.3.2 The Roles of Religious Identification, Frequency of Praying, and Mosque Attendance_ 
+### _4.3.2 The Roles of Religious Identification, Frequency of Praying, and Mosque Attendance_ 
 
 The model specification for religious identification (hypothesis 2a), frequency of praying (hypothesis 2b), and mosque attendance (hypothesis 2c) is analogous to the ones for origin and German identification described above. Figure 4 summarizes all associations; the full regression tables are in Tables 5, 6, and 7 in the appendix. 
 
@@ -211,7 +211,7 @@ Figure 4 shows the associations for religious identification (left), frequency o
 
 different types of identification, we observe the strongest unstandardized coefficient for religious identification (–0.47, _p_ < 0.001), which is almost twice as large as the association of German identification shown in Fig. 3. In substantive terms, the associations are modest: A one-standard-deviation increase in religious identification, frequency of praying, and mosque attendance is associated with approximately 0.17, 0.10, and 0.12 standard deviations more negative attitudes toward Jews, respectively. 
 
-_4.3.3 Joint Model Including German, Origin, and Religious Identification_ 
+### _4.3.3 Joint Model Including German, Origin, and Religious Identification_ 
 
 Finally, we assessed the connection between the identification types and attitudes toward Jews when accounting for the respective other sources of identification. For this purpose, we estimated a joint model for Muslim youths that included all identification and religious practice variables simultaneously as well as all controls (Table 8 in the appendix). This model allows us to assess which associations remain when the different identification and religiosity measures are considered simultaneously. Variance inflation factors ranged from 1.08 to 2.30, indicating some expected overlap among conceptually related predictors but no evidence of problematic multicollinearity. Yet, because this overlap implies removing part of the theoretically relevant predictive power of the individual variables we are interested in, we treat this joint model with some caution and view it as a more descriptive assessment of which associations are most strongly associated with attitudes toward Jews when all are considered jointly. 
 
@@ -449,7 +449,7 @@ _OLS_ ordinary least squares, _M_ model, _MENA_ Middle East and North Africa, _S
 
 **Author Contributions** All authors contributed equally to the manuscript. 
 
-**Data Availability** The data are available upon application from [https://doi.org/10.34882/dezim.fis.](https://doi.org/10.34882/dezim.fis.download.1.1.0) [download.1.1.0.](https://doi.org/10.34882/dezim.fis.download.1.1.0) The code underlying this study is openly accessible at [https://doi.org/10.17605/OSF.IO/](https://doi.org/10.17605/OSF.IO/ZDCGA) [ZDCGA.](https://doi.org/10.17605/OSF.IO/ZDCGA) 
+**Data Availability** The data are available upon application from [https://doi.org/10.34882/dezim.fis.download.1.1.0.](https://doi.org/10.34882/dezim.fis.download.1.1.0) The code underlying this study is openly accessible at [https://doi.org/10.17605/OSF.IO/ZDCGA.](https://doi.org/10.17605/OSF.IO/ZDCGA) 
 
 ### **Declarations** 
 
@@ -457,165 +457,151 @@ _OLS_ ordinary least squares, _M_ model, _MENA_ Middle East and North Africa, _S
 
 ### **References** 
 
-- Adorno, Theodor W. 1954. ‘Minima moralia: Reflexionen aus dem beschädigten Leben’. In _Theodor W. Adorno Gesammelte Schriften, Band 4_ . Suhrkamp Verlag. 
+- Adorno, Theodor W. 1954. ‘Minima moralia: Reflexionen aus dem beschädigten Leben’. In _Theodor W. Adorno Gesammelte Schriften, Band 4_. Suhrkamp Verlag. 
 
-- Afridi, Mehnaz M. 2023. ‘Muslim Antisemitism: Religion, Politics, and Israel’. In _The Routledge History of Antisemitism_ . Routledge. 
+- Afridi, Mehnaz M. 2023. ‘Muslim Antisemitism: Religion, Politics, and Israel’. In _The Routledge History of Antisemitism_. Routledge. 
 
 - Alwin, Duane F., and Jon A. Krosnick. 1991. ‘Aging, Cohorts, and the Stability of Sociopolitical Orientations over the Life Span’. _American Journal of Sociology_ 97 (1): 169–95. 
 
-Bali, Rifat N. 2023. ‘Antisemitism in Turkey’. In _The Routledge History of Antisemitism_ . Routledge. 
+Bali, Rifat N. 2023. ‘Antisemitism in Turkey’. In _The Routledge History of Antisemitism_. Routledge. 
 
-- Bergmann, Werner, and Rainer Erb. 1991. _Antisemitismus in Der Bundesrepublik Deutschland. Ergebnisse Der Empirischen Forschung von 1946–1989_ . Leske + Budrich. 
+- Bergmann, Werner, and Rainer Erb. 1991. _Antisemitismus in Der Bundesrepublik Deutschland. Ergebnisse Der Empirischen Forschung von 1946–1989_. Leske + Budrich. 
 
-- Bergmann, Werner, Aribert Heyder, Pascal Kolkwitz-Anstötz, Oliver Platt, and Peter Schmidt. 2024. ‘Antisemitism in East and West Germany. Three Decades after the Wall: A Comparative Longitudinal Study Considering Age-Period-Cohort Effects’. In _Thirty Years after the Berlin Wall: German Unification and Transformation Research_ , edited by A. Heller and P. Schmidt. Routledge. [https://doi.org/](https://doi.org/10.4324/9781003427469-8) [10.4324/9781003427469-8.](https://doi.org/10.4324/9781003427469-8) 
+- Bergmann, Werner, Aribert Heyder, Pascal Kolkwitz-Anstötz, Oliver Platt, and Peter Schmidt. 2024. ‘Antisemitism in East and West Germany. Three Decades after the Wall: A Comparative Longitudinal Study Considering Age-Period-Cohort Effects’. In _Thirty Years after the Berlin Wall: German Unification and Transformation Research_, edited by A. Heller and P. Schmidt. Routledge. [https://doi.org/10.4324/9781003427469-8.](https://doi.org/10.4324/9781003427469-8) 
 
 - Bernstein, Julia, Marc Grimm, and Stefan Müller. 2022. ‘Addressing Antisemitism in Germany: Challenges and Possibilities in Society, School, and Education’. _Journal of Contemporary Antisemitism_ [5 (2): 29–42. https://doi.org/10.26613/jca.5.2.114.](https://doi.org/10.26613/jca.5.2.114) 
 
-- Binstok, Noam, Eric D. Gould, and Todd Kaplan. 2024. ‘Policies or Prejudices? An Analysis of Antisemitic 
+- Binstok, Noam, Eric D. Gould, and Todd Kaplan. 2024. ‘Policies or Prejudices? An Analysis of Antisemitic and Anti-Israel Views on Social Media and Social Surveys’. _Journal of the European Economic Association_ 22 (5): 2329–73. 
 
-   - and Anti-Israel Views on Social Media and Social Surveys’. _Journal of the European Economic Association_ 22 (5): 2329–73. 
+- Black, Edwin. 2010. _The Farhud: Roots of the Arab-Nazi Alliance in the Holocaust_. Dialog Press. 
 
-- Black, Edwin. 2010. _The Farhud: Roots of the Arab-Nazi Alliance in the Holocaust_ . Dialog Press. 
+Braband, Janne, Saba-Nur Cheema, Yasmine Goldhorn, et al. 2025. _Antisemitismus in Der Kindheit: Differenzkonstruktionen in Pädagogischen Kontexten_. Vol. 28. Transcript Verlag. 
 
-Braband, Janne, Saba-Nur Cheema, Yasmine Goldhorn, et al. 2025. _Antisemitismus in Der Kindheit: Differenzkonstruktionen in Pädagogischen Kontexten_ . Vol. 28. Transcript Verlag. 
+- Cheema, Saba-Nur. 2026. _Die Haben Geld Und Machen Kampfsport: Wie Kinder Antisemitismus Und Differenz Reproduzieren_. 1st edn. Campus Verlag. 
 
-- Cheema, Saba-Nur. 2026. _Die Haben Geld Und Machen Kampfsport: Wie Kinder Antisemitismus Und Differenz Reproduzieren_ . 1st edn. Campus Verlag. 
-
-- Chernivsky, Marina, and Friederike Lorenz. 2020. _Antisemitismus im Kontext Schule: Deutungen und Umgangsweisen von Lehrer*innen an Berliner Schulen_ . Kompetenzzentrum für Prävention und Empowerment. 
+- Chernivsky, Marina, and Friederike Lorenz. 2020. _Antisemitismus im Kontext Schule: Deutungen und Umgangsweisen von Lehrer*innen an Berliner Schulen_. Kompetenzzentrum für Prävention und Empowerment. 
 
 Cohen, Jeffrey E. 2025. ‘Did Antisemitism in Public Opinion Rise in the Wake of the Israel–Hamas War?’ _Religions_ [16 (10): 1255. https://doi.org/10.3390/rel16101255.](https://doi.org/10.3390/rel16101255) 
 
 Colombo, Asher D., Gianpiero Dalla-Zuanna, Barbara Saracino, Fabio Quassoli, and Manuela Scioni. 2024. ‘Before and after October 7: Changes in Italian Undergraduates’ Attitudes towards Jews and Muslims’. _Contemporary Jewry_ 44 (4): 937–64. 
 
-Czymara, Christian S., Marcus Eisentraut, Pascal Kolkwitz-Anstötz, Eldad Davidov, and Peter Schmidt. 2025. ‘Antisemitism among Muslims in Germany’. _European Sociological Review_ , April 30, jcaf017. [https://doi.org/10.1093/esr/jcaf017.](https://doi.org/10.1093/esr/jcaf017) 
+Czymara, Christian S., Marcus Eisentraut, Pascal Kolkwitz-Anstötz, Eldad Davidov, and Peter Schmidt. 2025. ‘Antisemitism among Muslims in Germany’. _European Sociological Review_, April 30, jcaf017. [https://doi.org/10.1093/esr/jcaf017.](https://doi.org/10.1093/esr/jcaf017) 
 
-Decker, Oliver, Johannes Kiess, Ayline Heller, and Elmar Brähler. 2022. _The Dynamics of Right-Wing Extremism within German Society: Escape into Authoritarianism_ [. Routledge. https://doi.org/10.4324/](https://doi.org/10.4324/9781003218616) [9781003218616.](https://doi.org/10.4324/9781003218616) 
+Decker, Oliver, Johannes Kiess, Ayline Heller, and Elmar Brähler. 2022. _The Dynamics of Right-Wing Extremism within German Society: Escape into Authoritarianism_ [. Routledge. https://doi.org/10.4324/ 9781003218616.](https://doi.org/10.4324/9781003218616) 
 
-- Decker, Oliver, Johannes Kiess, Ayline Heller, and Elmar Brähler, eds. 2024. _Vereint im Ressentiment: Autoritäre Dynamiken und rechtsextreme Einstellungen / Leipziger Autoritarismus Studie 2024_ . Forschung Psychosozial. Psychosozial-Verlag. [https://doi.org/10.30820/9783837962864.](https://doi.org/10.30820/9783837962864) 
+- Decker, Oliver, Johannes Kiess, Ayline Heller, and Elmar Brähler, eds. 2024. _Vereint im Ressentiment: Autoritäre Dynamiken und rechtsextreme Einstellungen / Leipziger Autoritarismus Studie 2024_. Forschung Psychosozial. Psychosozial-Verlag. [https://doi.org/10.30820/9783837962864.](https://doi.org/10.30820/9783837962864) 
 
-Demmrich, Sarah, Detlef Pollack, Olaf Müller, and Gergely Rosta. 2025. ‘Antisemitism among Muslims in Germany before and after October 7, 2023: An Analysis Based on an Unexpected Event during Survey Design’. _Zeitschrift Für Religion, Gesellschaft Und Politik_ , ahead of print, December 12. [https://doi.org/10.1007/s41682-025-00233-7.](https://doi.org/10.1007/s41682-025-00233-7)
+Demmrich, Sarah, Detlef Pollack, Olaf Müller, and Gergely Rosta. 2025. ‘Antisemitism among Muslims in Germany before and after October 7, 2023: An Analysis Based on an Unexpected Event during Survey Design’. _Zeitschrift Für Religion, Gesellschaft Und Politik_, ahead of print, December 12. [https://doi.org/10.1007/s41682-025-00233-7.](https://doi.org/10.1007/s41682-025-00233-7)
 
-- Elwert, Felix. 2013. ‘Graphical Causal Models’. In _Handbook of Causal Analysis for Social Research_ , [edited by Stephen L. Morgan. Springer. https://doi.org/10.1007/978-94-007-6094-3.](https://doi.org/10.1007/978-94-007-6094-3) 
+- Elwert, Felix. 2013. ‘Graphical Causal Models’. In _Handbook of Causal Analysis for Social Research_, [edited by Stephen L. Morgan. Springer. https://doi.org/10.1007/978-94-007-6094-3.](https://doi.org/10.1007/978-94-007-6094-3) 
 
-Enstad, Johannes Due. 2025. ‘Facing Antisemitism in Europe: Individual and Country-Level Predictors of 
+Enstad, Johannes Due. 2025. ‘Facing Antisemitism in Europe: Individual and Country-Level Predictors of Jews’ Victimization and Fear across Twelve Countries’. _Social Forces_ 103 (3): 1186–209. 
 
-Jews’ Victimization and Fear across Twelve Countries’. _Social Forces_ 103 (3): 1186–209. 
+Enstad, Johannes Due. 2026. ‘What Drives Antisemitic Hostility in the Twenty-First Century? A Comparative Case Study of Germany, Sweden, and Russia (1990–2020)’. _Contemporary Jewry_ 46 (2): 1-38. 
 
-Enstad, Johannes Due. 2026. ‘What Drives Antisemitic Hostility in the Twenty-First Century? A Com- 
-
-- parative Case Study of Germany, Sweden, and Russia (1990–2020)’. _Contemporary Jewry_ 46 (2): 1- 38. 
-
-Eurostat. 2025. ‘EU Population Diversity by Citizenship and Country of Birth’. [https://ec.europa.eu/](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=EU_population_diversity_by_citizenship_and_country_of_birth) [eurostat/statistics-explained/index.php?title=EU_population_diversity_by_citizenship_and_country_](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=EU_population_diversity_by_citizenship_and_country_of_birth) [of_birth.](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=EU_population_diversity_by_citizenship_and_country_of_birth) 
+Eurostat. 2025. ‘EU Population Diversity by Citizenship and Country of Birth’. [https://ec.europa.eu/ eurostat/statistics-explained/index.php?title=EU_population_diversity_by_citizenship_and_country_ of_birth.](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=EU_population_diversity_by_citizenship_and_country_of_birth) 
 
 - Firestone, Berenike, Ruth Ditlmann, and Oguzhan Turkoglu. 2026. ‘Confronting the Past in a Polarized Present: Holocaust Representations Motivate People for Symbolic Justice and against Antisemitism’. _SocialForces_ 104 (4): 1407–28. https://doi.org/10.1093/sf/soaf142. 
 
-- Fischer, Jannik M. K., and Peter Wetzels. 2024. ‘Die Verbreitung antisemitischer Ressentiments unter Jugendlichen und Heranwachsenden in Deutschland: Zusammenhänge mit Migration und Religion’. _Monatsschrift für Kriminologie und Strafrechtsreform_ [107 (4): 307–32. https://doi.org/10.1515/mks-](https://doi.org/10.1515/mks-2024-0022) [2024-0022.](https://doi.org/10.1515/mks-2024-0022) 
+- Fischer, Jannik M. K., and Peter Wetzels. 2024. ‘Die Verbreitung antisemitischer Ressentiments unter Jugendlichen und Heranwachsenden in Deutschland: Zusammenhänge mit Migration und Religion’. _Monatsschrift für Kriminologie und Strafrechtsreform_ [107 (4): 307–32. https://doi.org/10.1515/mks-2024-0022.](https://doi.org/10.1515/mks-2024-0022) 
 
-- Fischer, Jannik M. K., and Peter Wetzels. 2025. ‘Die Verbreitung antisemitischer Einstellungen in Deutschland: Befunde aktueller repräsentativer Befragungen zu Trends seit 2021 und den Einflüssen von Mi- 
-
-grationshintergrund, Religionszugehörigkeit und Religiosität’. _Zeitschrift für Religion, Gesellschaft und Politik_ [9: 155–188. https://doi.org/10.1007/s41682-024-00167-6.](https://doi.org/10.1007/s41682-024-00167-6) 
+- Fischer, Jannik M. K., and Peter Wetzels. 2025. ‘Die Verbreitung antisemitischer Einstellungen in Deutschland: Befunde aktueller repräsentativer Befragungen zu Trends seit 2021 und den Einflüssen von Migrationshintergrund, Religionszugehörigkeit und Religiosität’. _Zeitschrift für Religion, Gesellschaft und Politik_ [9: 155–188. https://doi.org/10.1007/s41682-024-00167-6.](https://doi.org/10.1007/s41682-024-00167-6) 
 
 Fleischmann, Fenella, and Karen Phalet. 2018. ‘Religion and National Identification in Europe: Comparing Muslim Youth in Belgium, England, Germany, the Netherlands, and Sweden’. _Journal of CrossCultural Psychology_ [49 (1): 44–61. https://doi.org/10.1177/0022022117741988.](https://doi.org/10.1177/0022022117741988) 
 
 - Fleischmann, Fenella, Lars Leszczensky, and Sebastian Pink. 2019. ‘Identity Threat and Identity Multiplicity among Minority Youth: Longitudinal Relations of Perceived Discrimination with Ethnic, Religious, and National Identification in Germany’. _British Journal of Social Psychology_ 58 (4): [971–90. https://doi.org/10.1111/bjso.12324.](https://doi.org/10.1111/bjso.12324) 
 
-- Forger, Deborah, and Susannah Heschel. 2023. ‘Christianity and Antisemitism’. In _The Routledge History of Antisemitism_ . Routledge. 
+- Forger, Deborah, and Susannah Heschel. 2023. ‘Christianity and Antisemitism’. In _The Routledge History of Antisemitism_. Routledge. 
 
-- Friedrich, Nils, and Nora Storz. 2022. ‘Antimuslimische Und Antisemitische Einstellungen Im Ein- [wanderungsland – (k)Ein Einzelfall?’ SVR-Studie 2022-2, Berlin. https://www.svr-migration.de/wp-](https://www.svr-migration.de/wp-content/uploads/2023/01/SVR-Studie-2022-2__Antimuslimische-und-antisemitische-Einstellungen_barrierefrei-8.pdf) [content/uploads/2023/01/SVR-Studie-2022-2__Antimuslimische-und-antisemitische-Einstellungen_](https://www.svr-migration.de/wp-content/uploads/2023/01/SVR-Studie-2022-2__Antimuslimische-und-antisemitische-Einstellungen_barrierefrei-8.pdf) [barrierefrei-8.pdf.](https://www.svr-migration.de/wp-content/uploads/2023/01/SVR-Studie-2022-2__Antimuslimische-und-antisemitische-Einstellungen_barrierefrei-8.pdf) 
+- Friedrich, Nils, and Nora Storz. 2022. ‘Antimuslimische Und Antisemitische Einstellungen Im Einwanderungsland [– (k)Ein Einzelfall?’ SVR-Studie 2022-2, Berlin. https://www.svr-migration.de/wp-content/uploads/2023/01/SVR-Studie-2022-2__Antimuslimische-und-antisemitische-Einstellungen_ barrierefrei-8.pdf.](https://www.svr-migration.de/wp-content/uploads/2023/01/SVR-Studie-2022-2__Antimuslimische-und-antisemitische-Einstellungen_barrierefrei-8.pdf) 
 
 - Ganzeboom, Harry B. G., Paul M. De Graaf, and Donald J. Treiman. 1992. ‘A Standard International Socio-Economic Index of Occupational Status’. _Social Science Research_ 21 (1): 1–56. 
 
-- Gruber, Julius, Bianca Loy, and Daniel Poensgen. 2024. ‘Antisemitische Vorfälle Nach Den Massakern Der Hamas Am 7. Oktober’. _RIAS Working Paper_ , no. 01/23: 1–32. 
+- Gruber, Julius, Bianca Loy, and Daniel Poensgen. 2024. ‘Antisemitische Vorfälle Nach Den Massakern Der Hamas Am 7. Oktober’. _RIAS Working Paper_, no. 01/23: 1–32. 
 
 - Hainmueller, Jens, and Michael J. Hiscox. 2007. ‘Educated Preferences: Explaining Attitudes toward Immigration in Europe’. _International Organization_ 61: 399–442. 
 
-- Herf, Jeffrey. 2009. _Nazi Propaganda for the Arab World_ . Yale University Press. 
+- Herf, Jeffrey. 2009. _Nazi Propaganda for the Arab World_. Yale University Press. 
 
 - Herf, Jeffrey. 2014. ‘Haj Amin Al-Husseini, the Nazis and the Holocaust: The Origins, Nature and Aftereffects of Collaboration’. _Jewish Political Studies Review_ 26 (3/4): 13–37. 
 
-- Hinz, Thomas, Anna Marczuk, and Frank Multrus. 2024. _Student Opinions on the Escalation of Violence in Israel and Gaza and Antisemitism at German Universities_ [. University of Konstanz. https://doi.org/](https://doi.org/10.48787/KOPS/352-2-RG7TB902GH9G8) [10.48787/KOPS/352-2-RG7TB902GH9G8.](https://doi.org/10.48787/KOPS/352-2-RG7TB902GH9G8) 
+- Hinz, Thomas, Anna Marczuk, and Frank Multrus. 2024. _Student Opinions on the Escalation of Violence in Israel and Gaza and Antisemitism at German Universities_ [. University of Konstanz. https://doi.org/ 10.48787/KOPS/352-2-RG7TB902GH9G8.](https://doi.org/10.48787/KOPS/352-2-RG7TB902GH9G8) 
 
-- Hinz, Thomas, Anna Marczuk, and Frank Multrus. 2025. _Antisemitism and Pro-Palestine Protests at German Universities: Survey Results Among Students and University Rectorates_ . University of Konstanz. [https://doi.org/10.48787/KOPS/352-2-1DVYMSC5QKADM3.](https://doi.org/10.48787/KOPS/352-2-1DVYMSC5QKADM3) 
+- Hinz, Thomas, Anna Marczuk, and Frank Multrus. 2025. _Antisemitism and Pro-Palestine Protests at German Universities: Survey Results Among Students and University Rectorates_. University of Konstanz. [https://doi.org/10.48787/KOPS/352-2-1DVYMSC5QKADM3.](https://doi.org/10.48787/KOPS/352-2-1DVYMSC5QKADM3) 
 
-- Jikeli, Günther. 2015. ‘Antisemitic Attitudes among Muslims in Europe: A Survey Review’. _ISGAP Occasional Paper Series_ , no. 1: 1–21. 
+- Jikeli, Günther. 2015. ‘Antisemitic Attitudes among Muslims in Europe: A Survey Review’. _ISGAP Occasional Paper Series_, no. 1: 1–21. 
 
-- Kanol, Eylem. 2021. ‘Explaining Unfavorable Attitudes Toward Religious Out-Groups Among Three Major Religions’. _Journal for the Scientific Study ofReligion_ 60 (3): 590–610. [https://doi.org/10.1111/](https://doi.org/10.1111/jssr.12725) [jssr.12725.](https://doi.org/10.1111/jssr.12725) 
+- Kanol, Eylem. 2021. ‘Explaining Unfavorable Attitudes Toward Religious Out-Groups Among Three Major Religions’. _Journal for the Scientific Study ofReligion_ 60 (3): 590–610. [https://doi.org/10.1111/jssr.12725.](https://doi.org/10.1111/jssr.12725) 
 
 - Kaplan, Edward H., and Charles A. Small. 2006. ‘Anti-Israel Sentiment Predicts Anti-Semitism in Europe’. _Journal of ConflictResolution_ 50 (4): 548–61. https://doi.org/10.1177/0022002706289184. 
 
 - Katz, Jordan B. 2026. ‘National Belonging, ‘Official’ Memory Culture, and the Moderating Role of Ethnic Background in Germany’. _European Sociological Review_ 42 (5): 745–762. 
 
-- Kohler, Ulrich, Fabian Class, and Tim Sawert. 2024. ‘Control Variable Selection in Applied Quantitative Sociology: A Critical Review’. _European SociologicalReview_ [40 (1): 173–86. https://doi.org/10.](https://doi.org/10.1093/esr/jcac078) [1093/esr/jcac078.](https://doi.org/10.1093/esr/jcac078) 
+- Kohler, Ulrich, Fabian Class, and Tim Sawert. 2024. ‘Control Variable Selection in Applied Quantitative Sociology: A Critical Review’. _European SociologicalReview_ [40 (1): 173–86. https://doi.org/10. 1093/esr/jcac078.](https://doi.org/10.1093/esr/jcac078) 
 
 - Koopmans, Ruud. 2015. ‘Religious Fundamentalism and Hostility against Out-Groups: A Comparison of Muslims and Christians in Western Europe’. _Journal of Ethnic and Migration Studies_ 41 (1): 33–57. [https://doi.org/10.1080/1369183X.2014.935307.](https://doi.org/10.1080/1369183X.2014.935307) 
 
-- Küntzel, Matthias. 2005. ‘National Socialism and Anti-Semitism in the Arab World’. _Jewish Political Studies Review_ , 99–118. 
+- Küntzel, Matthias. 2005. ‘National Socialism and Anti-Semitism in the Arab World’. _Jewish Political Studies Review_, 99–118. 
 
-- Küntzel, Matthias. 2020. ‘Islamischer Antisemitismus’. bpb.de. [https://www.bpb.de/themen/antisemitis](https://www.bpb.de/themen/antisemitismus/dossier-antisemitismus/307771/islamischer-antisemitismus/) [mus/dossier-antisemitismus/307771/islamischer-antisemitismus/.](https://www.bpb.de/themen/antisemitismus/dossier-antisemitismus/307771/islamischer-antisemitismus/) 
+- Küntzel, Matthias. 2020. ‘Islamischer Antisemitismus’. bpb.de. [https://www.bpb.de/themen/antisemitismus/dossier-antisemitismus/307771/islamischer-antisemitismus/.](https://www.bpb.de/themen/antisemitismus/dossier-antisemitismus/307771/islamischer-antisemitismus/) 
 
 - Leszczensky, Lars, and Aitana Gräbs Santiago. 2015. ‘The Development and Test of a Measure of Youth’s Ethnic and National Identity’. _Methods, Data, Analyses_ 9 (1): 87-110. 
 
 - Leszczensky, Lars, and Sebastian Pink. 2017. ‘Intra- and Inter-Group Friendship Choices of Christian, Muslim, and Non-Religious Youth in Germany’. _European Sociological Review_ 33 (1): 72–83. 
 
-- Leszczensky, Lars, and Sebastian Pink. 2025. ‘Ethno-Religious Inequalities and School-Based Friendship Networks’. In _Handbook of Social Network Analysis and Education_ , edited by Nina Kolleck. Edward Elgar Publishing. 
+- Leszczensky, Lars, and Sebastian Pink. 2025. ‘Ethno-Religious Inequalities and School-Based Friendship Networks’. In _Handbook of Social Network Analysis and Education_, edited by Nina Kolleck. Edward Elgar Publishing. 
 
 - Leszczensky, Lars, Rahsaan Maxwell, and Erik Bleich. 2020. ‘What Factors Best Explain National Identification among Muslim Adolescents? Evidence from Four European Countries’. _Journal of Ethnic and Migration Studies_ 46 (1): 260–76. 
 
 - Leszczensky, Lars, Sebastian Pink, David Kretschmer, and Frank Kalter. 2022. ‘Studying Youth’s Group Identities, Intergroup Relations, and Friendship Networks: The Friendship and Identity in School Data’. _European Sociological Review_ 38 (3): 493–506. 
 
-- Liebig, Stefan. 2023. ‘Antisemitische Einstellungen in Deutschland: Eine Forschungsnotiz zu den Desiderata einstellungsbezogener Antisemitismus-Forschung’. In _Informationsflüsse, Wahlen und Demokratie_ , edited by Thorsten Faas, Sascha Huber, Mona Krewel, and Sigrid Roßteutscher. Nomos Verlagsgesellschaft [mbH & Co. KG. https://doi.org/10.5771/9783748915553-583.](https://doi.org/10.5771/9783748915553-583) 
+- Liebig, Stefan. 2023. ‘Antisemitische Einstellungen in Deutschland: Eine Forschungsnotiz zu den Desiderata einstellungsbezogener Antisemitismus-Forschung’. In _Informationsflüsse, Wahlen und Demokratie_, edited by Thorsten Faas, Sascha Huber, Mona Krewel, and Sigrid Roßteutscher. Nomos Verlagsgesellschaft [mbH & Co. KG. https://doi.org/10.5771/9783748915553-583.](https://doi.org/10.5771/9783748915553-583) 
 
-- Litvak, Meir. 2023. ‘Antisemitism in the Middle East’. In _The Routledge History of Antisemitism_ . Routledge. 
+- Litvak, Meir. 2023. ‘Antisemitism in the Middle East’. In _The Routledge History of Antisemitism_. Routledge. 
 
-- Lutter, Mark, Naomi Pech, and Marc Grimm. 2025. _The Limits of Tolerance: A Field Experiment at a German University on Bias against the Israeli Flag_ . 
+- Lutter, Mark, Naomi Pech, and Marc Grimm. 2025. _The Limits of Tolerance: A Field Experiment at a German University on Bias against the Israeli Flag_. 
 
-- Lutter, Mark, Naomi Pech, and Marc Grimm. 2026. ‘Anti-Jewish bias in German higher education: results from a survey experiment among students at a German university’. _European Societies_ : 1–24. 
+- Lutter, Mark, Naomi Pech, and Marc Grimm. 2026. ‘Anti-Jewish bias in German higher education: results from a survey experiment among students at a German university’. _European Societies_: 1–24. 
 
-- Mediendienst Integration. 2025. ‘Datenreport: Jugendliche mit Migrationshintergrund und junge Geflüchte- [te’. https://mediendienst-integration.de/migration/bevoelkerung.html.](https://mediendienst-integration.de/migration/bevoelkerung.html) 
+- Mediendienst Integration. 2025. ‘Datenreport: Jugendliche mit Migrationshintergrund und junge Geflüchtete [’. https://mediendienst-integration.de/migration/bevoelkerung.html.](https://mediendienst-integration.de/migration/bevoelkerung.html) 
 
-- Meuleman, Bart, Cecil Meeusen, Koen Abts, and Guido Priem. 2025. ‘Group-Focused Enmity (GFE) among Majority and Ethnic Minority Members in Belgium: Testing Measurement Invariance Using 2nd-Order CFA’. _Measurement Instruments for the Social Sciences_ 7: 1-21. [https://doi.org/10.5964/](https://doi.org/10.5964/miss.16983) [miss.16983.](https://doi.org/10.5964/miss.16983) 
+- Meuleman, Bart, Cecil Meeusen, Koen Abts, and Guido Priem. 2025. ‘Group-Focused Enmity (GFE) among Majority and Ethnic Minority Members in Belgium: Testing Measurement Invariance Using 2nd-Order CFA’. _Measurement Instruments for the Social Sciences_ 7: 1-21. [https://doi.org/10.5964/miss.16983.](https://doi.org/10.5964/miss.16983) 
 
 - Min, Joohong, Merril Silverstein, and Jessica P. Lendon. 2012. ‘Intergenerational Transmission of Values over the Family Life Course’. _Advances in Life Course Research_ 17 (3): 112–20. 
 
-- Munson, Henry. 2018. ‘Christianity, Antisemitism, and the Holocaust’. _Religions_ 9 (1): 1-15. [https://doi.](https://doi.org/10.3390/rel9010026) [org/10.3390/rel9010026.](https://doi.org/10.3390/rel9010026) 
+- Munson, Henry. 2018. ‘Christianity, Antisemitism, and the Holocaust’. _Religions_ 9 (1): 1-15. [https://doi.org/10.3390/rel9010026.](https://doi.org/10.3390/rel9010026) 
 
-- Negev, Yonatan, and Eldad Pardo. 2024. ‘The Portrayal of Jews and Israel in Muslim and Arab Textbooks: Major Trends’. _Institute for National Security Studies_ . [https://www.inss.org.il/publication/jews-on-](https://www.inss.org.il/publication/jews-on-study-books/) [study-books/.](https://www.inss.org.il/publication/jews-on-study-books/) 
+- Negev, Yonatan, and Eldad Pardo. 2024. ‘The Portrayal of Jews and Israel in Muslim and Arab Textbooks: Major Trends’. _Institute for National Security Studies_. [https://www.inss.org.il/publication/jews-on-study-books/.](https://www.inss.org.il/publication/jews-on-study-books/) 
 
-- Nesdale, Drew. 2008. ‘Peer Group Rejection and Children’s Intergroup Prejudice’. _Intergroup Attitudes and Relations in Childhood through Adulthood_ , 32–46. 
+- Nesdale, Drew. 2008. ‘Peer Group Rejection and Children’s Intergroup Prejudice’. _Intergroup Attitudes and Relations in Childhood through Adulthood_, 32–46. 
 
 - Nyhan, Brendan, and Thomas Zeitzoff. 2018. ‘Conspiracy and Misperception Belief in the Middle East and North Africa’. _The Journal of Politics_ [80 (4): 1400–1404. https://doi.org/10.1086/698663.](https://doi.org/10.1086/698663) 
 
-- Nyhan, Brendan, Shun Yamaya, and Thomas Zeitzoff. 2024. ‘How the Relationship between Education 
-
-   - and Antisemitism Varies between Countries’. _Research & Politics_ [11 (2): 1-6. https://doi.org/10.1177/](https://doi.org/10.1177/20531680241262645) [20531680241262645.](https://doi.org/10.1177/20531680241262645) 
+- Nyhan, Brendan, Shun Yamaya, and Thomas Zeitzoff. 2024. ‘How the Relationship between Education and Antisemitism Varies between Countries’. _Research & Politics_ [11 (2): 1-6. https://doi.org/10.1177/ 20531680241262645.](https://doi.org/10.1177/20531680241262645) 
 
 - Öneren-Özbek, Melis. 2024. ‘Antisemitism in Contemporary Türkiye: Discourses on Turkish Jews on Twitter’. _Discourse & Society_ 35 (1): 116–36. 
 
 - Ozer, Simon, Milan Obaidi, and Robin Bergh. 2025. ‘The Impact of Globalized Conflicts: Examining Attitudes toward Jews among Britons in the Political Context of the War in Gaza’. _International Journal of Intercultural Relations_ [107: 1-13. https://doi.org/10.1016/j.ijintrel.2025.102184.](https://doi.org/10.1016/j.ijintrel.2025.102184) 
 
-- Öztürk, Cemal, and Gert Pickel. 2021. ‘Der Antisemitismus der Anderen: Für eine differenzierte Betra- 
-
-   - chtung antisemitischer Einstellungen unter Muslim:innen in Deutschland’. _Zeitschrift für Religion, Gesellschaft und Politik_ [6 (1): 189–231. https://doi.org/10.1007/s41682-021-00078-w.](https://doi.org/10.1007/s41682-021-00078-w) 
+- Öztürk, Cemal, and Gert Pickel. 2021. ‘Der Antisemitismus der Anderen: Für eine differenzierte Betrachtung antisemitischer Einstellungen unter Muslim:innen in Deutschland’. _Zeitschrift für Religion, Gesellschaft und Politik_ [6 (1): 189–231. https://doi.org/10.1007/s41682-021-00078-w.](https://doi.org/10.1007/s41682-021-00078-w) 
 
 - Papendick, Michael, Jonas Rees, Maren Scholz, and Andreas Zick. 2023. ‘MEMO Jugendstudie: Multidimensionaler Erinnerungsmonitor’. Universität Bielefeld. 
 
 - Phalet, Karen, Fenella Fleischmann, and Jessie Hillekens. 2018. ‘Religious Identity and Acculturation of Immigrant Minority Youth: Toward a Contextual and Developmental Approach’. _European Psychologist_ [23 (1): 32–43. https://doi.org/10.1027/1016-9040/a000309.](https://doi.org/10.1027/1016-9040/a000309) 
 
-- RIAS. 2024. _Antisemitic Incidents in Germany 2024: Annual Report_ . Federal Association of Departments for Research and Information on Antisemitism e.V. (Bundesverband RIAS). 
+- RIAS. 2024. _Antisemitic Incidents in Germany 2024: Annual Report_. Federal Association of Departments for Research and Information on Antisemitism e.V. (Bundesverband RIAS). 
 
-- Schmidt, Peter, Julia Iser, and Aribert Heyder. 2011. ‘Ist Die Kritik an Israel Antisemitisch? Die Politische Orientierung Macht Den Unterschied’. In _(Un)Gleichzeitigkeiten: Die Demokratische Frage Im 21. Jahrhundert_ , edited by Alexander Langenohl and Jürgen Schraten. Metropolis. 
+- Schmidt, Peter, Julia Iser, and Aribert Heyder. 2011. ‘Ist Die Kritik an Israel Antisemitisch? Die Politische Orientierung Macht Den Unterschied’. In _(Un)Gleichzeitigkeiten: Die Demokratische Frage Im 21. Jahrhundert_, edited by Alexander Langenohl and Jürgen Schraten. Metropolis. 
 
-- Schwarz-Friesel, Monika. 2019. _Judenhass Im Internet: Antisemitismus Als Kulturelle Konstante Und Kollektives Gefühl_ . Hentrich & Hentrich. [https://www.hentrichhentrich.de/buch-judenhass-im-](https://www.hentrichhentrich.de/buch-judenhass-im-internet.html) [internet.html.](https://www.hentrichhentrich.de/buch-judenhass-im-internet.html) 
+- Schwarz-Friesel, Monika. 2019. _Judenhass Im Internet: Antisemitismus Als Kulturelle Konstante Und Kollektives Gefühl_. Hentrich & Hentrich. [https://www.hentrichhentrich.de/buch-judenhass-im-internet.html.](https://www.hentrichhentrich.de/buch-judenhass-im-internet.html) 
 
 - Simsek, Müge, Fenella Fleischmann, and Frank van Tubergen. 2019. ‘Similar or Divergent Paths? Religious Development of Christian and Muslim Adolescents in Western Europe’. _Social Science Research_ [79: 160–80. https://doi.org/10.1016/j.ssresearch.2018.09.004.](https://doi.org/10.1016/j.ssresearch.2018.09.004) 
 
-- Soemer, Katharina, Daniel Miehling, and Günther Jikeli. 2026. ‘Antisemitische Diskurse in deutschen Tweets vor dem 7. Oktober 2023. Eine Analyse von Online-Kommunikationen über ,Juden‘ und 
+- Soemer, Katharina, Daniel Miehling, and Günther Jikeli. 2026. ‘Antisemitische Diskurse in deutschen Tweets vor dem 7. Oktober 2023. Eine Analyse von Online-Kommunikationen über ,Juden‘ und ,Israel‘ von 2019 bis 2022 auf Twitter’. _Zeitschrift für Religion, Gesellschaft und Politik_ [. https://doi. org/10.1007/s41682-026-00248-8.](https://doi.org/10.1007/s41682-026-00248-8) 
 
-,Israel‘ von 2019 bis 2022 auf Twitter’. _Zeitschrift für Religion, Gesellschaft und Politik_ [. https://doi.](https://doi.org/10.1007/s41682-026-00248-8) [org/10.1007/s41682-026-00248-8.](https://doi.org/10.1007/s41682-026-00248-8) 
+Tajfel, Henri, and John C. Turner. 1979. ‘An Integrative Theory of Intergroup Conflict’. In _The Social Psychology of Intergroup Relations_, edited by William G. Austin and Stephen Worchel. Brooks/Cole. Treusch, Wolf-Sören. 2005. ‘Eine theologische Revolution’. Deutschlandfunk. [https://www.deutschlandfunk.de/eine-theologische-revolution-100.html.](https://www.deutschlandfunk.de/eine-theologische-revolution-100.html) 
 
-Tajfel, Henri, and John C. Turner. 1979. ‘An Integrative Theory of Intergroup Conflict’. In _The Social Psychology of Intergroup Relations_ , edited by William G. Austin and Stephen Worchel. Brooks/Cole. Treusch, Wolf-Sören. 2005. ‘Eine theologische Revolution’. Deutschlandfunk. [https://www.deutschland](https://www.deutschlandfunk.de/eine-theologische-revolution-100.html) [funk.de/eine-theologische-revolution-100.html.](https://www.deutschlandfunk.de/eine-theologische-revolution-100.html) 
-
-Ullrich, Peter, Sina Arnold, Anna Danilina, et al., eds. 2024. _Was Ist Antisemitismus? Begriffe Und Definitionen von Judenfeindschaft_ . Vol. 8. Studien Zu Ressentiments in Geschichte Und Gegenwart. Wallstein Verlag. 
+Ullrich, Peter, Sina Arnold, Anna Danilina, et al., eds. 2024. _Was Ist Antisemitismus? Begriffe Und Definitionen von Judenfeindschaft_. Vol. 8. Studien Zu Ressentiments in Geschichte Und Gegenwart. Wallstein Verlag. 
 
 Umaña-Taylor, Adriana J., Stephen M. Quintana, Richard M. Lee, et al. 2014. ‘Ethnic and Racial Identity during Adolescence and into Young Adulthood: An Integrated Conceptualization’. _Child Development_ 85 (1): 21–39. 
 
@@ -625,13 +611,13 @@ Verkuyten, Maykel, and Borja Martinovic. 2012. ‘Immigrants’ National Identif
 
 Verkuyten, Maykel, and Jochem Thijs. 2010. ‘Religious Group Relations Among Christian, Muslim and Nonreligious Early Adolescents in the Netherlands’. _The Journal of Early Adolescence_ 30 (1): 27–49. [https://doi.org/10.1177/0272431609342984.](https://doi.org/10.1177/0272431609342984) 
 
-Voigtländer, Nico, and Hans-Joachim Voth. 2015. ‘Nazi Indoctrination and Anti-Semitic Beliefs in Germany’. _Proceedings of the National Academy of Sciences_ [112 (26): 7931–36. https://doi.org/10.1073/](https://doi.org/10.1073/pnas.1414822112) [pnas.1414822112.](https://doi.org/10.1073/pnas.1414822112) 
+Voigtländer, Nico, and Hans-Joachim Voth. 2015. ‘Nazi Indoctrination and Anti-Semitic Beliefs in Germany’. _Proceedings of the National Academy of Sciences_ [112 (26): 7931–36. https://doi.org/10.1073/ pnas.1414822112.](https://doi.org/10.1073/pnas.1414822112) 
 
-- Weinberg, David Andrew. 2020. ‘ADL’s Global 100 Survey: What Does It Actually Say about Muslim Attitudes [toward Jews?’ https://www.adl.org/resources/blog/adls-global-100-survey-what-does-](https://www.adl.org/resources/blog/adls-global-100-survey-what-does-it-actually-say-about-muslim-attitudes-toward-jews) [it-actually-say-about-muslim-attitudes-toward-jews.](https://www.adl.org/resources/blog/adls-global-100-survey-what-does-it-actually-say-about-muslim-attitudes-toward-jews) 
+- Weinberg, David Andrew. 2020. ‘ADL’s Global 100 Survey: What Does It Actually Say about Muslim Attitudes [toward Jews?’ https://www.adl.org/resources/blog/adls-global-100-survey-what-does-it-actually-say-about-muslim-attitudes-toward-jews.](https://www.adl.org/resources/blog/adls-global-100-survey-what-does-it-actually-say-about-muslim-attitudes-toward-jews) 
 
 Zhirkov, Kirill, Maykel Verkuyten, and Jeroen Weesie. 2014. ‘Perceptions of World Politics and Support for Terrorism among Muslims: Evidence from Muslim Countries and Western Europe’. _Conflict Management and Peace Science_ 31 (5): 481–501. 
 
-- Zick, Andreas, Silke Jensen, Julia Marth, Daniela Krause, and Geraldine Döring. 2017. _Verbreitung von Antisemitismus in der deutschen Bevölkerung. Ergebnisse ausgewählter repräsentativer Umfragen_ . 
+- Zick, Andreas, Silke Jensen, Julia Marth, Daniela Krause, and Geraldine Döring. 2017. _Verbreitung von Antisemitismus in der deutschen Bevölkerung. Ergebnisse ausgewählter repräsentativer Umfragen_. 
 
 **Christian S. Czymara** Dr. rer. pol., 1988, is a Senior Researcher at the Netherlands Interdisciplinary Demographic Institute. His research focuses on migration, social cohesion, and immigrant integration, employing quantitative and computational methods. Publications: Antisemitism Among Muslims in Germany. European Sociological Review, 2025 (with M. Eisentraut, P. Kolkwitz-Anstötz, E. Davidov & P. Schmidt); Hostility on Twitter in the Aftermath of Terror Attacks. Journal of Computational Social Science, 2024 (with A. Gorodzeisky). 
 

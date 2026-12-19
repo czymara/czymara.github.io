@@ -12,7 +12,7 @@ Czymara, C. S., Dochow-Sondershaus, S., Drouhot, L. G., Şimşek, M., & Spörlei
 
 Catalyst of hate? Ethnic insulting on YouTube in the aftermath of terror attacks in France, Germany and the United Kingdom 2014–2017<sup>1</sup> 
 
-Christian S. Czymara<sup>a</sup> , Stephan Dochow-Sondershaus<sup>b</sup> , Lucas G. Drouhot<sup>c</sup> , Müge Simsek<sup>d</sup> and Christoph Spörlein<sup>e</sup> aDepartment of Sociology, Goethe University Frankfurt, Frankfurt, Germany; bDepartment of Sociology, Freie Universität Berlin, Berlin, Germany;<sup>c</sup> Department of Sociology, Utrecht University, Utrecht, Netherlands; dDepartment of Sociology, University of Amsterdam, Amsterdam, Netherlands; eDepartment of Sociology, Heinrich-Heine-Universität Düsseldorf, Düsseldorf, Germany
+Christian S. Czymara<sup>a</sup> , Stephan Dochow-Sondershaus<sup>b</sup> , Lucas G. Drouhot<sup>c</sup> , Müge Simsek<sup>d</sup> and Christoph Spörlein<sup>e</sup> a Department of Sociology, Goethe University Frankfurt, Frankfurt, Germany; <sup>b</sup>Department of Sociology, Freie Universität Berlin, Berlin, Germany;<sup>c</sup> Department of Sociology, Utrecht University, Utrecht, Netherlands; d Department of Sociology, University of Amsterdam, Amsterdam, Netherlands; <sup>e</sup>Department of Sociology, Heinrich-Heine-Universität Düsseldorf, Düsseldorf, Germany
 
 ### ABSTRACT 
 
@@ -46,7 +46,7 @@ Hypotheses 1 and 2 deal with changes related to ethnic insulting, based on the i
 
 - . Hypothesis 3a: Individual commenters post more ethnically insulting comments following a terror attack. (Behavioural Change-Hypothesis) 
 
-- . Hypothesis 3b: New commenters, who post more ethnically insulting comments, enter the comment sections following a terror attack. (Compositional ChangeHypothesis) 
+- . Hypothesis 3b: New commenters, who post more ethnically insulting comments, enter the comment sections following a terror attack. (Compositional Change-Hypothesis) 
 
 ## Analysed terror attacks 
 
@@ -79,7 +79,7 @@ We retrieved all available comments from each video using the VosonSML package (
 
 Table 2. Most frequent terms in titles of analysed videos <u>(n = total</u> number of videos). 
 
-|UK (n|= 271)|Germany(|n= 209)|France (n=|366)|
+|UK (n = 271)|Germany( n= 209)|France (n= 366)||||
 |---|---|---|---|---|---|
 |Term|Frequency|Term|Frequency|Term|Frequency|
 |Debate|37|Germany|32|Debate|73|
@@ -118,7 +118,7 @@ Compared to the overall rise in commenting, the share of insulting comments incr
 
 ## Regression models 
 
-The descriptive findings from Figure 1 are largely supported by the results obtained from linear probability models. Overall, we find that attacks have a combined positive effect on the probability of a comment to contain ethnic insults (β = 0.03, SE = 0.00, two-sided p- value <0.001). Furthermore, examining the effects of attacks separately reveals that the chance of a comment to contain ethnic insults increased significantly after four out of six attacks (Figure 2). Consistent with the results from Figure 1 (right panel), the effects are found to be largest for the Brussels bombings and the Berlin attack, smallest for the Manchester Arena bombing and in between for the Nice truck attack. In contrast to what we see in Figure 1, however, we do not find a statistically significant effect for the Charlie Hebdo shootings. Finally, the probability of insulting comments decreased after the Paris attacks, which again validates our previous observations from Figure 1 (right panel). Overall, the results point to a significant increase in the share of insulting comments after most (but not all) attacks and provide partial support for our CommentingHypothesis. 
+The descriptive findings from Figure 1 are largely supported by the results obtained from linear probability models. Overall, we find that attacks have a combined positive effect on the probability of a comment to contain ethnic insults (β = 0.03, SE = 0.00, two-sided p-value <0.001). Furthermore, examining the effects of attacks separately reveals that the chance of a comment to contain ethnic insults increased significantly after four out of six attacks (Figure 2). Consistent with the results from Figure 1 (right panel), the effects are found to be largest for the Brussels bombings and the Berlin attack, smallest for the Manchester Arena bombing and in between for the Nice truck attack. In contrast to what we see in Figure 1, however, we do not find a statistically significant effect for the Charlie Hebdo shootings. Finally, the probability of insulting comments decreased after the Paris attacks, which again validates our previous observations from Figure 1 (right panel). Overall, the results point to a significant increase in the share of insulting comments after most (but not all) attacks and provide partial support for our Commenting-Hypothesis. 
 
 Alternative approaches analysing the insulting comments in weekly intervals provide consistent results (Figure A1 in online Appendix A). These analyses reveal that the effects of most attacks peak after some days after they occur. In addition, we find elevated levels of insulting activity in one week before the Charlie Hebdo and Berlin attacks, and in two weeks before the Manchester Arena bombing. While these swings might have been caused by some events other than the attacks per se, given the collection of our videos we expect the effects of such unobserved events to be present both before and after the attacks. 
 
@@ -132,9 +132,7 @@ The impact of terror attacks on liking ethnically insulting comments on YouTube
 
 ## Descriptive results 
 
-Having examined the changes in insulting comments in the three weeks before and after the attacks, we now turn to the changes in popularity of insulting comments in the same time period. Figure 3 shows counts of likes of overall comments (left panel) and counts of likes of insulting comments (right panel) for the sample pooled across all countries. The overall patterns we see in Figure 1 are substantially mirrored in Figure 3. In particular, we see in the left panel that the absolute number of positive ratings given to all types of comments increased most drastically after the Brussel bombings and the Manchester Arena bombing, and to a lesser degree after the Paris attacks. For other attacks, the change was 
-
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 545 only marginal (the Charlie Hebdo shootings), and even in the opposite direction (the Nice and Berlin attacks). A similar picture emerges with respect to the total number of likes given to all insulting comments in our data. Two exceptions are the Nice and Berlin attacks after which the number of likes of insulting comments increased despite a drop in the number of likes given to comments in general. 
+Having examined the changes in insulting comments in the three weeks before and after the attacks, we now turn to the changes in popularity of insulting comments in the same time period. Figure 3 shows counts of likes of overall comments (left panel) and counts of likes of insulting comments (right panel) for the sample pooled across all countries. The overall patterns we see in Figure 1 are substantially mirrored in Figure 3. In particular, we see in the left panel that the absolute number of positive ratings given to all types of comments increased most drastically after the Brussel bombings and the Manchester Arena bombing, and to a lesser degree after the Paris attacks. For other attacks, the change was only marginal (the Charlie Hebdo shootings), and even in the opposite direction (the Nice and Berlin attacks). A similar picture emerges with respect to the total number of likes given to all insulting comments in our data. Two exceptions are the Nice and Berlin attacks after which the number of likes of insulting comments increased despite a drop in the number of likes given to comments in general. 
 
 ![Figure 3](figures/Czymara_2023_Catalyst-of-hate-Ethnic-insulting-on-YouTube/figure-3.png)
 
@@ -156,9 +154,7 @@ Figure 5 shows the predicted probabilities of ethnic insulting before and after 
 
 ## Conclusion: how terror events shapes public debates on social media 
 
-Based on a large body of comments on immigration-themed YouTube videos, we examined whether major Islamist terrorist attacks increase ethnically insulting behaviour. Our 
-
-JOURNAL OF ETHNIC AND MIGRATION STUDIES 547 results reveal that the absolute number of insulting comments tends to increase after an attack. Importantly, this increase even outperforms the growth of general (i.e. non-insulting) commenting after a terror attack in four out of six cases. This implies that a given person is likely to encounter an ethnic insult after an attack when scrolling through a subset of the comments for these attacks. This result is largely stable to different modelling choices and mirrors other natural experimental studies that report more negative attitudes in survey data after such attacks (Hopkins 2010; Legewie 2013; Nussio, Bove, and Steele 2019), including spillover effects to other countries (Böhmelt, Bove, and Nussio 2019). However, we do not find a similar result when it comes to liking ethnically insulting comments after terror attacks, which might be an artefact of our measurement strategy, as we address below. 
+Based on a large body of comments on immigration-themed YouTube videos, we examined whether major Islamist terrorist attacks increase ethnically insulting behaviour. Our results reveal that the absolute number of insulting comments tends to increase after an attack. Importantly, this increase even outperforms the growth of general (i.e. non-insulting) commenting after a terror attack in four out of six cases. This implies that a given person is likely to encounter an ethnic insult after an attack when scrolling through a subset of the comments for these attacks. This result is largely stable to different modelling choices and mirrors other natural experimental studies that report more negative attitudes in survey data after such attacks (Hopkins 2010; Legewie 2013; Nussio, Bove, and Steele 2019), including spillover effects to other countries (Böhmelt, Bove, and Nussio 2019). However, we do not find a similar result when it comes to liking ethnically insulting comments after terror attacks, which might be an artefact of our measurement strategy, as we address below. 
 
 ![Figure 5](figures/Czymara_2023_Catalyst-of-hate-Ethnic-insulting-on-YouTube/figure-5.png)
 
@@ -243,13 +239,13 @@ Code for all analyses is made available at https://doi.org/10.17605/OSF.IO/MXNCQ
 
 - Giani, Marco, and Luca Paolo Merlino. 2020. “Terrorist Attacks and Minority Perceived Discrimination.” The British Journal of Sociology 72: 1468–4446.12799. 
 
-- Golder, Scott A., and Michael W. Macy. 2014. “Digital Footprints: Opportunities and Challenges [for Online Social Research.” Annual Review of Sociology 40 (1): 129–152. doi:10.1146/annurev-](https://doi.org/10.1146/annurev-soc-071913-043145) [soc-071913-043145.](https://doi.org/10.1146/annurev-soc-071913-043145) 
+- Golder, Scott A., and Michael W. Macy. 2014. “Digital Footprints: Opportunities and Challenges [for Online Social Research.” Annual Review of Sociology 40 (1): 129–152. doi:10.1146/annurev- soc-071913-043145.](https://doi.org/10.1146/annurev-soc-071913-043145) 
 
-- Google. 2020. “Transparency Report”. Retrieved April 2021. [https://transparencyreport.google.](https://transparencyreport.google.com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:%26lu=content_by_flag) [com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:&lu=](https://transparencyreport.google.com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:%26lu=content_by_flag) [content_by_flag.](https://transparencyreport.google.com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:%26lu=content_by_flag) 
+- Google. 2020. “Transparency Report”. Retrieved April 2021. [https://transparencyreport.google. com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:&lu= content_by_flag.](https://transparencyreport.google.com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:%26lu=content_by_flag) 
 
 - Google. 2021a. “About the API”. [https://support.perspectiveapi.com/s/about-the-api.](https://support.perspectiveapi.com/s/about-the-api) 
 
-- [Google. 2021b. “Best Practices & Risks”. https://support.perspectiveapi.com/s/about-the-api-best-](https://support.perspectiveapi.com/s/about-the-api-best-practices-risks) [practices-risks.](https://support.perspectiveapi.com/s/about-the-api-best-practices-risks) 
+- [Google. 2021b. “Best Practices & Risks”. https://support.perspectiveapi.com/s/about-the-api-best-practices-risks.](https://support.perspectiveapi.com/s/about-the-api-best-practices-risks) 
 
 - Graham, Timothy, Ackland, Robert, Chan, Chung-hong and Bryan Gertzel. 2020. “vosonSML: Collecting Social Media Data and Generating Networks for Analysis.” R package version 0.29.10. [https://CRAN.R-project.org/package=vosonSML.](https://CRAN.R-project.org/package=vosonSML) 
 
@@ -271,7 +267,7 @@ Code for all analyses is made available at https://doi.org/10.17605/OSF.IO/MXNCQ
 
 - Kaakinen, Markus, Atte Oksanen, and Pekka Räsänen. 2018. “Did the Risk of Exposure to Online Hate Increase After the November 2015 Paris Attacks? A Group Relations Approach.” Computers in Human Behavior 78: 90–97. 
 
-- Kaminski, Matthew. 2015. “All the Terrorists Are Migrants”. [https://www.Politico.Eu/Article/](https://www.Politico.Eu/Article/Viktor-Orban-Interview-Terrorists-Migrants-Eu-Russia-Putin-Borders-Schengen/) [Viktor-Orban-Interview-Terrorists-Migrants-Eu-Russia-Putin-Borders-Schengen/.](https://www.Politico.Eu/Article/Viktor-Orban-Interview-Terrorists-Migrants-Eu-Russia-Putin-Borders-Schengen/) 
+- Kaminski, Matthew. 2015. “All the Terrorists Are Migrants”. [https://www.Politico.Eu/Article/Viktor-Orban-Interview-Terrorists-Migrants-Eu-Russia-Putin-Borders-Schengen/.](https://www.Politico.Eu/Article/Viktor-Orban-Interview-Terrorists-Migrants-Eu-Russia-Putin-Borders-Schengen/) 
 
 - Kelling, Claire, and Burt Monroe. 2023. “Analyzing Community Reaction to Refugees Through Text Analysis of Social Media Data.” Journal of Ethnic and Migration Studies 49 (2): 492–534. [doi:10.1080/1369183X.2022.2100551.](https://doi.org/10.1080/1369183X.2022.2100551) 
 
@@ -279,7 +275,7 @@ Code for all analyses is made available at https://doi.org/10.17605/OSF.IO/MXNCQ
 
 - King, Ryan D., and Gretchen M. Sutton. 2013. “High Times for Hate Crimes: Explaining the Temporal Clustering of Hate-Motivated Offending.” Criminology; An Interdisciplinary Journal 51: 871–894. 
 
-- Kustov, Alexander, Dillon Laaker, and Cassidy Reller. 2021. “The Stability of Immigration Attitudes: Evidence and Implications.” Journal of Politics 83 (4): 1478–1494. [doi:10.1086/](https://doi.org/10.1086/715061) [715061.](https://doi.org/10.1086/715061) 
+- Kustov, Alexander, Dillon Laaker, and Cassidy Reller. 2021. “The Stability of Immigration Attitudes: Evidence and Implications.” Journal of Politics 83 (4): 1478–1494. [doi:10.1086/ 715061.](https://doi.org/10.1086/715061) 
 
 - Larsen, Erik Gahner, David Cutts, and Matthew J. Goodwin. 2019. “Do Terrorist Attacks Feed Populist Eurosceptics? Evidence from Two Comparative Quasi-Experiments.” European Journal of Political Research 59 (1): 182–205. 
 
@@ -295,7 +291,7 @@ Code for all analyses is made available at https://doi.org/10.17605/OSF.IO/MXNCQ
 
 - Oksanen, Atte, Markus Kaakinen, Jaana Minkkinen, Pekka Räsänen, Bernard Enjolras, and Kari Steen-Johnsen. 2018. “Perceived Societal Fear and Cyberhate After the November 2015 Paris Terrorist Attacks.” Terrorism and Political Violence 6553 (November 2015): 1–20. 
 
-- Pew Research Center. 2017. Muslim population growth in Europe. Pew Research Center’s Religion [& Public Life Project. Accessed May 12, 2020. https://www.pewforum.org/2017/11/29/europes-](https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/) [growing-muslim-population/.](https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/) 
+- Pew Research Center. 2017. Muslim population growth in Europe. Pew Research Center’s Religion [& Public Life Project. Accessed May 12, 2020. https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/.](https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/) 
 
 - Piekut, Aneta. 2021. “Survey Nonresponse in Attitudes Towards Immigration in Europe.” Journal of Ethnic and Migration Studies 47 (5): 1136–1161. 
 
@@ -313,4 +309,4 @@ Code for all analyses is made available at https://doi.org/10.17605/OSF.IO/MXNCQ
 
 - Vasilopoulos, Pavlos, George E. Marcus, and Martial Foucault. 2018. “Emotional Responses to the Charlie Hebdo Attacks: Addressing the Authoritarianism Puzzle.” Political Psychology 39 (3): 557–575. 
 
-- Votta, Fabio. 2020. “peRspective: Interface to the ‘Perspective’ API.” R package version 0.1.0. Waterfield, Bruno. 2015. “Greece’s Defence Minister Threatens to Send Migrants Including Jihadists to Western Europe”. [https://www.telegraph.co.uk/news/worldnews/islamic-](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html) [state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html) [Western-Europe.html](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html)
+- Votta, Fabio. 2020. “peRspective: Interface to the ‘Perspective’ API.” R package version 0.1.0. Waterfield, Bruno. 2015. “Greece’s Defence Minister Threatens to Send Migrants Including Jihadists to Western Europe”. [https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html)

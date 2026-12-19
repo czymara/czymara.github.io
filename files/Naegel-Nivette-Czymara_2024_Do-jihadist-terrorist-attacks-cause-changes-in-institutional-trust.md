@@ -92,7 +92,7 @@ As outlined in the pre-registration plan, we conducted initial checks to compare
 
 ## _Dependent variables_ 
 
-We selected variables for analyses that were included in the core ESS questionnaire. This allowed us to use consistent instruments across attacks. We analyse both aggregated and disaggregated measures of trust in institutions as dependent variables. The aggregated variable trust in institutions consists of four items including trust in _police_ , the _legal system_ , _parliament_ and _politicians_ . Each item is measured on a scale from 0 to 10, whereby 0 means that the respondent has no trust at 
+We selected variables for analyses that were included in the core ESS questionnaire. This allowed us to use consistent instruments across attacks. We analyse both aggregated and disaggregated measures of trust in institutions as dependent variables. The aggregated variable trust in institutions consists of four items including trust in _police_, the _legal system_, _parliament_ and _politicians_. Each item is measured on a scale from 0 to 10, whereby 0 means that the respondent has no trust at 
 
  
 
@@ -144,7 +144,7 @@ Figure 2 gives an overview of the results for each individual case study for eve
 
 To arrive at a better understanding of the effect and to test H1–H5, we turn to the results of the meta-analysis. While it is possible to select one of the estimates to calculate average effects across outcomes and case studies, this ignores potential model-level variation in effects within each case study (Cheung, 2019). Accordingly, we use meta-analytical techniques to estimate the average treatment effect across models for each outcome. 
 
-As can be seen in Figure 3, none of the estimates are significantly different from zero for the pre-defined inference criterion of _p <_ 0.05. The estimates for trust in politicians, the parliament, as well as the additive index are positive, while the estimates for trust in the police and the legal system are null or negative. The only coefficient that comes close to supporting any of our hypotheses is the effect on trust in the parliament in the robust model with an unstandardised beta of 0.142 ( _p_ = 0.099). We thus find no clear support for H1–H5. We also computed _I_<sup>2</sup> statistics to quantify the degree of heterogeneity between estimates (level 1), between effect sizes within each case study (level 2) and between case studies (level 3). Since these statistics were not extractable from the robust estimation, we use the _I_<sup>2</sup> statistics provided by the basic (pre-registered) analyses. For each outcome, we generally observe the same pattern: Between-study heterogeneity (level 3) makes up the largest share of the total variation (between 68 per cent and 82 per cent), whereas variation on level 1 and level 2 is basically zero. 
+As can be seen in Figure 3, none of the estimates are significantly different from zero for the pre-defined inference criterion of _p <_ 0.05. The estimates for trust in politicians, the parliament, as well as the additive index are positive, while the estimates for trust in the police and the legal system are null or negative. The only coefficient that comes close to supporting any of our hypotheses is the effect on trust in the parliament in the robust model with an unstandardised beta of 0.142 (_p_ = 0.099). We thus find no clear support for H1–H5. We also computed _I_<sup>2</sup> statistics to quantify the degree of heterogeneity between estimates (level 1), between effect sizes within each case study (level 2) and between case studies (level 3). Since these statistics were not extractable from the robust estimation, we use the _I_<sup>2</sup> statistics provided by the basic (pre-registered) analyses. For each outcome, we generally observe the same pattern: Between-study heterogeneity (level 3) makes up the largest share of the total variation (between 68 per cent and 82 per cent), whereas variation on level 1 and level 2 is basically zero. 
 
 To address H6, we examined the size of the after-period in days as a moderator in a metaregression model, where we use the treatment effect size as the dependent variable to model the association between bandwidth size (14, 21, 28, 35) and the size of the effect. Again, due to the nested nature of the effects, we use a three-level mixed effects model to estimate the variation in effect size by bandwidth size (Harrer et al., 2021), as well as the CHE with a robust variance estimator model. Since the ‘complete’ bandwidth can vary according to fieldwork dates, we focused here on assessing the first four bandwidth categories (14, 21, 28, 35) where possible. 
 
@@ -152,7 +152,7 @@ Since effects can be positive or negative, we used the absolute value of the eff
 
 ![Figure 4](figures/Naegel-Nivette-Czymara_2024_Do-jihadist-terrorist-attacks-cause-changes-in-institutional-trust/figure-4.png)
 
-Figure 4. Meta regression results with bandwidth as moderator. [Colour ﬁgure can be viewed at wileyonlinelibrary.com]
+Figure 4. Meta regression results with bandwidth as moderator. [Colour figure can be viewed at wileyonlinelibrary.com]
 
  
 
@@ -258,115 +258,111 @@ Supporting Information
 
 ## **References** 
 
-- Arvanitidis, P., Economou, A., & Kollias, C. (2016). Terrorism’s effects on social capital in European countries. _Public Choice_ , _169_ [(3–4), 231–250. https://doi.org/10.1007/s11127-016-0370-3](https://doi.org/10.1007/s11127-016-0370-3) 
+- Arvanitidis, P., Economou, A., & Kollias, C. (2016). Terrorism’s effects on social capital in European countries. _Public Choice_, _169_ [(3–4), 231–250. https://doi.org/10.1007/s11127-016-0370-3](https://doi.org/10.1007/s11127-016-0370-3) 
 
-- Assink, M., & Wibbelink, C. J. M. (2016). Fitting three-level meta-analytic models in R: A step-by-step tutorial. _The Quantitative Methods for Psychology_ , _12_ [(3), 154–174. https://doi.org/10.20982/tqmp.12.3.p154](https://doi.org/10.20982/tqmp.12.3.p154) 
+- Assink, M., & Wibbelink, C. J. M. (2016). Fitting three-level meta-analytic models in R: A step-by-step tutorial. _The Quantitative Methods for Psychology_, _12_ [(3), 154–174. https://doi.org/10.20982/tqmp.12.3.p154](https://doi.org/10.20982/tqmp.12.3.p154) 
 
-- Balcells, L., & Torrats-Espinosa, G. (2018). Using a natural experiment to estimate the electoral consequences of terrorist attacks. _Proceedings of the National Academy of Sciences_ , _115_ (42), 10624–10629. 
+- Balcells, L., & Torrats-Espinosa, G. (2018). Using a natural experiment to estimate the electoral consequences of terrorist attacks. _Proceedings of the National Academy of Sciences_, _115_ (42), 10624–10629. 
 
-- Boomgaarden, H. G., & de Vreese, C. H. (2007). Dramatic real-world events and public opinion dynamics: Media coverage and its impact on public reactions to an assassination. _International Journal of Public Opinion Research_ , _19_ [(3), 354–366. https://doi.org/10.1093/ijpor/edm012](https://doi.org/10.1093/ijpor/edm012) 
+- Boomgaarden, H. G., & de Vreese, C. H. (2007). Dramatic real-world events and public opinion dynamics: Media coverage and its impact on public reactions to an assassination. _International Journal of Public Opinion Research_, _19_ [(3), 354–366. https://doi.org/10.1093/ijpor/edm012](https://doi.org/10.1093/ijpor/edm012) 
 
-- Bor, J., Moscoe, E., Mutevedzi, P., Newell, M.-L., & Bärnighausen, T. (2014). Regression discontinuity designs in epidemiology: Causal inference without randomized trials. _Epidemiology_ , _25_ (5), 729–737. [https://doi.](https://doi.org/10.1097/EDE.0000000000000138) [org/10.1097/EDE.0000000000000138](https://doi.org/10.1097/EDE.0000000000000138) 
+- Bor, J., Moscoe, E., Mutevedzi, P., Newell, M.-L., & Bärnighausen, T. (2014). Regression discontinuity designs in epidemiology: Causal inference without randomized trials. _Epidemiology_, _25_ (5), 729–737. [https://doi.org/10.1097/EDE.0000000000000138](https://doi.org/10.1097/EDE.0000000000000138) 
 
 - Breton, C., & Eady, G. (2021). Does international terrorism affect public attitudes toward refugees? Evidence from a large-scale natural experiment. _The Journal of Politics_ [, 714781. https://doi.org/10.1086/714781](https://doi.org/10.1086/714781) 
 
-- Castanho Silva, B. (2018). The (non)impact of the 2015 Paris terrorist attacks on political attitudes. _Personality and Social Psychology Bulletin_ , _44_ [(6), 838–850. https://doi.org/10.1177/0146167217752118](https://doi.org/10.1177/0146167217752118) 
+- Castanho Silva, B. (2018). The (non)impact of the 2015 Paris terrorist attacks on political attitudes. _Personality and Social Psychology Bulletin_, _44_ [(6), 838–850. https://doi.org/10.1177/0146167217752118](https://doi.org/10.1177/0146167217752118) 
 
 - Chen, S. (2020). Rally post-terrorism. _SSRN Electronic Journal_ [. https://doi.org/10.2139/ssrn.4059200](https://doi.org/10.2139/ssrn.4059200) 
 
-- Cheung, M. W.-L. (2019). A guide to conducting a meta-analysis with non-independent effect sizes. _Neuropsychology Review_ , _29_ [(4), 387–396. https://doi.org/10.1007/s11065-019-09415-6](https://doi.org/10.1007/s11065-019-09415-6) 
+- Cheung, M. W.-L. (2019). A guide to conducting a meta-analysis with non-independent effect sizes. _Neuropsychology Review_, _29_ [(4), 387–396. https://doi.org/10.1007/s11065-019-09415-6](https://doi.org/10.1007/s11065-019-09415-6) 
 
-- Coupe, T. (2017). The impact of terrorism on expectations, trust and happiness: The case of the November 13 attacks in Paris, France. _Applied Economics Letters_ , _24_ (15), 1084–1087. [https://doi.org/10.1080/13504851.](https://doi.org/10.1080/13504851.2016.1254335) [2016.1254335](https://doi.org/10.1080/13504851.2016.1254335) 
+- Coupe, T. (2017). The impact of terrorism on expectations, trust and happiness: The case of the November 13 attacks in Paris, France. _Applied Economics Letters_, _24_ (15), 1084–1087. [https://doi.org/10.1080/13504851.2016.1254335](https://doi.org/10.1080/13504851.2016.1254335) 
 
-- Czymara, C. S. (2020). Propagated preferences? Political elite discourses and Europeans’ openness toward Muslim immigrants. _International Migration Review_ , _54_ [(4), 1212–1237. https://doi.org/10.1177/0197918319890270](https://doi.org/10.1177/0197918319890270) 
+- Czymara, C. S. (2020). Propagated preferences? Political elite discourses and Europeans’ openness toward Muslim immigrants. _International Migration Review_, _54_ [(4), 1212–1237. https://doi.org/10.1177/0197918319890270](https://doi.org/10.1177/0197918319890270) 
 
-- Czymara, C. S., Dochow-Sondershaus, S., Drouhot, L. G., Simsek, M., & Spörlein, C. (2023). Catalyst of hate? Ethnic insulting on YouTube in the aftermath of terror attacks in France, Germany and the United Kingdom 2014–2017. _Journal of Ethnic and Migration Studies_ , _49_ [(2), 535–553. https://doi.org/10.1080/1369183X.2022.](https://doi.org/10.1080/1369183X.2022.2100552) [2100552](https://doi.org/10.1080/1369183X.2022.2100552) 
+- Czymara, C. S., Dochow-Sondershaus, S., Drouhot, L. G., Simsek, M., & Spörlein, C. (2023). Catalyst of hate? Ethnic insulting on YouTube in the aftermath of terror attacks in France, Germany and the United Kingdom 2014–2017. _Journal of Ethnic and Migration Studies_, _49_ [(2), 535–553. https://doi.org/10.1080/1369183X.2022. 2100552](https://doi.org/10.1080/1369183X.2022.2100552) 
 
-- Das, E., Bushman, B. J., Bezemer, M. D., Kerkhof, P., & Vermeulen, I. E. (2009). How terrorism news reports increase prejudice against outgroups: A terror management account. _Journal of Experimental Social Psychology_ , _45_ [(3), 453–459. https://doi.org/10.1016/j.jesp.2008.12.001](https://doi.org/10.1016/j.jesp.2008.12.001) 
+- Das, E., Bushman, B. J., Bezemer, M. D., Kerkhof, P., & Vermeulen, I. E. (2009). How terrorism news reports increase prejudice against outgroups: A terror management account. _Journal of Experimental Social Psychology_, _45_ [(3), 453–459. https://doi.org/10.1016/j.jesp.2008.12.001](https://doi.org/10.1016/j.jesp.2008.12.001) 
 
-- Dinesen, P. T., & Jaeger, M. M. (2013). The effect of terror on institutional trust: New evidence from the 3/11 Madrid terrorist attack: Effect of terror on institutional trust. _Political Psychology_ , _34_ (6), 917–926. https://doi.org/10.1111/pops.12025 
+- Dinesen, P. T., & Jaeger, M. M. (2013). The effect of terror on institutional trust: New evidence from the 3/11 Madrid terrorist attack: Effect of terror on institutional trust. _Political Psychology_, _34_ (6), 917–926. https://doi.org/10.1111/pops.12025 
 
-- Eichenberg, R. C., & Stoll, R. (2003). Representing defense: Democratic control of the defense budget in the United States and Western Europe. _Journal of Conflict Resolution_ , _47_ (4), 399–422. [https://doi.org/10.1177/](https://doi.org/10.1177/0022002703254477) [0022002703254477](https://doi.org/10.1177/0022002703254477) 
+- Eichenberg, R. C., & Stoll, R. (2003). Representing defense: Democratic control of the defense budget in the United States and Western Europe. _Journal of Conflict Resolution_, _47_ (4), 399–422. [https://doi.org/10.1177/0022002703254477](https://doi.org/10.1177/0022002703254477) 
 
    - 
 
-- Epifanio, M., Giani, M., & Ivandic, R. (2023). Wait and see? Public opinion dynamics after terrorist attacks. _The Journal of Politics_ , _723978_ [. https://doi.org/10.1086/723978](https://doi.org/10.1086/723978) 
+- Epifanio, M., Giani, M., & Ivandic, R. (2023). Wait and see? Public opinion dynamics after terrorist attacks. _The Journal of Politics_, _723978_ [. https://doi.org/10.1086/723978](https://doi.org/10.1086/723978) 
 
-- Falcó-Gimeno, A., Muñoz, J., & Pannico, R. (2022). Double-edged bullets: The conditional effect of terrorism on 
+- Falcó-Gimeno, A., Muñoz, J., & Pannico, R. (2022). Double-edged bullets: The conditional effect of terrorism on vote for the incumbent. _British Journal of Political Science_ [, 1–21. https://doi.org/10.1017/S0007123422000096](https://doi.org/10.1017/S0007123422000096) 
 
-- vote for the incumbent. _British Journal of Political Science_ [, 1–21. https://doi.org/10.1017/S0007123422000096](https://doi.org/10.1017/S0007123422000096) 
+- Fenn, L., & Brunton-Smith, I. (2021). The effects of terrorist incidents on public worry of future attacks, views of the police and social cohesion. _The British Journal of Criminology_, _61_ (2), 497–518. [https://doi.org/10.1093/bjc/azaa070](https://doi.org/10.1093/bjc/azaa070) 
 
-- Fenn, L., & Brunton-Smith, I. (2021). The effects of terrorist incidents on public worry of future attacks, views of the police and social cohesion. _The British Journal of Criminology_ , _61_ (2), 497–518. [https://doi.org/10.](https://doi.org/10.1093/bjc/azaa070) [1093/bjc/azaa070](https://doi.org/10.1093/bjc/azaa070) 
+- Ferrín, M., Mancosu, M., & Cappiali, T. M. (2020). Terrorist attacks and Europeans’ attitudes towards immigrants: An experimental approach. _European Journal of Political Research_, _59_ [(3), 491–516. https://doi.org/10.1111/14 75-6765.12362](https://doi.org/10.1111/1475-6765.12362) 
 
-- Ferrín, M., Mancosu, M., & Cappiali, T. M. (2020). Terrorist attacks and Europeans’ attitudes towards immigrants: An experimental approach. _European Journal of Political Research_ , _59_ [(3), 491–516. https://doi.org/10.1111/14](https://doi.org/10.1111/1475-6765.12362) [75-6765.12362](https://doi.org/10.1111/1475-6765.12362) 
+- Finseraas, H., Jakobsson, N., & Kotsadam, A. (2011). Did the murder of Theo van Gogh change Europeans’ immigration policy preferences? Murder of Theo Van Gogh. _Kyklos_, _64_ [(3), 396–409. https://doi.org/10.1111/j. 1467-6435.2011.00512.x](https://doi.org/10.1111/j.1467-6435.2011.00512.x) 
 
-- Finseraas, H., Jakobsson, N., & Kotsadam, A. (2011). Did the murder of Theo van Gogh change Europeans’ immigration policy preferences? Murder of Theo Van Gogh. _Kyklos_ , _64_ [(3), 396–409. https://doi.org/10.1111/j.](https://doi.org/10.1111/j.1467-6435.2011.00512.x) [1467-6435.2011.00512.x](https://doi.org/10.1111/j.1467-6435.2011.00512.x) 
+- Fleming, J., & McLaughlin, E. (2012). Researching the confidence gap: Theory, method, policy. _Policing and Society_, _22_ [(3), 261–269. https://doi.org/10.1080/10439463.2012.703440](https://doi.org/10.1080/10439463.2012.703440) 
 
-- Fleming, J., & McLaughlin, E. (2012). Researching the confidence gap: Theory, method, policy. _Policing and Society_ , _22_ [(3), 261–269. https://doi.org/10.1080/10439463.2012.703440](https://doi.org/10.1080/10439463.2012.703440) 
+- Gangl, M. (2010). Causal inference in sociological research. _Annual Review of Sociology_, _36_ [(1), 21–47. https://doi. org/10.1146/annurev.soc.012809.102702](https://doi.org/10.1146/annurev.soc.012809.102702) 
 
-- Gangl, M. (2010). Causal inference in sociological research. _Annual Review of Sociology_ , _36_ [(1), 21–47. https://doi.](https://doi.org/10.1146/annurev.soc.012809.102702) [org/10.1146/annurev.soc.012809.102702](https://doi.org/10.1146/annurev.soc.012809.102702) 
+- Gautier, P. A., Siegmann, A., & Van Vuuren, A. (2009). Terrorism and attitudes towards minorities: The effect of the Theo van Gogh murder on house prices in Amsterdam. _Journal of Urban Economics_, _65_ (2), 113–126. https://doi.org/10.1016/j.jue.2008.10.004 
 
-- Gautier, P. A., Siegmann, A., & Van Vuuren, A. (2009). Terrorism and attitudes towards minorities: The effect of the Theo van Gogh murder on house prices in Amsterdam. _Journal of Urban Economics_ , _65_ (2), 113–126. https://doi.org/10.1016/j.jue.2008.10.004 
+- Geys, B., & Qari, S. (2017). Will you still trust me tomorrow? The causal effect of terrorism on social trust. _Public Choice_, _173_ [(3–4), 289–305. https://doi.org/10.1007/s11127-017-0477-1](https://doi.org/10.1007/s11127-017-0477-1) 
 
-- Geys, B., & Qari, S. (2017). Will you still trust me tomorrow? The causal effect of terrorism on social trust. _Public Choice_ , _173_ [(3–4), 289–305. https://doi.org/10.1007/s11127-017-0477-1](https://doi.org/10.1007/s11127-017-0477-1) 
+- Giani, M. (2021). Fear without prejudice in the shadow of Jihadist threat. _Comparative Political Studies_, _54_ (6), [1058–1085. https://doi.org/10.1177/0010414020957680](https://doi.org/10.1177/0010414020957680) 
 
-- Giani, M. (2021). Fear without prejudice in the shadow of Jihadist threat. _Comparative Political Studies_ , _54_ (6), [1058–1085. https://doi.org/10.1177/0010414020957680](https://doi.org/10.1177/0010414020957680) 
+- Giani, M., & Merlino, L. P. (2021). Terrorist attacks and minority perceived discrimination. _The British Journal of Sociology_, _72_ [(2), 286–299. https://doi.org/10.1111/1468-4446.12799](https://doi.org/10.1111/1468-4446.12799) 
 
-- Giani, M., & Merlino, L. P. (2021). Terrorist attacks and minority perceived discrimination. _The British Journal of Sociology_ , _72_ [(2), 286–299. https://doi.org/10.1111/1468-4446.12799](https://doi.org/10.1111/1468-4446.12799) 
-
-- Gleditsch, N. P., Wallensteen, P., Eriksson, M., Sollenberg, M., & Strand, H. (2002). Armed conflict 1946–2001: A new dataset. _Journal of Peace Research_ , _39_ [(5), 615–637. https://doi.org/10.1177/0022343302039005007](https://doi.org/10.1177/0022343302039005007) 
+- Gleditsch, N. P., Wallensteen, P., Eriksson, M., Sollenberg, M., & Strand, H. (2002). Armed conflict 1946–2001: A new dataset. _Journal of Peace Research_, _39_ [(5), 615–637. https://doi.org/10.1177/0022343302039005007](https://doi.org/10.1177/0022343302039005007) 
 
 - Godefroidt, A. (2022). How terrorism does (and does not) affect citizens’ political attitudes: A meta-analysis. _American Journal of Political Science_ [. https://doi.org/10.1111/ajps.12692](https://doi.org/10.1111/ajps.12692) 
 
-- Groeling, T., & Baum, M. A. (2008). Crossing the water’s edge: Elite rhetoric, media coverage, and the rally-round- 
+- Groeling, T., & Baum, M. A. (2008). Crossing the water’s edge: Elite rhetoric, media coverage, and the rally-round-the-flag phenomenon. _The Journal of Politics_, _70_ [(4), 1065–1085. https://doi.org/10.1017/S0022381608081061](https://doi.org/10.1017/S0022381608081061) 
 
-   - the-flag phenomenon. _The Journal of Politics_ , _70_ [(4), 1065–1085. https://doi.org/10.1017/S0022381608081061](https://doi.org/10.1017/S0022381608081061) 
+- Harrer, M., Cuijpers, P., Furukawa, T., & Ebert, D. (2021). _Doing meta-analysis with R: A hands-on guide_. Chapman & Hall/CRC Press. 
 
-- Harrer, M., Cuijpers, P., Furukawa, T., & Ebert, D. (2021). _Doing meta-analysis with R: A hands-on guide_ . Chapman & Hall/CRC Press. 
+- Higgins, J. P. T. (2003). Measuring inconsistency in meta-analyses. _BMJ_, _327_ (7414), 557–560. [https://doi.org/10.1136/bmj.327.7414.557](https://doi.org/10.1136/bmj.327.7414.557) 
 
-- Higgins, J. P. T. (2003). Measuring inconsistency in meta-analyses. _BMJ_ , _327_ (7414), 557–560. [https://doi.org/10.](https://doi.org/10.1136/bmj.327.7414.557) [1136/bmj.327.7414.557](https://doi.org/10.1136/bmj.327.7414.557) 
+- Holman, M. R., Merolla, J. L., & Zechmeister, E. J. (2022). The curious case of Theresa May and the public that did not rally: Gendered reactions to terrorist attacks can cause slumps not bumps. _American Political Science Review_, _116_ [(1), 249–264. https://doi.org/10.1017/S0003055421000861](https://doi.org/10.1017/S0003055421000861) 
 
-- Holman, M. R., Merolla, J. L., & Zechmeister, E. J. (2022). The curious case of Theresa May and the public that did not rally: Gendered reactions to terrorist attacks can cause slumps not bumps. _American Political Science Review_ , _116_ [(1), 249–264. https://doi.org/10.1017/S0003055421000861](https://doi.org/10.1017/S0003055421000861) 
+- Jungkunz, S., Helbling, M., & Schwemmer, C. (2019). Xenophobia before and after the Paris 2015 attacks: Evidence from a natural experiment. _Ethnicities_, _19_ [(2), 271–291. https://doi.org/10.1177/1468796818757264](https://doi.org/10.1177/1468796818757264) 
 
-- Jungkunz, S., Helbling, M., & Schwemmer, C. (2019). Xenophobia before and after the Paris 2015 attacks: Evidence from a natural experiment. _Ethnicities_ , _19_ [(2), 271–291. https://doi.org/10.1177/1468796818757264](https://doi.org/10.1177/1468796818757264) 
+- Labrecque, J., & Swanson, S. A. (2018). Understanding the assumptions underlying instrumental variable analyses: A brief review of falsification strategies and related tools. _Current Epidemiology Reports_, _5_ (3), 214–220. https://doi.org/10.1007/s40471-018-0152-1 
 
-- Labrecque, J., & Swanson, S. A. (2018). Understanding the assumptions underlying instrumental variable analyses: A brief review of falsification strategies and related tools. _Current Epidemiology Reports_ , _5_ (3), 214–220. https://doi.org/10.1007/s40471-018-0152-1 
+- Lambert, A. J., Schott, J. P., & Scherer, L. (2011). Threat, politics, and attitudes: Toward a greater understanding of rally-’round-the-flag effects. _Current Directions in Psychological Science_, _20_ (6), 343–348. https://doi.org/10.1177/0963721411422060 
 
-- Lambert, A. J., Schott, J. P., & Scherer, L. (2011). Threat, politics, and attitudes: Toward a greater understanding of rally-’round-the-flag effects. _Current Directions in Psychological Science_ , _20_ (6), 343–348. https://doi.org/10.1177/0963721411422060 
+- Langan, D., Higgins, J. P. T., Jackson, D., Bowden, J., Veroniki, A. A., Kontopantelis, E., Viechtbauer, W., & Simmonds, M. (2019). A comparison of heterogeneity variance estimators in simulated random-effects metaanalyses. _Research Synthesis Methods_, _10_ [(1), 83–98. https://doi.org/10.1002/jrsm.1316](https://doi.org/10.1002/jrsm.1316) 
 
-- Langan, D., Higgins, J. P. T., Jackson, D., Bowden, J., Veroniki, A. A., Kontopantelis, E., Viechtbauer, W., & Simmonds, M. (2019). A comparison of heterogeneity variance estimators in simulated random-effects metaanalyses. _Research Synthesis Methods_ , _10_ [(1), 83–98. https://doi.org/10.1002/jrsm.1316](https://doi.org/10.1002/jrsm.1316) 
-
-- Larsen, E. G., Cutts, D., & Goodwin, M. J. (2020). Do terrorist attacks feed populist Eurosceptics? Evidence from two comparative quasi-experiments. _European Journal of Political Research_ , _59_ (1), 182–205. https://doi.org/10.1111/1475-6765.12342 
+- Larsen, E. G., Cutts, D., & Goodwin, M. J. (2020). Do terrorist attacks feed populist Eurosceptics? Evidence from two comparative quasi-experiments. _European Journal of Political Research_, _59_ (1), 182–205. https://doi.org/10.1111/1475-6765.12342 
 
  
 
-- Lee, S., Callahan, J., & Kwak, D. H. (2022). Normative vs. Instrumental model of police legitimacy: Examining the mediation effects of fear of sanction. _International Journal of Comparative and Applied Criminal Justice_ , 1–18. https://doi.org/10.1080/01924036.2022.2115523 
+- Lee, S., Callahan, J., & Kwak, D. H. (2022). Normative vs. Instrumental model of police legitimacy: Examining the mediation effects of fear of sanction. _International Journal of Comparative and Applied Criminal Justice_, 1–18. https://doi.org/10.1080/01924036.2022.2115523 
 
-- Legewie, J. (2013). Terrorist events and attitudes toward immigrants: A natural experiment. _American Journal of Sociology_ , _118_ [(5), 1199–1245. https://doi.org/10.1086/669605](https://doi.org/10.1086/669605) 
+- Legewie, J. (2013). Terrorist events and attitudes toward immigrants: A natural experiment. _American Journal of Sociology_, _118_ [(5), 1199–1245. https://doi.org/10.1086/669605](https://doi.org/10.1086/669605) 
 
-- Mancosu, M., & Ferrín Pereira, M. (2021). Terrorist attacks, stereotyping, and attitudes toward immigrants: The case of the Manchester bombing. _Social Science Quarterly_ , _102_ [(1), 420–432. https://doi.org/10.1111/ssqu.129](https://doi.org/10.1111/ssqu.12907) [07](https://doi.org/10.1111/ssqu.12907) 
+- Mancosu, M., & Ferrín Pereira, M. (2021). Terrorist attacks, stereotyping, and attitudes toward immigrants: The case of the Manchester bombing. _Social Science Quarterly_, _102_ [(1), 420–432. https://doi.org/10.1111/ssqu.129 07](https://doi.org/10.1111/ssqu.12907) 
 
-- Metcalfe, R., Powdthavee, N., & Dolan, P. (2011). Destruction and Distress: Using a quasi-experiment to show the effects of the September 11 attacks on mental well-being in the United Kingdom. _The Economic Journal_ , _121_ [(550), F81–F103. https://doi.org/10.1111/j.1468-0297.2010.02416.x](https://doi.org/10.1111/j.1468-0297.2010.02416.x) 
+- Metcalfe, R., Powdthavee, N., & Dolan, P. (2011). Destruction and Distress: Using a quasi-experiment to show the effects of the September 11 attacks on mental well-being in the United Kingdom. _The Economic Journal_, _121_ [(550), F81–F103. https://doi.org/10.1111/j.1468-0297.2010.02416.x](https://doi.org/10.1111/j.1468-0297.2010.02416.x) 
 
-- Montalvo, J. G. (2011). Voting after the bombings: A natural experiment on the effect of terrorist attacks on democratic elections. _Review of Economics and Statistics_ , _93_ (4), 1146–1154. [https://doi.org/10.1162/](https://doi.org/10.1162/REST_a_00115) [REST_a_00115](https://doi.org/10.1162/REST_a_00115) 
+- Montalvo, J. G. (2011). Voting after the bombings: A natural experiment on the effect of terrorist attacks on democratic elections. _Review of Economics and Statistics_, _93_ (4), 1146–1154. [https://doi.org/10.1162/REST_a_00115](https://doi.org/10.1162/REST_a_00115) 
 
-- Muñoz, J., Falcó-Gimeno, A., & Hernández, E. (2020). Unexpected event during survey design: Promise and pitfalls for causal inference. _Political Analysis_ , _28_ [(2), 186–206. https://doi.org/10.1017/pan.2019.27](https://doi.org/10.1017/pan.2019.27) 
+- Muñoz, J., Falcó-Gimeno, A., & Hernández, E. (2020). Unexpected event during survey design: Promise and pitfalls for causal inference. _Political Analysis_, _28_ [(2), 186–206. https://doi.org/10.1017/pan.2019.27](https://doi.org/10.1017/pan.2019.27) 
 
-- Murray, M. P. (2006). Avoiding invalid instruments and coping with weak instruments. _Journal of Economic Perspectives_ , _20_ [(4), 111–132. https://doi.org/10.1257/jep.20.4.111](https://doi.org/10.1257/jep.20.4.111) 
+- Murray, M. P. (2006). Avoiding invalid instruments and coping with weak instruments. _Journal of Economic Perspectives_, _20_ [(4), 111–132. https://doi.org/10.1257/jep.20.4.111](https://doi.org/10.1257/jep.20.4.111) 
 
-- Nägel, C., & Lutter, M. (2020). The Christmas market attack in Berlin and attitudes toward refugees: A natural experiment with data from the European Social Survey. _European Journal for Security Research_ , _5_ (2), 199– [221. https://doi.org/10.1007/s41125-020-00066-w](https://doi.org/10.1007/s41125-020-00066-w) 
+- Nägel, C., & Lutter, M. (2020). The Christmas market attack in Berlin and attitudes toward refugees: A natural experiment with data from the European Social Survey. _European Journal for Security Research_, _5_ (2), 199– [221. https://doi.org/10.1007/s41125-020-00066-w](https://doi.org/10.1007/s41125-020-00066-w) 
 
-- National Consortium for the Study of Terrorism and Responses to Terrorism. (2021). _Global Terrorism Database_ . https://www.start.umd.edu/gtd/ 
+- National Consortium for the Study of Terrorism and Responses to Terrorism. (2021). _Global Terrorism Database_. https://www.start.umd.edu/gtd/ 
 
-- Nussio, E., Böhmelt, T., & Bove, V. (2021). Do terrorists get the attention they want? _Public Opinion Quarterly_ , _85_ [(3), 900–912. https://doi.org/10.1093/poq/nfab046](https://doi.org/10.1093/poq/nfab046) 
+- Nussio, E., Böhmelt, T., & Bove, V. (2021). Do terrorists get the attention they want? _Public Opinion Quarterly_, _85_ [(3), 900–912. https://doi.org/10.1093/poq/nfab046](https://doi.org/10.1093/poq/nfab046) 
 
 - Peri, G., Rees, D. I., & Smith, B. (2021). Terrorism and political attitudes: Evidence from European social surveys. NBER Working Paper 28662. 
 
-- Perrin, A. J., & Smolek, S. J. (2009). Who trusts? Race, gender, and the September 11 rally effect among young adults. _Social Science Research_ , _38_ [(1), 134–145. https://doi.org/10.1016/j.ssresearch.2008.09.001](https://doi.org/10.1016/j.ssresearch.2008.09.001) 
+- Perrin, A. J., & Smolek, S. J. (2009). Who trusts? Race, gender, and the September 11 rally effect among young adults. _Social Science Research_, _38_ [(1), 134–145. https://doi.org/10.1016/j.ssresearch.2008.09.001](https://doi.org/10.1016/j.ssresearch.2008.09.001) 
 
-- Porat, R., Tamir, M., Wohl, M. J. A., Gur, T., & Halperin, E. (2019). Motivated emotion and the rally around the flag effect: Liberals are motivated to feel collective angst (like conservatives) when faced with existential threat. _Cognition and Emotion_ , _33_ [(3), 480–491. https://doi.org/10.1080/02699931.2018.1460321](https://doi.org/10.1080/02699931.2018.1460321) 
+- Porat, R., Tamir, M., Wohl, M. J. A., Gur, T., & Halperin, E. (2019). Motivated emotion and the rally around the flag effect: Liberals are motivated to feel collective angst (like conservatives) when faced with existential threat. _Cognition and Emotion_, _33_ [(3), 480–491. https://doi.org/10.1080/02699931.2018.1460321](https://doi.org/10.1080/02699931.2018.1460321) 
 
-- Rubin, D. B. (2001). Using propensity scores to help design observational studies: Application to the tobacco litigation. _Health Services and Outcomes Research Methodology_ , _2_ (3/4), 169–188. [https://doi.org/10.](https://doi.org/10.1023/A:1020363010465) [1023/A:1020363010465](https://doi.org/10.1023/A:1020363010465) 
+- Rubin, D. B. (2001). Using propensity scores to help design observational studies: Application to the tobacco litigation. _Health Services and Outcomes Research Methodology_, _2_ (3/4), 169–188. [https://doi.org/10.1023/A:1020363010465](https://doi.org/10.1023/A:1020363010465) 
 
 - Satherley, N., Yogeeswaran, K., Osborne, D., Shanaah, S., & Sibley, C. G. (2021). Investigating the effects of right-wing terrorism on government satisfaction: A time course analysis of the 2019 Christchurch terror attack. _Studies in Conflict & Terrorism_ [, 1–14. https://doi.org/10.1080/1057610X.2021.1913819](https://doi.org/10.1080/1057610X.2021.1913819) 
 
@@ -374,29 +370,29 @@ Supporting Information
 
 - Schraff, D. (2020). Political trust during the Covid-19 pandemic: Rally around the flag or lockdown effects? _European Journal of Political Research_ [, 1475–6765. https://doi.org/10.1111/1475-6765.12425](https://doi.org/10.1111/1475-6765.12425) 
 
-- Sela-Shayovitz, R. (2015). Police legitimacy under the spotlight: Media coverage of police performance in the face of a high terrorism threat. _Journal of Experimental Criminology_ , _11_ [(1), 117–139. https://doi.org/10.1007/](https://doi.org/10.1007/s11292-014-9213-8) [s11292-014-9213-8](https://doi.org/10.1007/s11292-014-9213-8) 
+- Sela-Shayovitz, R. (2015). Police legitimacy under the spotlight: Media coverage of police performance in the face of a high terrorism threat. _Journal of Experimental Criminology_, _11_ [(1), 117–139. https://doi.org/10.1007/ s11292-014-9213-8](https://doi.org/10.1007/s11292-014-9213-8) 
 
 - Stock, J. H., & Watson, M. W. (2007). _Introduction to econometrics_ (2nd ed.). Pearson Addison-Wesley. 
 
-- Strebel, M. A., & Steenbergen, M. R. (2017). The impact of the November 2015 terrorist attacks in Paris on public [opinion: A natural experiment. https://www.researchgate.net/publication/320922352_The_Impact_of_the_Nov](https://www.researchgate.net/publication/320922352_The_Impact_of_the_November_2015_Terrorist_Attacks_in_Paris_on_Public_Opinion_A_Natural_Experiment) [ember_2015_Terrorist_Attacks_in_Paris_on_Public_Opinion_A_Natural_Experiment](https://www.researchgate.net/publication/320922352_The_Impact_of_the_November_2015_Terrorist_Attacks_in_Paris_on_Public_Opinion_A_Natural_Experiment) 
+- Strebel, M. A., & Steenbergen, M. R. (2017). The impact of the November 2015 terrorist attacks in Paris on public [opinion: A natural experiment. https://www.researchgate.net/publication/320922352_The_Impact_of_the_Nov ember_2015_Terrorist_Attacks_in_Paris_on_Public_Opinion_A_Natural_Experiment](https://www.researchgate.net/publication/320922352_The_Impact_of_the_November_2015_Terrorist_Attacks_in_Paris_on_Public_Opinion_A_Natural_Experiment) 
 
-- Thomassen, G., Strype, J., & Egge, M. (2014). Trust no matter what? Citizens’ perception of the police 1 year after the terror attacks in Norway. _Policing_ , _8_ [(1), 79–87. https://doi.org/10.1093/police/pat032](https://doi.org/10.1093/police/pat032) 
+- Thomassen, G., Strype, J., & Egge, M. (2014). Trust no matter what? Citizens’ perception of the police 1 year after the terror attacks in Norway. _Policing_, _8_ [(1), 79–87. https://doi.org/10.1093/police/pat032](https://doi.org/10.1093/police/pat032) 
 
  
 
-- Tipton, E., & Pustejovsky, J. E. (2015). Small-sample adjustments for tests of moderators and model fit using robust variance estimation in meta-regression. _Journal of Educational and Behavioral Statistics_ , _40_ (6), [604–634. https://doi.org/10.3102/1076998615606099](https://doi.org/10.3102/1076998615606099) 
+- Tipton, E., & Pustejovsky, J. E. (2015). Small-sample adjustments for tests of moderators and model fit using robust variance estimation in meta-regression. _Journal of Educational and Behavioral Statistics_, _40_ (6), [604–634. https://doi.org/10.3102/1076998615606099](https://doi.org/10.3102/1076998615606099) 
 
-- Tir, J. (2010). Territorial diversion: Diversionary theory of war and territorial conflict. _The Journal of Politics_ , _72_ (2), [413–425. https://doi.org/10.1017/S0022381609990879](https://doi.org/10.1017/S0022381609990879) 
+- Tir, J. (2010). Territorial diversion: Diversionary theory of war and territorial conflict. _The Journal of Politics_, _72_ (2), [413–425. https://doi.org/10.1017/S0022381609990879](https://doi.org/10.1017/S0022381609990879) 
 
-- Tsai, A. C., & Venkataramani, A. S. (2015). Communal bereavement and resilience in the aftermath of a terrorist event: Evidence from a natural experiment. _Social Science & Medicine_ , _146_ [, 155–163. https://doi.org/10.1016/j.](https://doi.org/10.1016/j.socscimed.2015.10.050) [socscimed.2015.10.050](https://doi.org/10.1016/j.socscimed.2015.10.050) 
+- Tsai, A. C., & Venkataramani, A. S. (2015). Communal bereavement and resilience in the aftermath of a terrorist event: Evidence from a natural experiment. _Social Science & Medicine_, _146_ [, 155–163. https://doi.org/10.1016/j. socscimed.2015.10.050](https://doi.org/10.1016/j.socscimed.2015.10.050) 
 
 - Turkoglu, O., & Chadefaux, T. (2022). The effect of terrorist attacks on attitudes and its duration. _Political Science Research and Methods_ [, 1–10. https://doi.org/10.1017/psrm.2022.2](https://doi.org/10.1017/psrm.2022.2) 
 
-- Van Hauwaert, S. M., & Huber, R. A. (2020). In-group solidarity or out-group hostility in response to terrorism in France? Evidence from a regression discontinuity design. _European Journal of Political Research_ , _59_ (4), [936–953. https://doi.org/10.1111/1475-6765.12380](https://doi.org/10.1111/1475-6765.12380) 
+- Van Hauwaert, S. M., & Huber, R. A. (2020). In-group solidarity or out-group hostility in response to terrorism in France? Evidence from a regression discontinuity design. _European Journal of Political Research_, _59_ (4), [936–953. https://doi.org/10.1111/1475-6765.12380](https://doi.org/10.1111/1475-6765.12380) 
 
-- Viechtbauer, W. (2010). Conducting meta-analyses in _R_ with the **metafor** package. _Journal of Statistical Software_ , _36_ [(3). https://doi.org/10.18637/jss.v036.i03](https://doi.org/10.18637/jss.v036.i03) 
+- Viechtbauer, W. (2010). Conducting meta-analyses in _R_ with the **metafor** package. _Journal of Statistical Software_, _36_ [(3). https://doi.org/10.18637/jss.v036.i03](https://doi.org/10.18637/jss.v036.i03) 
 
-- Wimmer, A. (2008). Elementary strategies of ethnic boundary making. _Ethnic and Racial Studies_ , _31_ (6), 1025–1055. 
+- Wimmer, A. (2008). Elementary strategies of ethnic boundary making. _Ethnic and Racial Studies_, _31_ (6), 1025–1055. 
 
-- Wollebæk, D., Enjolras, B., Steen-Johnsen, K., & Ødegård, G. (2012). After Utøya: How a high-trust society reacts to terror—Trust and civic engagement in the aftermath of July 22. _PS: Political Science & Politics_ , _45_ (1), 32–37. https://doi.org/10.1017/S1049096511001806 
+- Wollebæk, D., Enjolras, B., Steen-Johnsen, K., & Ødegård, G. (2012). After Utøya: How a high-trust society reacts to terror—Trust and civic engagement in the aftermath of July 22. _PS: Political Science & Politics_, _45_ (1), 32–37. https://doi.org/10.1017/S1049096511001806 
 

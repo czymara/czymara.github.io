@@ -65,7 +65,7 @@ Additionally, we argue to retain the theoretically distinct dimensions (cf. Eger
 
 Taken together, we expect that voters with a narrower and thus more exclusionary definition of national identity are more likely to hold attitudes that align with far-right parties. Just as right-wing parties derive their positions from nationalist and anti-migration stances (Golder, 2016, p. 480), voters are also expected to derive their policy positions from their national identity and associated negative attitudes towards foreigners (Bonikowski, 2017, p. 188), making far-right voting more likely for those individuals. We hypothesise that: 
 
-Hypothesis 1. Those with an exclusionary national identity are more likely to vote for the far right. (National Identity Hypothesis) 
+- **Hypothesis 1:** Those with an exclusionary national identity are more likely to vote for the far right. (National Identity Hypothesis)
 
 ### Political elite discourses and far-right voting
 
@@ -75,7 +75,7 @@ Interestingly, Bohman and Hjerm (2016) show that the rhetoric of the radical rig
 
 Our contextual argument concerns a country's discursive climate overall. While some scholars argue that public issue attention affects parties' issue priorities in their campaign programmes (Klüver & Spoon, 2016), only relatively popular parties seem to engage in ‘riding the wave’ of virulent issues (Wagner & Meyer, 2014). Meanwhile, party positions appear to be unresponsive to voters' policy shifts (O'Grady & Abou-Chadi, 2019) and, overall, have been found to lead public opinion (Hellström, 2008), for example, through the media picking up on highlighted issues of electoral programmes (Merz, 2017). Taken together, increased salience of immigration-related topics in the electorate seems to motivate parties to take a stand on these issues, which in turn increases exclusionary and inclusionary positions (dependent on party positions) offered to the public overall. In connection with those on the far right benefitting from positional shifts towards their stances, we hence argue that the combined discourses of all political parties might lead to perhaps unintended consequences for far-right voting preferences. This is our second hypothesis: 
 
-Hypothesis 2. Increasing exclusionary political elite discourses in a country are associated with a higher probability to vote for the far right. (Elite Discourse Hypothesis) 
+- **Hypothesis 2:** Increasing exclusionary political elite discourses in a country are associated with a higher probability to vote for the far right. (Elite Discourse Hypothesis)
 
 ### The activation of identities through elite discourses
 
@@ -87,7 +87,7 @@ Emphasising the categorisation processes of the self and others as well as the i
 
 Anti-immigrant rhetoric among political elites contributes to the overall salience of national identity. We expect that the priming effect increases for individuals with exclusionary conceptions of nationhood because meanings concerning national boundaries align. Moreover, since these individuals are more likely to perceive immigrants as a threat and favour those policies benefiting ‘their’ national in-group, anti-immigrant rhetoric should increase the attraction of stricter migration policies and, thus, of far-right parties. Our final hypothesis regards this interplay between individual views on national identity, national political elite discourses and far-right voting: 
 
-Hypothesis 3. The relationship between exclusionary national identity and far-right voting is conditional on its prior activation through highly prevalent exclusionary political elite discourses. (Activation Hypothesis) 
+- **Hypothesis 3:** The relationship between exclusionary national identity and far-right voting is conditional on its prior activation through highly prevalent exclusionary political elite discourses. (Activation Hypothesis)
 
 ## Data and methods
 

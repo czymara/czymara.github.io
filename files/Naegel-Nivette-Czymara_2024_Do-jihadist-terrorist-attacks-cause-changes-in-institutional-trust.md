@@ -53,21 +53,21 @@ The current study therefore evaluates the effect of jihadist terrorist attacks o
 
 Based on the arguments outlined above, we test the following hypothesis regarding rally effects: 
 
-- H1: Following a jihadist terrorist attack (treatment), respondents will report higher trust in institutions compared to respondents participating prior to the attack (control). 
+- **H1:** Following a jihadist terrorist attack (treatment), respondents will report higher trust in institutions compared to respondents participating prior to the attack (control).
 
 The above hypothesis concerns the main treatment effect of jihadist attacks on aggregate trust in institutions. As discussed above, however, effects may differ by institution. Our interest is to explore whether potential general effects also translate to other domestic institutions. However, it is beyond the scope this paper to causally explain these differences. In addition, we thus assess the treatment effect on the different institutions separately: 
 
-- H2: Following a jihadist terrorist attack (treatment), respondents will report higher trust in police compared to respondents participating prior to the attack (control). 
+- **H2:** Following a jihadist terrorist attack (treatment), respondents will report higher trust in police compared to respondents participating prior to the attack (control).
 
-- H3: Following a jihadist terrorist attack (treatment), respondents will report higher trust in the legal system compared to respondents participating prior to the attack (control). 
+- **H3:** Following a jihadist terrorist attack (treatment), respondents will report higher trust in the legal system compared to respondents participating prior to the attack (control).
 
-- H4: Following a jihadist terrorist attack (treatment), respondents will report higher trust in parliament compared to respondents participating prior to the attack (control). 
+- **H4:** Following a jihadist terrorist attack (treatment), respondents will report higher trust in parliament compared to respondents participating prior to the attack (control).
 
-- H5: Following a jihadist terrorist attack (treatment), respondents will report higher trust in politicians compared to respondents participating prior to the attack (control). 
+- **H5:** Following a jihadist terrorist attack (treatment), respondents will report higher trust in politicians compared to respondents participating prior to the attack (control).
 
 One issue highlighted in research on terrorist attacks and public opinion is the potentially ‘short term’ impact of such events, whereby effects may last for merely days (Satherley et al., 2021). A number of studies have put specific emphasis on analysing timeframes of effects when it comes to changes in political attitudes after a terrorist attack. Mancosu and Ferrín Pereira (2021), for example, find that negative attitudes against immigrants after the 2017 Manchester bombing lasted only for a very limited time, while Epifanio et al. (2023), only observe changes in public attitudes toward counter-terrorist policies in the following weeks after the 2005 London bombings. We therefore examine to what extent the size of the effect varies by the investigated period (i.e., the bandwidth after the event); whereby larger periods (in days) reflect a longer timeframe post-attack in which to detect an effect. Specifically, we evaluate the following hypothesis: 
 
-- H6: The size of the treatment effect is negatively related to the size of the bandwidth (in days), whereby effects are smaller when using larger bandwidths. 
+- **H6:** The size of the treatment effect is negatively related to the size of the bandwidth (in days), whereby effects are smaller when using larger bandwidths.
 
 We pre-registered our study on OSF on 21 February 2022 \[[https://osf.io/zgq2u](https://osf.io/zgq2u)\]. Some minor deviations were necessary due to miscoding one case study or methodological improvements concerning the analyses. We still report all pre-registered analyses and add the deviations in these instances. A list of these minor deviations can be found in Section A5 in the Appendix in the Supporting Information. 
 
@@ -139,7 +139,7 @@ Figure 2 gives an overview of the results for each individual case study for eve
 
 To arrive at a better understanding of the effect and to test H1–H5, we turn to the results of the meta-analysis. While it is possible to select one of the estimates to calculate average effects across outcomes and case studies, this ignores potential model-level variation in effects within each case study (Cheung, 2019). Accordingly, we use meta-analytical techniques to estimate the average treatment effect across models for each outcome. 
 
-As can be seen in Figure 3, none of the estimates are significantly different from zero for the pre-defined inference criterion of _p <_ 0.05. The estimates for trust in politicians, the parliament, as well as the additive index are positive, while the estimates for trust in the police and the legal system are null or negative. The only coefficient that comes close to supporting any of our hypotheses is the effect on trust in the parliament in the robust model with an unstandardised beta of 0.142 (_p_ = 0.099). We thus find no clear support for H1–H5. We also computed _I_<sup>2</sup> statistics to quantify the degree of heterogeneity between estimates (level 1), between effect sizes within each case study (level 2) and between case studies (level 3). Since these statistics were not extractable from the robust estimation, we use the _I_<sup>2</sup> statistics provided by the basic (pre-registered) analyses. For each outcome, we generally observe the same pattern: Between-study heterogeneity (level 3) makes up the largest share of the total variation (between 68 per cent and 82 per cent), whereas variation on level 1 and level 2 is basically zero. 
+As can be seen in Figure 3, none of the estimates are significantly different from zero for the pre-defined inference criterion of _p_ < 0.05. The estimates for trust in politicians, the parliament, as well as the additive index are positive, while the estimates for trust in the police and the legal system are null or negative. The only coefficient that comes close to supporting any of our hypotheses is the effect on trust in the parliament in the robust model with an unstandardised beta of 0.142 (_p_ = 0.099). We thus find no clear support for H1–H5. We also computed _I_<sup>2</sup> statistics to quantify the degree of heterogeneity between estimates (level 1), between effect sizes within each case study (level 2) and between case studies (level 3). Since these statistics were not extractable from the robust estimation, we use the _I_<sup>2</sup> statistics provided by the basic (pre-registered) analyses. For each outcome, we generally observe the same pattern: Between-study heterogeneity (level 3) makes up the largest share of the total variation (between 68 per cent and 82 per cent), whereas variation on level 1 and level 2 is basically zero. 
 
 To address H6, we examined the size of the after-period in days as a moderator in a metaregression model, where we use the treatment effect size as the dependent variable to model the association between bandwidth size (14, 21, 28, 35) and the size of the effect. Again, due to the nested nature of the effects, we use a three-level mixed effects model to estimate the variation in effect size by bandwidth size (Harrer et al., 2021), as well as the CHE with a robust variance estimator model. Since the ‘complete’ bandwidth can vary according to fieldwork dates, we focused here on assessing the first four bandwidth categories (14, 21, 28, 35) where possible. 
 
@@ -243,11 +243,11 @@ Supporting Information
 
 - Bor, J., Moscoe, E., Mutevedzi, P., Newell, M.-L., & Bärnighausen, T. (2014). Regression discontinuity designs in epidemiology: Causal inference without randomized trials. _Epidemiology_, _25_ (5), 729–737. [https://doi.org/10.1097/EDE.0000000000000138](https://doi.org/10.1097/EDE.0000000000000138) 
 
-- Breton, C., & Eady, G. (2021). Does international terrorism affect public attitudes toward refugees? Evidence from a large-scale natural experiment. _The Journal of Politics_ , 714781. [https://doi.org/10.1086/714781](https://doi.org/10.1086/714781) 
+- Breton, C., & Eady, G. (2021). Does international terrorism affect public attitudes toward refugees? Evidence from a large-scale natural experiment. _The Journal of Politics_, 714781. [https://doi.org/10.1086/714781](https://doi.org/10.1086/714781) 
 
 - Castanho Silva, B. (2018). The (non)impact of the 2015 Paris terrorist attacks on political attitudes. _Personality and Social Psychology Bulletin_, _44_ (6), 838–850. [https://doi.org/10.1177/0146167217752118](https://doi.org/10.1177/0146167217752118) 
 
-- Chen, S. (2020). Rally post-terrorism. _SSRN Electronic Journal_ . [https://doi.org/10.2139/ssrn.4059200](https://doi.org/10.2139/ssrn.4059200) 
+- Chen, S. (2020). Rally post-terrorism. _SSRN Electronic Journal_. [https://doi.org/10.2139/ssrn.4059200](https://doi.org/10.2139/ssrn.4059200) 
 
 - Cheung, M. W.-L. (2019). A guide to conducting a meta-analysis with non-independent effect sizes. _Neuropsychology Review_, _29_ (4), 387–396. [https://doi.org/10.1007/s11065-019-09415-6](https://doi.org/10.1007/s11065-019-09415-6) 
 
@@ -265,9 +265,9 @@ Supporting Information
 
    - 
 
-- Epifanio, M., Giani, M., & Ivandic, R. (2023). Wait and see? Public opinion dynamics after terrorist attacks. _The Journal of Politics_, _723978_ . [https://doi.org/10.1086/723978](https://doi.org/10.1086/723978) 
+- Epifanio, M., Giani, M., & Ivandic, R. (2023). Wait and see? Public opinion dynamics after terrorist attacks. _The Journal of Politics_, _723978_. [https://doi.org/10.1086/723978](https://doi.org/10.1086/723978) 
 
-- Falcó-Gimeno, A., Muñoz, J., & Pannico, R. (2022). Double-edged bullets: The conditional effect of terrorism on vote for the incumbent. _British Journal of Political Science_ , 1–21. [https://doi.org/10.1017/S0007123422000096](https://doi.org/10.1017/S0007123422000096) 
+- Falcó-Gimeno, A., Muñoz, J., & Pannico, R. (2022). Double-edged bullets: The conditional effect of terrorism on vote for the incumbent. _British Journal of Political Science_, 1–21. [https://doi.org/10.1017/S0007123422000096](https://doi.org/10.1017/S0007123422000096) 
 
 - Fenn, L., & Brunton-Smith, I. (2021). The effects of terrorist incidents on public worry of future attacks, views of the police and social cohesion. _The British Journal of Criminology_, _61_ (2), 497–518. [https://doi.org/10.1093/bjc/azaa070](https://doi.org/10.1093/bjc/azaa070) 
 
@@ -289,7 +289,7 @@ Supporting Information
 
 - Gleditsch, N. P., Wallensteen, P., Eriksson, M., Sollenberg, M., & Strand, H. (2002). Armed conflict 1946–2001: A new dataset. _Journal of Peace Research_, _39_ (5), 615–637. [https://doi.org/10.1177/0022343302039005007](https://doi.org/10.1177/0022343302039005007) 
 
-- Godefroidt, A. (2022). How terrorism does (and does not) affect citizens’ political attitudes: A meta-analysis. _American Journal of Political Science_ . [https://doi.org/10.1111/ajps.12692](https://doi.org/10.1111/ajps.12692) 
+- Godefroidt, A. (2022). How terrorism does (and does not) affect citizens’ political attitudes: A meta-analysis. _American Journal of Political Science_. [https://doi.org/10.1111/ajps.12692](https://doi.org/10.1111/ajps.12692) 
 
 - Groeling, T., & Baum, M. A. (2008). Crossing the water’s edge: Elite rhetoric, media coverage, and the rally-round-the-flag phenomenon. _The Journal of Politics_, _70_ (4), 1065–1085. [https://doi.org/10.1017/S0022381608081061](https://doi.org/10.1017/S0022381608081061) 
 
@@ -339,11 +339,11 @@ Supporting Information
 
 - Rubin, D. B. (2001). Using propensity scores to help design observational studies: Application to the tobacco litigation. _Health Services and Outcomes Research Methodology_, _2_ (3/4), 169–188. [https://doi.org/10.1023/A:1020363010465](https://doi.org/10.1023/A:1020363010465) 
 
-- Satherley, N., Yogeeswaran, K., Osborne, D., Shanaah, S., & Sibley, C. G. (2021). Investigating the effects of right-wing terrorism on government satisfaction: A time course analysis of the 2019 Christchurch terror attack. _Studies in Conflict & Terrorism_ , 1–14. [https://doi.org/10.1080/1057610X.2021.1913819](https://doi.org/10.1080/1057610X.2021.1913819) 
+- Satherley, N., Yogeeswaran, K., Osborne, D., Shanaah, S., & Sibley, C. G. (2021). Investigating the effects of right-wing terrorism on government satisfaction: A time course analysis of the 2019 Christchurch terror attack. _Studies in Conflict & Terrorism_, 1–14. [https://doi.org/10.1080/1057610X.2021.1913819](https://doi.org/10.1080/1057610X.2021.1913819) 
 
-- Savelkoul, M., te Grotenhuis, M., & Scheepers, P. (2022). Has the terrorist attack on Charlie Hebdo fuelled resistance towards Muslim immigrants in Europe? Results from a natural experiment in six European countries. _Acta Sociologica_ . [https://doi.org/10.1177/00016993221088447](https://doi.org/10.1177/00016993221088447) 
+- Savelkoul, M., te Grotenhuis, M., & Scheepers, P. (2022). Has the terrorist attack on Charlie Hebdo fuelled resistance towards Muslim immigrants in Europe? Results from a natural experiment in six European countries. _Acta Sociologica_. [https://doi.org/10.1177/00016993221088447](https://doi.org/10.1177/00016993221088447) 
 
-- Schraff, D. (2020). Political trust during the Covid-19 pandemic: Rally around the flag or lockdown effects? _European Journal of Political Research_ , 1475–6765. [https://doi.org/10.1111/1475-6765.12425](https://doi.org/10.1111/1475-6765.12425) 
+- Schraff, D. (2020). Political trust during the Covid-19 pandemic: Rally around the flag or lockdown effects? _European Journal of Political Research_, 1475–6765. [https://doi.org/10.1111/1475-6765.12425](https://doi.org/10.1111/1475-6765.12425) 
 
 - Sela-Shayovitz, R. (2015). Police legitimacy under the spotlight: Media coverage of police performance in the face of a high terrorism threat. _Journal of Experimental Criminology_, _11_ (1), 117–139. [https://doi.org/10.1007/s11292-014-9213-8](https://doi.org/10.1007/s11292-014-9213-8) 
 
@@ -359,9 +359,9 @@ Supporting Information
 
 - Tir, J. (2010). Territorial diversion: Diversionary theory of war and territorial conflict. _The Journal of Politics_, _72_ (2), 413–425. [https://doi.org/10.1017/S0022381609990879](https://doi.org/10.1017/S0022381609990879) 
 
-- Tsai, A. C., & Venkataramani, A. S. (2015). Communal bereavement and resilience in the aftermath of a terrorist event: Evidence from a natural experiment. _Social Science & Medicine_, _146_ , 155–163. [https://doi.org/10.1016/j.socscimed.2015.10.050](https://doi.org/10.1016/j.socscimed.2015.10.050) 
+- Tsai, A. C., & Venkataramani, A. S. (2015). Communal bereavement and resilience in the aftermath of a terrorist event: Evidence from a natural experiment. _Social Science & Medicine_, _146_, 155–163. [https://doi.org/10.1016/j.socscimed.2015.10.050](https://doi.org/10.1016/j.socscimed.2015.10.050) 
 
-- Turkoglu, O., & Chadefaux, T. (2022). The effect of terrorist attacks on attitudes and its duration. _Political Science Research and Methods_ , 1–10. [https://doi.org/10.1017/psrm.2022.2](https://doi.org/10.1017/psrm.2022.2) 
+- Turkoglu, O., & Chadefaux, T. (2022). The effect of terrorist attacks on attitudes and its duration. _Political Science Research and Methods_, 1–10. [https://doi.org/10.1017/psrm.2022.2](https://doi.org/10.1017/psrm.2022.2) 
 
 - Van Hauwaert, S. M., & Huber, R. A. (2020). In-group solidarity or out-group hostility in response to terrorism in France? Evidence from a regression discontinuity design. _European Journal of Political Research_, _59_ (4), 936–953. [https://doi.org/10.1111/1475-6765.12380](https://doi.org/10.1111/1475-6765.12380) 
 

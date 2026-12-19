@@ -49,7 +49,7 @@ Muslim immigration has played a prominent role in political debates throughout E
 
 While political debates on immigration might not revolve around Muslim immigration alone, exclusionary arguments in general imply a reinforcement of ethnic boundaries (Bohman 2011) and should mainly concern those immigrants considered different from one’s own culture. Research has shown that many Europeans perceive Muslims in this way (van der Noll 2010; Helbling 2014). A political elite discourse that is generally more exclusionary should, thus, lead to more dismissive attitudes toward Muslims in particular. For these reasons, I hypothesize that an exclusionary political elite discourse leads to higher levels of rejection of Muslim immigrants (Hypothesis 1a). In contrast, immigrants who are ethnically similar to a country’s majority are usually also seen to share the country’s culture and, thus, to pose less threat to national identity (Gorodzeisky and Semyonov 2019b). Hence, I hypothesize that the impact of an exclusionary political elite discourse and attitudes toward ethnically similar immigrants is negligible (Hypothesis 1b). 
 
-Some political elites also show support for Muslims, such as Germany’s chancellor, Angela Merkel, who stated that “Islam belongs to Germany” in early 2015 (Rinke 2015). While scholars tend to focus on the emergence of anti-immigration attitudes, from a theoretical viewpoint, it is just as plausible that positive political elite rhetoric leads to more acceptance of immigrants among natives. Inclusionary arguments mitigate ethnic boundaries by emphasizing similarities (Bohman 2011), which should lead to more openness toward newcomers. Therefore, negative attitudes should be scarcer in political environments characterized by a positive, open political elite discourse. Ethnic boundaries can most strongly be mitigated for immigrant groups that are otherwise considered different, which, as argued above, corresponds more to Muslim immigrants in a European context (van der Noll 2010; Helbling 2014). Thus, I hypothesize that, similar to exclusionary discourse but in opposite direction, an inclusionary political elite discourse leads to more positive views of Muslim immigrants but does not alter attitudes toward ethnically similar immigrants (Hypothesis 2a). On the other hand, inclusionary arguments tend to have a universal scope as they are essentially about the equality of all people (Davidov et al. 2014). Schwartz (2007, 711) argues that “where moral inclusiveness is high, people understand universalism . . . as applying to all members of society.” If this reasoning holds, the mechanisms underlying the effects of exclusionary and inclusionary discourses differ, leading to the competing hypothesis that an inclusionary political elite discourse leads to welcoming attitudes toward the immigration of both Muslim and ethnically similar people (Hypothesis 2b).
+Some political elites also show support for Muslims, such as Germany’s chancellor, Angela Merkel, who stated that “Islam belongs to Germany” in early 2015 (Rinke 2015). While scholars tend to focus on the emergence of anti-immigration attitudes, from a theoretical viewpoint, it is just as plausible that positive political elite rhetoric leads to more acceptance of immigrants among natives. Inclusionary arguments mitigate ethnic boundaries by emphasizing similarities (Bohman 2011), which should lead to more openness toward newcomers. Therefore, negative attitudes should be scarcer in political environments characterized by a positive, open political elite discourse. Ethnic boundaries can most strongly be mitigated for immigrant groups that are otherwise considered different, which, as argued above, corresponds more to Muslim immigrants in a European context (van der Noll 2010; Helbling 2014). Thus, I hypothesize that, similar to exclusionary discourse but in opposite direction, an inclusionary political elite discourse leads to more positive views of Muslim immigrants but does not alter attitudes toward ethnically similar immigrants (Hypothesis 2a). On the other hand, inclusionary arguments tend to have a universal scope as they are essentially about the equality of all people (Davidov et al. 2014). Schwartz (2007, 711) argues that “where moral inclusiveness is high, people understand universalism. . . as applying to all members of society.” If this reasoning holds, the mechanisms underlying the effects of exclusionary and inclusionary discourses differ, leading to the competing hypothesis that an inclusionary political elite discourse leads to welcoming attitudes toward the immigration of both Muslim and ethnically similar people (Hypothesis 2b).
 
 It should be noted that even in countries that are not majority Muslim, Muslims and ethnically similar people are not two poles of one dimension since ethnicity and religiosity are not identical concepts. However, religion is a central aspect of many ethnic identifications, and for this reason, some scholars treat religiosity and ethnicity as functionally equivalent (see Brubaker 2013, 3–4). Tibi (2010, 128), for example, argues that, although Islam is not an ethnic identity, European Muslims “invent an ‘Islamic ethnicity’. In their interaction with Europeans under diasporic conditions their belonging to the umma becomes an ethnic one.” On the other hand, Helbling and Traunmüller (2018) show that it is not ethnic discrimination but considerations of religious fundamentalism that drive many Europeans’ evaluation of Muslims. Yet the sources of Europeans’ hostility toward Muslim immigrants are still largely unexplored from a comparative perspective. I examine political elites as drivers of attitudes toward Muslim immigrants and toward ethnically similar immigrants. In particular, I will show how attitudes toward both immigrant groups differ, depending on the discursive political context. 
 
@@ -69,17 +69,13 @@ I measure opposition toward Muslim immigration with the ESS7 item, “Please tel
 
 ### Explanatory Variables: Political Elite Discourses
 
-Measures of national political elite discourses come from the Comparative Party Manifesto data (CPM, version 2018b), collected by the Manifesto Research on 
-
-Political Representation project, which belongs to the WZB Berlin Social Science Center.[^2] The CPM provides quantitative content analyses of election manifestos[^3] for parties competing in democratic elections after World War II in OECD and EU member states, as well as in Central and Eastern Europe, Latin America, and other countries (Werner, Lacewell, and Volkens 2015, 2). The content analyses of manifestos consist of manual coding performed by trained humans working with a fixed set of coding rules (Werner, Lacewell, and Volkens 2015). In particular, coders quantify how much of a manifesto is devoted to certain pre-defined topics (Klingemann et al. 2006), theoretically ranging from 0 percent (issue not mentioned in a manifesto) to 100 percent (no other issues mentioned in a manifesto). These measures are based on the same coding instructions for all countries. This systematical collection makes the CPM data ideally suited for cross-national comparisons (e.g., Bohman 2011; Schmidt and Spies 2014; Careja 2015; Helbling, Reeskens, and Wright 2016). The statements of party manifestos proxy for the positions of political elites belonging to this party, and their arguments often have high visibility (Helbling et al. 2016, 752). Research on the cross-validation of the CPM data and expert surveys conclude that both approaches measure party positions similarly (Marks et al. 2007; Netjes and Binnema 2007). For these reasons, I consider the manifesto data as valid measures of a country’s political elite discourses. 
+Measures of national political elite discourses come from the Comparative Party Manifesto data (CPM, version 2018b), collected by the Manifesto Research on Political Representation project, which belongs to the WZB Berlin Social Science Center.[^2] The CPM provides quantitative content analyses of election manifestos[^3] for parties competing in democratic elections after World War II in OECD and EU member states, as well as in Central and Eastern Europe, Latin America, and other countries (Werner, Lacewell, and Volkens 2015, 2). The content analyses of manifestos consist of manual coding performed by trained humans working with a fixed set of coding rules (Werner, Lacewell, and Volkens 2015). In particular, coders quantify how much of a manifesto is devoted to certain pre-defined topics (Klingemann et al. 2006), theoretically ranging from 0 percent (issue not mentioned in a manifesto) to 100 percent (no other issues mentioned in a manifesto). These measures are based on the same coding instructions for all countries. This systematical collection makes the CPM data ideally suited for cross-national comparisons (e.g., Bohman 2011; Schmidt and Spies 2014; Careja 2015; Helbling, Reeskens, and Wright 2016). The statements of party manifestos proxy for the positions of political elites belonging to this party, and their arguments often have high visibility (Helbling et al. 2016, 752). Research on the cross-validation of the CPM data and expert surveys conclude that both approaches measure party positions similarly (Marks et al. 2007; Netjes and Binnema 2007). For these reasons, I consider the manifesto data as valid measures of a country’s political elite discourses. 
 
 I employ two CPM items that include immigration-related topics: national way of life and multiculturalism. There is a positive and a negative version for each. The coding instructions[^4] for positive statements about a national way of life (per601) cover “Favorable mentions of the manifesto country’s nation, history, and general appeals” and include appeals to patriotism, national pride, or nationalism, as well as “Statement advocating the restriction of the process of immigration, that is, accepting new immigrants.” In contrast, negative statements about a national way of life (per602) comprise “Unfavorable mentions of the manifesto country’s nation and history” and “Statements favoring new immigrants.”[^5] The positive item about multiculturalism (per607) consists of “Favorable mentions of cultural diversity and cultural plurality” and “Statements favoring the idea that immigrants keep their cultural traits.” The item that includes negative statements about multiculturalism (per608) includes “The enforcement or encouragement of cultural integration” and “Calls for immigrants that are in the country to adopt [its] culture and fully assimilate.”[^6] 
 
-I operationalize a country’s overall political elite discourses with the following procedure: First, I take the values of the four items from the CPM data for each party in the closest national election preceding the ESS7 fieldwork period. I weight these items with the respective party’s vote share to account for the fact that an argument is likely to be more visible in the national discourse if it comes from a more prominent party. Subsequently, I generate the country-specific mean for each of the four weighted items and combine these country means by summing them in the following way for each country[^7] : 
+I operationalize a country’s overall political elite discourses with the following procedure: First, I take the values of the four items from the CPM data for each party in the closest national election preceding the ESS7 fieldwork period. I weight these items with the respective party’s vote share to account for the fact that an argument is likely to be more visible in the national discourse if it comes from a more prominent party. Subsequently, I generate the country-specific mean for each of the four weighted items and combine these country means by summing them in the following way for each country[^7]: 
 
-- Exclusionary discourse = multiculturalism(negative) þ national way of life(positive) 
-
-- Inclusionary discourse = multiculturalism(positive) þ national way of life(negative) 
+$$\begin{aligned}\text{Exclusionary discourse} &= \text{multiculturalism}_{\text{(negative)}} + \text{national way of life}_{\text{(positive)}}\\ \text{Inclusionary discourse} &= \text{multiculturalism}_{\text{(positive)}} + \text{national way of life}_{\text{(negative)}}\end{aligned}$$
 
 ### Moderators and Controls
 
@@ -217,21 +213,21 @@ Table 2 contains the results of four models, two examining attitudes toward Musl
 |N (countries)|19|19|19|19|
 |N (respondents)|24529|24529|24529|24529|
 
-_p_ < .05. ** _p_ < .01. *** _p_ < .001 (two-sided tests). All continuous variables standardized to range from 0 to 1. 
+\* _p_ < .05. \*\* _p_ < .01. \*\*\* _p_ < .001 (two-sided tests). All continuous variables standardized to range from 0 to 1. 
 
 The upper part of Figure 3 tests Hypotheses 1a and 1b, respectively. Hypothesis 1a states that an exclusionary discourse correlates with more negative opinions toward Muslim immigrants, which is empirically supported by the statistically significant positive effect shown by the dark grey dot in the upper part of Figure 3. Moving from the observed minimum of exclusionary discourse, which corresponds to Spain, to the maximum, which is Estonia and Hungary, is associated with 0.42 points more negative attitudes on the 4-point scale (95 percent confidence interval (CI): 0.22–0.61). This association size amounts to 44 percent of this variable’s standard deviation (SD: 0.96) and resembles roughly the effect of lower education or having no immigrants as friends. However, an exclusionary discourse has virtually zero effect on attitudes toward ethnically similar immigrants, which is in line with Hypothesis 1b. 
 
-To test Hypotheses 2a and 2b, the lower part of Figure 3 reports the impact of inclusionary political elite discourse. This variable significantly correlates with less negative attitudes toward both groups of immigrants. This finding is in line with Hypothesis 2b and refutes 2a. In contrast to exclusionary discourse, an inclusionary discourse is associated with higher levels of openness toward both immigrant groups. An explanation for this finding is that, while exclusionary discourses are often more target specific (Meuleman et al. 2018), inclusionary discourses are more 
+To test Hypotheses 2a and 2b, the lower part of Figure 3 reports the impact of inclusionary political elite discourse. This variable significantly correlates with less negative attitudes toward both groups of immigrants. This finding is in line with Hypothesis 2b and refutes 2a. In contrast to exclusionary discourse, an inclusionary discourse is associated with higher levels of openness toward both immigrant groups. An explanation for this finding is that, while exclusionary discourses are often more target specific (Meuleman et al. 2018), inclusionary discourses are more likely to promote openness universally (Schwartz 2007).[^11] If natives incorporate these arguments into their own views, they consequently reject those immigrant groups that political elites frame negatively, which in the examined setting corresponds more to Muslims than to ethnically similar immigrants. In contrast, if the rhetoric of universal openness resonates with natives, they are more welcoming toward various types of immigrants.
 
 ![Figure 3](figures/Czymara_2020_Propagated-Preferences/figure-3.png)
 
 **Figure 3.** Effects of Political Elite Discourses on Negative Attitudes toward Muslim and Ethnically Similar Immigrants.
 
-_Note:_ Based on models m2 in Table 2; 95 percent confidence intervals likely to promote openness universally (Schwartz 2007).[^11] If natives incorporate these arguments into their own views, they consequently reject those immigrant groups that political elites frame negatively, which in the examined setting corresponds more to Muslims than to ethnically similar immigrants. In contrast, if the rhetoric of universal openness resonates with natives, they are more welcoming toward various types of immigrants.
+_Note:_ Based on models m2 in Table 2; 95 percent confidence intervals
 
 Hypotheses 3, 4a, and 4b state that the associations between discourses and attitudes are stronger for certain individuals. To this end, I add two interactions to the models and a random slope for the respective individual-level variable (Table 3). For the sake of clarity, I focus on anti-Muslim immigrant attitudes because these attitudes are of theoretical interest and because the effects of both discourse predictors are statistically significant. 
 
-Hypothesis 3 concerns the question how political orientation moderates the link between political elite discourses and attitudes. The left panel of Figure 4 shows that the association between exclusionary discourse and an anti-Muslim immigrant attitude is statistically insignificant for those with a left-leaning political orientation (95 percent CI: –0.06 - 0.6). For those on the political right, this correlation is more than twice as large and significant (95 percent CI: 0.23–0.9). However, this difference itself is not statistically significant. Regarding the negative correlation between 
+Hypothesis 3 concerns the question how political orientation moderates the link between political elite discourses and attitudes. The left panel of Figure 4 shows that the association between exclusionary discourse and an anti-Muslim immigrant attitude is statistically insignificant for those with a left-leaning political orientation (95 percent CI: –0.06 - 0.6). For those on the political right, this correlation is more than twice as large and significant (95 percent CI: 0.23–0.9). However, this difference itself is not statistically significant. Regarding the negative correlation between inclusionary discourse and an anti-Muslim attitude, the right panel of Figure 4 suggests that it is double the size for those with a left-leaning orientation (95 percent CI: –1.1 - –0.44) compared to those on the political right (95 percent CI: –0.76 - – 0.09) but that the interaction is again not statistically significant.[^12] Although the direction of effects are in line with the argument that elite rhetoric resonates more when it is congruent with existing ideology, the results are too imprecise to clearly support this reasoning.
 
 **Table 3.** Interaction Effects on Exclusionary Attitudes toward Muslim Immigrants.
 
@@ -239,29 +235,30 @@ Hypothesis 3 concerns the question how political orientation moderates the link 
 |---|---|---|---|---|
 ||Exclusionary<br>discourse|Inclusionary<br>discourse|Exclusionary<br>discourse|Inclusionary<br>discourse|
 |_Country-level_|||||
-|Exclusionary discourse|0.275<br>|0.418***<br>|0.346*<br>|0.473***<br>|
+|Exclusionary discourse|0.275|0.418\*\*\*|0.346\*|0.473\*\*\*|
 ||(0.172)|(0.100)|(0.136)|(0.099)|
-|Inclusionary discourse|–0.600***<br>|–0.774***<br>|–0.631***<br>|–0.551***<br>|
+|Inclusionary discourse|–0.600\*\*\*|–0.774\*\*\*|–0.631\*\*\*|–0.551\*\*\*|
 ||(0.100)|(0.169)|(0.099)|(0.142)|
-|Controls|P|P|P|P|
+|Controls|✓|✓|✓|✓|
 |_Individual-level_|||||
 |LR-scale|0.497***|0.467***|0.571***|0.571***|
 ||(0.137)|(0.138)|(0.024)|(0.024)|
 |Political interest (ref.: none)|||||
-|Very interested|–0.381***|–0.381***|–0.455***|–0.346***|
-|Quite interested|(0.022)<br>–0.284***|(0.022)<br>–0.284***|(0.061)<br>–0.348***|(0.064)<br>–0.269***|
+|Very interested|–0.381\*\*\*|–0.381\*\*\*|–0.455\*\*\*|–0.346\*\*\*|
+||(0.022)|(0.022)|(0.061)|(0.064)|
+|Quite interested|–0.284\*\*\*|–0.284\*\*\*|–0.348\*\*\*|–0.269\*\*\*|
 ||(0.017)|(0.017)|(0.050)|(0.053)|
-|Hardly interested|–0.150***<br>(0.017)<br>|–0.150***<br>(0.017)<br>|–0.192***<br>(0.044)<br>|–0.149***<br>(0.045)<br>|
-|Controls|P|P|P|P|
+|Hardly interested|–0.150\*\*\*|–0.150\*\*\*|–0.192\*\*\*|–0.149\*\*\*|
+||(0.017)|(0.017)|(0.044)|(0.045)|
+|Controls|✓|✓|✓|✓|
 |Interactions|||||
-|Excl. discourse ×LR-scale|0.290<br>(0.281)||||
-|Incl. discourse ×LR-scale||0.350<br>(0.274)|||
-|Excl. Discourse ×political interest (ref.: none)|||||
-|Very interested|||0.179||
-||||(0.127)||
+|Excl. discourse × LR-scale|0.290<br>(0.281)||||
+|Incl. discourse × LR-scale||0.350<br>(0.274)|||
+|Excl. discourse × political interest (ref.: none)|||||
+|Very interested|||0.179<br>(0.127)||
 |Quite interested|||0.128<br>(0.105)||
 |Hardly interested|||0.0573<br>(0.094)||
-|Incl. discourse ×political inter|est (ref.: none)||||
+|Incl. discourse × political interest (ref.: none)|||||
 |Very interested||||-0.109<br>(0.131)|
 |Quite interested||||-0.0842<br>(0.110)|
 |Hardly interested||||-0.0603<br>(0.097)|
@@ -284,10 +281,10 @@ Hypothesis 3 concerns the question how political orientation moderates the link 
 |Pol. Int.: hardly|||0.00941***|0.00921***|
 ||||(0.005)|(0.005)|
 |LR-scale|0.129***|0.125***|||
-||(0.046)<br>|(0.045)<br>|||
+||(0.046)|(0.045)|||
 |Constant|0.0444***|0.0433***|0.0239***|0.0253***|
-||(0.021)<br>|(0.020)<br>|(0.011)<br>|(0.012)<br>|
-|Covariances estimated|P|P|P|P|
+||(0.021)|(0.020)|(0.011)|(0.012)|
+|Covariances estimated|✓|✓|✓|✓|
 |Residual|0.637***|0.637***|0.641***|0.641***|
 ||(0.006)|(0.006)|(0.006)|(0.006)|
 |_Statistics_|||||
@@ -296,9 +293,7 @@ Hypothesis 3 concerns the question how political orientation moderates the link 
 |N (countries)|19|19|19|19|
 |N (respondents)|24529|24529|24529|24529|
 
-_p_ < .05. ** _p_ < .01. *** _p_ < .001 (two-sided tests). All continuous variables standardized to range from 0 to 1. 
-
-inclusionary discourse and an anti-Muslim attitude, the right panel of Figure 4 suggests that it is double the size for those with a left-leaning orientation (95 percent CI: –1.1 - –0.44) compared to those on the political right (95 percent CI: –0.76 - – 0.09) but that the interaction is again not statistically significant.[^12] Although the direction of effects are in line with the argument that elite rhetoric resonates more when it is congruent with existing ideology, the results are too imprecise to clearly support this reasoning. 
+\* _p_ < .05. \*\* _p_ < .01. \*\*\* _p_ < .001 (two-sided tests). All continuous variables standardized to range from 0 to 1. 
 
 ![Figure 4](figures/Czymara_2020_Propagated-Preferences/figure-4.png)
 

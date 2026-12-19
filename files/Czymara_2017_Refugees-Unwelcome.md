@@ -63,11 +63,11 @@ Finally, Figure 1 shows that the previously niche topic of immigration and sexua
 
 Several important events took place between our two survey waves: the fatal attacks in the inner city of Paris, the cancelation of a football match in Germany due to terror threat (both in November 2015), and the assaults on NYE 2015/2016 in Germany. This makes the isolation of the effect of a single event impossible with our data. However, given that all events were part of the broader discourse of the ‘migrant crisis’, we think that the effects of the later events are generally not independent of the previous ones. This is because these events all happened in relatively short time, and they share a common core—they were all connected to the inflow of refugees by many public speakers. Thus, we assume that the effect of an event carries over and gets, at least partly, reactivated with each new event. This means that the effect of the most recent event of our analysis may cumulatively include parts of the events before. Since our survey was carried out in Germany, where the most recent prominent event in this chronology happened (the assaults on NYE 2015/2016), we hypothesize that general public acceptance of immigrants significantly decreased in the second wave of our survey because the events increased both safety and symbolic threat perceptions (de Rooij et al., 2015). 
 
-H1: Immigrants are less accepted after NYE, irrespective of their characteristics. (General Threat-Hypothesis) 
+- **H1:** Immigrants are less accepted after NYE, irrespective of their characteristics. (General Threat-Hypothesis)
 
 As discussed, the NYE assaults were clearly linked to the inflow of male refugees coming from North African and Arab—and predominantly Muslim—countries by many public speakers. This may create, or reinforce, a ‘racial image’ (Blumer, 1958) of particular out-groups. The potential economic burdens of migration, on the other hand, were addressed to a much lesser extent after the events, and we therefore expect the evaluation of economic characteristics to be unaffected by the events. Symbolic and safety threats should therefore be primarily connected to those immigrant characteristics which were associated with the perpetrators of these events by political and public speakers: 
 
-H2: A negative change in public acceptance of immigrants after NYE 2015/2016 depends especially on three factors: their country of origin, being Muslim, and being male. (Specific Threat-Hypothesis) 
+- **H2:** A negative change in public acceptance of immigrants after NYE 2015/2016 depends especially on three factors: their country of origin, being Muslim, and being male. (Specific Threat-Hypothesis)
 
 Deriving a hypothesis regarding changes in the acceptance of refugees between both waves is less clear. On the one hand, many public speakers linked the events in general, and the assaults of NYE in particular, directly to the inflow of refugees, as discussed above. 
 
@@ -75,11 +75,13 @@ Moreover, evidence indicates that respondents who primarily have asylum seekers 
 
 Our study is the first to test whether the perceived threat caused by external events outperforms the humanitarian concerns which generally determine attitudes towards persecuted immigrants. Since both effects are plausible, we formulate two competing hypotheses: H3a: Immigrants who want to enter Germany because they are fleeing from persecution are less accepted in the second than in the first wave. (Refugee Threat-Hypothesis) 
 
-H3b: Immigrants who want to enter Germany because they are fleeing from persecution are more accepted in the second than in the first wave. (Humanitarian NeedsHypothesis) 
+- **H3a:** Immigrants who want to enter Germany because they are fleeing from persecution are less accepted in the second than in the first wave. (Refugee Threat-Hypothesis)
+
+- **H3b:** Immigrants who want to enter Germany because they are fleeing from persecution are more accepted in the second than in the first wave. (Humanitarian Needs-Hypothesis)
 
 Finally, as the most recent event under study was mainly about sexual assaults against women, we also test whether the event affected male and female respondents differently, hypothesizing that sexual threat perceptions are stronger for female than for male respondents (cf. Navarrete et al., 2010). Female respondents should thus be more concerned about individual safety threats compared to males. 
 
-H4: The negative change in the acceptance of immigrants who are male or Muslim or from Arab or North African countries is stronger for female than for male respondents. (Sexual Threat-Hypothesis) 
+- **H4:** The negative change in the acceptance of immigrants who are male or Muslim or from Arab or North African countries is stronger for female than for male respondents. (Sexual Threat-Hypothesis)
 
 In an innovative and unique design, we combine the analysis of external events (as in Hopkins, 2010; Finseraas and Listhaug, 2013; Legewie, 2013) with the strengths of multi-factorial survey experiments (as in Iyengar et al., 2013; Hainmueller and Hopkins, 2015; Bansak et al., 2016) relying on intra-individual variation over time to test these hypotheses. 
 

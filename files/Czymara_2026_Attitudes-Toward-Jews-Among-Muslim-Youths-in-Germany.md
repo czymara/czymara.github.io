@@ -67,19 +67,19 @@ Identification with Germany plays a particularly interesting role for the attitu
 
 However, we argue that the effects of identification with a country fundamentally depend on the norms that are attached to it. The uniqueness of the Holocaust and Germany’s culture of remembrance that has emerged from it imply that negative attitudes toward Jews are mostly taboo in German mainstream society. This differs for other contexts and countries, and likely for the country of origin of many Muslims and their children. As argued above, Muslim youths may internalize and reproduce antisemitic beliefs from within parts of their community. Verkuyten and Thijs (2010) write that “for some Muslims, the Jews form a ‘negative other’” (p. 32). Thus, while antisemitism and anti-Jewish attitudes are by no means limited to Muslim groups, origin norms may contribute to higher levels of negative attitudes among them. In the context of this study, _origin identification_ for migrants from Muslimmajority countries often implies a connection to contexts in which antisemitic ideas are relatively widespread (Nyhan and Zeitzoff 2018; Weinberg 2020) and in which youths rarely learn about the Shoah at school (Negev and Pardo 2024). Thus, we hypothesize that identification with these origin countries has the opposite effect of identification with Germany: 
 
-- Hypothesis 1: Higher origin identification is associated with more negative attitudes among Muslim youths. 
+- **Hypothesis 1:** Higher origin identification is associated with more negative attitudes among Muslim youths.
 
 #### Religious Identification and Religious Practice
 
 Religiosity, particularly in a fundamentalist form, plays a key role in explaining antisemitism among religious groups. Several studies have shown that religious fundamentalism strongly increases antisemitism (Jikeli 2015; Öztürk and Pickel 2021; Fischer and Wetzels 2025) and hostilities toward several out-groups, including Jews (Koopmans 2015; Kanol 2021). Although the effect of fundamentalism applies rather universally across religions, including to Christianity, fundamentalism in Europe is most widespread among Muslims (Koopmans 2015). However, antisemitic attitudes are not only driven by fundamentalism but also correlate with high levels of religiosity in general (Czymara et al. 2025). We argue that religious identification plays a similar role among Muslims in Europe. As argued above, even though Jews are a very small minority, antisemitic norms circulating within communities can lead some Muslim youths to adopt and reproduce negative views of Jews nonetheless. Accordingly, Verkuyten and Thijs (2010) showed that anti-Jewish sentiment was particularly widespread among young Dutch Muslims who strongly identified with their religion. In light of these patterns, we assume that this is similar for German Muslim youths and formulate the following hypothesis:
 
-- Hypothesis 2a: Higher religious identification is associated with more negative attitudes among Muslim youths. 
+- **Hypothesis 2a:** Higher religious identification is associated with more negative attitudes among Muslim youths.
 
 Closely related to religious identification and religiosity is religious practice, such as praying or attending religious services. Muslims who more often exercise their religion may be particularly prone to the religious form of anti-Judaism described above. Moreover, religious practice has a social dimension for many Muslims, and in social contexts in which anti-Jewish views are commonly voiced, individuals may gradually internalize or conform to such norms. Since antisemitism remains relatively widespread in many Muslim communities (Nyhan and Zeitzoff 2018; Öztürk and Pickel 2021), we hypothesize that both dimensions of religious practice, praying and mosque attendance, are associated with more negative attitudes toward Jews: 
 
-- Hypothesis 2b: Praying is associated with more negative attitudes among Muslim youths. 
+- **Hypothesis 2b:** Praying is associated with more negative attitudes among Muslim youths.
 
-- Hypothesis 2c: Mosque attendance is associated with more negative attitudes among Muslim youths. 
+- **Hypothesis 2c:** Mosque attendance is associated with more negative attitudes among Muslim youths.
 
 ## Data
 
@@ -128,7 +128,7 @@ _Country of Origin_ To account for confounding origin effects, we distinguished 
 
 _SD_ standard deviation, _MENA_ Middle East and North Africa, _SES_ socioeconomic status, _ISEI_ International Socio-Economic Index of Occupational Status 
 
-European countries except for Turkey and includes Germany[^2] ; and _other_ (_n_ = 86; 5.3% of the sample), which includes the rest of the world. The assignment is based on students’ own, their parents’, and their grandparents’ countries of birth and thus covers up to three generations. For example, the country of origin of the family of a German-born child with German-born parents and Turkish-born grandparents would be Turkey. 
+European countries except for Turkey and includes Germany[^2]; and _other_ (_n_ = 86; 5.3% of the sample), which includes the rest of the world. The assignment is based on students’ own, their parents’, and their grandparents’ countries of birth and thus covers up to three generations. For example, the country of origin of the family of a German-born child with German-born parents and Turkish-born grandparents would be Turkey. 
 
 _Socioeconomic Status_ Socioeconomic status was measured using the International Socio-Economic Index of Occupational Status (ISEI; Ganzeboom et al., 1992), running from 16 (least prestigious) through 90 (most prestigious). Students were asked for their parents’ occupation; their answers were coded according to the ISEI conventions and averaged across both parents. 
 
@@ -193,6 +193,8 @@ The full models in Tables 3 and 4 in the appendix show that, in contrast to the 
 The model specification for religious identification (hypothesis 2a), frequency of praying (hypothesis 2b), and mosque attendance (hypothesis 2c) is analogous to the ones for origin and German identification described above. Figure 4 summarizes all associations; the full regression tables are in Tables 5, 6, and 7 in the appendix. 
 
 ![Figure 4](figures/Czymara_2026_Attitudes-Toward-Jews-Among-Muslim-Youths-in-Germany/figure-4.png)
+
+**Figure 4.** The role of religious identification, frequency of praying, and mosque attendance for Muslim youths’ attitudes toward Jews. _M_ model
 
 Figure 4 shows the associations for religious identification (left), frequency of praying (middle), and mosque attendance (right), all of which we hypothesized to be related to more negative attitudes toward Jews. The figure supports all three hypotheses, most clearly for religious identification but also for both measures of religious practice. Hypotheses 2a, 2b, and 2c are thus all supported. Comparing the 
 
@@ -478,7 +480,7 @@ _Note:_ + _p_ < 0.1, \* _p_ < 0.05, \*\* _p_ < 0.01, \*\*\* _p_ < 0.001 _OLS_ or
 
 - Czymara, Christian S., Marcus Eisentraut, Pascal Kolkwitz-Anstötz, Eldad Davidov, and Peter Schmidt. 2025. ‘Antisemitism among Muslims in Germany’. _European Sociological Review_, April 30, jcaf017. [https://doi.org/10.1093/esr/jcaf017](https://doi.org/10.1093/esr/jcaf017). 
 
-- Decker, Oliver, Johannes Kiess, Ayline Heller, and Elmar Brähler. 2022. _The Dynamics of Right-Wing Extremism within German Society: Escape into Authoritarianism_ . Routledge. [https://doi.org/10.4324/9781003218616](https://doi.org/10.4324/9781003218616). 
+- Decker, Oliver, Johannes Kiess, Ayline Heller, and Elmar Brähler. 2022. _The Dynamics of Right-Wing Extremism within German Society: Escape into Authoritarianism_. Routledge. [https://doi.org/10.4324/9781003218616](https://doi.org/10.4324/9781003218616). 
 
 - Decker, Oliver, Johannes Kiess, Ayline Heller, and Elmar Brähler, eds. 2024. _Vereint im Ressentiment: Autoritäre Dynamiken und rechtsextreme Einstellungen / Leipziger Autoritarismus Studie 2024_. Forschung Psychosozial. Psychosozial-Verlag. [https://doi.org/10.30820/9783837962864](https://doi.org/10.30820/9783837962864). 
 
@@ -516,7 +518,7 @@ _Note:_ + _p_ < 0.1, \* _p_ < 0.05, \*\* _p_ < 0.01, \*\*\* _p_ < 0.001 _OLS_ or
 
 - Herf, Jeffrey. 2014. ‘Haj Amin Al-Husseini, the Nazis and the Holocaust: The Origins, Nature and Aftereffects of Collaboration’. _Jewish Political Studies Review_ 26 (3/4): 13–37. 
 
-- Hinz, Thomas, Anna Marczuk, and Frank Multrus. 2024. _Student Opinions on the Escalation of Violence in Israel and Gaza and Antisemitism at German Universities_ . University of Konstanz. [https://doi.org/10.48787/KOPS/352-2-RG7TB902GH9G8](https://doi.org/10.48787/KOPS/352-2-RG7TB902GH9G8). 
+- Hinz, Thomas, Anna Marczuk, and Frank Multrus. 2024. _Student Opinions on the Escalation of Violence in Israel and Gaza and Antisemitism at German Universities_. University of Konstanz. [https://doi.org/10.48787/KOPS/352-2-RG7TB902GH9G8](https://doi.org/10.48787/KOPS/352-2-RG7TB902GH9G8). 
 
 - Hinz, Thomas, Anna Marczuk, and Frank Multrus. 2025. _Antisemitism and Pro-Palestine Protests at German Universities: Survey Results Among Students and University Rectorates_. University of Konstanz. [https://doi.org/10.48787/KOPS/352-2-1DVYMSC5QKADM3](https://doi.org/10.48787/KOPS/352-2-1DVYMSC5QKADM3). 
 
@@ -588,7 +590,7 @@ _Note:_ + _p_ < 0.1, \* _p_ < 0.05, \*\* _p_ < 0.01, \*\*\* _p_ < 0.001 _OLS_ or
 
 - Simsek, Müge, Fenella Fleischmann, and Frank van Tubergen. 2019. ‘Similar or Divergent Paths? Religious Development of Christian and Muslim Adolescents in Western Europe’. _Social Science Research_ 79: 160–80. [https://doi.org/10.1016/j.ssresearch.2018.09.004](https://doi.org/10.1016/j.ssresearch.2018.09.004). 
 
-- Soemer, Katharina, Daniel Miehling, and Günther Jikeli. 2026. ‘Antisemitische Diskurse in deutschen Tweets vor dem 7. Oktober 2023. Eine Analyse von Online-Kommunikationen über ,Juden‘ und ,Israel‘ von 2019 bis 2022 auf Twitter’. _Zeitschrift für Religion, Gesellschaft und Politik_ . [https://doi.org/10.1007/s41682-026-00248-8](https://doi.org/10.1007/s41682-026-00248-8). 
+- Soemer, Katharina, Daniel Miehling, and Günther Jikeli. 2026. ‘Antisemitische Diskurse in deutschen Tweets vor dem 7. Oktober 2023. Eine Analyse von Online-Kommunikationen über ,Juden‘ und ,Israel‘ von 2019 bis 2022 auf Twitter’. _Zeitschrift für Religion, Gesellschaft und Politik_. [https://doi.org/10.1007/s41682-026-00248-8](https://doi.org/10.1007/s41682-026-00248-8). 
 
 - Tajfel, Henri, and John C. Turner. 1979. ‘An Integrative Theory of Intergroup Conflict’. In _The Social Psychology of Intergroup Relations_, edited by William G. Austin and Stephen Worchel. Brooks/Cole. Treusch, Wolf-Sören. 2005. ‘Eine theologische Revolution’. Deutschlandfunk. [https://www.deutschlandfunk.de/eine-theologische-revolution-100.html](https://www.deutschlandfunk.de/eine-theologische-revolution-100.html). 
 

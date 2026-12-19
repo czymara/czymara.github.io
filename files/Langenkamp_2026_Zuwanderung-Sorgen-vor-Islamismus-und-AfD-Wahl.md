@@ -47,17 +47,17 @@ Da die rechtspopulistische Partei „Alternative für Deutschland“ (AfD) mit r
 
 Basierend auf der Theorie der realistischen Gruppenkonflikte stellen wir unsere erste Hypothese und nehmen an, dass eine Zunahme der Zuwanderung zu mehr Migrationsskepsis führt: Da die Erwartungen der Gruppenkontakttheorie in genau entgegengesetzter Richtung wirken, verzichten wir darauf, diese zusätzlich aufzuführen: 
 
-- H1a: Je stärker der Zuwachs des Migrationsanteils in einer Region, desto migrationsskeptischer ist die Bevölkerung. (Konflikttheorie) 
+- **H1a:** Je stärker der Zuwachs des Migrationsanteils in einer Region, desto migrationsskeptischer ist die Bevölkerung. (Konflikttheorie)
 
-- H1b: Je stärker der Zuwachs des Migrationsanteils in einer Region, desto migrationsfreundlicher ist die Bevölkerung. (Kontakttheorie) 
+- **H1b:** Je stärker der Zuwachs des Migrationsanteils in einer Region, desto migrationsfreundlicher ist die Bevölkerung. (Kontakttheorie)
 
 Als darauf aufbauende Fragestellung untersuchen wir, inwieweit diese Bedrohungswahrnehmungen nachgelagerte Wahlpräferenzen beeinflussen. Dabei konzentrieren wir uns auf den Einfluss der Bedrohungswahrnehmungen auf die Wahrscheinlichkeit, die AfD zu wählen, die sich programmatisch auf eine migrationsfeindliche und rechtskonservative Politik ausgerichtet hat. Dementsprechend erwarten wir, dass eine erhöhte Wahrnehmung von islamistischer Bedrohung positiv mit einer Unterstützung der AfD zusammenhängt.
 
-- H2: Je größer die migrationsskeptischen Einstellungen, desto höher ist die Wahrscheinlichkeit, die AfD zu wählen. 
+- **H2:** Je größer die migrationsskeptischen Einstellungen, desto höher ist die Wahrscheinlichkeit, die AfD zu wählen.
 
 Wie zuvor hergeleitet, ergibt sich aus den Hypothesen H1 und H2 ein Mediationsmodell, das annimmt, dass Migration mit Sorgen und darüber mediiert mit Wahlverhalten assoziiert ist. Unter der Annahme, dass Migrationsindikatoren Bedrohungswahrnehmungen in der Zivilbevölkerung auslösen können und keine umgekehrte Kausalität vorliegt, können wir durch eine Effektdekomposition ermitteln, ob der indirekte Einfluss der Migrationsindikatoren über Bedrohungswahrnehmungen in der Bevölkerung Wahlverhalten beeinflusst. Eine solche Mediationsanalyse unterliegt aufgrund der Querschnittsdaten einigen Limitationen, auf die wir im folgenden Kapitel im Detail eingehen. Insbesondere ist der Kausalzusammenhang rein theoretisch begründet und kann nicht empirisch getestet werden. Dennoch liefert eine Effektdekomposition wertvolle Informationen über die Präsenz und die Stärke eines potenziellen indirekten Einflusses. Diese Annahme testen wir empirisch in Hypothese 3. 
 
-- H3: Der Zusammenhang zwischen Zuwachs des Migrationsanteils und AfDWahlwahrscheinlichkeit ist durch migrationsskeptische Einstellungen mediiert. 
+- **H3:** Der Zusammenhang zwischen Zuwachs des Migrationsanteils und AfD-Wahlwahrscheinlichkeit ist durch migrationsskeptische Einstellungen mediiert.
 
 Der gerichtete azyklische Graph in Abb. 1 bildet das theoretische Modell ab, welches unserer Analyse unterliegt. Hierbei ist die Zuwanderung die zentrale erklärende Variable (Treatment), welche sowohl einen direkten Effekt auf die AfD-Wahl (Outcome) hat, als auch einen indirekten, über den Mediator „Bedrohungswahrnehmungen“ mediierten. Die Variablen in den schwarzen Kästen stellen Konfundierer dar, die statistisch kontrolliert werden müssen (Elwert, 2013). 
 
@@ -137,9 +137,9 @@ Die Analyse wird mehrstufig durchgeführt. Aufgrund der hierarchisch strukturier
 |Schule ohne Abschluss<br>verlassen|0,1|0,1|0|1|
 |Volks-/Hauptschulabschluss|0,1|0,3|0|1|
 |Mittlere Reife|0,4|0,5|0|1|
-||||( Fortsetzung)||
+||||(Fortsetzung)||
 
-**Tab.1** (Fortsetzung) 
+**Tab. 1.** (Fortsetzung) 
 
 ||Mittelwert|Standardabweichung|Minimum|Maximum|
 |---|---|---|---|---|
@@ -278,7 +278,7 @@ Unsere Studie erweitert den bestehenden Forschungsstand und legt nahe, dass Zuwa
 
 - Amnesty International. (2018). _Amnesty International Report 2017/2018: The state of the world’s human rights._ AMNESTY INTERNATIONAL UK. 
 
-- Anckar, C. (2020). The most-similar and most-different systems design in comparative policy analysis. In _Handbook of research methods and applications in comparative policy analysis_ . [https://doi.org/10.4337/9781788111195.00008](https://doi.org/10.4337/9781788111195.00008). 
+- Anckar, C. (2020). The most-similar and most-different systems design in comparative policy analysis. In _Handbook of research methods and applications in comparative policy analysis_. [https://doi.org/10.4337/9781788111195.00008](https://doi.org/10.4337/9781788111195.00008). 
 
 - Arzheimer, K. (2008). Protest, Neo-Liberalism or Anti-Immigrant Sentiment: What Motivates the Voters of the Extreme Right in Western Europe? _Zeitschrift Fur Vergleichende Politikwissenschaft, 2_ (2). [https://doi.org/10.1007/s12286-008-0011-4](https://doi.org/10.1007/s12286-008-0011-4). 
 
@@ -296,7 +296,7 @@ Unsere Studie erweitert den bestehenden Forschungsstand und legt nahe, dass Zuwa
 
 - Blinder, S. (2015). Imagined immigration: The impact of different meanings of „immigrants“ in public opinion and policy debates in Britain. _Political Studies, 63_ (1). [https://doi.org/10.1111/1467-9248.12053](https://doi.org/10.1111/1467-9248.12053). 
 
-- BMI. (2024, August 1). _Islamismus und Salafismus_ . [https://www.bmi.bund.de/de/themen/sicherheit/extremismus/islamismus-und-salafismus/islamismus-und-salafismus-node.html](https://www.bmi.bund.de/de/themen/sicherheit/extremismus/islamismus-und-salafismus/islamismus-und-salafismus-node.html). 
+- BMI. (2024, August 1). _Islamismus und Salafismus_. [https://www.bmi.bund.de/de/themen/sicherheit/extremismus/islamismus-und-salafismus/islamismus-und-salafismus-node.html](https://www.bmi.bund.de/de/themen/sicherheit/extremismus/islamismus-und-salafismus/islamismus-und-salafismus-node.html). 
 
 - Bolet, D. (2020). Local labour market competition and radical right voting: Evidence from France. _European Journal of Political Research, 59_ (4). [https://doi.org/10.1111/1475-6765.12378](https://doi.org/10.1111/1475-6765.12378). 
 
@@ -312,17 +312,17 @@ Unsere Studie erweitert den bestehenden Forschungsstand und legt nahe, dass Zuwa
 
 - Daniel, H. (2010). How many immigrants? Foreign-born population innumeracy in Europe. _Public Opinion Quarterly, 74_ (4). [https://doi.org/10.1093/poq/nfq013](https://doi.org/10.1093/poq/nfq013). 
 
-- Diekmann, I., & Janzen, O. (2024). Zwischen Pauschalisierung und Differenzierung – Einstellungen gegenüber Muslim:Innen und dem Islam in Deutschland. _Religionsmonitor Bertelsmann Stiftung_ . [https://doi.org/10.11586/2024084](https://doi.org/10.11586/2024084). 
+- Diekmann, I., & Janzen, O. (2024). Zwischen Pauschalisierung und Differenzierung – Einstellungen gegenüber Muslim:Innen und dem Islam in Deutschland. _Religionsmonitor Bertelsmann Stiftung_. [https://doi.org/10.11586/2024084](https://doi.org/10.11586/2024084). 
 
 - Elwert, F. (2013). Chapter 13 graphical causal models. In _Handbook of causal analysis for social research_. 
 
 - Gorodzeisky, A., & Semyonov, M. (2020). Perceptions and misperceptions: Actual size, perceived size and opposition to immigration in European societies. _Journal of Ethnic and Migration Studies, 46_ (3). [https://doi.org/10.1080/1369183X.2018.1550158](https://doi.org/10.1080/1369183X.2018.1550158). 
 
-- Hainmueller, J., & Hopkins, D. J. (2014). Public attitudes toward immigration. _Annual Review of Political Science, 17_ . [https://doi.org/10.1146/annurev-polisci-102512-194818](https://doi.org/10.1146/annurev-polisci-102512-194818). 
+- Hainmueller, J., & Hopkins, D. J. (2014). Public attitudes toward immigration. _Annual Review of Political Science, 17_. [https://doi.org/10.1146/annurev-polisci-102512-194818](https://doi.org/10.1146/annurev-polisci-102512-194818). 
 
 - Hartmann, J., Kurz, K., & Lengfeld, H. (2022). Modernization Losers’ revenge? Income mobility and support for right- and left-wing populist parties in Germany. _European Sociological Review, 38_ (1). [https://doi.org/10.1093/esr/jcab024](https://doi.org/10.1093/esr/jcab024). 
 
-- Heiland, F. (2004). Trends in East-West German migration from 1989 to 2002. _Demographic Research, 11_ . [https://doi.org/10.4054/DemRes.2004.11.7](https://doi.org/10.4054/DemRes.2004.11.7). 
+- Heiland, F. (2004). Trends in East-West German migration from 1989 to 2002. _Demographic Research, 11_. [https://doi.org/10.4054/DemRes.2004.11.7](https://doi.org/10.4054/DemRes.2004.11.7). 
 
 - Hewstone, M., & Swart, H. (2011). Fifty-odd years of inter-group contact: From hypothesis to integrated theory. _British Journal of Social Psychology, 50_ (3). [https://doi.org/10.1111/j.2044-8309.2011.02047.x](https://doi.org/10.1111/j.2044-8309.2011.02047.x). 
 
@@ -362,7 +362,7 @@ Unsere Studie erweitert den bestehenden Forschungsstand und legt nahe, dass Zuwa
 
 - Pottie-Sherman, Y., & Wilkes, R. (2017). Does size really matter? On the relationship between immigrant group size and anti-immigrant prejudice. _International Migration Review, 51_ (1). [https://doi.org/10.1111/imre.12191](https://doi.org/10.1111/imre.12191). 
 
-- Preacher, K. J. (2015). Advances in mediation analysis: A survey and synthesis of new developments. _Annual Review of Psychology, 66_ . [https://doi.org/10.1146/annurev-psych-010814-015258](https://doi.org/10.1146/annurev-psych-010814-015258). 
+- Preacher, K. J. (2015). Advances in mediation analysis: A survey and synthesis of new developments. _Annual Review of Psychology, 66_. [https://doi.org/10.1146/annurev-psych-010814-015258](https://doi.org/10.1146/annurev-psych-010814-015258). 
 
 - Quillian, L. (1995). Prejudice as a response to perceived group threat: Population composition and anti-immigrant and racial prejudice in Europe. _American Sociological Review, 60_ (4). [https://doi.org/10.2307/2096296](https://doi.org/10.2307/2096296). 
 
@@ -378,7 +378,7 @@ Unsere Studie erweitert den bestehenden Forschungsstand und legt nahe, dass Zuwa
 
 - Sides, J., & Citrin, J. (2007). European opinion about immigration: The role of identities, interests and information. _British Journal of Political Science, 37_ (3). [https://doi.org/10.1017/S0007123407000257](https://doi.org/10.1017/S0007123407000257). 
 
-- Sidler, P., Knotz, C., & Ruedin, D. (2024). How do people perceive immigrants? Relating perceptions to numbers. _Journal of Race, Ethnicity and Politics_ . [https://doi.org/10.1017/rep.2024.18](https://doi.org/10.1017/rep.2024.18). 
+- Sidler, P., Knotz, C., & Ruedin, D. (2024). How do people perceive immigrants? Relating perceptions to numbers. _Journal of Race, Ethnicity and Politics_. [https://doi.org/10.1017/rep.2024.18](https://doi.org/10.1017/rep.2024.18). 
 
 - Stecker, C., & Debus, M. (2019). Refugees Welcome? Zum Einfluss der Flüchtlingsunterbringung auf den Wahlerfolg der AfD bei der Bundestagswahl 2017 in Bayern. _Politische Vierteljahresschrift, 60_ (2). [https://doi.org/10.1007/s11615-019-00151-3](https://doi.org/10.1007/s11615-019-00151-3). 
 
@@ -386,7 +386,7 @@ Unsere Studie erweitert den bestehenden Forschungsstand und legt nahe, dass Zuwa
 
 - Steinmayr, A. (2021). Contact versus exposure: Refugee presence and voting for the far right. _Review of Economics and Statistics, 103_ (2). [https://doi.org/10.1162/rest_a_00922](https://doi.org/10.1162/rest_a_00922). 
 
-- Stephan, W. G., & Stephan, C. W. (2017). Intergroup threat theory. In _The international encyclopedia of intercultural communication_ . [https://doi.org/10.1002/9781118783665.ieicc0162](https://doi.org/10.1002/9781118783665.ieicc0162). 
+- Stephan, W. G., & Stephan, C. W. (2017). Intergroup threat theory. In _The international encyclopedia of intercultural communication_. [https://doi.org/10.1002/9781118783665.ieicc0162](https://doi.org/10.1002/9781118783665.ieicc0162). 
 
 - van der Walt, S. (2020). Populism and the yearning for closure: From economic to cultural fragility. _European Journal of Social Theory, 23_ (4). [https://doi.org/10.1177/1368431019866338](https://doi.org/10.1177/1368431019866338). 
 

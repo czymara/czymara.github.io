@@ -46,6 +46,8 @@ sticky_headings: false
 #paper tr:nth-child(even) td { background: var(--global-box-bg-color); }
 #paper blockquote { font-size: 0.9em; }
 #paper pre { white-space: pre-wrap; }
+#paper .paper-eq { display: block; overflow-x: auto; overflow-y: hidden; margin: 1em 0; }
+#paper .paper-eq .katex-display { margin: 0; }
 /* the same heading sizes in every paper: chapters (dissertation), sections, subsections */
 #paper h1 { font-size: 1.5em; margin: 2em 0 0.6em 0; }
 #paper h2 { font-size: 1.3em; margin: 1.8em 0 0.5em 0; }
@@ -69,6 +71,8 @@ sticky_headings: false
 <div class="paper-head" id="paper-head" hidden></div>
 <div id="paper"><p class="paper-loading">Loading…</p></div>
 
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
 <script>
@@ -209,7 +213,20 @@ sticky_headings: false
     md = md.replace(/\[\^([\w-]+)\]/g, function (m, k) {
       return Object.prototype.hasOwnProperty.call(fnotes, k) ? '<sup class="fn-ref" data-fn="' + k + '">' + k.replace(/^.*-/, '') + '</sup>' : m;
     });
+    /* equations are written as $$…$$ (display) and $…$ (inline) and drawn with KaTeX */
+    var maths = [];
+    md = md.replace(/\$\$([\s\S]+?)\$\$|\$(?=\S)([^$\n]+?)\$/g, function (m, d, i) {
+      maths.push({ tex: d != null ? d : i, display: d != null });
+      return 'KTXMATH' + (maths.length - 1) + 'Z';
+    });
     var html = DOMPurify.sanitize(marked.parse(md, { gfm: true }));
+    if (maths.length) {
+      html = html.replace(/KTXMATH(\d+)Z/g, function (m, n) {
+        var x = maths[+n];
+        try { return '<span class="' + (x.display ? 'paper-eq' : 'paper-math') + '">' + katex.renderToString(x.tex, { displayMode: x.display, throwOnError: false, output: 'html' }) + '</span>'; }
+        catch (e) { return esc(x.tex); }
+      });
+    }
     box.innerHTML = html;
     var hr = box.querySelector(':scope > hr');
     if (hr) { while (box.firstChild && box.firstChild !== hr) box.removeChild(box.firstChild); hr.remove(); }

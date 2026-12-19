@@ -27,7 +27,7 @@ This study investigates the relationship between major Jihadist terror attacks a
 
 ## Introduction
 
-Several major terror attacks conducted in the name of political Islam have hit Europe in recent years[^1] , some of these attacks resulting in dozens of fatalities. In addition to the devastating consequences for those directly affected, such attacks also have an impact on inter-group relations in European societies, in that public speakers and political elites sometimes cite mass immigration as a contributory factor [2, 3]. In turn, Muslims in Europe have reported a rise in perceived discrimination [4] and a decline in mental health and wellbeing [5] after Jihadist terror attacks. On the side of the majority population, existing evidence regarding the impact of terrorism on attitudes toward immigration and immigrants is mixed. While some studies found no evidence for a relationship between terrorist attacks and such attitudes [e.g.: 6,7], others have shown more negative public attitudes toward immigrants [e.g.: 8–13] or higher exposure to online hate speech [14] after attacks. Most of these studies are based on survey data and consequently have methodological limitations, such as being too coarse to measure the time-sensitive effects, being restricted to predefined survey items, or social desirability bias [see 15]. Complementing existing survey research, this paper sets out to overcome these limitations by studying changes in ethnic and religious hostility expressed on social media[^2] . For the context of the study, we define ethno-religious hostility as aggressive, antagonistic, or negative interactions and rhetoric aimed at ethno-religious minorities or migrants, often characterized by prejudice, xenophobia, and discrimination. Specifically, we ask: _Does ethno-religious hostility on social media increase after terror attacks?_ We use time-stamped data capturing commenting behavior in over 4.5 million Tweets, posted by about 1.2 million different users across five European countries, before and after ten major terror attacks. 
+Several major terror attacks conducted in the name of political Islam have hit Europe in recent years[^1], some of these attacks resulting in dozens of fatalities. In addition to the devastating consequences for those directly affected, such attacks also have an impact on inter-group relations in European societies, in that public speakers and political elites sometimes cite mass immigration as a contributory factor [2, 3]. In turn, Muslims in Europe have reported a rise in perceived discrimination [4] and a decline in mental health and wellbeing [5] after Jihadist terror attacks. On the side of the majority population, existing evidence regarding the impact of terrorism on attitudes toward immigration and immigrants is mixed. While some studies found no evidence for a relationship between terrorist attacks and such attitudes [e.g.: 6,7], others have shown more negative public attitudes toward immigrants [e.g.: 8–13] or higher exposure to online hate speech [14] after attacks. Most of these studies are based on survey data and consequently have methodological limitations, such as being too coarse to measure the time-sensitive effects, being restricted to predefined survey items, or social desirability bias [see 15]. Complementing existing survey research, this paper sets out to overcome these limitations by studying changes in ethnic and religious hostility expressed on social media[^2]. For the context of the study, we define ethno-religious hostility as aggressive, antagonistic, or negative interactions and rhetoric aimed at ethno-religious minorities or migrants, often characterized by prejudice, xenophobia, and discrimination. Specifically, we ask: _Does ethno-religious hostility on social media increase after terror attacks?_ We use time-stamped data capturing commenting behavior in over 4.5 million Tweets, posted by about 1.2 million different users across five European countries, before and after ten major terror attacks. 
 
 In doing so, this study also speaks to the literature on the stability of attitudes. Scholars have recently argued that attitudes and values are mostly stable over the life course [17, but see 18]—including attitudes toward immigration [19]. Following this reasoning, attitudes are largely formed during the formative years of adolescence and early adulthood [20, 21]. While a life course perspective is clearly beyond the scope of the present study, we have set out to test whether sudden events of terrorism contribute to short-term changes in expressions of hostility by individual users of a social media platform, and how fast these changes abate. The advantage of this approach lies in analyzing opinions and their shifts at the precise moment a person decides to express them (i.e., chooses to Tweet) rather than relying on scheduled interviews using pre-set questionnaires, as with survey data collection. 
 
@@ -47,23 +47,23 @@ A second set of studies is based on self-collected data specifically designed to
 
 Very few studies directly examined the impact of terror attacks on online behavior by drawing from digital trace data (i.e., social media data analyses). Employing topic modeling on 51,000 German Tweets posted in the week after the Berlin attack of 2016, Fischer-Preßler, Schwemmer, and Fischbach [41] found that Tweets expressed sympathy for victims but also nationalistic sentiments. Czymara et al. [42] showed, based on over 100,000 YouTube comments on immigration-related issues before and after a set of attacks, that ethnic insulting was more present after attacks. Analyzing 11 events related to terrorism and crime, Giavazzi et al. [30] showed the language used on German Twitter became more similar to the language used by the rightwing Alternative für Deutschland (AfD) party after such events. Finally, Jović et al. [43], analyzing views of Wikipedia pages before and after attacks, demonstrated that attacks boosted attention to pages on content related to the attackers (such as terrorism or Islam), as well as to pages on security and self-perception (such as the national or religious identities of one’s society). This underscores the importance of Islamist attacks for processes of boundary-making in Western countries. In sum, these considerations lead us to expect that: 
 
-**Hypothesis 1** Hostility on social media increases after terror attacks. 
+- **Hypothesis 1:** Hostility on social media increases after terror attacks.
 
 However, the effect of terrorism on social media debates is likely to change over time. Prior research proposes that online communication in times of crisis follows Pennebaker’s model [44], which consists of three stages: emergency, inhibition, and adaptation [45]. The emergency phase features heightened anxiety and more talk about the crisis event, followed by a decrease in discussion during the inhibition phase, and finally, the adaptation phase signifies a return to normalcy, indicating the community has psychologically moved past the incident [45]. In the context of the Paris terrorist attacks in November 2015, Garcia and Rimé, [46] show an immediate surge in negative affect in Tweets, including anxiety, sadness, and anger, after the attack, which leveled off within several days. However, the rise in increased solidarity after the attack was long-term [46] - a pattern consistent with the response to other types of disasters [47]. Attitudinal survey studies have also shown that the potential effects of terrorism on hostility tend to be short-lived [10] and abate over time [11]. Turkoglu and Chadefaux [38] reported that the effects of attacks on attitudes toward immigration disappear within two weeks. Similarly, Helbling and Meierrieks [48] concluded in their review paper that the effects of terrorism on anti-immigration attitudes tend to be short-lived. We expect that online discussions on immigration-related topics after terrorist attacks follow a similar trajectory as in [45, 46]. This implies that the immediate increase in hostility levels should weaken over several days and, ultimately, return to baseline levels. We formulate the following hypothesis: 
 
-**Hypothesis 2** The effect postulated in H1 levels off over several days. 
+- **Hypothesis 2:** The effect postulated in H1 levels off over several days.
 
 On a conceptual level, it is likely that Jihadist terror attacks do not affect views and behavior toward all immigrants equally. Rather, prejudice is dependent on the degree to which a group is seen as threatening within a particular social context [49]. People differentiate between different minority groups when forming their opinions; as a consequence, attitudes toward different groups are associated with different predictors [50, 51]. Jihadist attacks are perceived as most directly connected to Muslims because such attacks are motivated by political Islam. Thus, views toward Muslims are most likely to be affected by such attacks [52]. However, there might also be a generalization toward public views of immigration more broadly. This is because terrorism is sometimes blamed on immigration in general (see [48] for an overview). Viktor Orbán, Hungary’s right-wing prime minister, referenced this in a comment that “all the terrorists are migrants” [2]. We hence expect a specific as well as a generalized component in the increase of ethno-religious hostility after attacks. 
 
-**Hypothesis 3a** Islamist attacks have the strongest effect on Tweets about Muslims. 
+- **Hypothesis 3a:** Islamist attacks have the strongest effect on Tweets about Muslims.
 
-**Hypothesis 3b** There is a spillover effect onto Tweets about immigration in general, even if such Tweets do not mention Muslims or Islam. 
+- **Hypothesis 3b:** There is a spillover effect onto Tweets about immigration in general, even if such Tweets do not mention Muslims or Islam.
 
 Finally, we want to test the mechanisms that cause the rise of hostility on social media after attacks. The argumentation of group threat theory implies an attitudinal change in responses to threatening events such as terrorist attacks [11]. However, some research has questioned whether immigration attitudes react to such shocks [19]. More broadly, Kiley and Vaisey [17] argue that “personal culture”, i.e., an individual’s “attitudes, worldviews, values, dispositions, and associations” [17 (p. 478)], is mostly stable over one’s life course [but see 18 for a counterargument]. If this is true, any observed differences over time should be driven by disparities between people expressing their opinions at different time points—that is, interpersonal differences that perhaps appear due to socialization processes [20, 21]—and not because people revise their views and change their behavior. In the context of this study, this means that higher levels of ethno-religious hostility after terror attacks would be driven by differences in the composition of users who post before and after an attack. Put differently, more hostile commenters join the discussion due to an attack while more peaceful ones may leave. The competing hypothesis is that individual users actually update their views— and thus become more hostile in their Tweets. 
 
 Existing research on social media data mainly favors the explanation of composition effects [42, 54, 55]. However, these studies have not provided a sensitive test of within-user changes in posting on social media platforms following a terror attack. Flores [54], for example, did not examine terrorist attacks but rather the influence of the introduction of an anti-immigration law in the US on Twitter. In contrast, Spörlein and Schlueter [55] and Czymara et al. [42] both analyzed data from YouTube comments on immigration issues made before and after terrorist attacks. However, YouTube is structurally different from Twitter: while debates on Twitter are often highly interactive, users might post only a single comment under a given video on YouTube. This complicates the identification of changes in the content of individual user’s comments on YouTube. Czymara et al. [42] reflected this by observing that “most users who comment before a terror attack do not comment after an attack, which renders a general statement on within-user change complicated” [42 (p. 546)]. We believe that Twitter’s vivid and interactive culture makes it an ideal platform to test the question of whether individual users actually become more hostile on social media due to significant events. Thus, to understand the sources of the rise in ethnoreligious hostility in the aftermath of terrorist attacks, we ask whether individual users became more hostile, and formulated the following hypothesis: 
 
-**Hypothesis 4** Within users’ hostility increases after terror attacks. 
+- **Hypothesis 4:** Within users’ hostility increases after terror attacks.
 
 To put Hypothesis 4 in other words, the Tweets of the same users will be more hostile after attacks than before attacks. 
 
@@ -96,19 +96,21 @@ Generally, Tweets about migrants, refugees, and Muslims increased strongly after
 
 **Figure 1.** Global distribution of Tweets
 
-|**Table 2**Distribution of Tweets<br>||Week Before|Week After|
-|---|---|---|---|
-|by case|BE16|36,515|59,578|
-||DE16|19,799|22,628|
-||ES17|69,233|161,862|
-||FR15_BATA|38,436|127,831|
-||FR15_CH|28,005|202,412|
-||FR16|30,850|69,499|
-||FR18|50,991|49,367|
-||UK17_lon|560,621|650,083|
-||UK17_man|489,011|694,636|
-||UK17_west|619,634|615,309|
-||Total|1,943,095|2,653,205|
+**Table 2.** Distribution of Tweets
+
+|Case|Week Before|Week After|
+|---|---|---|
+|BE16|36,515|59,578|
+|DE16|19,799|22,628|
+|ES17|69,233|161,862|
+|FR15_BATA|38,436|127,831|
+|FR15_CH|28,005|202,412|
+|FR16|30,850|69,499|
+|FR18|50,991|49,367|
+|UK17_lon|560,621|650,083|
+|UK17_man|489,011|694,636|
+|UK17_west|619,634|615,309|
+|Total|1,943,095|2,653,205|
 
 data. This is to be expected though; the English-speaking public is by far the largest one on Twitter. The fewest Tweets came from the German attack, which makes up 0.9% of the overall data. Importantly for this study, all cases follow patterns similar to that in Fig. 1, albeit on different levels overall (see Table 2 or Fig A1 in the supplementary material).
 
@@ -124,13 +126,17 @@ To validate the results obtained through Jigsaw’s API, we drew a random sample
 
 ### Statistical models
 
-We employ Ordinary Least Squares to compare the average value of ethno-religious hostility in the week before and after an attack, as captured by a dummy variable (_attack_). This is a straightforward test of our first hypothesis. However, a simple before/after comparison would not take into account different trends in hostility in the two periods. To test for differences in trends, we add a running variable (_time_ since_attack_) counting the minutes until and after an attack—roughly ranging from − 10,000 min (7 days before) to + 10,000 min (7 days after). We use this variable and interaction term between the _attack_ dummy variable and _time_since_attack_ variable to perform an interrupted time series analysis. This way, we can test the effect directly after attacks for our first hypothesis and the trend afterward for our second hypothesis. In particular, the underlying equation is: 
+We employ Ordinary Least Squares to compare the average value of ethno-religious hostility in the week before and after an attack, as captured by a dummy variable (_attack_). This is a straightforward test of our first hypothesis. However, a simple before/after comparison would not take into account different trends in hostility in the two periods. To test for differences in trends, we add a running variable (_time_since_attack_) counting the minutes until and after an attack—roughly ranging from − 10,000 min (7 days before) to + 10,000 min (7 days after). We use this variable and interaction term between the _attack_ dummy variable and _time_since_attack_ variable to perform an interrupted time series analysis. This way, we can test the effect directly after attacks for our first hypothesis and the trend afterward for our second hypothesis. In particular, the underlying equation is: 
 
-Where _β_ 1 is the immediate attack effect on hostility (i.e., at time point 0), _β_ 2 captures potential time trends in hostility before an attack (i.e., conditional on attack = 0), _β_ 3 models the trend after the attack, and _β_ 4 captures differences across the ten cases. For Hypotheses 3a and 3b, we re-estimate this model for the subset of Tweets that does not mention Muslims or Islam at all. 
+$$\begin{aligned} p(\mathit{hostility}) = {} & \beta_0 + \beta_1\mathit{attack} + \beta_2\mathit{time\_since\_attack} \\ & + \beta_3(\mathit{attack} \times \mathit{time\_since\_attack}) + \beta_4\mathit{case} + \varepsilon \end{aligned}$$
 
-To examine the generalizability of Hypotheses 1 and 2, we employ models that allow both the attack effect and the trends to vary across cases. This implies a threeway interaction model between the attack dummy, the time variable, and the case variable. The equation of this model is the following (note that the required two-way interaction terms are excluded from the equation for simplicity, but included in the estimated models): 
+Where $\beta_1$ is the immediate attack effect on hostility (i.e., at time point 0), $\beta_2$ captures potential time trends in hostility before an attack (i.e., conditional on attack = 0), $\beta_3$ models the trend after the attack, and $\beta_4$ captures differences across the ten cases. For Hypotheses 3a and 3b, we re-estimate this model for the subset of Tweets that does not mention Muslims or Islam at all. 
 
-This model is largely analogous to the one above, with _β_ 4 in this equation modeling how the after trend varies across the ten cases. As the interpretation of the parameters in three-way interactions is quite complex, we plot the results below and summarize the main findings. The full table of results is available in the supplementary material. In all models, we cluster standard errors on the user level to account for autocorrelation using [63]. 
+To examine the generalizability of Hypotheses 1 and 2, we employ models that allow both the attack effect and the trends to vary across cases. This implies a three-way interaction model between the attack dummy, the time variable, and the case variable. The equation of this model is the following (note that the required two-way interaction terms are excluded from the equation for simplicity, but included in the estimated models): 
+
+$$\begin{aligned} p(\mathit{hostility}) = {} & \beta_0 + \beta_1\mathit{attack} + \beta_2\mathit{time\_since\_attack} + \beta_3\mathit{case} \\ & + \cdots [\text{two-way interaction terms}] \cdots \\ & + \beta_4(\mathit{attack} \times \mathit{time\_since\_attack} \times \mathit{case}) \\ & + \beta_5\mathit{case} + \epsilon \end{aligned}$$
+
+This model is largely analogous to the one above, with $\beta_4$ in this equation modeling how the after trend varies across the ten cases. As the interpretation of the parameters in three-way interactions is quite complex, we plot the results below and summarize the main findings. The full table of results is available in the supplementary material. In all models, we cluster standard errors on the user level to account for autocorrelation using [63]. 
 
 Finally, we run user-level fixed effects models (FE) to analyze changes in the Tweeting behavior _within_ users over time, which allows us to test Hypothesis 4 on the mechanisms underlying shifts in hostility levels after attacks. These FE models allow us to inspect whether individual users indeed became more hostile after attacks. FEs offer the strong benefit of automatically controlling for all time constant or slow characteristics on the user level. This does imply, however, analyzing only the subset of 324,519 users who Tweeted both before _and_ after an attack—approximately 27% of the users in our overall data set. 
 
@@ -214,9 +220,7 @@ Jihadist terrorism fuels online hate across cases and countries. We find higher 
 
 ### Limitations
 
-Firstly, it is unclear how well our findings generalize across social media platforms. This is particularly relevant for Twitter, where users are usually younger, wealthier, and better educated than other Internet users and especially more so than nonusers 
-
-[64]. The lack of representativeness of Twitter users complicates inference to other populations. 
+Firstly, it is unclear how well our findings generalize across social media platforms. This is particularly relevant for Twitter, where users are usually younger, wealthier, and better educated than other Internet users and especially more so than nonusers [64]. The lack of representativeness of Twitter users complicates inference to other populations. 
 
 Secondly, the fact that we used the historical version of the Academic Twitter API leads to the issue of deleted data. Twitter’s policy during our period of investigation included the removal of extreme hate speech. The fact that we find weaker effects for more extreme forms of hostility—that is, for Tweets that were 90% hostile vis-à-vis Tweets that were 75% hostile—corroborates this reasoning. As a consequence, the results we present in this study are overly conservative, underestimating the boost in hateful Tweets posted after an attack but then deleted. One might think this concerns earlier attacks more, as more time would have passed in which Tweets could have been deleted. However, the findings also indicate that neither the total level of hostility nor the attack effects are significantly lower for attacks that happened earlier. One explanation for this could be that most extreme hate speech is detected and deleted immediately. In this case, Tweets that have survived for a certain amount of time are likely to remain on the platform. In addition to the deletion of Tweets by Twitter, historic Tweets disappear if they are deleted by the author, or if the author deletes their account. However, it is less likely that this systematically relates to the results presented in this study. 
 
@@ -250,9 +254,9 @@ The rise of ethno-religious hostility is likely to become even stronger followin
 
 3. Waterfield, B. (2015). _Greece’s defence minister threatens to send migrants including jihadists to Western Europe_, [https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html), _A_. 
 
-4. Giani, M., & Merlino, L. P. (2020). Terrorist attacks and minority perceived discrimination. _The British Journal of Sociology_ , 1468–4446. [https://doi.org/10.1111/1468-4446.12799](https://doi.org/10.1111/1468-4446.12799). 
+4. Giani, M., & Merlino, L. P. (2020). Terrorist attacks and minority perceived discrimination. _The British Journal of Sociology_, 1468–4446. [https://doi.org/10.1111/1468-4446.12799](https://doi.org/10.1111/1468-4446.12799). 
 
-5. Frey, A. (2021). Getting under the skin: The impact of Terrorist attacks on native and immigrant sentiment. _Social Forces_ , soab135. [https://doi.org/10.1093/sf/soab135](https://doi.org/10.1093/sf/soab135). 
+5. Frey, A. (2021). Getting under the skin: The impact of Terrorist attacks on native and immigrant sentiment. _Social Forces_, soab135. [https://doi.org/10.1093/sf/soab135](https://doi.org/10.1093/sf/soab135). 
 
 6. Brouard, S., Vasilopoulos, P., & Foucault, M. (2018). How terrorism affects political attitudes: France in the aftermath of the 2015–2016 attacks. _West European Politics_, _41_ (5), 1073–1099. [https://doi.org/10.1080/01402382.2018.1429752](https://doi.org/10.1080/01402382.2018.1429752). 
 
@@ -268,9 +272,9 @@ The rise of ethno-religious hostility is likely to become even stronger followin
 
 12. Nägel, C., & Lutter, M. (2020). The Christmas Market Attack in Berlin and attitudes toward refugees: A natural experiment with data from the European Social Survey. _European Journal for Security Research_, _5_ (2), 199–221. [https://doi.org/10.1007/s41125-020-00066-w](https://doi.org/10.1007/s41125-020-00066-w). 
 
-13. Nussio, E., Bove, V., & Steele, B. (2019). The consequences of terrorism on migration attitudes across Europe. _Political Geography_, _75_ , 1–10. [https://doi.org/10.1016/j.polgeo.2019.102047](https://doi.org/10.1016/j.polgeo.2019.102047). 
+13. Nussio, E., Bove, V., & Steele, B. (2019). The consequences of terrorism on migration attitudes across Europe. _Political Geography_, _75_, 1–10. [https://doi.org/10.1016/j.polgeo.2019.102047](https://doi.org/10.1016/j.polgeo.2019.102047). 
 
-14. Kaakinen, M., Oksanen, A., & Räsänen, P. (2018). Did the risk of exposure to online hate increase after the November 2015 Paris attacks? A group relations approach. _Computers in Human Behavior_, _78_ , 90–97. [https://doi.org/10.1016/j.chb.2017.09.022](https://doi.org/10.1016/j.chb.2017.09.022). 
+14. Kaakinen, M., Oksanen, A., & Räsänen, P. (2018). Did the risk of exposure to online hate increase after the November 2015 Paris attacks? A group relations approach. _Computers in Human Behavior_, _78_, 90–97. [https://doi.org/10.1016/j.chb.2017.09.022](https://doi.org/10.1016/j.chb.2017.09.022). 
 
 15. Piekut, A. (2021). Survey nonresponse in attitudes towards immigration in Europe. _Journal of Ethnic and Migration Studies_, _47_ (5), 27. 
 
@@ -318,13 +322,13 @@ The rise of ethno-religious hostility is likely to become even stronger followin
 
 37. Savelkoul, M., Te Grotenhuis, M., & Scheepers, P. (2022). Has the terrorist attack on Charlie Hebdo fuelled resistance towards Muslim immigrants in Europe? Results from a natural experiment in six European countries. _Acta Sociologica_, _65_ (4), 357–373. [https://doi.org/10.1177/00016993221088447](https://doi.org/10.1177/00016993221088447). 
 
-38. Turkoglu, O., & Chadefaux, T. (2022). The effect of terrorist attacks on attitudes and its duration. _Political Science Research and Methods_ , 1–10. [https://doi.org/10.1017/psrm.2022.2](https://doi.org/10.1017/psrm.2022.2). 
+38. Turkoglu, O., & Chadefaux, T. (2022). The effect of terrorist attacks on attitudes and its duration. _Political Science Research and Methods_, 1–10. [https://doi.org/10.1017/psrm.2022.2](https://doi.org/10.1017/psrm.2022.2). 
 
 39. Oksanen, A., Kaakinen, M., Minkkinen, J., Räsänen, P., Enjolras, B., & Steen-Johnsen, K. (2018). Perceived Societal Fear and Cyberhate after the November 2015 Paris Terrorist attacks. _Terrorism and Political Violence_, _6553_ (November 2015), 1–20. [https://doi.org/10.1080/09546553.2018.1442329](https://doi.org/10.1080/09546553.2018.1442329). 
 
 40. Álvarez-Benjumea, A. (2020). F. Winter (Ed.), The breakdown of antiracist norms: A natural experiment on hate speech after terrorist attacks. _Proceedings of the National Academy of Sciences_ 117 37 22800–22804 [https://doi.org/10.1073/pnas.2007977117](https://doi.org/10.1073/pnas.2007977117). 
 
-41. Fischer-Preßler, D., Schwemmer, C., & Fischbach, K. (2019). Collective sense-making in times of crisis: Connecting terror management theory with Twitter user reactions to the Berlin terrorist attack. _Computers in Human Behavior_, _100_ , 138–151. [https://doi.org/10.1016/j.chb.2019.05.012](https://doi.org/10.1016/j.chb.2019.05.012). 
+41. Fischer-Preßler, D., Schwemmer, C., & Fischbach, K. (2019). Collective sense-making in times of crisis: Connecting terror management theory with Twitter user reactions to the Berlin terrorist attack. _Computers in Human Behavior_, _100_, 138–151. [https://doi.org/10.1016/j.chb.2019.05.012](https://doi.org/10.1016/j.chb.2019.05.012). 
 
 42. Czymara, C. S., Dochow-Sondershaus, S., Drouhot, L. G., Simsek, M., & Spörlein, C. (2023). Catalyst of hate? Ethnic insulting on YouTube in the aftermath of terror attacks in France, Germany and the United Kingdom 2014–2017. _Journal of Ethnic and Migration Studies_, _49_ (2), 535–553. [https://doi.org/10.1080/1369183X.2022.2100552](https://doi.org/10.1080/1369183X.2022.2100552). 
 
@@ -338,11 +342,11 @@ The rise of ethno-religious hostility is likely to become even stronger followin
 
 47. Kušen, E., & Strembeck, M. (2021). Evacuate everyone south of that line analyzing structural communication patterns during natural disasters. _Journal of Computational Social Science_, _4_ (2), 531– 565. [https://doi.org/10.1007/s42001-020-00092-7](https://doi.org/10.1007/s42001-020-00092-7). 
 
-48. Helbling, M., & Meierrieks, D. (2020). Terrorism and Migration: An overview. _British Journal of Political Science_ , 1–20. [https://doi.org/10.1017/S0007123420000587](https://doi.org/10.1017/S0007123420000587). 
+48. Helbling, M., & Meierrieks, D. (2020). Terrorism and Migration: An overview. _British Journal of Political Science_, 1–20. [https://doi.org/10.1017/S0007123420000587](https://doi.org/10.1017/S0007123420000587). 
 
-49. Meuleman, B., Abts, K., Slootmaeckers, K., & Meeusen, C. (2018). Differentiated threat and the Genesis of Prejudice: Group-Specific antecedents of Homonegativity, Islamophobia, Anti-semitism, and anti-immigrant attitudes. _Social Problems_ . [https://doi.org/10.1093/socpro/spy002](https://doi.org/10.1093/socpro/spy002). 
+49. Meuleman, B., Abts, K., Slootmaeckers, K., & Meeusen, C. (2018). Differentiated threat and the Genesis of Prejudice: Group-Specific antecedents of Homonegativity, Islamophobia, Anti-semitism, and anti-immigrant attitudes. _Social Problems_. [https://doi.org/10.1093/socpro/spy002](https://doi.org/10.1093/socpro/spy002). 
 
-50. Gorodzeisky, A., & Semyonov, M. (2019). Unwelcome immigrants: Sources of opposition to different immigrant groups among europeans. _Frontiers in Sociology_, _4_ , 1–10. [https://doi.org/10.3389/fsoc.2019.00024](https://doi.org/10.3389/fsoc.2019.00024). 
+50. Gorodzeisky, A., & Semyonov, M. (2019). Unwelcome immigrants: Sources of opposition to different immigrant groups among europeans. _Frontiers in Sociology_, _4_, 1–10. [https://doi.org/10.3389/fsoc.2019.00024](https://doi.org/10.3389/fsoc.2019.00024). 
 
 51. Meeusen, C., & Jacobs, L. (2017). Television News Content of Minority groups as an Intergroup Context Indicator of differences between target-specific prejudices. _Mass Communication and Society_, _20_ (2), 213–240. [https://doi.org/10.1080/15205436.2016.1233438](https://doi.org/10.1080/15205436.2016.1233438). 
 
@@ -352,21 +356,21 @@ The rise of ethno-religious hostility is likely to become even stronger followin
 
 54. Flores, R. D. (2017). Do anti-immigrant laws shape public sentiment? A study of Arizona’s SB 1070 using Twitter Data. _American Journal of Sociology_, _123_ (2), 333–384. [https://doi.org/10.1086/692983](https://doi.org/10.1086/692983). 
 
-55. Spörlein, C., & Schlueter, E. (2020). Ethnic insults in YouTube comments: Social Contagion and Selection effects during the German Refugee Crisis. _European Sociological Review_ , jcaa053. [https://doi.org/10.1093/esr/jcaa053](https://doi.org/10.1093/esr/jcaa053). 
+55. Spörlein, C., & Schlueter, E. (2020). Ethnic insults in YouTube comments: Social Contagion and Selection effects during the German Refugee Crisis. _European Sociological Review_, jcaa053. [https://doi.org/10.1093/esr/jcaa053](https://doi.org/10.1093/esr/jcaa053). 
 
 56. Barrie, C., & Ho, J. C. (2021). academictwitteR: An R package to access the twitter academic research product track v2 API endpoint. _Journal of Open Source Software_, _6_ (62), 3272. [https://doi.org/10.21105/joss.03272](https://doi.org/10.21105/joss.03272). 
 
 57. Votta, F. (2020). _peRspective: Interface to the ‘Perspective’ API_ (0.1.0) [Computer software]. [https://github.com/favstats/peRspective](https://github.com/favstats/peRspective). 
 
-58. Dixon, L., Li, J., Sorensen, J., Thain, N., & Vasserman, L. (2018). Measuring and mitigating Unintended Bias in text classification. _Proceedings of the 2018 AAAI/ACM Conference on AI Ethics and Society_, _67-73_ , [https://doi.org/10.1145/3278721.3278729](https://doi.org/10.1145/3278721.3278729). 
+58. Dixon, L., Li, J., Sorensen, J., Thain, N., & Vasserman, L. (2018). Measuring and mitigating Unintended Bias in text classification. _Proceedings of the 2018 AAAI/ACM Conference on AI Ethics and Society_, _67-73_, [https://doi.org/10.1145/3278721.3278729](https://doi.org/10.1145/3278721.3278729). 
 
-59. Google (2023). _About the API_ . [https://support.perspectiveapi.com/s/about-the-api?language=en_US](https://support.perspectiveapi.com/s/about-the-api?language=en_US). 
+59. Google (2023). _About the API_. [https://support.perspectiveapi.com/s/about-the-api?language=en_US](https://support.perspectiveapi.com/s/about-the-api?language=en_US). 
 
 60. Gilardi, F., Alizadeh, M., & Kubli, M. (2023). ChatGPT outperforms crowd workers for text-annotation tasks. _Proceedings of the National Academy of Sciences_, _120_ (30), e2305016120. [https://doi.org/10.1073/pnas.2305016120](https://doi.org/10.1073/pnas.2305016120). 
 
 61. Ornstein, J. T., Blasingame, E. N., & Truscott, J. S. (2023). _How to Train Your Stochastic Parrot: Large Language Models for Political Texts_. 
 
-62. Törnberg, P. (2023). ChatGPT-4 outperforms experts and crowd workers in Annotating Political Twitter messages with zero-shot learning. _arXiv_ . arXiv:2304.06588. [http://arxiv.org/abs/2304.06588](http://arxiv.org/abs/2304.06588). 
+62. Törnberg, P. (2023). ChatGPT-4 outperforms experts and crowd workers in Annotating Political Twitter messages with zero-shot learning. _arXiv_. arXiv:2304.06588. [http://arxiv.org/abs/2304.06588](http://arxiv.org/abs/2304.06588). 
 
 63. Blair, G., Cooper, J., Coppock, A., Humphreys, M., & Sonnet, L. (2024). _estimatr: Fast estimators for design-based inference_ [Manual]. [https://CRAN.R-project.org/package=estimatr](https://CRAN.R-project.org/package=estimatr). 
 

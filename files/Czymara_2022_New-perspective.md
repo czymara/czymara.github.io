@@ -13,7 +13,7 @@ Communications 2022; 47(1): 136–162
 
 # Christian S. Czymara* and Marijn van Klingeren **New perspective? Comparing frame occurrence in online and traditional news media reporting on Europe’s “Migration Crisis”** 
 
-**Abstract:** News media have transformed over the last decades, there being increasing numbers of online news suppliers and an increase in online news consumption. We examine how reporting on immigration differs between popular German online and print media over three crucial years of the so-called immigration crisis from 2015 to 2017. This study extends knowledge on the framing of the crisis by examining a period covering the start, peak, and time after the intake of refugees. Moreover, we establish whether online and print reporting differs in terms of both frame occurrence and variability. The period of the crisis provided an ideal test to see whether the focus of media reporting differed between online and print sources. Employing a most-similar- cases design based on (autonomous) online and print versions of three major German news outlets, we extract the dominant frames in almost 18,500 articles using algorithm-based topic modelling. While results indicate that many frames are more visible in either online or print media, these differences often do not follow theoretical expectations. Furthermore, online media are dominated by particular frames and, hence, show less diversity than print media. However, important key events happening during our period of investigation do not affect overall diversity of frames. 
+**Abstract:** News media have transformed over the last decades, there being increasing numbers of online news suppliers and an increase in online news consumption. We examine how reporting on immigration differs between popular German online and print media over three crucial years of the so-called immigration crisis from 2015 to 2017. This study extends knowledge on the framing of the crisis by examining a period covering the start, peak, and time after the intake of refugees. Moreover, we establish whether online and print reporting differs in terms of both frame occurrence and variability. The period of the crisis provided an ideal test to see whether the focus of media reporting differed between online and print sources. Employing a most-similar-cases design based on (autonomous) online and print versions of three major German news outlets, we extract the dominant frames in almost 18,500 articles using algorithm-based topic modelling. While results indicate that many frames are more visible in either online or print media, these differences often do not follow theoretical expectations. Furthermore, online media are dominated by particular frames and, hence, show less diversity than print media. However, important key events happening during our period of investigation do not affect overall diversity of frames. 
 
 **Keywords:** immigration, mass media, online, print, framing, Germany, migrant crisis, refugees 
 
@@ -53,7 +53,7 @@ _RQ2: How do aspects of interactivity, convergence, and immediacy affect frame u
 
 Because news is increasingly tailored to what sells, we argue – given the opportunities to attract new audiences and bring in/out information when it is still ‘fresh’ – that this competition is even fiercer online. The fact that news media are more _interactive_ and rely for their audience on ‘clickbait’ captions and ‘need-to-know’ information, selecting the right terms (or frames) is essential in order to wheel them in. Online news can be made attractive in terms of excitement, by adding sensational elements to a story or headline (i. **!** e., clickbait). While this can also be the case for print media, there is less direct competition and therefore less of a necessity. Sensationalism is often defined as the ability to increase attention or provoke arousing responses (see Grabe, Zhou, and Barnett, 2001), and has been related to feelings of sensation that occur in situations that are deemed dangerous for human survival or reproduction (Davis and McLeod, 2003; Shoemaker, 1996). Given our argument that online news is more sensitive to competition, we hypothesize that: 
 
-_H1a) Online news applies sensationalist frames more often than their print counterparts, H1b) whereas we expect no differences regarding other kinds of frames._ 
+- **H1a:** Online news applies sensationalist frames more often than their print counterparts, **H1b:** whereas we expect no differences regarding other kinds of frames.
 
 ### Diversity of frame-usage
 
@@ -61,15 +61,15 @@ _Convergence_ means that journalists are not confined to words and pictures prin
 
 The fact that online news is more _immediate_ is bound to affect the diversity of its content. Journalists may rely more heavily on known structures and information because there is less time to investigate alternative perspectives. Immediacy can also cause online journalism to rely more heavily on unaltered texts provided by news agencies (Boumans et al., 2018). Overall, diversity in perspectives is pressured under time constraints, and journalists might rely more on the _interactive_ component of the medium, such as comments and user, to add nuance to a story. We hypothesize that: 
 
-_H2: Online news provides a less diverse selection of frames than print news does._ 
+- **H2:** Online news provides a less diverse selection of frames than print news does.
 
 Research on framing during crises has shown a broadening of perspectives around the ‘climax’ of a crisis, followed by a period of ‘frame crystallization’ during which few frames dominate (Schultz et al., 2012; Snow et al., 2007). We argue that the immigration crisis consisted of several important events, or climaxes, that may have triggered a similar response. As these events affect both online and print newsrooms, they have the potential to cause a high level of diversity in both types of news sources, thereby making online and print news outlets more alike in this respect. 
 
 However, given that online news attains higher levels of immediacy, another option is that online news is less flexible. Time-constrains play an even bigger role around key events, when every source wants to be the first to present latest scoop. This could lead to diversity being a time-consuming luxury that only print news can afford (Reich, 2016). Diversity in content and framing may hence diminish in online news during key events (Buhl, Günther, and Quandt, 2016). These opposing perspectives lead to the following two hypotheses: 
 
-_H3a: Key-events_ generally _spark greater diversity in frame usage, and this is similarly true for both online and print media._ 
+- **H3a:** Key-events generally spark greater diversity in frame usage, and this is similarly true for both online and print media.
 
-_H3b: Key-events spark greater diversity in frame usage in print news compared to online news articles, thereby increasing differences between both._ 
+- **H3b:** Key-events spark greater diversity in frame usage in print news compared to online news articles, thereby increasing differences between both.
 
 ## Data and methodology
 
@@ -211,9 +211,7 @@ We investigated the reporting about immigration and refugees in German quality m
 
 While we can offer new and important insights for both communication and social sciences, there are also limitations to our study. The first relates to the selection of what is usually considered quality media. The online outlets we observe reach many millions of visitors per month.[^13] However, this does not necessarily represent the news spectrum at large. Moreover, our most-similar-cases design leads to differences that should be seen as the lower boundaries of potential differences between online and print news. Examining more niche news websites or blogs, which can still have considerable reach, is likely to yield larger differences. In contrast to our design, however, such a comparison of ‘print apples and online oranges’ would make it harder to attribute potential differences merely on the characteristic ‘online’ or ‘print’. 
 
-Furthermore, we do not directly quantify the tone related to the different frames. Some frames are arguably inherently more positive and empathetic, 
-
-while others deal with undeniably negative issues, such as inter-ethnic conflict or terrorism. However, it is by no means certain that such frames are _applied_ primarily positively or negatively. In fact, quality media are often difficult to classify in this respect (Lawlor, 2015). Developing more sophisticated sentiment analysis on these frames could be a promising endeavor for future research. 
+Furthermore, we do not directly quantify the tone related to the different frames. Some frames are arguably inherently more positive and empathetic, while others deal with undeniably negative issues, such as inter-ethnic conflict or terrorism. However, it is by no means certain that such frames are _applied_ primarily positively or negatively. In fact, quality media are often difficult to classify in this respect (Lawlor, 2015). Developing more sophisticated sentiment analysis on these frames could be a promising endeavor for future research. 
 
 Despite our expectation, we did not observe that online articles were systematically shorter due to convergence. Yet, our analysis indicates that online coverage is more focused in terms of frame usage. Future research may further investigate the specific characteristics of online news content and especially the way it is received by its audience. 
 
@@ -245,7 +243,7 @@ Despite our expectation, we did not observe that online articles were systematic
 
 - Czymara, C. S. (2019). Propagated preferences? Political elite discourses and Europeans’ openness toward Muslim immigrants. _International Migration Review_, _54_ (4), 1212–1237. 
 
-- Czymara, C. S. (2020). Attitudes toward refugees in contemporary Europe: A longitudinal perspective on cross-national differences. _Social Forces_ . [https://doi.org/10.1093/sf/soaa055](https://doi.org/10.1093/sf/soaa055) 
+- Czymara, C. S. (2020). Attitudes toward refugees in contemporary Europe: A longitudinal perspective on cross-national differences. _Social Forces_. [https://doi.org/10.1093/sf/soaa055](https://doi.org/10.1093/sf/soaa055) 
 
 - Czymara, C. S., & Dochow, S. (2018). Mass media and concerns about immigration in Germany in the 21<sup>st</sup> century: Individual-level evidence over 15 years. _European Sociological Review_, 34(4), 381–401. 
 
@@ -293,7 +291,7 @@ Despite our expectation, we did not observe that online articles were systematic
 
 - Karlsson, M., & Strömbäck, J. (2010). Freezing the flow of online news: Exploring approaches to the study of the liquidity of online news. _Journalism Studies_, _11_ (1), 2–19. 
 
-- Kluknavská, A., Bernhard, J., & Boomgaarden, H G. (2019). Claiming the crisis: Mediated public debates about the refugee crisis in Austria, the Czech Republic and Slovakia. _Journal of Refugee Studies_ . [https://doi.org/10.1093/jrs/fez022](https://doi.org/10.1093/jrs/fez022) 
+- Kluknavská, A., Bernhard, J., & Boomgaarden, H G. (2019). Claiming the crisis: Mediated public debates about the refugee crisis in Austria, the Czech Republic and Slovakia. _Journal of Refugee Studies_. [https://doi.org/10.1093/jrs/fez022](https://doi.org/10.1093/jrs/fez022) 
 
 - Ková&, J., (2019). A security threat or an economic consequence? An analysis of the news framing of the European Union’s refugee crisis. _International Communication Gazette_, _82_ (6), 564–587. 
 

@@ -49,31 +49,31 @@ Immigrant group size is perhaps the most used indicator in research testing grou
 
 Research on mainstream media in Europe indicates that migrant inflows were addressed in the media during the so-called Migration Crisis (Beckers & Van Aelst, 2019; Gottlob & Boomgaarden, 2020; Greussing & Boomgaarden, 2017), but had limited impact on reporting before 2015 (Jacobs et al., 2018; Lawlor, 2015; Lubbers et al., 1998; Vliegenthart & Boomgaarden, 2007). The influence of immigration numbers on news should be even more pronounced in right-wing alternative media due to their anti-immigration bias (Nygaard, 2019). Hence, I formulate the following hypothesis: 
 
-**H1a:** High immigration numbers are associated with more articles on immigration in right-wing alternative media. (Immigration-SalienceHypothesis) 
+- **H1a:** High immigration numbers are associated with more articles on immigration in right-wing alternative media. (Immigration-Salience-Hypothesis)
 
 Immigration numbers might not only increase the salience of the immigration issue in the news overall but also shape the content within immigration news. Content analyses show that right-wing alternative media tend to report immigration as threatening (Nygaard, 2019; von Nordheim et al., 2019). As this is more plausible during times of high inflow, I test whether actual immigration increases the presence of topics relating to cultural, economic, or security-related threats: 
 
-**H1b:** Rising immigration rates increase threat-related topics within immigration news in right-wing alternative media. (Immigration-TopicsHypothesis) 
+- **H1b:** Rising immigration rates increase threat-related topics within immigration news in right-wing alternative media. (Immigration-Topics-Hypothesis)
 
 #### Crime
 
 Crime is a recurring topic in media reporting on immigration. News about crime often describes ethnic minority perpetrators as more crime-prone and threatening (Harris & Gruenewald, 2019; Jacobs, 2017) and the focus on crime is even stronger for conservative newspapers (Lubbers et al., 1998). Research from the US suggests that racialized reporting on crime is associated with more concerns and a higher perception of Black people as violent (Dixon, 2008). Concerns about crime also correlate with negative views on immigration in Germany (Fitzgerald et al., 2012). Jacobs et al. (2018) report no effect of crime rates on crime reporting in immigration news in mainstream media. However, Jacobs et al. (2018) use total criminal offenses recorded by the police and do not further differentiate between types of perpetrators. While all crime is negative, crime with foreign suspects can most clearly be connected to immigration.[^1] This, in turn, increases its value, particularly for immigration-critical right-wing alternative media. Thus, I expect that:
 
-**H2a:** Rising foreigner crime rates are associated with more articles on immigration in right-wing alternative media. (Crime-Salience-Hypothesis) 
+- **H2a:** Rising foreigner crime rates are associated with more articles on immigration in right-wing alternative media. (Crime-Salience-Hypothesis)
 
-**H2b:** Rising foreigner crime rates increase the crime topic within immigration news in right-wing alternative media. (Crime-Topic-Hypothesis) 
+- **H2b:** Rising foreigner crime rates increase the crime topic within immigration news in right-wing alternative media. (Crime-Topic-Hypothesis)
 
 #### Terrorism
 
 Several terrorist attacks conducted in the name of political Islam have hit Europe, including Germany, in recent years (see Helbling & Meierrieks, 2020). The media sometimes connects these attacks to immigration (Galantino, 2020), with public speakers of the right being particularly likely to connect immigration and terrorism. For example, Hungarian Prime Minister Viktor Orbán stated in 2015 that “all the terrorists are basically migrants” (Kaminski, 2015). Chan et al. (2020) show that news about refugees was more related to fear when connected to terrorism. Jacobs et al. (2018) point to a positive but small effect of terrorism on the salience of terrorism in migration news in mainstream media. One reason for small effects is that undifferentiated measures of terrorism lump together very different attacks. Mixing different attacks is especially problematic when analyzing right-wing media because the effects of right-wing and Islamist terrorism can cancel each other out (cf. Jacobs & van Spanje, 2021). As Islamist attacks can most clearly be connected to immigration, the value of such attacks should be high for right-wing alternative media, as they have an anti-immigration disposition. Therefore, I expect: 
 
-**H3a:** Islamist attacks are associated with more articles on immigration in right-wing alternative media. (Terror-Salience-Hypothesis) 
+- **H3a:** Islamist attacks are associated with more articles on immigration in right-wing alternative media. (Terror-Salience-Hypothesis)
 
-**H3b:** Islamist attacks increase the terrorism topic within immigration news in right-wing alternative media. (Terrorism-Topic-Hypothesis) 
+- **H3b:** Islamist attacks increase the terrorism topic within immigration news in right-wing alternative media. (Terrorism-Topic-Hypothesis)
 
 Another aspect that increases the value of news is the proximity of an event (Altheide, 1976; Vliegenthart & Boomgaarden, 2007). This implies that terrorist attacks that happen in the home country are particularly newsworthy, which is the final hypothesis: 
 
-**H3c:** Domestic attacks have a greater impact than international attacks. (Domestic Attacks-Hypothesis) 
+- **H3c:** Domestic attacks have a greater impact than international attacks. (Domestic Attacks-Hypothesis)
 
 #### Case selection
 
@@ -109,7 +109,7 @@ To measure _Crime_, I draw upon the Police Crime Statistics of Germany provided 
 
 For _Terrorism_, I draw upon data from the Fondation pour l’innovation politique (Fondapol), which collects information on Islamist attacks throughout the world (see Fondapol, 2021: 10f. for their definitions of terrorism and Islamism). To select the most relevant events, I focus on attacks that had at least one casualty and happened in either Western 
 
-**Table 1.** Descriptive statistics ( _n_ = 53,818).
+**Table 1.** Descriptive statistics (_n_ = 53,818).
 
 ||Mean|Std. dev.|Min|Max|
 |---|---|---|---|---|
@@ -147,7 +147,7 @@ The importance of immigration in right-wing media has increased over time, which
 
 #### The relationship between issue salience and real-world indicators
 
-All four predictors are positively associated with the overall issue salience of immigration (_p <_ .01 in all cases). Figure 3 shows the coefficients of the four hierarchical linear probability models (full models shown in Table A1 in the 
+All four predictors are positively associated with the overall issue salience of immigration (_p_ < .01 in all cases). Figure 3 shows the coefficients of the four hierarchical linear probability models (full models shown in Table A1 in the 
 
 ![Figure 3](figures/Czymara_2024_Real-World-Developments-Predict-Immigration-News-in-Right-Wing-Media/figure-3.png)
 

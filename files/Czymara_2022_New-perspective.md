@@ -97,7 +97,7 @@ We collected articles published between 1, January 2015 and December 31, 2017 fr
 
 **4** [https://de.statista.com/statistik/daten/studie/154154/umfrage/anzahl-der-visits-von-nachrichtenportalen/](https://de.statista.com/statistik/daten/studie/154154/umfrage/anzahl-der-visits-von-nachrichtenportalen) 
 
-**5** [All code is available at https://dx.doi.org/10.17605/OSF.IO/ETG5H](https://dx.doi.org/10.17605/OSF.IO/ETG5H) 
+**5** All code is available at [https://dx.doi.org/10.17605/OSF.IO/ETG5H](https://dx.doi.org/10.17605/OSF.IO/ETG5H) 
 
 **6** Search string: ATLEAST2(!flüchtling!) OR ATLEAST2(!asyl!) 
 
@@ -253,7 +253,7 @@ Despite our expectation, we did not observe that online articles were systematic
 
    - PhD thesis, Amsterdam School of Communication Research. 
 
-- BBC. (2016). _Migrant crisis: EU-Turkey deal comes into effect._ Retrieved 12 February 2019 from [https://www.bbc.com/news/world-europe-35854413.](https://www.bbc.com/news/world-europe-35854413) 
+- BBC. (2016). _Migrant crisis: EU-Turkey deal comes into effect._ Retrieved 12 February 2019 from [https://www.bbc.com/news/world-europe-35854413](https://www.bbc.com/news/world-europe-35854413). 
 
 - Bennett, S., Ter Wal, J., Lipiński, A., Fabiszak, M., & Krzy%anowski, M. (2013). The representation of third-country nationals in European news discourse: Journalistic perceptions and practices. _Journalism Practice_, _7_ (3), 248–265. 
 
@@ -271,7 +271,7 @@ Despite our expectation, we did not observe that online articles were systematic
 
 - Czymara, C. S. (2019). Propagated preferences? Political elite discourses and Europeans’ openness toward Muslim immigrants. _International Migration Review_, _54_ (4), 1212–1237. 
 
-- Czymara, C. S. (2020). Attitudes toward refugees in contemporary Europe: A longitudinal perspective on cross-national differences. _Social Forces_ [. https://doi.org/10.1093/sf/ soaa055](https://doi.org/10.1093/sf/soaa055) 
+- Czymara, C. S. (2020). Attitudes toward refugees in contemporary Europe: A longitudinal perspective on cross-national differences. _Social Forces_ . [https://doi.org/10.1093/sf/soaa055](https://doi.org/10.1093/sf/soaa055) 
 
 - Czymara, C. S., & Dochow, S. (2018). Mass media and concerns about immigration in Germany in the 21<sup>st</sup> century: Individual-level evidence over 15 years. _European Sociological Review_, 34(4), 381–401. 
 
@@ -319,7 +319,7 @@ Despite our expectation, we did not observe that online articles were systematic
 
 - Karlsson, M., & Strömbäck, J. (2010). Freezing the flow of online news: Exploring approaches to the study of the liquidity of online news. _Journalism Studies_, _11_ (1), 2–19. 
 
-- Kluknavská, A., Bernhard, J., & Boomgaarden, H G. (2019). Claiming the crisis: Mediated public debates about the refugee crisis in Austria, the Czech Republic and Slovakia. _Journal of Refugee Studies_ [. https://doi.org/10.1093/jrs/fez022](https://doi.org/10.1093/jrs/fez022) 
+- Kluknavská, A., Bernhard, J., & Boomgaarden, H G. (2019). Claiming the crisis: Mediated public debates about the refugee crisis in Austria, the Czech Republic and Slovakia. _Journal of Refugee Studies_ . [https://doi.org/10.1093/jrs/fez022](https://doi.org/10.1093/jrs/fez022) 
 
 - Ková&, J., (2019). A security threat or an economic consequence? An analysis of the news framing of the European Union’s refugee crisis. _International Communication Gazette_, _82_ (6), 564–587. 
 
@@ -333,7 +333,7 @@ Despite our expectation, we did not observe that online articles were systematic
 
 - Lee, A. M., Lewis, S. C., & Powers, M. (2014). Audience clicks and news placement: A study of time-lagged influence in online journalism. _Communication Research_, _41_ (4), 505–530. 
 
-- Lind, F., & Meltzer, C. E. (2020). Now you see me, now you don’t: Applying automated content analysis to track migrant women’s salience in German news. _Feminist Media Studies_. [https://doi.org/10.1080/14680777.2020.1713840.](https://doi.org/10.1080/14680777.2020.1713840) 
+- Lind, F., & Meltzer, C. E. (2020). Now you see me, now you don’t: Applying automated content analysis to track migrant women’s salience in German news. _Feminist Media Studies_. [https://doi.org/10.1080/14680777.2020.1713840](https://doi.org/10.1080/14680777.2020.1713840). 
 
 - Madra, Y. M., & Adaman, F. (2014). Neoliberal reason and its forms: De‐politicisation through economisation. _Antipode_, _46_ (3), 691–716. 
 
@@ -343,7 +343,7 @@ Despite our expectation, we did not observe that online articles were systematic
 
 - Meeusen, C., & Jacobs, L. (2017). Television news content of minority groups as an intergroup context indicator of differences between target-specific prejudices. _Mass Communication and Society, 20_ (2), 213–240. 
 
-- Meltzer, C. E., Eberl, J. M., Theorin, N., Heidenreich, T., Strömbäck, J., Boomgaarden, H. G., & Schemer, C. (2020). Media effects on policy preferences toward free movement: evidence from five EU member states. _Journal of Ethnic and Migration Studies_, 1–19. [https://doi.org/10.1080/1369183X.2020.1778454.](https://doi.org/10.1080/1369183X.2020.1778454) 
+- Meltzer, C. E., Eberl, J. M., Theorin, N., Heidenreich, T., Strömbäck, J., Boomgaarden, H. G., & Schemer, C. (2020). Media effects on policy preferences toward free movement: evidence from five EU member states. _Journal of Ethnic and Migration Studies_, 1–19. [https://doi.org/10.1080/1369183X.2020.1778454](https://doi.org/10.1080/1369183X.2020.1778454). 
 
 - Mitchelstein, E., & Boczkowski, P. J. (2010). Online news consumption research: An assessment of past work and an agenda for the future. _New Media and Society_, _12_ (7), 1085–1102. 
 
@@ -373,7 +373,7 @@ Despite our expectation, we did not observe that online articles were systematic
 
 - Trilling, D., van Klingeren, M., & Tsfati, Y. (2016). Selective exposure, political polarization, and possible mediators: Evidence from the Netherlands. _International Journal of Public Opinion Research_, 29(2), 189–213. 
 
-- van der Meer, T. G. L. A., Verhoeven, P., Beentjes, J. W. J., & Vliegenthart, R. (2016). Disrupting gatekeeping practices: Journalists’ source selection in times of crisis. _Journalism_, _18_ (9), [1107–1124. https://doi.org/10.1177/1464884916648095](https://doi.org/10.1177/1464884916648095) 
+- van der Meer, T. G. L. A., Verhoeven, P., Beentjes, J. W. J., & Vliegenthart, R. (2016). Disrupting gatekeeping practices: Journalists’ source selection in times of crisis. _Journalism_, _18_ (9), 1107–1124. [https://doi.org/10.1177/1464884916648095](https://doi.org/10.1177/1464884916648095) 
 
 - Van Gorp, B. (2005). Where is the frame? Victims and intruders in the Belgian press coverage of the asylum issue. _European Journal of Communication_, _20_ (4), 484–507. 
 
@@ -387,4 +387,4 @@ Despite our expectation, we did not observe that online articles were systematic
 
 - Zuiderveen Borgesius, F. J., Trilling, D., Möller, J., Bodó, B., de Vreese, C. H., & Helberger, N. (2016). Should we worry about filter bubbles? _Internet Policy Review_, _5_ (1). 
 
-**Supplemental Material:** The online version of this article offers supplementary material [(https://doi.org/10.1515/commun-2019-0188).](https://doi.org/10.1515/commun-2019-0188)
+**Supplemental Material:** The online version of this article offers supplementary material ([https://doi.org/10.1515/commun-2019-0188](https://doi.org/10.1515/commun-2019-0188)).

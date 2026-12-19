@@ -306,7 +306,7 @@ No potential conflict of interest was reported by the author(s).
 
 - Kalogeropoulos, Antonis, and David Nicolas Hopmann. 2018. “Interpersonal Discussions and Immigration Attitudes.” Communications 44 (2): 185–203. [doi:10.1515/commun-2018-2007.](https://doi.org/doi:10.1515/commun-2018-2007) 
 
-- Kaminski, Matthew. 2015. ‘All the Terrorists Are Migrants’. Politico.Eu. Retrieved 25 August 2021. [https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/.](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/) 
+- Kaminski, Matthew. 2015. ‘All the Terrorists Are Migrants’. Politico.Eu. Retrieved 25 August 2021. [https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/). 
 
 - Klingemann, Hans-Dieter, Andrea Volkens, Judith Bara, Ian Budge, and Michael D. McDonald. 2006. Mapping Policy Preferences II: Estimates for Parties, Electors and Governments in Central and Eastern Europe, European Union and OECD 1990-2003. New York: Oxford University Press. 
 

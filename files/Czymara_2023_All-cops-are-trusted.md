@@ -288,7 +288,7 @@ Since trust is a valuable thing that can assist the police in their jobs and pro
 
 5. An alternative would be the Corruption Perception Index (CPI), which is used by, for example, Nägel and Vera (2021). However, we explicitly chose the Rule of Law measure because, in contrast to the CPI, it is quite close to the concept of procedural justice, as its four components are directly connected to policing and the justice system. 
 
-6. Code is available [at https://doi.org/10.17605/OSF.IO/BWXEA](https://doi.org/10.17605/OSF.IO/BWXEA) 
+6. Code is available at [https://doi.org/10.17605/OSF.IO/BWXEA](https://doi.org/10.17605/OSF.IO/BWXEA) 
 
 7. Note that estimating the effects of discrimination and minority status in the same model might lead to overcontrol bias. As the correlation between both variables is not very large, results are very similar when we exclude the respective other variable from the model (discrimination interaction = −0.1, p = 0.012; minority interaction = −0.12, p = 0.001). 
 

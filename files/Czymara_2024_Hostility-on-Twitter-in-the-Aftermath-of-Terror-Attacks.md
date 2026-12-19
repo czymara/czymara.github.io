@@ -78,7 +78,7 @@ To put Hypothesis 4 in other words, the Tweets of the same users will be more ho
 
 ### **Selection of cases** 
 
-We draw upon Tweets dealing with immigration and related topics such as refugees, asylum, Muslims, and Islam, posted in the week before and after ten major Islamist terror attacks in Europe.<sup>3</sup> We included all major terrorist attacks that took place in Europe after the establishment of Twitter, defined as attacks that killed at least five and injured more than ten people.<sup>4</sup> For each attack, we removed Tweets posted in the first 30 min after the attack, to ensure that information about the attack was already circulating and to ensure that Tweets analyzed were in reaction to the event in question. Table 1 gives an overview of the attacks that were included in the analysis. All [code is available on the Open Science Framework: https://osf.io/zdt5b.](https://osf.io/zdt5b) 
+We draw upon Tweets dealing with immigration and related topics such as refugees, asylum, Muslims, and Islam, posted in the week before and after ten major Islamist terror attacks in Europe.<sup>3</sup> We included all major terrorist attacks that took place in Europe after the establishment of Twitter, defined as attacks that killed at least five and injured more than ten people.<sup>4</sup> For each attack, we removed Tweets posted in the first 30 min after the attack, to ensure that information about the attack was already circulating and to ensure that Tweets analyzed were in reaction to the event in question. Table 1 gives an overview of the attacks that were included in the analysis. All code is available on the Open Science Framework: [https://osf.io/zdt5b](https://osf.io/zdt5b). 
 
 > 3 The January 2015 Paris attacks spanned more than one day. Because we collected data up until seven days after the end of each attack, this resulted in a somewhat longer period in this particular case. 
 
@@ -103,7 +103,7 @@ All Tweets were collected between December 2022 and January 2023 from the v2 API
 
 Generally, Tweets about migrants, refugees, and Muslims increased strongly after attacks but leveled off over time. Fig 1 displays this trend for the pooled data by showing the number of Tweets per minute before and after an attack. There is a clear spike shortly after the attacks, where the aggregated number rises to over 850 Tweets per minute. This trend then levels off over time. Table 2 shows that the data are skewed toward the three cases from the UK, which make up about 75% of the overall 
 
-> 5 The English terms are: “migration”, “immigration”, “migrant”, “immigrant”, “foreigner”, “migrants”, “immigrants”, “foreigners”, “refugee”, “refugees”, “asylum”, “islam”, “muslim”, “muslims”. All search [strings and settings are accessible at https://osf.io/zdt5b.](https://osf.io/zdt5b) 
+> 5 The English terms are: “migration”, “immigration”, “migrant”, “immigrant”, “foreigner”, “migrants”, “immigrants”, “foreigners”, “refugee”, “refugees”, “asylum”, “islam”, “muslim”, “muslims”. All search strings and settings are accessible at [https://osf.io/zdt5b](https://osf.io/zdt5b). 
 
 ![Figure 1](figures/Czymara_2024_Hostility-on-Twitter-in-the-Aftermath-of-Terror-Attacks/figure-1.png)
 
@@ -243,13 +243,13 @@ In sum, our results show that major Jihadist terrorist attacks boost ethno-relig
 
 The rise of ethno-religious hostility is likely to become even stronger following the takeover of Twitter (now called X) by Elon Musk, who sees himself as a “free speech absolutist” and purchased the platform with the explicit goal of keeping more controversial content. With this new policy in place, online hatred is likely to become even more widespread — or, at least, will remain more visible. This will likely make the platform (even) more toxic after terrorist attacks. Unfortunately, the abolition of the free academic API by Elon Musk will be a great barrier to future research using Twitter or X data. 
 
-**Supplementary Information** [The online version contains supplementary material available at https://doi. org/10.1007/s42001-024-00272-9.](https://doi.org/10.1007/s42001-024-00272-9) 
+**Supplementary Information** The online version contains supplementary material available at [https://doi.org/10.1007/s42001-024-00272-9](https://doi.org/10.1007/s42001-024-00272-9). 
 
 **Acknowledgements** An earlier version of the paper was presented at the fourth Conference of the German Academy of Sociology. We thank all discussants as well as the anonymous reviewers for their very helpful comments and feedback. 
 
 **Funding** Christian S. Czymara is supported by the Israel Academy of Sciences and Humanities & Council for Higher Education Excellence Fellowship Program for International Postdoctoral Researchers. Open access funding provided by Tel Aviv University. 
 
-**Data availability** Supplemental materials and code to reproduce the analysis are available on the Open [Science Framework at https://osf.io/zdt5b. The data generated during the study are not publicly available](https://osf.io/zdt5b) owing to privacy issues and Twitter’s terms of service. However, corresponding Tweet identifiers are available from the corresponding author upon request. 
+**Data availability** Supplemental materials and code to reproduce the analysis are available on the Open Science Framework at [https://osf.io/zdt5b](https://osf.io/zdt5b). The data generated during the study are not publicly available owing to privacy issues and Twitter’s terms of service. However, corresponding Tweet identifiers are available from the corresponding author upon request. 
 
 ### **Declarations** 
 
@@ -257,67 +257,67 @@ The rise of ethno-religious hostility is likely to become even stronger followin
 
 ## **References** 
 
-1. Jacobs, L., & van Spanje, J. (2021). Not all terror is alike: How right-Wing Extremist and Islamist Terror threat affect Anti-immigration Party support. _International Journal of Public Opinion Research_, [edaa037. https://doi.org/10.1093/ijpor/edaa037.](https://doi.org/10.1093/ijpor/edaa037) 
+1. Jacobs, L., & van Spanje, J. (2021). Not all terror is alike: How right-Wing Extremist and Islamist Terror threat affect Anti-immigration Party support. _International Journal of Public Opinion Research_, edaa037. [https://doi.org/10.1093/ijpor/edaa037](https://doi.org/10.1093/ijpor/edaa037). 
 
-2. Kaminski, M. (2015). _All the terrorists are migrants_. _Politico Eu_. [https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/.](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/) 
+2. Kaminski, M. (2015). _All the terrorists are migrants_. _Politico Eu_. [https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/). 
 
-3. Waterfield, B. (2015). _Greece’s defence minister threatens to send migrants including jihadists to Western Europe_, [https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html,](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html) _A_. 
+3. Waterfield, B. (2015). _Greece’s defence minister threatens to send migrants including jihadists to Western Europe_, [https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html), _A_. 
 
-4. Giani, M., & Merlino, L. P. (2020). Terrorist attacks and minority perceived discrimination. _The British Journal of Sociology_ [, 1468–4446. https://doi.org/10.1111/1468-4446.12799.](https://doi.org/10.1111/1468-4446.12799) 
+4. Giani, M., & Merlino, L. P. (2020). Terrorist attacks and minority perceived discrimination. _The British Journal of Sociology_ , 1468–4446. [https://doi.org/10.1111/1468-4446.12799](https://doi.org/10.1111/1468-4446.12799). 
 
-5. Frey, A. (2021). Getting under the skin: The impact of Terrorist attacks on native and immigrant sentiment. _Social Forces_ [, soab135. https://doi.org/10.1093/sf/soab135.](https://doi.org/10.1093/sf/soab135) 
+5. Frey, A. (2021). Getting under the skin: The impact of Terrorist attacks on native and immigrant sentiment. _Social Forces_ , soab135. [https://doi.org/10.1093/sf/soab135](https://doi.org/10.1093/sf/soab135). 
 
-6. Brouard, S., Vasilopoulos, P., & Foucault, M. (2018). How terrorism affects political attitudes: France in the aftermath of the 2015–2016 attacks. _West European Politics_, _41_ [(5), 1073–1099. https://doi.org/ 10.1080/01402382.2018.1429752.](https://doi.org/10.1080/01402382.2018.1429752) 
+6. Brouard, S., Vasilopoulos, P., & Foucault, M. (2018). How terrorism affects political attitudes: France in the aftermath of the 2015–2016 attacks. _West European Politics_, _41_ (5), 1073–1099. [https://doi.org/10.1080/01402382.2018.1429752](https://doi.org/10.1080/01402382.2018.1429752). 
 
-7. Castanho Silva, B. (2018). The (non)impact of the 2015 Paris Terrorist attacks on political attitudes. _Personality and Social Psychology Bulletin_, _44_ [(6), 838–850. https://doi.org/10.1177/0146167217752118.](https://doi.org/10.1177/0146167217752118) 
+7. Castanho Silva, B. (2018). The (non)impact of the 2015 Paris Terrorist attacks on political attitudes. _Personality and Social Psychology Bulletin_, _44_ (6), 838–850. [https://doi.org/10.1177/0146167217752118](https://doi.org/10.1177/0146167217752118). 
 
-8. Böhmelt, T., Bove, V., & Nussio, E. (2020). Can Terrorism abroad Influence Migration attitudes at Home? _American Journal of Political Science_, _64_ [(3), 437–451. https://doi.org/10.1111/ajps.12494.](https://doi.org/10.1111/ajps.12494) 
+8. Böhmelt, T., Bove, V., & Nussio, E. (2020). Can Terrorism abroad Influence Migration attitudes at Home? _American Journal of Political Science_, _64_ (3), 437–451. [https://doi.org/10.1111/ajps.12494](https://doi.org/10.1111/ajps.12494). 
 
-9. Finseraas, H., Jakobsson, N., & Kotsadam, A. (2011). Did the murder of Theo Van Gogh Change europeans’. _Immigration Policy Preferences? Kyklos_, _64_ (3), 396–409. [https://doi.org/10.1111/j.1467-6435.2011.00512.x.](https://doi.org/10.1111/j.1467-6435.2011.00512.x) 
+9. Finseraas, H., Jakobsson, N., & Kotsadam, A. (2011). Did the murder of Theo Van Gogh Change europeans’. _Immigration Policy Preferences? Kyklos_, _64_ (3), 396–409. [https://doi.org/10.1111/j.1467-6435.2011.00512.x](https://doi.org/10.1111/j.1467-6435.2011.00512.x). 
 
 10. Hopkins, D. J. (2010). Politicized places: Explaining where and when immigrants provoke local opposition. _American Political Science Review_, _104_ (1), 40–60. 
 
-11. Legewie, J. (2013). Terrorist events and attitudes toward immigrants: A natural experiment. _American Journal of Sociology_, _118_ [(5), 1199–1245. https://doi.org/10.1086/669605.](https://doi.org/10.1086/669605) 
+11. Legewie, J. (2013). Terrorist events and attitudes toward immigrants: A natural experiment. _American Journal of Sociology_, _118_ (5), 1199–1245. [https://doi.org/10.1086/669605](https://doi.org/10.1086/669605). 
 
-12. Nägel, C., & Lutter, M. (2020). The Christmas Market Attack in Berlin and attitudes toward refugees: A natural experiment with data from the European Social Survey. _European Journal for Security Research_, _5_ [(2), 199–221. https://doi.org/10.1007/s41125-020-00066-w.](https://doi.org/10.1007/s41125-020-00066-w) 
+12. Nägel, C., & Lutter, M. (2020). The Christmas Market Attack in Berlin and attitudes toward refugees: A natural experiment with data from the European Social Survey. _European Journal for Security Research_, _5_ (2), 199–221. [https://doi.org/10.1007/s41125-020-00066-w](https://doi.org/10.1007/s41125-020-00066-w). 
 
-13. Nussio, E., Bove, V., & Steele, B. (2019). The consequences of terrorism on migration attitudes across Europe. _Political Geography_, _75_ [, 1–10. https://doi.org/10.1016/j.polgeo.2019.102047.](https://doi.org/10.1016/j.polgeo.2019.102047) 
+13. Nussio, E., Bove, V., & Steele, B. (2019). The consequences of terrorism on migration attitudes across Europe. _Political Geography_, _75_ , 1–10. [https://doi.org/10.1016/j.polgeo.2019.102047](https://doi.org/10.1016/j.polgeo.2019.102047). 
 
-14. Kaakinen, M., Oksanen, A., & Räsänen, P. (2018). Did the risk of exposure to online hate increase after the November 2015 Paris attacks? A group relations approach. _Computers in Human Behavior_, _78_ [, 90–97. https://doi.org/10.1016/j.chb.2017.09.022.](https://doi.org/10.1016/j.chb.2017.09.022) 
+14. Kaakinen, M., Oksanen, A., & Räsänen, P. (2018). Did the risk of exposure to online hate increase after the November 2015 Paris attacks? A group relations approach. _Computers in Human Behavior_, _78_ , 90–97. [https://doi.org/10.1016/j.chb.2017.09.022](https://doi.org/10.1016/j.chb.2017.09.022). 
 
 15. Piekut, A. (2021). Survey nonresponse in attitudes towards immigration in Europe. _Journal of Ethnic and Migration Studies_, _47_ (5), 27. 
 
-16. Tibi, B. (2010). Ethnicity of fear? Islamic Migration and the ethnicization of Islam in Europe. _Studies in Ethnicity and Nationalism_, _10_ [(1), 126–157. https://doi.org/10.1111/j.1754-9469.2010.01038.x.](https://doi.org/10.1111/j.1754-9469.2010.01038.x) 
+16. Tibi, B. (2010). Ethnicity of fear? Islamic Migration and the ethnicization of Islam in Europe. _Studies in Ethnicity and Nationalism_, _10_ (1), 126–157. [https://doi.org/10.1111/j.1754-9469.2010.01038.x](https://doi.org/10.1111/j.1754-9469.2010.01038.x). 
 
 17. Kiley, K., & Vaisey, S. (2020). Measuring Stability and Change in Personal Culture using Panel Data. _American Sociological Review_, _85_ (3), 477–506. 
 
-18. Lersch, P. M. (2023). Change in Personal Culture over the Life Course. _American Sociological Review_, _88_ [(2), 220–251. https://doi.org/10.1177/00031224231156456.](https://doi.org/10.1177/00031224231156456) 
+18. Lersch, P. M. (2023). Change in Personal Culture over the Life Course. _American Sociological Review_, _88_ (2), 220–251. [https://doi.org/10.1177/00031224231156456](https://doi.org/10.1177/00031224231156456). 
 
-19. Kustov, A., Laaker, D., & Reller, C. (2021). The Stability of Immigration attitudes: Evidence and implications. _The Journal of Politics_, _83_ [(4), 1478–1494. https://doi.org/10.1086/715061.](https://doi.org/10.1086/715061) 
+19. Kustov, A., Laaker, D., & Reller, C. (2021). The Stability of Immigration attitudes: Evidence and implications. _The Journal of Politics_, _83_ (4), 1478–1494. [https://doi.org/10.1086/715061](https://doi.org/10.1086/715061). 
 
-20. Eger, M. A., Mitchell, J., & Hjerm, M. (2022). When I was growing up: The lasting impact of immigrant Presence on native-born American attitudes towards immigrants and immigration. _European Sociological Review_, _38_ [(2), 169–188. https://doi.org/10.1093/esr/jcab038.](https://doi.org/10.1093/esr/jcab038) 
+20. Eger, M. A., Mitchell, J., & Hjerm, M. (2022). When I was growing up: The lasting impact of immigrant Presence on native-born American attitudes towards immigrants and immigration. _European Sociological Review_, _38_ (2), 169–188. [https://doi.org/10.1093/esr/jcab038](https://doi.org/10.1093/esr/jcab038). 
 
 21. Gorodzeisky, A., & Semyonov, M. (2018). Competitive threat and temporal change in anti-immigrant sentiment: Insights from a hierarchical age-period-cohort model. _Social Science Research_, _73_, 31–44. 
 
-22. Pfeffer, J., Matter, D., Jaidka, K., Varol, O., Mashhadi, A., Lasser, J., Assenmacher, D., Wu, S., Yang, D., Brantner, C., Romero, D. M., Otterbacher, J., Schwemmer, C., Joseph, K., Garcia, D., & Morstatter, F. (2023). _Just Another Day on Twitter: A Complete 24 Hours of Twitter Data_ (arXiv:2301.11429). [arXiv. http://arxiv.org/abs/2301.11429.](http://arxiv.org/abs/2301.11429) 
+22. Pfeffer, J., Matter, D., Jaidka, K., Varol, O., Mashhadi, A., Lasser, J., Assenmacher, D., Wu, S., Yang, D., Brantner, C., Romero, D. M., Otterbacher, J., Schwemmer, C., Joseph, K., Garcia, D., & Morstatter, F. (2023). _Just Another Day on Twitter: A Complete 24 Hours of Twitter Data_ (arXiv:2301.11429). arXiv. [http://arxiv.org/abs/2301.11429](http://arxiv.org/abs/2301.11429). 
 
 23. Nunziato, D. C. (2018). The marketplace of ideas online. _Notre Dame L Rev_, _94_, 1519. 
 
-24. Menshikova, A., & van Tubergen, F. (2022). What drives anti-immigrant sentiments online? A Novel Approach using Twitter. _European Sociological Review_, _38_ [(5), 694–706. https://doi.org/10.1093/esr/ jcac006.](https://doi.org/10.1093/esr/jcac006) 
+24. Menshikova, A., & van Tubergen, F. (2022). What drives anti-immigrant sentiments online? A Novel Approach using Twitter. _European Sociological Review_, _38_ (5), 694–706. [https://doi.org/10.1093/esr/jcac006](https://doi.org/10.1093/esr/jcac006). 
 
-25. Czymara, C. S., & Dochow, S. (2018). Mass Media and concerns about Immigration in Germany in the 21st Century: Individual-level evidence over 15 years. _European Sociological Review_, _34_ (4), [381–401. https://doi.org/10.1093/esr/jcy019.](https://doi.org/10.1093/esr/jcy019) 
+25. Czymara, C. S., & Dochow, S. (2018). Mass Media and concerns about Immigration in Germany in the 21st Century: Individual-level evidence over 15 years. _European Sociological Review_, _34_ (4), 381–401. [https://doi.org/10.1093/esr/jcy019](https://doi.org/10.1093/esr/jcy019). 
 
-26. Meltzer, C. E., Eberl, J. M., Theorin, N., Heidenreich, T., Strömbäck, J., Boomgaarden, H. G., & Schemer, C. (2020). Media effects on policy preferences toward free movement: Evidence from five EU member states. _Journal of Ethnic and Migration Studies_, _0_ [(0), 1–19. https://doi.org/10.1080/136 9183X.2020.1778454.](https://doi.org/10.1080/1369183X.2020.1778454) 
+26. Meltzer, C. E., Eberl, J. M., Theorin, N., Heidenreich, T., Strömbäck, J., Boomgaarden, H. G., & Schemer, C. (2020). Media effects on policy preferences toward free movement: Evidence from five EU member states. _Journal of Ethnic and Migration Studies_, _0_ (0), 1–19. [https://doi.org/10.1080/1369183X.2020.1778454](https://doi.org/10.1080/1369183X.2020.1778454). 
 
-27. Schlueter, E., & Davidov, E. (2013). Contextual sources of perceived group threat: Negative immigration-related news reports, immigrant group size and their interaction, Spain 1996–2007. _European Sociological Review_, _29_ [(2), 179–191. https://doi.org/10.1093/esr/jcr054.](https://doi.org/10.1093/esr/jcr054) 
+27. Schlueter, E., & Davidov, E. (2013). Contextual sources of perceived group threat: Negative immigration-related news reports, immigrant group size and their interaction, Spain 1996–2007. _European Sociological Review_, _29_ (2), 179–191. [https://doi.org/10.1093/esr/jcr054](https://doi.org/10.1093/esr/jcr054). 
 
-28. Valenzuela, S., Puente, S., & Flores, P. M. (2017). Comparing Disaster News on Twitter and Television: An Intermedia Agenda setting perspective. _Journal of Broadcasting & Electronic Media_, _61_ (4), [615–637. https://doi.org/10.1080/08838151.2017.1344673.](https://doi.org/10.1080/08838151.2017.1344673) 
+28. Valenzuela, S., Puente, S., & Flores, P. M. (2017). Comparing Disaster News on Twitter and Television: An Intermedia Agenda setting perspective. _Journal of Broadcasting & Electronic Media_, _61_ (4), 615–637. [https://doi.org/10.1080/08838151.2017.1344673](https://doi.org/10.1080/08838151.2017.1344673). 
 
-29. Su, Y., & Borah, P. (2019). Who is the agenda setter? Examining the intermedia agenda-setting effect between Twitter and newspapers. _Journal of Information Technology & Politics_, _16_ (3), 236–249. [https://doi.org/10.1080/19331681.2019.1641451.](https://doi.org/10.1080/19331681.2019.1641451) 
+29. Su, Y., & Borah, P. (2019). Who is the agenda setter? Examining the intermedia agenda-setting effect between Twitter and newspapers. _Journal of Information Technology & Politics_, _16_ (3), 236–249. [https://doi.org/10.1080/19331681.2019.1641451](https://doi.org/10.1080/19331681.2019.1641451). 
 
-30. Giavazzi, F., Iglhaut, F., Lemoli, G., & Rubera, G. (2023). Terrorist Attacks, Cultural Incidents, and the Vote for Radical Parties: Analyzing Text from Twitter. _American Journal of Political Science_, [ajps.12764. https://doi.org/10.1111/ajps.12764.](https://doi.org/10.1111/ajps.12764) 
+30. Giavazzi, F., Iglhaut, F., Lemoli, G., & Rubera, G. (2023). Terrorist Attacks, Cultural Incidents, and the Vote for Radical Parties: Analyzing Text from Twitter. _American Journal of Political Science_, ajps.12764. [https://doi.org/10.1111/ajps.12764](https://doi.org/10.1111/ajps.12764). 
 
-31. Müller, K., & Schwarz, C. (2021). Fanning the flames of hate: Social Media and hate crime. _Journal of the European Economic Association_, _19_ [(4), 2131–2167. https://doi.org/10.1093/jeea/jvaa045.](https://doi.org/10.1093/jeea/jvaa045) 
+31. Müller, K., & Schwarz, C. (2021). Fanning the flames of hate: Social Media and hate crime. _Journal of the European Economic Association_, _19_ (4), 2131–2167. [https://doi.org/10.1093/jeea/jvaa045](https://doi.org/10.1093/jeea/jvaa045). 
 
 32. Quillian, L. (1995). Prejudice as a response to Perceived Group threat: Population Composition and anti-immigrant and racial prejudice in Europe. _American Sociological Review_, _60_ (4), 586. 
 
@@ -325,66 +325,66 @@ The rise of ethno-religious hostility is likely to become even stronger followin
 
 34. Blumer, H. (1958). Race prejudice as a sense of group position. _The Pacific Sociological Review_, _1_ (1), 3–7. 
 
-35. Czymara, C. S., & Schmidt-Catran, A. W. (2017). Refugees Unwelcome? Changes in the Public Acceptance of Immigrants and refugees in Germany in the course of Europe’s ‘Immigration Crisis’. _European Sociological Review_, _33_ [(6), 735–751. https://doi.org/10.1093/esr/jcx071.](https://doi.org/10.1093/esr/jcx071) 
+35. Czymara, C. S., & Schmidt-Catran, A. W. (2017). Refugees Unwelcome? Changes in the Public Acceptance of Immigrants and refugees in Germany in the course of Europe’s ‘Immigration Crisis’. _European Sociological Review_, _33_ (6), 735–751. [https://doi.org/10.1093/esr/jcx071](https://doi.org/10.1093/esr/jcx071). 
 
-36. Jungkunz, S., Helbling, M., & Schwemmer, C. (2019). Xenophobia before and after the Paris 2015 attacks: Evidence from a natural experiment. _Ethnicities_, _19_ (2), 271–291. [https://doi.org/10.1177/1468796818757264.](https://doi.org/10.1177/1468796818757264) 
+36. Jungkunz, S., Helbling, M., & Schwemmer, C. (2019). Xenophobia before and after the Paris 2015 attacks: Evidence from a natural experiment. _Ethnicities_, _19_ (2), 271–291. [https://doi.org/10.1177/1468796818757264](https://doi.org/10.1177/1468796818757264). 
 
-37. Savelkoul, M., Te Grotenhuis, M., & Scheepers, P. (2022). Has the terrorist attack on Charlie Hebdo fuelled resistance towards Muslim immigrants in Europe? Results from a natural experiment in six European countries. _Acta Sociologica_, _65_ [(4), 357–373. https://doi.org/10.1177/00016993221088447.](https://doi.org/10.1177/00016993221088447) 
+37. Savelkoul, M., Te Grotenhuis, M., & Scheepers, P. (2022). Has the terrorist attack on Charlie Hebdo fuelled resistance towards Muslim immigrants in Europe? Results from a natural experiment in six European countries. _Acta Sociologica_, _65_ (4), 357–373. [https://doi.org/10.1177/00016993221088447](https://doi.org/10.1177/00016993221088447). 
 
-38. Turkoglu, O., & Chadefaux, T. (2022). The effect of terrorist attacks on attitudes and its duration. _Political Science Research and Methods_ [, 1–10. https://doi.org/10.1017/psrm.2022.2.](https://doi.org/10.1017/psrm.2022.2) 
+38. Turkoglu, O., & Chadefaux, T. (2022). The effect of terrorist attacks on attitudes and its duration. _Political Science Research and Methods_ , 1–10. [https://doi.org/10.1017/psrm.2022.2](https://doi.org/10.1017/psrm.2022.2). 
 
-39. Oksanen, A., Kaakinen, M., Minkkinen, J., Räsänen, P., Enjolras, B., & Steen-Johnsen, K. (2018). Perceived Societal Fear and Cyberhate after the November 2015 Paris Terrorist attacks. _Terrorism and Political Violence_, _6553_ [(November 2015), 1–20. https://doi.org/10.1080/09546553.2018.14423 29.](https://doi.org/10.1080/09546553.2018.1442329) 
+39. Oksanen, A., Kaakinen, M., Minkkinen, J., Räsänen, P., Enjolras, B., & Steen-Johnsen, K. (2018). Perceived Societal Fear and Cyberhate after the November 2015 Paris Terrorist attacks. _Terrorism and Political Violence_, _6553_ (November 2015), 1–20. [https://doi.org/10.1080/09546553.2018.1442329](https://doi.org/10.1080/09546553.2018.1442329). 
 
-40. Álvarez-Benjumea, A. (2020). F. Winter (Ed.), The breakdown of antiracist norms: A natural experiment on hate speech after terrorist attacks. _Proceedings of the National Academy of Sciences_ 117 37 [22800–22804 https://doi.org/10.1073/pnas.2007977117.](https://doi.org/10.1073/pnas.2007977117) 
+40. Álvarez-Benjumea, A. (2020). F. Winter (Ed.), The breakdown of antiracist norms: A natural experiment on hate speech after terrorist attacks. _Proceedings of the National Academy of Sciences_ 117 37 22800–22804 [https://doi.org/10.1073/pnas.2007977117](https://doi.org/10.1073/pnas.2007977117). 
 
-41. Fischer-Preßler, D., Schwemmer, C., & Fischbach, K. (2019). Collective sense-making in times of crisis: Connecting terror management theory with Twitter user reactions to the Berlin terrorist attack. _Computers in Human Behavior_, _100_ [, 138–151. https://doi.org/10.1016/j.chb.2019.05.012.](https://doi.org/10.1016/j.chb.2019.05.012) 
+41. Fischer-Preßler, D., Schwemmer, C., & Fischbach, K. (2019). Collective sense-making in times of crisis: Connecting terror management theory with Twitter user reactions to the Berlin terrorist attack. _Computers in Human Behavior_, _100_ , 138–151. [https://doi.org/10.1016/j.chb.2019.05.012](https://doi.org/10.1016/j.chb.2019.05.012). 
 
-42. Czymara, C. S., Dochow-Sondershaus, S., Drouhot, L. G., Simsek, M., & Spörlein, C. (2023). Catalyst of hate? Ethnic insulting on YouTube in the aftermath of terror attacks in France, Germany and the United Kingdom 2014–2017. _Journal of Ethnic and Migration Studies_, _49_ [(2), 535–553. https://doi.org/10.1080/1369183X.2022.2100552.](https://doi.org/10.1080/1369183X.2022.2100552) 
+42. Czymara, C. S., Dochow-Sondershaus, S., Drouhot, L. G., Simsek, M., & Spörlein, C. (2023). Catalyst of hate? Ethnic insulting on YouTube in the aftermath of terror attacks in France, Germany and the United Kingdom 2014–2017. _Journal of Ethnic and Migration Studies_, _49_ (2), 535–553. [https://doi.org/10.1080/1369183X.2022.2100552](https://doi.org/10.1080/1369183X.2022.2100552). 
 
-43. Jović, M., Šubelj, L., Golob, T., Makarovič, M., Yasseri, T., Krstićev, D. B., Škrbić, S., & Levnajić, Z. (2023). Terrorist attacks sharpen the binary perception of us vs. _Them Scientific Reports_, _13_ (1), [12451. https://doi.org/10.1038/s41598-023-39035-3.](https://doi.org/10.1038/s41598-023-39035-3) 
+43. Jović, M., Šubelj, L., Golob, T., Makarovič, M., Yasseri, T., Krstićev, D. B., Škrbić, S., & Levnajić, Z. (2023). Terrorist attacks sharpen the binary perception of us vs. _Them Scientific Reports_, _13_ (1), 12451. [https://doi.org/10.1038/s41598-023-39035-3](https://doi.org/10.1038/s41598-023-39035-3). 
 
 44. Pennebaker, J. W. (1993). Social mechanisms of constraint. _Handbook of mental control_ (pp. 200– 219). Prentice-Hall Inc. 
 
-45. Flores, P. M., & Hilbert, M. (2023). Temporal communication dynamics in the aftermath of largescale upheavals: Do digital footprints reveal a stage model? _Journal of Computational Social Science_, _6_ [(2), 973–999. https://doi.org/10.1007/s42001-023-00218-7.](https://doi.org/10.1007/s42001-023-00218-7) 
+45. Flores, P. M., & Hilbert, M. (2023). Temporal communication dynamics in the aftermath of largescale upheavals: Do digital footprints reveal a stage model? _Journal of Computational Social Science_, _6_ (2), 973–999. [https://doi.org/10.1007/s42001-023-00218-7](https://doi.org/10.1007/s42001-023-00218-7). 
 
-46. Garcia, D., & Rimé, B. (n.d.). Collective emotions and Social Resilience in the Digital traces after a Terrorist Attack. _Psychological Science_, _30_ [(4), 617–628. https://doi.org/10.1177/0956797619831964.](https://doi.org/10.1177/0956797619831964) 
+46. Garcia, D., & Rimé, B. (n.d.). Collective emotions and Social Resilience in the Digital traces after a Terrorist Attack. _Psychological Science_, _30_ (4), 617–628. [https://doi.org/10.1177/0956797619831964](https://doi.org/10.1177/0956797619831964). 
 
-47. Kušen, E., & Strembeck, M. (2021). Evacuate everyone south of that line analyzing structural communication patterns during natural disasters. _Journal of Computational Social Science_, _4_ (2), 531– [565. https://doi.org/10.1007/s42001-020-00092-7.](https://doi.org/10.1007/s42001-020-00092-7) 
+47. Kušen, E., & Strembeck, M. (2021). Evacuate everyone south of that line analyzing structural communication patterns during natural disasters. _Journal of Computational Social Science_, _4_ (2), 531– 565. [https://doi.org/10.1007/s42001-020-00092-7](https://doi.org/10.1007/s42001-020-00092-7). 
 
-48. Helbling, M., & Meierrieks, D. (2020). Terrorism and Migration: An overview. _British Journal of Political Science_ [, 1–20. https://doi.org/10.1017/S0007123420000587.](https://doi.org/10.1017/S0007123420000587) 
+48. Helbling, M., & Meierrieks, D. (2020). Terrorism and Migration: An overview. _British Journal of Political Science_ , 1–20. [https://doi.org/10.1017/S0007123420000587](https://doi.org/10.1017/S0007123420000587). 
 
-49. Meuleman, B., Abts, K., Slootmaeckers, K., & Meeusen, C. (2018). Differentiated threat and the Genesis of Prejudice: Group-Specific antecedents of Homonegativity, Islamophobia, Anti-semitism, and anti-immigrant attitudes. _Social Problems_ [. https://doi.org/10.1093/socpro/spy002.](https://doi.org/10.1093/socpro/spy002) 
+49. Meuleman, B., Abts, K., Slootmaeckers, K., & Meeusen, C. (2018). Differentiated threat and the Genesis of Prejudice: Group-Specific antecedents of Homonegativity, Islamophobia, Anti-semitism, and anti-immigrant attitudes. _Social Problems_ . [https://doi.org/10.1093/socpro/spy002](https://doi.org/10.1093/socpro/spy002). 
 
-50. Gorodzeisky, A., & Semyonov, M. (2019). Unwelcome immigrants: Sources of opposition to different immigrant groups among europeans. _Frontiers in Sociology_, _4_ [, 1–10. https://doi.org/10.3389/ fsoc.2019.00024.](https://doi.org/10.3389/fsoc.2019.00024) 
+50. Gorodzeisky, A., & Semyonov, M. (2019). Unwelcome immigrants: Sources of opposition to different immigrant groups among europeans. _Frontiers in Sociology_, _4_ , 1–10. [https://doi.org/10.3389/fsoc.2019.00024](https://doi.org/10.3389/fsoc.2019.00024). 
 
-51. Meeusen, C., & Jacobs, L. (2017). Television News Content of Minority groups as an Intergroup Context Indicator of differences between target-specific prejudices. _Mass Communication and Society_, _20_ [(2), 213–240. https://doi.org/10.1080/15205436.2016.1233438.](https://doi.org/10.1080/15205436.2016.1233438) 
+51. Meeusen, C., & Jacobs, L. (2017). Television News Content of Minority groups as an Intergroup Context Indicator of differences between target-specific prejudices. _Mass Communication and Society_, _20_ (2), 213–240. [https://doi.org/10.1080/15205436.2016.1233438](https://doi.org/10.1080/15205436.2016.1233438). 
 
-52. Godefroidt, A. (2023). How Terrorism does (and does not) affect citizens’ political attitudes: A Metaanalysis. _American Journal of Political Science_, _67_ [(1), 22–38. https://doi.org/10.1111/ajps.12692.](https://doi.org/10.1111/ajps.12692) 
+52. Godefroidt, A. (2023). How Terrorism does (and does not) affect citizens’ political attitudes: A Metaanalysis. _American Journal of Political Science_, _67_ (1), 22–38. [https://doi.org/10.1111/ajps.12692](https://doi.org/10.1111/ajps.12692). 
 
-53. Bove, V., & Böhmelt, T. (2016). Does Immigration induce Terrorism? _The Journal of Politics_, _78_ (2), [572–588. https://doi.org/10.1086/684679.](https://doi.org/10.1086/684679) 
+53. Bove, V., & Böhmelt, T. (2016). Does Immigration induce Terrorism? _The Journal of Politics_, _78_ (2), 572–588. [https://doi.org/10.1086/684679](https://doi.org/10.1086/684679). 
 
-54. Flores, R. D. (2017). Do anti-immigrant laws shape public sentiment? A study of Arizona’s SB 1070 using Twitter Data. _American Journal of Sociology_, _123_ [(2), 333–384. https://doi.org/10.1086/692983.](https://doi.org/10.1086/692983) 
+54. Flores, R. D. (2017). Do anti-immigrant laws shape public sentiment? A study of Arizona’s SB 1070 using Twitter Data. _American Journal of Sociology_, _123_ (2), 333–384. [https://doi.org/10.1086/692983](https://doi.org/10.1086/692983). 
 
-55. Spörlein, C., & Schlueter, E. (2020). Ethnic insults in YouTube comments: Social Contagion and Selection effects during the German Refugee Crisis. _European Sociological Review_ [, jcaa053. https://doi.org/10.1093/esr/jcaa053.](https://doi.org/10.1093/esr/jcaa053) 
+55. Spörlein, C., & Schlueter, E. (2020). Ethnic insults in YouTube comments: Social Contagion and Selection effects during the German Refugee Crisis. _European Sociological Review_ , jcaa053. [https://doi.org/10.1093/esr/jcaa053](https://doi.org/10.1093/esr/jcaa053). 
 
-56. Barrie, C., & Ho, J. C. (2021). academictwitteR: An R package to access the twitter academic research product track v2 API endpoint. _Journal of Open Source Software_, _6_ [(62), 3272. https://doi. org/10.21105/joss.03272.](https://doi.org/10.21105/joss.03272) 
+56. Barrie, C., & Ho, J. C. (2021). academictwitteR: An R package to access the twitter academic research product track v2 API endpoint. _Journal of Open Source Software_, _6_ (62), 3272. [https://doi.org/10.21105/joss.03272](https://doi.org/10.21105/joss.03272). 
 
-57. Votta, F. (2020). _peRspective: Interface to the ‘Perspective’ API_ [(0.1.0) [Computer software]. https://](https://github.com/favstats/peRspective) [github.com/favstats/peRspective.](https://github.com/favstats/peRspective) 
+57. Votta, F. (2020). _peRspective: Interface to the ‘Perspective’ API_ (0.1.0) [Computer software]. [https://github.com/favstats/peRspective](https://github.com/favstats/peRspective). 
 
-58. Dixon, L., Li, J., Sorensen, J., Thain, N., & Vasserman, L. (2018). Measuring and mitigating Unintended Bias in text classification. _Proceedings of the 2018 AAAI/ACM Conference on AI Ethics and Society_, _67-73_ [, https://doi.org/10.1145/3278721.3278729.](https://doi.org/10.1145/3278721.3278729) 
+58. Dixon, L., Li, J., Sorensen, J., Thain, N., & Vasserman, L. (2018). Measuring and mitigating Unintended Bias in text classification. _Proceedings of the 2018 AAAI/ACM Conference on AI Ethics and Society_, _67-73_ , [https://doi.org/10.1145/3278721.3278729](https://doi.org/10.1145/3278721.3278729). 
 
-59. Google (2023). _About the API_ [. https://support.perspectiveapi.com/s/about-the-api?language=en_US.](https://support.perspectiveapi.com/s/about-the-api?language=en_US) 
+59. Google (2023). _About the API_ . [https://support.perspectiveapi.com/s/about-the-api?language=en_US](https://support.perspectiveapi.com/s/about-the-api?language=en_US). 
 
-60. Gilardi, F., Alizadeh, M., & Kubli, M. (2023). ChatGPT outperforms crowd workers for text-annotation tasks. _Proceedings of the National Academy of Sciences_, _120_ [(30), e2305016120. https://doi. org/10.1073/pnas.2305016120.](https://doi.org/10.1073/pnas.2305016120) 
+60. Gilardi, F., Alizadeh, M., & Kubli, M. (2023). ChatGPT outperforms crowd workers for text-annotation tasks. _Proceedings of the National Academy of Sciences_, _120_ (30), e2305016120. [https://doi.org/10.1073/pnas.2305016120](https://doi.org/10.1073/pnas.2305016120). 
 
 61. Ornstein, J. T., Blasingame, E. N., & Truscott, J. S. (2023). _How to Train Your Stochastic Parrot: Large Language Models for Political Texts_. 
 
-62. Törnberg, P. (2023). ChatGPT-4 outperforms experts and crowd workers in Annotating Political Twitter messages with zero-shot learning. _arXiv_ [. arXiv:2304.06588. http://arxiv.org/abs/2304.06588.](http://arxiv.org/abs/2304.06588) 
+62. Törnberg, P. (2023). ChatGPT-4 outperforms experts and crowd workers in Annotating Political Twitter messages with zero-shot learning. _arXiv_ . arXiv:2304.06588. [http://arxiv.org/abs/2304.06588](http://arxiv.org/abs/2304.06588). 
 
-63. Blair, G., Cooper, J., Coppock, A., Humphreys, M., & Sonnet, L. (2024). _estimatr: Fast estimators for design-based inference_ [[Manual]. https://CRAN.R-project.org/package=estimatr.](https://CRAN.R-project.org/package=estimatr) 
+63. Blair, G., Cooper, J., Coppock, A., Humphreys, M., & Sonnet, L. (2024). _estimatr: Fast estimators for design-based inference_ [Manual]. [https://CRAN.R-project.org/package=estimatr](https://CRAN.R-project.org/package=estimatr). 
 
-64. Blank, G. (2017). The Digital divide among Twitter users and its implications for Social Research. _Social Science Computer Review_, _35_ [(6), 679–697. https://doi.org/10.1177/0894439316671698.](https://doi.org/10.1177/0894439316671698) 
+64. Blank, G. (2017). The Digital divide among Twitter users and its implications for Social Research. _Social Science Computer Review_, _35_ (6), 679–697. [https://doi.org/10.1177/0894439316671698](https://doi.org/10.1177/0894439316671698). 
 
-65. Czymara, C. S. (2024). Real-world developments Predict Immigration News in Right-Wing Media: Evidence from Germany. _Mass Communication and Society_, _27_ [(1), 50–74. https://doi.org/10.1080/1 5205436.2023.2240307.](https://doi.org/10.1080/15205436.2023.2240307) 
+65. Czymara, C. S. (2024). Real-world developments Predict Immigration News in Right-Wing Media: Evidence from Germany. _Mass Communication and Society_, _27_ (1), 50–74. [https://doi.org/10.1080/15205436.2023.2240307](https://doi.org/10.1080/15205436.2023.2240307). 
 
-66. Van Der Vegt, I., Mozes, M., Gill, P., & Kleinberg, B. (2021). Online influence, offline violence: Language use on YouTube surrounding the ‘Unite the right’ rally. _Journal of Computational Social Science_, _4_ [(1), 333–354. https://doi.org/10.1007/s42001-020-00080-x.](https://doi.org/10.1007/s42001-020-00080-x) 
+66. Van Der Vegt, I., Mozes, M., Gill, P., & Kleinberg, B. (2021). Online influence, offline violence: Language use on YouTube surrounding the ‘Unite the right’ rally. _Journal of Computational Social Science_, _4_ (1), 333–354. [https://doi.org/10.1007/s42001-020-00080-x](https://doi.org/10.1007/s42001-020-00080-x). 

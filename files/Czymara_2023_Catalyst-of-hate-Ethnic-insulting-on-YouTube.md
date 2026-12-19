@@ -71,7 +71,7 @@ Table 1. Overview of terrorist attacks included in the analyse.
 |Berlin|Germany|19 December 2016|Christmas market truck attack|13|48|
 |Manchester|UK|22 May2017|Manchester Arena suicide bombing|23|119|
 
-Source: [https://www.start.umd.edu/research-projects/global-terrorism-database-gtd (consulted 3](https://www.start.umd.edu/research-projects/global-terrorism-database-gtd) March 2021). 
+Source: [https://www.start.umd.edu/research-projects/global-terrorism-database-gtd](https://www.start.umd.edu/research-projects/global-terrorism-database-gtd) (consulted 3 March 2021). 
 
 2014 and 31 December 2017. YouTube has limited features, however, when it comes to filtering by time, and we, therefore, relied on Google for video searches. We used keywords for collecting on-topic videos, i.e. ‘migration’, ‘Islam’, ‘Muslim’, ‘refugees’, ‘terrorism’, ‘salafism’, ‘jihad’, ‘AND’ ‘discussion [country]’ in either French, German or English depending on the language of the video.<sup>3</sup> Table 2 shows the five most frequent (translated) terms in the titles of the videos within our analysed period (stop words removed). The results confirm that our search string primarily identified videos dealing with Islam, refugees and related topics and are, thus, relevant to our research question. While most videos received a limited number of comments, some videos act as rallying points that attract many commenters – including hateful ones – after a terror attack, as we show in online Appendix D. 
 
@@ -241,13 +241,13 @@ Code for all analyses is made available at https://doi.org/10.17605/OSF.IO/MXNCQ
 
 - Golder, Scott A., and Michael W. Macy. 2014. “Digital Footprints: Opportunities and Challenges [for Online Social Research.” Annual Review of Sociology 40 (1): 129–152. doi:10.1146/annurev- soc-071913-043145.](https://doi.org/10.1146/annurev-soc-071913-043145) 
 
-- Google. 2020. “Transparency Report”. Retrieved April 2021. [https://transparencyreport.google. com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:&lu= content_by_flag.](https://transparencyreport.google.com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:%26lu=content_by_flag) 
+- Google. 2020. “Transparency Report”. Retrieved April 2021. [https://transparencyreport.google.com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:&lu=](https://transparencyreport.google.com/youtubepolicy/removals?content_by_flag=period:Y2018Q2;exclude_automated:%26lu=content_by_flag) content_by_flag. 
 
-- Google. 2021a. “About the API”. [https://support.perspectiveapi.com/s/about-the-api.](https://support.perspectiveapi.com/s/about-the-api) 
+- Google. 2021a. “About the API”. [https://support.perspectiveapi.com/s/about-the-api](https://support.perspectiveapi.com/s/about-the-api). 
 
-- [Google. 2021b. “Best Practices & Risks”. https://support.perspectiveapi.com/s/about-the-api-best-practices-risks.](https://support.perspectiveapi.com/s/about-the-api-best-practices-risks) 
+- Google. 2021b. “Best Practices & Risks”. [https://support.perspectiveapi.com/s/about-the-api-best-practices-risks](https://support.perspectiveapi.com/s/about-the-api-best-practices-risks). 
 
-- Graham, Timothy, Ackland, Robert, Chan, Chung-hong and Bryan Gertzel. 2020. “vosonSML: Collecting Social Media Data and Generating Networks for Analysis.” R package version 0.29.10. [https://CRAN.R-project.org/package=vosonSML.](https://CRAN.R-project.org/package=vosonSML) 
+- Graham, Timothy, Ackland, Robert, Chan, Chung-hong and Bryan Gertzel. 2020. “vosonSML: Collecting Social Media Data and Generating Networks for Analysis.” R package version 0.29.10. [https://CRAN.R-project.org/package=vosonSML](https://CRAN.R-project.org/package=vosonSML). 
 
 - Hanes, Emma, and Stephen Machin. 2014. “Hate Crime in the Wake of Terror Attacks: Evidence from 7/7 and 9/11.” Journal of Contemporary Criminal Justice 30: 247–267. 
 
@@ -267,7 +267,7 @@ Code for all analyses is made available at https://doi.org/10.17605/OSF.IO/MXNCQ
 
 - Kaakinen, Markus, Atte Oksanen, and Pekka Räsänen. 2018. “Did the Risk of Exposure to Online Hate Increase After the November 2015 Paris Attacks? A Group Relations Approach.” Computers in Human Behavior 78: 90–97. 
 
-- Kaminski, Matthew. 2015. “All the Terrorists Are Migrants”. [https://www.Politico.Eu/Article/Viktor-Orban-Interview-Terrorists-Migrants-Eu-Russia-Putin-Borders-Schengen/.](https://www.Politico.Eu/Article/Viktor-Orban-Interview-Terrorists-Migrants-Eu-Russia-Putin-Borders-Schengen/) 
+- Kaminski, Matthew. 2015. “All the Terrorists Are Migrants”. [https://www.Politico.Eu/Article/Viktor-Orban-Interview-Terrorists-Migrants-Eu-Russia-Putin-Borders-Schengen/](https://www.Politico.Eu/Article/Viktor-Orban-Interview-Terrorists-Migrants-Eu-Russia-Putin-Borders-Schengen/). 
 
 - Kelling, Claire, and Burt Monroe. 2023. “Analyzing Community Reaction to Refugees Through Text Analysis of Social Media Data.” Journal of Ethnic and Migration Studies 49 (2): 492–534. [doi:10.1080/1369183X.2022.2100551.](https://doi.org/10.1080/1369183X.2022.2100551) 
 
@@ -291,7 +291,7 @@ Code for all analyses is made available at https://doi.org/10.17605/OSF.IO/MXNCQ
 
 - Oksanen, Atte, Markus Kaakinen, Jaana Minkkinen, Pekka Räsänen, Bernard Enjolras, and Kari Steen-Johnsen. 2018. “Perceived Societal Fear and Cyberhate After the November 2015 Paris Terrorist Attacks.” Terrorism and Political Violence 6553 (November 2015): 1–20. 
 
-- Pew Research Center. 2017. Muslim population growth in Europe. Pew Research Center’s Religion [& Public Life Project. Accessed May 12, 2020. https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/.](https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/) 
+- Pew Research Center. 2017. Muslim population growth in Europe. Pew Research Center’s Religion & Public Life Project. Accessed May 12, 2020. [https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/](https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/). 
 
 - Piekut, Aneta. 2021. “Survey Nonresponse in Attitudes Towards Immigration in Europe.” Journal of Ethnic and Migration Studies 47 (5): 1136–1161. 
 

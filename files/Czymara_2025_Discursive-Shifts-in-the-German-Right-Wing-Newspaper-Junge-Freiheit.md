@@ -225,7 +225,7 @@ In sum, our results show that, while apologetic content about Germany’s histor
 
 2. The data do not include readers’ letters, event calendars, advertisements, or other documents that are not articles. Furthermore, note that not all articles from earlier years are available in the archive, so that we have access to the complete issues from 1999 on. However, only a few articles are missing from issues throughout 1997 and 1998 and we have no reason to assume those that are missing are systematic with respect to content. One should nevertheless keep this in mind when we discuss the beginning of our period of investigation. 
 
-3. Code is available at [https://doi.org/10.17605/OSF.IO/V9E36; the scraper is](https://doi.org/10.17605/OSF.IO/V9E36) [accessible at https://github.com/leo-bauer/junge-freiheit-scraper.](https://github.com/leo-bauer/junge-freiheit-scraper) 
+3. Code is available at [https://doi.org/10.17605/OSF.IO/V9E36](https://doi.org/10.17605/OSF.IO/V9E36); the scraper is accessible at [https://github.com/leo-bauer/junge-freiheit-scraper](https://github.com/leo-bauer/junge-freiheit-scraper). 
 
 4. We did not delete this content because, first, our goal is to analyse shares and trends in the _overall_ content published in the _Junge Freiheit_ and deleting some parts a priori would disable us from doing so. Second, as topic models are mixed membership models, several of these texts are likely to not only contribute to, e.g. op-ed or review topics but also theoretically relevant topics such as _AfD_ or _Islam_. 
 
@@ -249,31 +249,31 @@ No potential conflict of interest was reported by the author(s).
 
 #### **References** 
 
-- Abou-Chadi, Tarik. 2016. “Niche Party Success and Mainstream Party Policy Shifts - How Green and Radical Right Parties Differ in Their Impact.” _British Journal of Political Science_ [46 (2): 417–436. https://doi.org/10.1017/S0007123414000155.](https://doi.org/10.1017/S0007123414000155) 
+- Abou-Chadi, Tarik. 2016. “Niche Party Success and Mainstream Party Policy Shifts - How Green and Radical Right Parties Differ in Their Impact.” _British Journal of Political Science_ 46 (2): 417–436. [https://doi.org/10.1017/S0007123414000155](https://doi.org/10.1017/S0007123414000155). 
 
-- Abou-Chadi, Tarik, Denis Cohen, and Markus Wagner. 2021. “The Centre-Right versus the Radical Right: The Role of Migration Issues and Economic Grievances.” _Journal of Ethnic and Migration Studies_ February: 1–19. [https://doi.org/10.1080/1369183X.2020.1853903.](https://doi.org/10.1080/1369183X.2020.1853903) 
+- Abou-Chadi, Tarik, Denis Cohen, and Markus Wagner. 2021. “The Centre-Right versus the Radical Right: The Role of Migration Issues and Economic Grievances.” _Journal of Ethnic and Migration Studies_ February: 1–19. [https://doi.org/10.1080/1369183X.2020.1853903](https://doi.org/10.1080/1369183X.2020.1853903). 
 
-- Abou-Chadi, Tarik, and Werner Krause. 2020. “The Causal Effect of Radical Right Success on Mainstream Parties’ Policy Positions: A Regression Discontinuity Approach.” _British Journal of Political Science_ 50 (3): 829–847. [https://doi.org/10.1017/S0007123418000029.](https://doi.org/10.1017/S0007123418000029) 
+- Abou-Chadi, Tarik, and Werner Krause. 2020. “The Causal Effect of Radical Right Success on Mainstream Parties’ Policy Positions: A Regression Discontinuity Approach.” _British Journal of Political Science_ 50 (3): 829–847. [https://doi.org/10.1017/S0007123418000029](https://doi.org/10.1017/S0007123418000029). 
 
-- Art, David. 2018. “The AfD and the End of Containment in Germany?” _German Politics and Society_ [36 (2): 76–86. https://doi.org/10.3167/gps.2018.360205.](https://doi.org/10.3167/gps.2018.360205) 
+- Art, David. 2018. “The AfD and the End of Containment in Germany?” _German Politics and Society_ 36 (2): 76–86. [https://doi.org/10.3167/gps.2018.360205](https://doi.org/10.3167/gps.2018.360205). 
 
-- Arzheimer, Kai. 2015. “The AfD: Finally a Successful Right-Wing Populist Eurosceptic Party for Germany?” _West European Politics_ 38 (3): 535–556. [https://doi.org/10.1080/01402382.2015.1004230.](https://doi.org/10.1080/01402382.2015.1004230) 
+- Arzheimer, Kai. 2015. “The AfD: Finally a Successful Right-Wing Populist Eurosceptic Party for Germany?” _West European Politics_ 38 (3): 535–556. [https://doi.org/10.1080/01402382.2015.1004230](https://doi.org/10.1080/01402382.2015.1004230). 
 
-- Arzheimer, Kai. 2019. “Don’t Mention the War!” How Populist Right-Wing Radicalism Became (Almost) Normal in Germany.” _JCMS: Journal of Common Market Studies_ [57 (S1): 90–102. https://doi.org/10.1111/jcms.12920.](https://doi.org/10.1111/jcms.12920) 
+- Arzheimer, Kai. 2019. “Don’t Mention the War!” How Populist Right-Wing Radicalism Became (Almost) Normal in Germany.” _JCMS: Journal of Common Market Studies_ 57 (S1): 90–102. [https://doi.org/10.1111/jcms.12920](https://doi.org/10.1111/jcms.12920). 
 
-- Arzheimer, Kai, and Carl C. Berning. 2019. “How the Alternative for Germany (AfD) and Their Voters Veered to the Radical Right, 2013–2017.” _Electoral Studies_ 60 [(August): 102040. https://doi.org/10.1016/j.electstud.2019.04.004.](https://doi.org/10.1016/j.electstud.2019.04.004) 
+- Arzheimer, Kai, and Carl C. Berning. 2019. “How the Alternative for Germany (AfD) and Their Voters Veered to the Radical Right, 2013–2017.” _Electoral Studies_ 60 (August): 102040. [https://doi.org/10.1016/j.electstud.2019.04.004](https://doi.org/10.1016/j.electstud.2019.04.004). 
 
 - Bachl, Marko. 2018. “(Alternative) Media Sources in AfD-Centered Facebook Discussions.” 
 
-- Benoit, Kenneth, Kohei Watanabe, Haiyan Wang, Paul Nulty, Adam Obeng, Stefan Müller, and Akitaka Matsuo. 2018. “Quanteda: An R Package for the Quantitative Analysis of Textual Data.” _Journal of Open Source Software_ [3 (30): 774. https://doi. org/10.21105/joss.00774.](https://doi.org/10.21105/joss.00774) 
+- Benoit, Kenneth, Kohei Watanabe, Haiyan Wang, Paul Nulty, Adam Obeng, Stefan Müller, and Akitaka Matsuo. 2018. “Quanteda: An R Package for the Quantitative Analysis of Textual Data.” _Journal of Open Source Software_ 3 (30): 774. [https://doi.org/10.21105/joss.00774](https://doi.org/10.21105/joss.00774). 
 
-- Berbuir, Nicole, Marcel Lewandowsky, and Jasmin Siri. 2015. “The AfD and Its Sympathisers: Finally a Right-Wing Populist Movement in Germany?” _German Politics_ [24 (2): 154–178. https://doi.org/10.1080/09644008.2014.982546.](https://doi.org/10.1080/09644008.2014.982546) 
+- Berbuir, Nicole, Marcel Lewandowsky, and Jasmin Siri. 2015. “The AfD and Its Sympathisers: Finally a Right-Wing Populist Movement in Germany?” _German Politics_ 24 (2): 154–178. [https://doi.org/10.1080/09644008.2014.982546](https://doi.org/10.1080/09644008.2014.982546). 
 
-- Betz, Hans-Georg. 1990. “Politics of Resentment: Right-Wing Radicalism in West Germany.” _Comparative Politics_ [23 (1): 45–60. https://doi.org/10.2307/422304.](https://doi.org/10.2307/422304) 
+- Betz, Hans-Georg. 1990. “Politics of Resentment: Right-Wing Radicalism in West Germany.” _Comparative Politics_ 23 (1): 45–60. [https://doi.org/10.2307/422304](https://doi.org/10.2307/422304). 
 
-- Blumer, Herbert. 1958. “Race Prejudice as a Sense of Group Position.” _The Pacific Sociological Review_ [1 (1): 3–7. https://doi.org/10.2307/1388607.](https://doi.org/10.2307/1388607) 
+- Blumer, Herbert. 1958. “Race Prejudice as a Sense of Group Position.” _The Pacific Sociological Review_ 1 (1): 3–7. [https://doi.org/10.2307/1388607](https://doi.org/10.2307/1388607). 
 
-- Boomgaarden, Hajo G., and Rens Vliegenthart. 2007. “Explaining the Rise of AntiImmigrant Parties: The Role of News Media Content.” _Electoral Studies_ 26 (2): [404–417. https://doi.org/10.1016/j.electstud.2006.10.018.](https://doi.org/10.1016/j.electstud.2006.10.018) 
+- Boomgaarden, Hajo G., and Rens Vliegenthart. 2007. “Explaining the Rise of AntiImmigrant Parties: The Role of News Media Content.” _Electoral Studies_ 26 (2): 404–417. [https://doi.org/10.1016/j.electstud.2006.10.018](https://doi.org/10.1016/j.electstud.2006.10.018). 
 
 - Boumans, Jelle W., and Damian Trilling. 2016. “Taking stock of the toolkit: An overview of relevant automated content analysis approaches and techniques for digital journalism scholars.” _Digital Journalism_ 4 (1): 8–23. 
 
@@ -283,71 +283,71 @@ No potential conflict of interest was reported by the author(s).
 
 - Burmann, Martina, and Madhinee Valeyatheepillay. 2017. “Asylum Recognition Rates in the Top 5 EU Countries.” _CESifo DICE Report_ 15 (2): 48–50. 
 
-- Czymara, Christian S. 2023. “Real-World Developments Predict Immigration News in Right-Wing Media: Evidence from Germany.” _Mass Communication and Society_ [. https://doi.org/10.1080/15205436.2023.2240307](https://doi.org/10.1080/15205436.2023.2240307) 
+- Czymara, Christian S. 2023. “Real-World Developments Predict Immigration News in Right-Wing Media: Evidence from Germany.” _Mass Communication and Society_ . [https://doi.org/10.1080/15205436.2023.2240307](https://doi.org/10.1080/15205436.2023.2240307) 
 
-- Czymara, Christian S., and Stephan Dochow. 2018. “Mass Media and Concerns about Immigration in Germany in the 21st Century: Individual-Level Evidence Over 15 Years.” _European Sociological Review_ 34 (4): 381–401. [https://doi.org/10.1093/esr/jcy019.](https://doi.org/10.1093/esr/jcy019) 
+- Czymara, Christian S., and Stephan Dochow. 2018. “Mass Media and Concerns about Immigration in Germany in the 21st Century: Individual-Level Evidence Over 15 Years.” _European Sociological Review_ 34 (4): 381–401. [https://doi.org/10.1093/esr/jcy019](https://doi.org/10.1093/esr/jcy019). 
 
-- Czymara, Christian S., and Alexander W. Schmidt-Catran. 2017. “Refugees Unwelcome? Changes in the Public Acceptance of Immigrants and Refugees in Germany in the Course of Europe’s ‘Immigration Crisis’.” _European Sociological Review_ [33 (6): 735–751. https://doi.org/10.1093/esr/jcx071.](https://doi.org/10.1093/esr/jcx071) 
+- Czymara, Christian S., and Alexander W. Schmidt-Catran. 2017. “Refugees Unwelcome? Changes in the Public Acceptance of Immigrants and Refugees in Germany in the Course of Europe’s ‘Immigration Crisis’.” _European Sociological Review_ 33 (6): 735–751. [https://doi.org/10.1093/esr/jcx071](https://doi.org/10.1093/esr/jcx071). 
 
-- Czymara, Christian S., and Marijn van Klingeren. 2022. “New Perspective? Comparing Frame Occurrence in Online and Traditional News Media Reporting on Europe’s ‘Migration Crisis’.” _Communications: The European Journal of Communication Research_ [47 (1): 136–162. https://doi.org/10.1515/commun-2019-0188](https://doi.org/10.1515/commun-2019-0188) 
+- Czymara, Christian S., and Marijn van Klingeren. 2022. “New Perspective? Comparing Frame Occurrence in Online and Traditional News Media Reporting on Europe’s ‘Migration Crisis’.” _Communications: The European Journal of Communication Research_ 47 (1): 136–162. [https://doi.org/10.1515/commun-2019-0188](https://doi.org/10.1515/commun-2019-0188) 
 
-- Der Tagesspiegel. 2006. “Neue Rechte: Leipziger Buchmesse Streitet Mit, Junger Freiheit“.” Der Tagesspiegel. February 2006. [https://www.tagesspiegel.de/kultur/neue-rechte/683114.html.](https://www.tagesspiegel.de/kultur/neue-rechte/683114.html) 
+- Der Tagesspiegel. 2006. “Neue Rechte: Leipziger Buchmesse Streitet Mit, Junger Freiheit“.” Der Tagesspiegel. February 2006. [https://www.tagesspiegel.de/kultur/neue-rechte/683114.html](https://www.tagesspiegel.de/kultur/neue-rechte/683114.html). 
 
-- Dilling, Matthias. 2018. “Two of the Same Kind?” _German Politics and Society_ 36 (1): [84–104. https://doi.org/10.3167/gps.2018.360105.](https://doi.org/10.3167/gps.2018.360105) 
+- Dilling, Matthias. 2018. “Two of the Same Kind?” _German Politics and Society_ 36 (1): 84–104. [https://doi.org/10.3167/gps.2018.360105](https://doi.org/10.3167/gps.2018.360105). 
 
-- Evans, Richard John. 1987. “The New Nationalism and the Old History: Perspectives on the West German Historikerstreit.” _The Journal of Modern History_ 59 (4): 761– [797. https://doi.org/10.1086/243286.](https://doi.org/10.1086/243286) 
+- Evans, Richard John. 1987. “The New Nationalism and the Old History: Perspectives on the West German Historikerstreit.” _The Journal of Modern History_ 59 (4): 761– 797. [https://doi.org/10.1086/243286](https://doi.org/10.1086/243286). 
 
-- Figenschou, Tine Ustad, and Karoline Andrea Ihlebæk. 2019. “Challenging Journalistic Authority: Media Criticism in Far-Right Alternative Media.” _Journalism Studies_ 20 [(9): 1221–1237. https://doi.org/10.1080/1461670X.2018.1500868.](https://doi.org/10.1080/1461670X.2018.1500868) 
+- Figenschou, Tine Ustad, and Karoline Andrea Ihlebæk. 2019. “Challenging Journalistic Authority: Media Criticism in Far-Right Alternative Media.” _Journalism Studies_ 20 (9): 1221–1237. [https://doi.org/10.1080/1461670X.2018.1500868](https://doi.org/10.1080/1461670X.2018.1500868). 
 
-- Frey, Arun. 2020. ““Cologne Changed Everything” - The Effect of Threatening Events on the Frequency and Distribution of Intergroup Conflict in Germany.” _European Sociological Review_ [, 1–16. https://doi.org/10.1093/esr/jcaa007.](https://doi.org/10.1093/esr/jcaa007) 
+- Frey, Arun. 2020. ““Cologne Changed Everything” - The Effect of Threatening Events on the Frequency and Distribution of Intergroup Conflict in Germany.” _European Sociological Review_ , 1–16. [https://doi.org/10.1093/esr/jcaa007](https://doi.org/10.1093/esr/jcaa007). 
 
-- Gessler, Theresa, and Sophia Hunger. 2021. “How the Refugee Crisis and Radical Right Parties Shape Party Competition on Immigration.” _Political Science Research and Methods_ [November: 1–21. https://doi.org/10.1017/psrm.2021.64.](https://doi.org/10.1017/psrm.2021.64) 
+- Gessler, Theresa, and Sophia Hunger. 2021. “How the Refugee Crisis and Radical Right Parties Shape Party Competition on Immigration.” _Political Science Research and Methods_ November: 1–21. [https://doi.org/10.1017/psrm.2021.64](https://doi.org/10.1017/psrm.2021.64). 
 
-- Greussing, Esther, and Hajo G. Boomgaarden. 2017. “Shifting the Refugee Narrative? An Automated Frame Analysis of Europe’s 2015 Refugee Crisis.” _Journal of Ethnic and Migration Studies_ [, https://doi.org/10.1080/1369183X.2017.1282813.](https://doi.org/10.1080/1369183X.2017.1282813) 
+- Greussing, Esther, and Hajo G. Boomgaarden. 2017. “Shifting the Refugee Narrative? An Automated Frame Analysis of Europe’s 2015 Refugee Crisis.” _Journal of Ethnic and Migration Studies_ , [https://doi.org/10.1080/1369183X.2017.1282813](https://doi.org/10.1080/1369183X.2017.1282813). 
 
-- Grimmer, Justin, and Brandon M. Stewart. 2013. “Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts.” _Political Analysis_ [21 (3): 267–297. https://doi.org/10.1093/pan/mps028.](https://doi.org/10.1093/pan/mps028) 
+- Grimmer, Justin, and Brandon M. Stewart. 2013. “Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts.” _Political Analysis_ 21 (3): 267–297. [https://doi.org/10.1093/pan/mps028](https://doi.org/10.1093/pan/mps028). 
 
-- Han, Kyung Joon. 2015. “The Impact of Radical Right-Wing Parties on the Positions of Mainstream Parties Regarding Multiculturalism.” _West European Politics_ 38 (3): [557–576. https://doi.org/10.1080/01402382.2014.981448.](https://doi.org/10.1080/01402382.2014.981448) 
+- Han, Kyung Joon. 2015. “The Impact of Radical Right-Wing Parties on the Positions of Mainstream Parties Regarding Multiculturalism.” _West European Politics_ 38 (3): 557–576. [https://doi.org/10.1080/01402382.2014.981448](https://doi.org/10.1080/01402382.2014.981448). 
 
-- Heft, Annett, Eva Mayerhöffer, Susanne Reinhardt, and Curd Knüpfer. 2020. “Beyond Breitbart: Comparing Right-Wing Digital News Infrastructures in Six Western Democracies.” _Policy & Internet_ [12 (1): 20–45. https://doi.org/10.1002/poi3.219.](https://doi.org/10.1002/poi3.219) 
+- Heft, Annett, Eva Mayerhöffer, Susanne Reinhardt, and Curd Knüpfer. 2020. “Beyond Breitbart: Comparing Right-Wing Digital News Infrastructures in Six Western Democracies.” _Policy & Internet_ 12 (1): 20–45. [https://doi.org/10.1002/poi3.219](https://doi.org/10.1002/poi3.219). 
 
-- Hertner, Isabelle. 2021. “Germany as `a Country of Integration’? The CDU/CSU’s Policies and Discourses on Immigration During Angela Merkel’s Chancellorship.” _Journal of Ethnic and Migration Studies Online First_, 1–21. [https://doi.org/10.1080/1369183X.2020.1853908.](https://doi.org/10.1080/1369183X.2020.1853908) 
+- Hertner, Isabelle. 2021. “Germany as `a Country of Integration’? The CDU/CSU’s Policies and Discourses on Immigration During Angela Merkel’s Chancellorship.” _Journal of Ethnic and Migration Studies Online First_, 1–21. [https://doi.org/10.1080/1369183X.2020.1853908](https://doi.org/10.1080/1369183X.2020.1853908). 
 
-- Hjerm, Mikael. 2007. “Do Numbers Really Count? Group Threat Theory Revisited.” _Journal of Ethnic and Migration Studies_ 33 (8): 1253–1275. [https://doi.org/10.1080/13691830701614056.](https://doi.org/10.1080/13691830701614056) 
+- Hjerm, Mikael. 2007. “Do Numbers Really Count? Group Threat Theory Revisited.” _Journal of Ethnic and Migration Studies_ 33 (8): 1253–1275. [https://doi.org/10.1080/13691830701614056](https://doi.org/10.1080/13691830701614056). 
 
-- Hutter, Swen, and Hanspeter Kriesi. 2021. “Politicising Immigration in Times of Crisis.” _Journal of Ethnic and Migration Studies_ February: 1–25. [https://doi.org/10.1080/1369183X.2020.1853902.](https://doi.org/10.1080/1369183X.2020.1853902) 
+- Hutter, Swen, and Hanspeter Kriesi. 2021. “Politicising Immigration in Times of Crisis.” _Journal of Ethnic and Migration Studies_ February: 1–25. [https://doi.org/10.1080/1369183X.2020.1853902](https://doi.org/10.1080/1369183X.2020.1853902). 
 
-- [IVW. 2021. “Junge Freiheit (Woe).” https://www.ivw.eu/aw/print/qa/titel/8020.](https://www.ivw.eu/aw/print/qa/titel/8020) 
+- IVW. 2021. “Junge Freiheit (Woe).” [https://www.ivw.eu/aw/print/qa/titel/8020](https://www.ivw.eu/aw/print/qa/titel/8020). 
 
-- Jäckle, Sebastian, and Pascal D. König. 2018. “Threatening Events and Anti-Refugee Violence: An Empirical Analysis in the Wake of the Refugee Crisis during the Years 2015 and 2016 in Germany.” _European Sociological Review_ 34 (6): 728– [743. https://doi.org/10.1093/esr/jcy038.](https://doi.org/10.1093/esr/jcy038) 
+- Jäckle, Sebastian, and Pascal D. König. 2018. “Threatening Events and Anti-Refugee Violence: An Empirical Analysis in the Wake of the Refugee Crisis during the Years 2015 and 2016 in Germany.” _European Sociological Review_ 34 (6): 728– 743. [https://doi.org/10.1093/esr/jcy038](https://doi.org/10.1093/esr/jcy038). 
 
-- Jacobi, Carina, Wouter Van Atteveldt, and Kasper Welbers. 2016. “Quantitative Analysis of Large Amounts of Journalistic Texts Using Topic Modelling.” _Digital Journalism_ [4 (1): 89–106. https://doi.org/10.1080/21670811.2015.1093271.](https://doi.org/10.1080/21670811.2015.1093271) 
+- Jacobi, Carina, Wouter Van Atteveldt, and Kasper Welbers. 2016. “Quantitative Analysis of Large Amounts of Journalistic Texts Using Topic Modelling.” _Digital Journalism_ 4 (1): 89–106. [https://doi.org/10.1080/21670811.2015.1093271](https://doi.org/10.1080/21670811.2015.1093271). 
 
-- Jacobs, Laura, Alyt Damstra, Mark Boukes, and Knut De Swert. 2018. “Back to Reality: The Complex Relationship between Patterns in Immigration News Coverage and Real-World Developments in Dutch and Flemish Newspapers (1999–2015).” _Mass Communication and Society_ 21 (4): 473–497. [https://doi.org/10.1080/15205436.2018.1442479.](https://doi.org/10.1080/15205436.2018.1442479) 
+- Jacobs, Laura, Alyt Damstra, Mark Boukes, and Knut De Swert. 2018. “Back to Reality: The Complex Relationship between Patterns in Immigration News Coverage and Real-World Developments in Dutch and Flemish Newspapers (1999–2015).” _Mass Communication and Society_ 21 (4): 473–497. [https://doi.org/10.1080/15205436.2018.1442479](https://doi.org/10.1080/15205436.2018.1442479). 
 
 - Jacobs, Thomas, and Robin Tschötschel. 2019. “Topic models meet discourse analysis: a quantitative tool for a qualitative approach.” _International Journal of Social Research Methodology_ 22 (5): 469–485. 
 
 - Klawier, T., Prochazka, F., & Schweiger, W. (2022). Comparing frame repertoires of mainstream and right-wing alternative media. _Digital Journalism_ 10 (8): 1387– 1408. 
 
-- Kohrs, Camilla. 2016. “Das Zentralorgan Der AfD.” Correctiv. December 2016. [https://correctiv.org/aktuelles/neue-rechte/2016/12/27/das-zentralorgan-der-afd/.](https://correctiv.org/aktuelles/neue-rechte/2016/12/27/das-zentralorgan-der-afd/) 
+- Kohrs, Camilla. 2016. “Das Zentralorgan Der AfD.” Correctiv. December 2016. [https://correctiv.org/aktuelles/neue-rechte/2016/12/27/das-zentralorgan-der-afd/](https://correctiv.org/aktuelles/neue-rechte/2016/12/27/das-zentralorgan-der-afd/). 
 
-- Lawlor, Andrea. 2015. “Local and National Accounts of Immigration Framing in a Cross-National Perspective.” _Journal of Ethnic and Migration Studies_ 41 (6): [918–941. https://doi.org/10.1080/1369183X.2014.1001625.](https://doi.org/10.1080/1369183X.2014.1001625) 
+- Lawlor, Andrea. 2015. “Local and National Accounts of Immigration Framing in a Cross-National Perspective.” _Journal of Ethnic and Migration Studies_ 41 (6): 918–941. [https://doi.org/10.1080/1369183X.2014.1001625](https://doi.org/10.1080/1369183X.2014.1001625). 
 
-- Meeusen, Cecil, and Laura Jacobs. 2017. “Television News Content of Minority Groups as an Intergroup Context Indicator of Differences between TargetSpecific Prejudices.” _Mass Communication and Society_ 20 (2): 213–240. [https://doi.org/10.1080/15205436.2016.1233438.](https://doi.org/10.1080/15205436.2016.1233438) 
+- Meeusen, Cecil, and Laura Jacobs. 2017. “Television News Content of Minority Groups as an Intergroup Context Indicator of Differences between TargetSpecific Prejudices.” _Mass Communication and Society_ 20 (2): 213–240. [https://doi.org/10.1080/15205436.2016.1233438](https://doi.org/10.1080/15205436.2016.1233438). 
 
-- Meltzer, Christine E., Jakob Moritz Eberl, Nora Theorin, Tobias Heidenreich, Jesper Strömbäck, Hajo G. Boomgaarden, and Christian Schemer. 2020. “Media Effects on Policy Preferences Toward Free Movement: Evidence from Five EU Member States.” _Journal of Ethnic and Migration Studies_ [47: 1–19. https://doi.org/10.1080/ 1369183X.2020.1778454.](https://doi.org/10.1080/1369183X.2020.1778454) 
+- Meltzer, Christine E., Jakob Moritz Eberl, Nora Theorin, Tobias Heidenreich, Jesper Strömbäck, Hajo G. Boomgaarden, and Christian Schemer. 2020. “Media Effects on Policy Preferences Toward Free Movement: Evidence from Five EU Member States.” _Journal of Ethnic and Migration Studies_ 47: 1–19. [https://doi.org/10.1080/1369183X.2020.1778454](https://doi.org/10.1080/1369183X.2020.1778454). 
 
-Minkenberg, Michael. 1992. “The New Right in Germany: The Transformation of Conservatism and the Extreme Right.” _European Journal of Political Research_ 22 [(1): 55–81. https://doi.org/10.1111/j.1475-6765.1992.tb00305.x.](https://doi.org/10.1111/j.1475-6765.1992.tb00305.x) 
+- Minkenberg, Michael. 1992. “The New Right in Germany: The Transformation of Conservatism and the Extreme Right.” _European Journal of Political Research_ 22 (1): 55–81. [https://doi.org/10.1111/j.1475-6765.1992.tb00305.x](https://doi.org/10.1111/j.1475-6765.1992.tb00305.x). 
 
 - Mudde, Cas. 2019. _The Far Right Today_. Cambridge: Polity. 
 
-- Müller, Jan. 1999. “From National Identity to National Interest: The Rise (and Fall) of Germany’s New Right.” _German Politics_ 8 (3): 1–20. [https://doi.org/10.1080/09644009908404565.](https://doi.org/10.1080/09644009908404565) 
+- Müller, Jan. 1999. “From National Identity to National Interest: The Rise (and Fall) of Germany’s New Right.” _German Politics_ 8 (3): 1–20. [https://doi.org/10.1080/09644009908404565](https://doi.org/10.1080/09644009908404565). 
 
 - Müller, Philipp, and Ruben L Bach. 2021. “Populist Alternative News Use and Its Role for Elections: Web-Tracking and Survey Evidence from Two Campaign Periods.” _New Media & Society_, 1–21. [https://doi.org/10.1177/14614448211032969](https://doi.org/10.1177/14614448211032969) 
 
-- Müller, Philipp, and Rainer Freudenthaler. 2022. “Right-Wing, Populist, Controlled by Foreign Powers? Topic Diversification and Partisanship in the Content Structures of German-Language Alternative Media.” _Digital Journalism_, April, [1–24. https://doi.org/10.1080/21670811.2022.2058972.](https://doi.org/10.1080/21670811.2022.2058972) 
+- Müller, Philipp, and Rainer Freudenthaler. 2022. “Right-Wing, Populist, Controlled by Foreign Powers? Topic Diversification and Partisanship in the Content Structures of German-Language Alternative Media.” _Digital Journalism_, April, 1–24. [https://doi.org/10.1080/21670811.2022.2058972](https://doi.org/10.1080/21670811.2022.2058972). 
 
-- von Nordheim, Gerret, Henrik Müller, and Michael Scheppe. 2019. “‘Young, Free and Biased: A Comparison of Mainstream and Right-Wing Media Coverage of the 201516 Refugee Crisis in German Newspapers.” _Journal of Alternative and Community Media_ [4 (1): 38–56. https://doi.org/10.1386/joacm_00042_1.](https://doi.org/10.1386/joacm_00042_1) 
+- von Nordheim, Gerret, Henrik Müller, and Michael Scheppe. 2019. “‘Young, Free and Biased: A Comparison of Mainstream and Right-Wing Media Coverage of the 201516 Refugee Crisis in German Newspapers.” _Journal of Alternative and Community Media_ 4 (1): 38–56. [https://doi.org/10.1386/joacm_00042_1](https://doi.org/10.1386/joacm_00042_1). 
 
 - Pechel, Michael. 2007. “Das Geschichtsverständnis Der Wochenzeitung “Junge Freiheit”.” In _Die Wochenzeitung ‘Junge Freiheit’_, edited by Stephan Braun and Ute Vogt, 95–115. Wiesbaden: Springer. 
 
@@ -355,28 +355,28 @@ Minkenberg, Michael. 1992. “The New Right in Germany: The Transformation of Co
 
 - Prowe, Diethelm. 1997. “National Identity and Racial Nationalism in the New Germany: Nazism versus the Contemporary Radical Right.” _German Politics & Society_ 15 (1): 1–21. 
 
-- Rae, Maria. 2021. “Hyperpartisan News: Rethinking the Media for Populist Politics.” _New Media & Society_ 23 (5): 1117–1132. [https://doi.org/10.1177/1461444820910416.](https://doi.org/10.1177/1461444820910416) 
+- Rae, Maria. 2021. “Hyperpartisan News: Rethinking the Media for Populist Politics.” _New Media & Society_ 23 (5): 1117–1132. [https://doi.org/10.1177/1461444820910416](https://doi.org/10.1177/1461444820910416). 
 
-- Roberts, Margaret E., Brandon M. Stewart, and Dustin Tingley. 2019. “Stm: An R Package for Structural Topic Models.” _Journal of Statistical Software_ 91 (2): 1– [40. https://doi.org/10.18637/jss.v091.i02.](https://doi.org/10.18637/jss.v091.i02) 
+- Roberts, Margaret E., Brandon M. Stewart, and Dustin Tingley. 2019. “Stm: An R Package for Structural Topic Models.” _Journal of Statistical Software_ 91 (2): 1– 40. [https://doi.org/10.18637/jss.v091.i02](https://doi.org/10.18637/jss.v091.i02). 
 
-- Rone, Julia. 2021. “Far Right Alternative News Media as “Indignation Mobilization Mechanisms”: How the Far Right Opposed the Global Compact for Migration.” _Information, Communication & Society_, January, 1–18. [https://doi.org/10.1080/1369118X.2020.1864001.](https://doi.org/10.1080/1369118X.2020.1864001) 
+- Rone, Julia. 2021. “Far Right Alternative News Media as “Indignation Mobilization Mechanisms”: How the Far Right Opposed the Global Compact for Migration.” _Information, Communication & Society_, January, 1–18. [https://doi.org/10.1080/1369118X.2020.1864001](https://doi.org/10.1080/1369118X.2020.1864001). 
 
-- Salzborn, Samuel. 2016. “Renaissance of the New Right in Germany? A Discussion of New Right Elements in German Right-Wing Extremism Today.” _German Politics and Society_ [34 (2): 36–63. https://doi.org/10.3167/gps.2016.340203.](https://doi.org/10.3167/gps.2016.340203) 
+- Salzborn, Samuel. 2016. “Renaissance of the New Right in Germany? A Discussion of New Right Elements in German Right-Wing Extremism Today.” _German Politics and Society_ 34 (2): 36–63. [https://doi.org/10.3167/gps.2016.340203](https://doi.org/10.3167/gps.2016.340203). 
 
-- Schäfers, Burkhard. 2018. “Kreuzerlass - “Für Die CSU Geht Es Um Sein Oder NichtSein”.” _Deutschlandfunk_. [https://www.deutschlandfunk.de/kreuzerlass-fuer-die-csu-geht-es-um-sein-oder-nicht-sein-100.html.](https://www.deutschlandfunk.de/kreuzerlass-fuer-die-csu-geht-es-um-sein-oder-nicht-sein-100.html) 
+- Schäfers, Burkhard. 2018. “Kreuzerlass - “Für Die CSU Geht Es Um Sein Oder NichtSein”.” _Deutschlandfunk_. [https://www.deutschlandfunk.de/kreuzerlass-fuer-die-csu-geht-es-um-sein-oder-nicht-sein-100.html](https://www.deutschlandfunk.de/kreuzerlass-fuer-die-csu-geht-es-um-sein-oder-nicht-sein-100.html). 
 
 - Schedler, Jan. 2016. “Die Extreme Rechte Als Soziale Bewegung: Theoretische Verortung, Methodologische Anmerkungen Und Empirische Erkenntnisse.” In _Handbuch Rechtsextremismus_, edited by Fabian Virchow, Martin Langebach, and Alexander Häusler, 285–323. Wiesbaden: Springer Fachmedien Wiesbaden. 
 
-- Schemer, Christian. 2012. “The Influence of News Media on Stereotypic Attitudes Toward Immigrants in a Political Campaign’.” _Journal of Communication_ 62 [(5): 739–757. https://doi.org/10.1111/j.1460-2466.2012.01672.x.](https://doi.org/10.1111/j.1460-2466.2012.01672.x) 
+- Schemer, Christian. 2012. “The Influence of News Media on Stereotypic Attitudes Toward Immigrants in a Political Campaign’.” _Journal of Communication_ 62 (5): 739–757. [https://doi.org/10.1111/j.1460-2466.2012.01672.x](https://doi.org/10.1111/j.1460-2466.2012.01672.x). 
 
-- Schlueter, Elmar, and Eldad Davidov. 2013. “Contextual Sources of Perceived Group Threat: Negative Immigration-Related News Reports, Immigrant Group Size and Their Interaction, Spain 1996–2007.” _European Sociological Review_ 29 (2): 179– [191. https://doi.org/10.1093/esr/jcr054.](https://doi.org/10.1093/esr/jcr054) 
+- Schlueter, Elmar, and Eldad Davidov. 2013. “Contextual Sources of Perceived Group Threat: Negative Immigration-Related News Reports, Immigrant Group Size and Their Interaction, Spain 1996–2007.” _European Sociological Review_ 29 (2): 179– 191. [https://doi.org/10.1093/esr/jcr054](https://doi.org/10.1093/esr/jcr054). 
 
-- Schwemmer, Carsten. 2021. “The Limited Influence of Right-Wing Movements on Social Media User Engagement.” _Social Media_ [13: 1–13. https://doi.org/10.1177/ 20563051211041650](https://doi.org/10.1177/20563051211041650) 
+- Schwemmer, Carsten. 2021. “The Limited Influence of Right-Wing Movements on Social Media User Engagement.” _Social Media_ 13: 1–13. [https://doi.org/10.1177/20563051211041650](https://doi.org/10.1177/20563051211041650) 
 
-- Sommer, Bernd. 2008. “Anti-Capitalism in the Name of Ethno-Nationalism: Ideological Shifts on the German Extreme Right.” _Patterns of Prejudice_ 42 (3): [305–316. https://doi.org/10.1080/00313220802204046.](https://doi.org/10.1080/00313220802204046) 
+- Sommer, Bernd. 2008. “Anti-Capitalism in the Name of Ethno-Nationalism: Ideological Shifts on the German Extreme Right.” _Patterns of Prejudice_ 42 (3): 305–316. [https://doi.org/10.1080/00313220802204046](https://doi.org/10.1080/00313220802204046). 
 
-- Van Klingeren, Marijn, Hajo G. Boomgaarden, Rens Vliegenthart, and Claes H. De Vreese. 2015. “Real World is Not Enough: The Media as an Additional Source of Negative Attitudes Toward Immigration, Comparing Denmark and the Netherlands.” _European Sociological Review_ 31 (3): 268–283. [https://doi.org/10.1093/esr/jcu089.](https://doi.org/10.1093/esr/jcu089) 
+- Van Klingeren, Marijn, Hajo G. Boomgaarden, Rens Vliegenthart, and Claes H. De Vreese. 2015. “Real World is Not Enough: The Media as an Additional Source of Negative Attitudes Toward Immigration, Comparing Denmark and the Netherlands.” _European Sociological Review_ 31 (3): 268–283. [https://doi.org/10.1093/esr/jcu089](https://doi.org/10.1093/esr/jcu089). 
 
 - Weiß, Volker. 2017. _Die Autoritäre Revolte: Die Neue Rechte Und Der Untergang Des Abendlandes_. Stuttgart: Klett-Cotta. 
 
-- Wiliarty, Sarah Elise. 2018. “The State of the CDU.” _German Politics_ 27 (1): 113–118. [https://doi.org/10.1080/09644008.2018.1437906.](https://doi.org/10.1080/09644008.2018.1437906)
+- Wiliarty, Sarah Elise. 2018. “The State of the CDU.” _German Politics_ 27 (1): 113–118. [https://doi.org/10.1080/09644008.2018.1437906](https://doi.org/10.1080/09644008.2018.1437906). 

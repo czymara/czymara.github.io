@@ -74,9 +74,9 @@ In light of recent findings indicating that marriage has a very similar effect o
 
 ## DATA AND METHODS 
 
-We draw upon an online survey fielded in Germany between March 27 and April 26, 2020, which were the first weeks of the COVID-19-related restrictions, to examine personal experiences with these policies for different living situations. The data are [available at: https://doi.org/10.7802/2034; the underlying code is](https://doi.org/10.7802/2034) [available at: (https://dx.doi.org/10.17605/OSF.IO/MVA5W). We](https://dx.doi.org/) created the online questionnaire using SoSciSurvey (Leiner, 2020). The survey was advertised in a press release by Goethe University Frankfurt and was shared on the Psychologie Heute website and on the official Facebook pages of German cities<sup>1</sup> . Participation in the survey was voluntary and no financial incentive was given. After a set of close-ended questions, the participants were asked to answer an open-ended question about their personal experience with the COVID-19-related restrictions. This item was introduced with the prompt: “The social lives of many people have changed as the coronavirus spreads. Here you get the opportunity to report your personal situation, your family life or your experience of being together in general.” The question was neutrally worded to avoid priming individuals to report only positive or negative narratives, and it does not hint at our expected topics. In total, 2,274 individuals participated in the survey. Of those, 1,119 participants provided answers to the open-ended question. After removing short, and thus unusable, answers, our analysis is based on 1,073 respondents. While couples with children wrote the shortest answers (mean: 533.66), those living alone wrote with an average length of 657.76 characters (see Table 2). For our analysis, we removed stop words and non-character symbols from these answers, and stemmed words using Silge and Robinson (2016) and Benoit et al. (2018). For topic models, we also removed words that occurred in more than 20 or less than 0.1 percent of all answers to reduce dimensionality. 
+We draw upon an online survey fielded in Germany between March 27 and April 26, 2020, which were the first weeks of the COVID-19-related restrictions, to examine personal experiences with these policies for different living situations. The data are available at: [https://doi.org/10.7802/2034](https://doi.org/10.7802/2034); the underlying code is available at: ([https://dx.doi.org/10.17605/OSF.IO/MVA5W](https://dx.doi.org/10.17605/OSF.IO/MVA5W)). We created the online questionnaire using SoSciSurvey (Leiner, 2020). The survey was advertised in a press release by Goethe University Frankfurt and was shared on the Psychologie Heute website and on the official Facebook pages of German cities<sup>1</sup> . Participation in the survey was voluntary and no financial incentive was given. After a set of close-ended questions, the participants were asked to answer an open-ended question about their personal experience with the COVID-19-related restrictions. This item was introduced with the prompt: “The social lives of many people have changed as the coronavirus spreads. Here you get the opportunity to report your personal situation, your family life or your experience of being together in general.” The question was neutrally worded to avoid priming individuals to report only positive or negative narratives, and it does not hint at our expected topics. In total, 2,274 individuals participated in the survey. Of those, 1,119 participants provided answers to the open-ended question. After removing short, and thus unusable, answers, our analysis is based on 1,073 respondents. While couples with children wrote the shortest answers (mean: 533.66), those living alone wrote with an average length of 657.76 characters (see Table 2). For our analysis, we removed stop words and non-character symbols from these answers, and stemmed words using Silge and Robinson (2016) and Benoit et al. (2018). For topic models, we also removed words that occurred in more than 20 or less than 0.1 percent of all answers to reduce dimensionality. 
 
-> 1 For more information on the sample and data collection, see: [https://doi.org/10.7802/2034.](https://doi.org/10.7802/2034) 
+> 1 For more information on the sample and data collection, see: [https://doi.org/10.7802/2034](https://doi.org/10.7802/2034). 
 
 We are interested in differences in worries based on peoples’ living arrangements. Our survey asked respondents, “Which of the following best fits your living situation?”, with six possible answers: “Living with partner and children” (hereafter: couples with child(ren)); “Living with partner”; “Living alone”; “Living without partner, but with children” (hereafter: single parents); “Living in another kind of shared apartment”; “None of the above options”. Our analysis does not include those in the last category (52 observations) or those with missing values (3 observations). In line with our conceptual model shown in Table 1, we combined couples without children and those who share their apartment in another way into the category, Shared living without children. Table 2 breaks down the descriptive statistics for each of the four groups<sup>2</sup> . 
 
@@ -163,7 +163,7 @@ Single parents were also concerned about a lack of social interactions, as indic
 
 3 All translations were done with the free version of the neural machine translation <u>—</u> 
 
-> 3 All translations were done with the free version of the neural machine translation service DeepL: [www.DeepL.com/Translator,](http://www.deepl.com/Translator) with manual corrections in some cases to improve readability and to remove information that could potentially reveal identities from the quoted answers. 
+> 3 All translations were done with the free version of the neural machine translation service DeepL: [www.DeepL.com/Translator](http://www.deepl.com/Translator), with manual corrections in some cases to improve readability and to remove information that could potentially reveal identities from the quoted answers. 
 
 ![Figure 2](figures/Langenkamp_2022_My-Home-is-my-Castle/figure-2.png)
 
@@ -337,7 +337,7 @@ The narrative analysis provides empirical evidence that private living arrangeme
 
 ## DATA AVAILABILITY STATEMENT 
 
-The datasets presented in this study can be found in online repositories. The names of the repository/repositories and accession number(s) can be found below: [https://data.gesis.org/sharing/#!Detail/10.7802/2034.](https://data.gesis.org/sharing/#!Detail/10.7802/2034) 
+The datasets presented in this study can be found in online repositories. The names of the repository/repositories and accession number(s) can be found below: [https://data.gesis.org/sharing/#!Detail/10.7802/2034](https://data.gesis.org/sharing/#!Detail/10.7802/2034). 
 
 ## ETHICS STATEMENT 
 
@@ -365,17 +365,17 @@ TC thanks the Spanish Ministry of Science and Innovation, Spanish Research Agenc
 
 - Benke, C., Autenrieth, L. K., Asselmann, E., and Pané-Farré, C. A. (2020). Lockdown, Quarantine Measures, and Social Distancing: Associations with Depression, Anxiety and Distress at the Beginning of the COVID-19 Pandemic Among Adults from Germany. Psychiatry Res. 293, 113462. [doi:10.1016/ j.psychres.2020.113462](https://doi.org/10.1016/j.psychres.2020.113462) 
 
-- Bennhold, Katrin., and Eddy, M. (2020). Germany Bans Groups of More Than 2 to [Stop Coronavirus as Merkel Self-Isolates. New York Times. Available at: https://www.nytimes.com/2020/03/22/world/europe/germany-coronavirus-budget. html.](https://www.nytimes.com/2020/03/22/world/europe/germany-coronavirus-budget.html) 
+- Bennhold, Katrin., and Eddy, M. (2020). Germany Bans Groups of More Than 2 to Stop Coronavirus as Merkel Self-Isolates. New York Times. Available at: [https://www.nytimes.com/2020/03/22/world/europe/germany-coronavirus-budget.html](https://www.nytimes.com/2020/03/22/world/europe/germany-coronavirus-budget.html). 
 
 - Benoit, K., Watanabe, K., Wang, H., Nulty, P., Obeng, A., Müller, S., et al. (2018). Quanteda: An R Package for the Quantitative Analysis of Textual Data. Joss 3, 774. [doi:10.21105/joss.00774](https://doi.org/10.21105/joss.00774) 
 
 - Benzies, K., and Mychasiuk, R. (2009). Fostering Family Resiliency: A Review of the [Key Protective Factors. Child. Fam. Soc. Work. 14, 103–114. doi:10.1111/j.1365-2206.2008.00586.x](https://doi.org/10.1111/j.1365-2206.2008.00586.x) 
 
-- BIB (2020). Alleinerziehende mit minderjährigen Kindern nach Geschlecht und ihr Anteil an den Familien insgesamt in Deutschland (1996-2018). Available at: [https://www.bib.bund.de/Permalink.html?id−10308622.](https://www.bib.bund.de/Permalink.html?id=10308622) 
+- BIB (2020). Alleinerziehende mit minderjährigen Kindern nach Geschlecht und ihr Anteil an den Familien insgesamt in Deutschland (1996-2018). Available at: [https://www.bib.bund.de/Permalink.html?id=10308622](https://www.bib.bund.de/Permalink.html?id=10308622). 
 
 - Boumans, J. W., and Trilling, D. (2016). Taking Stock of the Toolkit. Digital Journalism 4, 8–23. [doi:10.1080/21670811.2015.1096598](https://doi.org/10.1080/21670811.2015.1096598) 
 
-- Bundesgesetzesblatt (2020). Gesetz zum Schutz der Bevölkerung bei einer epidemischen Lage von nationaler Tragweite. Bundesanzeiger Verlag Teil 1 Nr1. Available at: [https://dejure.org/BGBl/2020/BGBl._I_S._587.](https://dejure.org/BGBl/2020/BGBl._I_S._587) 
+- Bundesgesetzesblatt (2020). Gesetz zum Schutz der Bevölkerung bei einer epidemischen Lage von nationaler Tragweite. Bundesanzeiger Verlag Teil 1 Nr1. Available at: [https://dejure.org/BGBl/2020/BGBl._I_S._587](https://dejure.org/BGBl/2020/BGBl._I_S._587). 
 
 - Burström, B., and Tao, W. (2020). Social Determinants of Health and Inequalities in COVID-19. Eur. J. Public Health [30, 617–618. doi:10.1093/eurpub/ckaa095](https://doi.org/10.1093/eurpub/ckaa095) 
 
@@ -425,7 +425,7 @@ TC thanks the Spanish Ministry of Science and Innovation, Spanish Research Agenc
 
 - Kreyenfeld, M., Zinn, S., Entringer, T., Goebel, J., Grabka, M. M., Graeber, D., et al. (2020). Coronavirus and Care: How the Coronavirus Crisis Affected Fathers’ Involvement in Germany. SOEPpapers. 
 
-- Leiner, D. J. (2020). SoSci Survey. Available at: [https://www.soscisurvey.de.](https://www.soscisurvey.de) 
+- Leiner, D. J. (2020). SoSci Survey. Available at: [https://www.soscisurvey.de](https://www.soscisurvey.de). 
 
 - Lucero, J. L., Lim, S., and Santiago, A. M. (2016). Changes in Economic Hardship and Intimate Partner Violence: A Family Stress Framework. J. Fam. Econ. Iss 37, 395–406. [doi:10.1007/s10834-016-9488-1](https://doi.org/10.1007/s10834-016-9488-1) 
 
@@ -433,7 +433,7 @@ TC thanks the Spanish Ministry of Science and Innovation, Spanish Research Agenc
 
 - Möhring, K., Naumann, E., Reifenscheid, M., Wenz, A., Rettig, T., Krieger, U., et al. (2020). The COVID-19 Pandemic and Subjective Well-Being: Longitudinal Evidence on Satisfaction with Work and Family. Eur. Societies 23, S601–S617. [doi:10.1080/14616696.2020.1833066](https://doi.org/10.1080/14616696.2020.1833066) 
 
-- Möhring, K., Weiland, A., Reifenscheid, M., and Naumann, E. (2021). Inequality in Employment Trajectories and Their Socio-Economic Consequences during the Early Phase of the COVID-19 Pandemic in Germany. SocArXiv, 1–39. Available at: [https://osf.io/preprints/socarxiv/m95df/.](https://osf.io/preprints/socarxiv/m95df/) 
+- Möhring, K., Weiland, A., Reifenscheid, M., and Naumann, E. (2021). Inequality in Employment Trajectories and Their Socio-Economic Consequences during the Early Phase of the COVID-19 Pandemic in Germany. SocArXiv, 1–39. Available at: [https://osf.io/preprints/socarxiv/m95df/](https://osf.io/preprints/socarxiv/m95df/). 
 
 - Naumann, E., Möhring, K., Reifenscheid, M., Wenz, A., Rettig, T., Lehrer, R., et al. (2020). COVID-19 Policies in Germany and Their Social, Political, and Psychological Consequences. Eur. Pol. Anal 6, [191–202. doi:10.1002/ epa2.1091](https://doi.org/10.1002/epa2.1091) 
 
@@ -467,7 +467,7 @@ TC thanks the Spanish Ministry of Science and Innovation, Spanish Research Agenc
 
 - Zhang, H. (2020). The Influence of the Ongoing COVID-19 Pandemic on Family Violence in China. J. Fam. Viol. [doi:10.1007/s10896-020-00196-8](https://doi.org/10.1007/s10896-020-00196-8) 
 
-- Zinn, S., and Bayer, M. (2020). Subjektive Belastung der Eltern durch Schulschließungen zu Zeiten des Corona-bedingten Lockdowns. SOEPpapers [Multidisciplinary Panel Data Res. Available at: https://www.diw.de/documents/ publikationen/73/diw_01.c.794185.de/diw_sp1097.pdf.](https://www.diw.de/documents/publikationen/73/diw_01.c.794185.de/diw_sp1097.pdf) 
+- Zinn, S., and Bayer, M. (2020). Subjektive Belastung der Eltern durch Schulschließungen zu Zeiten des Corona-bedingten Lockdowns. SOEPpapers Multidisciplinary Panel Data Res. Available at: [https://www.diw.de/documents/publikationen/73/diw_01.c.794185.de/diw_sp1097.pdf](https://www.diw.de/documents/publikationen/73/diw_01.c.794185.de/diw_sp1097.pdf). 
 
 Conflict of Interest: The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. 
 

@@ -123,7 +123,7 @@ Because our main aim is to analyze statistical differences for values between th
 
 5 It should be noted that being Muslim and being immigrant are almost perfectly correlated in our data, with only 3.6 percent of Muslims not having an immigration background (n = 67). Thus, we usually mean non-Muslims when we speak of “natives” in this article. 
 
-> 6 We use MPlus Version 8 (Muthén and Muthén, 2017). All code is available at: [https://dx.doi.org/10.17605/OSF.IO/YXR45.](https://dx.doi.org/10.17605/OSF.IO/YXR45) 
+> 6 We use MPlus Version 8 (Muthén and Muthén, 2017). All code is available at: [https://dx.doi.org/10.17605/OSF.IO/YXR45](https://dx.doi.org/10.17605/OSF.IO/YXR45). 
 
 TABLE 2 | Fit measures for the different levels of measurement invariance. 
 
@@ -478,7 +478,7 @@ CC: conceptualization, data preparation, and writing original draft. ME: method 
 
 - Jungkunz, S., Helbling, M., and Schwemmer, C. (2018). Xenophobia before and after the Paris 2015 attacks: evidence from a natural experiment. Ethnicities 19, [271–291. doi: 10.31235/osf.io/eykw2](https://doi.org/10.31235/osf.io/eykw2) 
 
-- [Kaminski, M. (2015). All the Terrorists Are Migrants. Available online at: https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu- russia-putin-borders-schengen (accessed January 22, 2019).](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen) 
+- Kaminski, M. (2015). All the Terrorists Are Migrants. Available online at: [https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen) (accessed January 22, 2019). 
 
 - Kaplan, E. H., and Small, C. A. (2006). Anti-Israel sentiment predicts anti-semitism [in Europe. J. Conflict Resol. 50, 548–561. doi: 10.1177/0022002706289184](https://doi.org/10.1177/0022002706289184) 
 
@@ -554,7 +554,7 @@ CC: conceptualization, data preparation, and writing original draft. ME: method 
 
 - Vasilopoulos, P., Marcus, G. E., and Foucault, M. (2018). Emotional responses to the charlie hebdo attacks: addressing the authoritarianism puzzle. Polit. Psychol. [39, 557–575. doi: 10.1111/pops.12439](https://doi.org/10.1111/pops.12439) 
 
-- Waterfield, B. (2015). Greece’s Defence Minister Threatens to Send Migrants Including Jihadists to Western Europe. Available online at: [https://www. telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence- minister-threatens-to-send-migrants-including-jihadists-to-Western- Europe.html (accessed October 08, 2020).](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html) 
+- Waterfield, B. (2015). Greece’s Defence Minister Threatens to Send Migrants Including Jihadists to Western Europe. Available online at: [https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html](https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html) (accessed October 08, 2020). 
 
 - West, S. G., and Taylor, A. B., and Wu, W. (2012). “Model fit and model selection in structural equation modeling,” in Handbook of Structural Equation Modeling, ed R. H. Hoyle (The Guilford Press), 209–231. 
 

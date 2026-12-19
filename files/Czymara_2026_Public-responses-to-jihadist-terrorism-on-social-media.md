@@ -276,7 +276,7 @@ These limitations notwithstanding, this paper offers valuable insights into the 
 
 ##### **Data availability** 
 
-The data generated during the study are not publicly available owing to privacy issues and Twitter's terms of service. However, corresponding Tweet identifiers are available from the corresponding author upon request. Supplemental materials and code to reproduce the analysis are [available at https://doi.org/10.17605/OSF.IO/HFJ7Y.](https://doi.org/10.17605/OSF.IO/HFJ7Y) 
+The data generated during the study are not publicly available owing to privacy issues and Twitter's terms of service. However, corresponding Tweet identifiers are available from the corresponding author upon request. Supplemental materials and code to reproduce the analysis are available at [https://doi.org/10.17605/OSF.IO/HFJ7Y](https://doi.org/10.17605/OSF.IO/HFJ7Y). 
 
 ##### **Ethical statement** 
 
@@ -300,116 +300,116 @@ Earlier versions of this paper were presented at the European Consortium for Soc
 
 ##### **Appendix A. Supplementary data** 
 
-[Supplementary data to this article can be found online at https://doi. org/10.1016/j.ssaho.2026.103569.](https://doi.org/10.1016/j.ssaho.2026.103569) 
+Supplementary data to this article can be found online at [https://doi.org/10.1016/j.ssaho.2026.103569](https://doi.org/10.1016/j.ssaho.2026.103569). 
 
 ##### **References**  
 
-Badaan, V., Hoffarth, M., Roper, C., Parker, T., & Jost, J. T. (2023). Ideological asymmetries in online hostility, intimidation, obscenity, and prejudice. _Scientific Reports, 13_(1), Article 22345. <https://doi.org/10.1038/s41598-023-46574-2> 
+- Badaan, V., Hoffarth, M., Roper, C., Parker, T., & Jost, J. T. (2023). Ideological asymmetries in online hostility, intimidation, obscenity, and prejudice. _Scientific Reports, 13_(1), Article 22345. <https://doi.org/10.1038/s41598-023-46574-2> 
 
-Barrie, C., & Ho, J. C. (2021). academictwitteR: An R package to access the Twitter academic research product track v2 API endpoint. _Journal of Open Source Software, 6_ (62), 3272. <https://doi.org/10.21105/joss.03272> 
+- Barrie, C., & Ho, J. C. (2021). academictwitteR: An R package to access the Twitter academic research product track v2 API endpoint. _Journal of Open Source Software, 6_ (62), 3272. <https://doi.org/10.21105/joss.03272> 
 
-Belcastro, L., Cantini, R., Marozzo, F., Talia, D., & Trunfio, P. (2019). Discovering political polarization on social media: A case study. 2019 15th international conference on semantics, knowledge and grids (SKG). 
+- Belcastro, L., Cantini, R., Marozzo, F., Talia, D., & Trunfio, P. (2019). Discovering political polarization on social media: A case study. 2019 15th international conference on semantics, knowledge and grids (SKG). 
 
-Belcastro, L., Cosentino, C., Marozzo, F., Gündüz-Cüre, M., & Öztürk-Birim, S. (2025). Multistakeholder disaster insights from social media using large Language models. IEEE Transactions on Computational Social Systems, 1–18. 
+- Belcastro, L., Cosentino, C., Marozzo, F., Gündüz-Cüre, M., & Öztürk-Birim, S. (2025). Multistakeholder disaster insights from social media using large Language models. IEEE Transactions on Computational Social Systems, 1–18. 
 
-Blank, G. (2017). The digital divide among Twitter users and its implications for social research. _Social Science Computer Review, 35_(6), 679–697. <https://doi.org/10.1177/0894439316671698> 
+- Blank, G. (2017). The digital divide among Twitter users and its implications for social research. _Social Science Computer Review, 35_(6), 679–697. <https://doi.org/10.1177/0894439316671698> 
 
-Blumer, H. (1958). Race prejudice as a sense of group position. Pacific Sociological Review, 1(1), 3–7. 
+- Blumer, H. (1958). Race prejudice as a sense of group position. Pacific Sociological Review, 1(1), 3–7. 
 
-Bove, V., Efthyvoulou, G., Ghazaryan, A., & Pickard, H. (2024). The emotional effect of terrorism. _Scientific Reports, 14_(1), Article 26525. <https://doi.org/10.1038/s41598-024-77350-5> 
+- Bove, V., Efthyvoulou, G., Ghazaryan, A., & Pickard, H. (2024). The emotional effect of terrorism. _Scientific Reports, 14_(1), Article 26525. <https://doi.org/10.1038/s41598-024-77350-5> 
 
-Brouard, S., Vasilopoulos, P., & Foucault, M. (2018). How terrorism affects political attitudes: France in the aftermath of the 2015–2016 attacks. _West European Politics, 41_(5), 1073–1099. <https://doi.org/10.1080/01402382.2018.1429752> 
+- Brouard, S., Vasilopoulos, P., & Foucault, M. (2018). How terrorism affects political attitudes: France in the aftermath of the 2015–2016 attacks. _West European Politics, 41_(5), 1073–1099. <https://doi.org/10.1080/01402382.2018.1429752> 
 
-Bulbulia, J. A., Afzali, M. U., Yogeeswaran, K., & Sibley, C. G. (2023). Long-term causal effects of far-right terrorism in New Zealand. _PNAS Nexus, 2_(8). 
+- Bulbulia, J. A., Afzali, M. U., Yogeeswaran, K., & Sibley, C. G. (2023). Long-term causal effects of far-right terrorism in New Zealand. _PNAS Nexus, 2_(8). 
 
-Castanho Silva, B. (2018). The (Non)Impact of the 2015 Paris terrorist attacks on political attitudes. _Personality and Social Psychology Bulletin, 44_(6), 838–850. <https://doi.org/10.1177/0146167217752118> 
+- Castanho Silva, B. (2018). The (Non)Impact of the 2015 Paris terrorist attacks on political attitudes. _Personality and Social Psychology Bulletin, 44_(6), 838–850. <https://doi.org/10.1177/0146167217752118> 
 
-Czymara, C. S., Dochow-Sondershaus, S., Drouhot, L. G., Simsek, M., & Spörlein, C. (2023). Catalyst of hate? Ethnic insulting on YouTube in the aftermath of terror attacks in France, Germany and the United Kingdom 2014–2017. _Journal of Ethnic and Migration Studies, 49_(2), 535–553. <https://doi.org/10.1080/1369183X.2022.2100552> 
+- Czymara, C. S., Dochow-Sondershaus, S., Drouhot, L. G., Simsek, M., & Spörlein, C. (2023). Catalyst of hate? Ethnic insulting on YouTube in the aftermath of terror attacks in France, Germany and the United Kingdom 2014–2017. _Journal of Ethnic and Migration Studies, 49_(2), 535–553. <https://doi.org/10.1080/1369183X.2022.2100552> 
 
-Czymara, C. S., & Gorodzeisky, A. (2024). Hostility on Twitter in the aftermath of terror attacks. _Journal of Computational Social Science_. <https://doi.org/10.1007/s42001-024-00272-9> 
+- Czymara, C. S., & Gorodzeisky, A. (2024). Hostility on Twitter in the aftermath of terror attacks. _Journal of Computational Social Science_. <https://doi.org/10.1007/s42001-024-00272-9> 
 
-Czymara, C. S., & Schmidt-Catran, A. W. (2017). Refugees unwelcome? Changes in the public acceptance of immigrants and refugees in Germany in the course of Europe's ‘Immigration Crisis’. _European Sociological Review, 33_(6), 735–751. <https://doi.org/10.1093/esr/jcx071> 
+- Czymara, C. S., & Schmidt-Catran, A. W. (2017). Refugees unwelcome? Changes in the public acceptance of immigrants and refugees in Germany in the course of Europe's ‘Immigration Crisis’. _European Sociological Review, 33_(6), 735–751. <https://doi.org/10.1093/esr/jcx071> 
 
-Darwish, K., Magdy, W., Rahimi, A., Baldwin, T., & Abokhodair, N. (2018). Predicting online islamophobic behavior after #ParisAttacks. _Journal of Web Science, 4_(2), 34–52. <https://doi.org/10.1561/106.00000013> 
+- Darwish, K., Magdy, W., Rahimi, A., Baldwin, T., & Abokhodair, N. (2018). Predicting online islamophobic behavior after #ParisAttacks. _Journal of Web Science, 4_(2), 34–52. <https://doi.org/10.1561/106.00000013> 
 
-Dinesen, P. T., & Jæger, M. M. (2013). The effect of terror on institutional trust: New evidence from the 3/11 Madrid terrorist attack. _Political Psychology, 34_(6), 917–926. <https://doi.org/10.1111/pops.12025> 
+- Dinesen, P. T., & Jæger, M. M. (2013). The effect of terror on institutional trust: New evidence from the 3/11 Madrid terrorist attack. _Political Psychology, 34_(6), 917–926. <https://doi.org/10.1111/pops.12025> 
 
-Eshima, S., Imai, K., & Sasaki, T. (2024). Keyword-assisted topic models. _American Journal of Political Science, 68_(2), 730–750. <https://doi.org/10.1111/ajps.12779> 
+- Eshima, S., Imai, K., & Sasaki, T. (2024). Keyword-assisted topic models. _American Journal of Political Science, 68_(2), 730–750. <https://doi.org/10.1111/ajps.12779> 
 
-Finseraas, H., Jakobsson, N., & Kotsadam, A. (2011). Did the murder of Theo van gogh change Europeans' immigration Policy preferences? _Kyklos, 64_(3), 396–409. <https://doi.org/10.1111/j.1467-6435.2011.00512.x> 
+- Finseraas, H., Jakobsson, N., & Kotsadam, A. (2011). Did the murder of Theo van gogh change Europeans' immigration Policy preferences? _Kyklos, 64_(3), 396–409. <https://doi.org/10.1111/j.1467-6435.2011.00512.x> 
 
-Fischer-Preßler, D., Schwemmer, C., & Fischbach, K. (2019). Collective sense-making in times of crisis: Connecting terror management theory with Twitter user reactions to the Berlin terrorist attack. _Computers in Human Behavior, 100_, 138–151. <https://doi.org/10.1016/j.chb.2019.05.012> 
+- Fischer-Preßler, D., Schwemmer, C., & Fischbach, K. (2019). Collective sense-making in times of crisis: Connecting terror management theory with Twitter user reactions to the Berlin terrorist attack. _Computers in Human Behavior, 100_, 138–151. <https://doi.org/10.1016/j.chb.2019.05.012> 
 
-Flores, R. D. (2017). Do anti-immigrant laws shape public sentiment? A Study of Arizona's SB 1070 using Twitter data. _American Journal of Sociology, 123_(2), 333–384. <https://doi.org/10.1086/692983> 
+- Flores, R. D. (2017). Do anti-immigrant laws shape public sentiment? A Study of Arizona's SB 1070 using Twitter data. _American Journal of Sociology, 123_(2), 333–384. <https://doi.org/10.1086/692983> 
 
-Garcia, D., & Rimé, B. (2019). Collective emotions and social resilience in the digital traces after a terrorist attack. _Psychological Science, 30_(4), 617–628. <https://doi.org/10.1177/0956797619831964> 
+- Garcia, D., & Rimé, B. (2019). Collective emotions and social resilience in the digital traces after a terrorist attack. _Psychological Science, 30_(4), 617–628. <https://doi.org/10.1177/0956797619831964> 
 
-Giavazzi, F., Iglhaut, F., Lemoli, G., & Rubera, G. (2023). Terrorist attacks, cultural incidents, and the vote for radical parties: Analyzing text from Twitter. _American Journal of Political Science_. , Article 12764. <https://doi.org/10.1111/ajps.12764> 
+- Giavazzi, F., Iglhaut, F., Lemoli, G., & Rubera, G. (2023). Terrorist attacks, cultural incidents, and the vote for radical parties: Analyzing text from Twitter. _American Journal of Political Science_. , Article 12764. <https://doi.org/10.1111/ajps.12764> 
 
-Gilardi, F., Alizadeh, M., & Kubli, M. (2023). ChatGPT outperforms crowd workers for text-annotation tasks. _Proceedings of the National Academy of Sciences, 120_(30), Article e2305016120. <https://doi.org/10.1073/pnas.2305016120> 
+- Gilardi, F., Alizadeh, M., & Kubli, M. (2023). ChatGPT outperforms crowd workers for text-annotation tasks. _Proceedings of the National Academy of Sciences, 120_(30), Article e2305016120. <https://doi.org/10.1073/pnas.2305016120> 
 
-Greenberg, J., Pyszczynski, T., & Solomon, S. (1986). The causes and consequences of a need for self-esteem: A terror management theory. In _Public self and private self_ (pp. 189–212). Springer. 
+- Greenberg, J., Pyszczynski, T., & Solomon, S. (1986). The causes and consequences of a need for self-esteem: A terror management theory. In _Public self and private self_ (pp. 189–212). Springer. 
 
-Grobelscheg, L., Sliwa, K., Kušen, E., & Strembeck, M. (2022). On the dynamics of narratives of crisis during terror attacks. _2022 ninth international conference on social networks analysis, management and security (SNAMS)_. <https://doi.org/10.1109/SNAMS58071.2022.10062580> 
+- Grobelscheg, L., Sliwa, K., Kušen, E., & Strembeck, M. (2022). On the dynamics of narratives of crisis during terror attacks. _2022 ninth international conference on social networks analysis, management and security (SNAMS)_. <https://doi.org/10.1109/SNAMS58071.2022.10062580> 
 
-Hohner, J., Schulze, H., Greipl, S., & Rieger, D. (2022). From solidarity to blame game: A computational approach to comparing far-right and general public Twitter discourse in the aftermath of the Hanau terror attack. _Studies in Communication and Media, 11_ (2), 304–333. <https://doi.org/10.5771/2192-4007-2022-2-304> 
+- Hohner, J., Schulze, H., Greipl, S., & Rieger, D. (2022). From solidarity to blame game: A computational approach to comparing far-right and general public Twitter discourse in the aftermath of the Hanau terror attack. _Studies in Communication and Media, 11_ (2), 304–333. <https://doi.org/10.5771/2192-4007-2022-2-304> 
 
-Hopkins, D. J. (2010). Politicized places: Explaining where and when immigrants provoke local opposition. American Political Science Review, 104(1), 40–60. 
+- Hopkins, D. J. (2010). Politicized places: Explaining where and when immigrants provoke local opposition. American Political Science Review, 104(1), 40–60. 
 
-Hurtado Bodell, M., Magnusson, M., & Keuschnigg, M. (2024). Seeded topic models in digital archives: Analyzing interpretations of immigration in Swedish newspapers, 1945–2019. _Sociological Methods & Research_. , Article 00491241241268453. <https://doi.org/10.1177/00491241241268453> 
+- Hurtado Bodell, M., Magnusson, M., & Keuschnigg, M. (2024). Seeded topic models in digital archives: Analyzing interpretations of immigration in Swedish newspapers, 1945–2019. _Sociological Methods & Research_. , Article 00491241241268453. <https://doi.org/10.1177/00491241241268453> 
 
-Hurtado Bodell, M., & Menshikova, A. (2026). Mechanisms of change: How focus events reshape online meaning-making. _Poetics_. <https://doi.org/10.1016/j.poetic.2026.102108> 
+- Hurtado Bodell, M., & Menshikova, A. (2026). Mechanisms of change: How focus events reshape online meaning-making. _Poetics_. <https://doi.org/10.1016/j.poetic.2026.102108> 
 
-Jović, M., Šubelj, L., Golob, T., Makarovič, M., Yasseri, T., Krstićev, D. B., Škrbić, S., & Levnajić, Z. (2023). Terrorist attacks sharpen the binary perception of “Us” vs. “Them”. _Scientific Reports, 13_(1), Article 12451. <https://doi.org/10.1038/s41598-023-39035-3> 
+- Jović, M., Šubelj, L., Golob, T., Makarovič, M., Yasseri, T., Krstićev, D. B., Škrbić, S., & Levnajić, Z. (2023). Terrorist attacks sharpen the binary perception of “Us” vs. “Them”. _Scientific Reports, 13_(1), Article 12451. <https://doi.org/10.1038/s41598-023-39035-3> 
 
-Kaakinen, M., Oksanen, A., & Räsänen, P. (2018). Did the risk of exposure to online hate increase after the November 2015 Paris attacks? A group relations approach. _Computers in Human Behavior, 78_, 90–97. <https://doi.org/10.1016/j.chb.2017.09.022> 
+- Kaakinen, M., Oksanen, A., & Räsänen, P. (2018). Did the risk of exposure to online hate increase after the November 2015 Paris attacks? A group relations approach. _Computers in Human Behavior, 78_, 90–97. <https://doi.org/10.1016/j.chb.2017.09.022> 
 
-Kaminski, M. (2015). All the terrorists are migrants. _Politico.Eu_. <https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/>. 
+- Kaminski, M. (2015). All the terrorists are migrants. _Politico.Eu_. <https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/>. 
 
-Kostakos, P., Nykanen, M., Martinviita, M., Pandya, A., & Oussalah, M. (2018). MetaTerrorism: Identifying linguistic patterns in public discourse after an attack. _2018 IEEE/ACM international conference on advances in social networks analysis and mining (ASONAM)_. <https://doi.org/10.1109/ASONAM.2018.8508647> 
+- Kostakos, P., Nykanen, M., Martinviita, M., Pandya, A., & Oussalah, M. (2018). MetaTerrorism: Identifying linguistic patterns in public discourse after an attack. _2018 IEEE/ACM international conference on advances in social networks analysis and mining (ASONAM)_. <https://doi.org/10.1109/ASONAM.2018.8508647> 
 
-Kušen, E., & Strembeck, M. (2022). Dynamics of personal responses to terror attacks: A temporal network analysis perspective. _Proceedings of the 7th international conference on complexity, future information systems and risk_. <https://doi.org/10.5220/0011078100003197> 
+- Kušen, E., & Strembeck, M. (2022). Dynamics of personal responses to terror attacks: A temporal network analysis perspective. _Proceedings of the 7th international conference on complexity, future information systems and risk_. <https://doi.org/10.5220/0011078100003197> 
 
-Kušen, E., & Strembeck, M. (2023). _Short- and long-term impact of psychological distance on human responses to a terror attack, 33_. Online Social Networks and Media, Article 100243. <https://doi.org/10.1016/j.osnem.2023.100243> 
+- Kušen, E., & Strembeck, M. (2023). _Short- and long-term impact of psychological distance on human responses to a terror attack, 33_. Online Social Networks and Media, Article 100243. <https://doi.org/10.1016/j.osnem.2023.100243> 
 
-Legewie, J. (2013). Terrorist events and attitudes toward immigrants: A natural experiment. _American Journal of Sociology, 118_(5), 1199–1245. <https://doi.org/10.1086/669605> 
+- Legewie, J. (2013). Terrorist events and attitudes toward immigrants: A natural experiment. _American Journal of Sociology, 118_(5), 1199–1245. <https://doi.org/10.1086/669605> 
 
-Lindenmayr, M., Kusen, E., & Strembeck, M. (2021). “Stronger than hate”: On the dissemination of hate speech during the 2020 Vienna terrorist attack. _2021 eighth international conference on social network analysis, management and security (SNAMS), 01_–08. <https://doi.org/10.1109/SNAMS53716.2021.9732081> 
+- Lindenmayr, M., Kusen, E., & Strembeck, M. (2021). “Stronger than hate”: On the dissemination of hate speech during the 2020 Vienna terrorist attack. _2021 eighth international conference on social network analysis, management and security (SNAMS), 01_–08. <https://doi.org/10.1109/SNAMS53716.2021.9732081> 
 
-McGuinness, D., & Gozzi, L. (2024). _Solingen attack: Germany's Olaf Scholz vows crackdown_ on illegal migration. Www.Bbc.Com. <https://www.bbc.com/news/articles/cj081mrlm7eo>. 
+- McGuinness, D., & Gozzi, L. (2024). _Solingen attack: Germany's Olaf Scholz vows crackdown_ on illegal migration. Www.Bbc.Com. <https://www.bbc.com/news/articles/cj081mrlm7eo>. 
 
-Menshikova, A., & van Tubergen, F. (2022). What drives anti-immigrant sentiments online? A novel approach using Twitter. _European Sociological Review, 38_(5), 694–706. <https://doi.org/10.1093/esr/jcac006> 
+- Menshikova, A., & van Tubergen, F. (2022). What drives anti-immigrant sentiments online? A novel approach using Twitter. _European Sociological Review, 38_(5), 694–706. <https://doi.org/10.1093/esr/jcac006> 
 
-Müller, K., & Schwarz, C. (2021). Fanning the flames of hate: Social media and hate crime. _Journal of the European Economic Association, 19_(4), 2131–2167. <https://doi.org/10.1093/jeea/jvaa045> 
+- Müller, K., & Schwarz, C. (2021). Fanning the flames of hate: Social media and hate crime. _Journal of the European Economic Association, 19_(4), 2131–2167. <https://doi.org/10.1093/jeea/jvaa045> 
 
-Nägel, C., & Lutter, M. (2020). The Christmas market attack in Berlin and attitudes toward refugees: A natural experiment with data from the European Social Survey. _European Journal for Security Research, 5_(2), 199–221. <https://doi.org/10.1007/s41125-020-00066-w> 
+- Nägel, C., & Lutter, M. (2020). The Christmas market attack in Berlin and attitudes toward refugees: A natural experiment with data from the European Social Survey. _European Journal for Security Research, 5_(2), 199–221. <https://doi.org/10.1007/s41125-020-00066-w> 
 
-Neubaum, G., Rösner, L., Rosenthal-von der Pütten, A. M., & Krämer, N. C. (2014). Psychosocial functions of social media usage in a disaster situation: A multimethodological approach. _Computers in Human Behavior, 34_, 28–38. 
+- Neubaum, G., Rösner, L., Rosenthal-von der Pütten, A. M., & Krämer, N. C. (2014). Psychosocial functions of social media usage in a disaster situation: A multimethodological approach. _Computers in Human Behavior, 34_, 28–38. 
 
-Nussio, E., Bove, V., & Steele, B. (2019). The consequences of terrorism on migration attitudes across Europe. _Political Geography, 75_, 1–10. <https://doi.org/10.1016/j.polgeo.2019.102047> 
+- Nussio, E., Bove, V., & Steele, B. (2019). The consequences of terrorism on migration attitudes across Europe. _Political Geography, 75_, 1–10. <https://doi.org/10.1016/j.polgeo.2019.102047> 
 
-Ornstein, J. T., Blasingame, E. N., & Truscott, J. S. (2025). How to train your stochastic parrot: Large language models for political texts. _Political Science Research and Methods_, 13(2), 264–281. 
+- Ornstein, J. T., Blasingame, E. N., & Truscott, J. S. (2025). How to train your stochastic parrot: Large language models for political texts. _Political Science Research and Methods_, 13(2), 264–281. 
 
-Pyszczynski, T., Solomon, S., & Greenberg, J. (2003). _In the wake of 9/11: The psychology_ of terror. American Psychological Association. 
+- Pyszczynski, T., Solomon, S., & Greenberg, J. (2003). _In the wake of 9/11: The psychology_ of terror. American Psychological Association. 
 
-Reichelt, M., & Müller, C. (2024). Terrorism and the employment of Middle Eastern men: A relational approach to event-based labor market effects. _SocArXiv_. <https://doi.org/10.31235/osf.io/j3yat> 
+- Reichelt, M., & Müller, C. (2024). Terrorism and the employment of Middle Eastern men: A relational approach to event-based labor market effects. _SocArXiv_. <https://doi.org/10.31235/osf.io/j3yat> 
 
-Savelkoul, M., Te Grotenhuis, M., & Scheepers, P. (2022). Has the terrorist attack on Charlie Hebdo fuelled resistance towards Muslim immigrants in Europe? Results from a natural experiment in six European countries. _Acta Sociologica, 65_(4), 357–373. <https://doi.org/10.1177/00016993221088447> 
+- Savelkoul, M., Te Grotenhuis, M., & Scheepers, P. (2022). Has the terrorist attack on Charlie Hebdo fuelled resistance towards Muslim immigrants in Europe? Results from a natural experiment in six European countries. _Acta Sociologica, 65_(4), 357–373. <https://doi.org/10.1177/00016993221088447> 
 
-Spörlein, C., & Schlueter, E. (2020). Ethnic insults in YouTube comments: Social contagion and selection effects during the German “Refugee Crisis”. _European Sociological Review_. <https://doi.org/10.1093/esr/jcaa053> 
+- Spörlein, C., & Schlueter, E. (2020). Ethnic insults in YouTube comments: Social contagion and selection effects during the German “Refugee Crisis”. _European Sociological Review_. <https://doi.org/10.1093/esr/jcaa053> 
 
-Tambuscio, M., & Tschiggerl, M. (2023). “#schleichdiduoaschloch” Terror, collective memory, and social media. _Social Media_+ _Society, 9_(3). 
+- Tambuscio, M., & Tschiggerl, M. (2023). “#schleichdiduoaschloch” Terror, collective memory, and social media. _Social Media_+ _Society, 9_(3). 
 
-Törnberg, P. (2023). ChatGPT-4 outperforms experts and crowd workers in annotating political Twitter messages with zero-shot learning. _(arXiv:2304.06588). arXiv_. <http://arxiv.org/abs/2304.06588>. 
+- Törnberg, P. (2023). ChatGPT-4 outperforms experts and crowd workers in annotating political Twitter messages with zero-shot learning. _(arXiv:2304.06588). arXiv_. <http://arxiv.org/abs/2304.06588>. 
 
-Turkoglu, O., & Chadefaux, T. (2022). The effect of terrorist attacks on attitudes and its duration. _Political Science Research and Methods_, 1–10. <https://doi.org/10.1017/psrm.2022.2> 
+- Turkoglu, O., & Chadefaux, T. (2022). The effect of terrorist attacks on attitudes and its duration. _Political Science Research and Methods_, 1–10. <https://doi.org/10.1017/psrm.2022.2> 
 
-Vasilopoulos, P., Marcus, G. E., Valentino, N. A., & Foucault, M. (2019). Fear, anger, and voting for the far right: Evidence from the November 13, 2015 Paris Terror attacks: Fear, anger, and voting for the far right. _Political Psychology, 40_(4), 679–704. <https://doi.org/10.1111/pops.12513> 
+- Vasilopoulos, P., Marcus, G. E., Valentino, N. A., & Foucault, M. (2019). Fear, anger, and voting for the far right: Evidence from the November 13, 2015 Paris Terror attacks: Fear, anger, and voting for the far right. _Political Psychology, 40_(4), 679–704. <https://doi.org/10.1111/pops.12513> 
 
-Waterfield, B. (2015). Greece's defence minister threatens to send migrants including jihadists to Western Europe. <https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html>. 
+- Waterfield, B. (2015). Greece's defence minister threatens to send migrants including jihadists to Western Europe. <https://www.telegraph.co.uk/news/worldnews/islamic-state/11459675/Greeces-defence-minister-threatens-to-send-migrants-including-jihadists-to-Western-Europe.html>. 
 
-Weber, M., Grunow, D., Chen, Y., & Eger, S. (2023). Social solidarity with Ukrainian and Syrian refugees in the Twitter discourse. A comparison between 2015 and 2022. _European Societies_, 1–28. <https://doi.org/10.1080/14616696.2023.2275604> 
+- Weber, M., Grunow, D., Chen, Y., & Eger, S. (2023). Social solidarity with Ukrainian and Syrian refugees in the Twitter discourse. A comparison between 2015 and 2022. _European Societies_, 1–28. <https://doi.org/10.1080/14616696.2023.2275604> 
 
-Williams, M. L., & Burnap, P. (2016). Cyberhate on social media in the aftermath of Woolwich: A case Study in computational criminology and big data. _British Journal of Criminology, 56_(2), 211–238. <https://doi.org/10.1093/bjc/azv059> 
+- Williams, M. L., & Burnap, P. (2016). Cyberhate on social media in the aftermath of Woolwich: A case Study in computational criminology and big data. _British Journal of Criminology, 56_(2), 211–238. <https://doi.org/10.1093/bjc/azv059> 
 
-Yum, Y.-O., & Schenck-Hamlin, W. (2005). Reactions to 9/11 as a function of terror management and perspective taking. _The Journal of Social Psychology, 145_(3), 265–286. <https://doi.org/10.3200/SOCP.145.3.265-286> 
+- Yum, Y.-O., & Schenck-Hamlin, W. (2005). Reactions to 9/11 as a function of terror management and perspective taking. _The Journal of Social Psychology, 145_(3), 265–286. <https://doi.org/10.3200/SOCP.145.3.265-286> 

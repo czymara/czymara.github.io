@@ -235,7 +235,7 @@ Tackling this paradox can be the key to securing social cohesion in Germany and 
 
 ### Notes 
 
-> 1 Cf. [https://de.statista.com/statistik/daten/studie/16 5258/umfrage/reichweite-der-meistbesuchten-nachr ichtenwebsites/](https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuchten-nachrichtenwebsites/) 
+> 1 Cf. [https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuchten-nachrichtenwebsites/](https://de.statista.com/statistik/daten/studie/165258/umfrage/reichweite-der-meistbesuchten-nachrichtenwebsites/) 
 
 > 2 Also mind that none of the events mentioned before took place immediately before the first wave. 
 
@@ -257,7 +257,7 @@ Tackling this paradox can be the key to securing social cohesion in Germany and 
 
 - Ceobanu, A. M. and Escandell, X. (2010). Comparative analyses of public attitudes toward immigrants and immigration using multinational survey data: a review of theories and research. Annual Review of Sociology, 36, 309–328. 
 
-- Connor, P. (2016). Number of refugees to Europe surges to [record 1.3 million in 2015. Available from: <http://www.pew global.org/2016/08/02/number-of-refugees-to-europe-surges-](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) [to-record-1-3-million-in-2015/ > [accessed 26 April 2017].](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) 
+- Connor, P. (2016). Number of refugees to Europe surges to record 1.3 million in 2015. Available from: <[http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) [to-record-1-3-million-in-2015/ > [accessed 26 April 2017].](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) 
 
 - Czymara, C. S. and Schmidt-Catran, A. W. (2016). Wer Ist in Deutschland Willkommen? Eine Vignettenanalyse Zur Akzeptanz von Einwanderern. Kölner Zeitschrift Für Soziologie Und Sozialpsychologie, 68, 193–227. 
 
@@ -269,7 +269,7 @@ Tackling this paradox can be the key to securing social cohesion in Germany and 
 
 - DuMouchel, W. H. and Duncan, G. J. (1983). Using sample survey weights in multiple regression analyses of stratified samples. Journal of the American Statistical Association, 78, 535–543. 
 
-- DW. (2016). String of New Year’s Eve sexual assaults outrages Cologne. Available from: [<http://www.dw.com/en/string-of-new-years-eve-sexual-assaults-outrages-cologne/a-18958334](http://www.dw.com/en/string-of-new-years-eve-sexual-assaults-outrages-cologne/a-18958334) > [accessed 2 February 2016]. 
+- DW. (2016). String of New Year’s Eve sexual assaults outrages Cologne. Available from: <[http://www.dw.com/en/string-of-new-years-eve-sexual-assaults-outrages-cologne/a-18958334](http://www.dw.com/en/string-of-new-years-eve-sexual-assaults-outrages-cologne/a-18958334) > [accessed 2 February 2016]. 
 
 - Finseraas, H., Jakobsson, N. and Kotsadam, A. (2011). Did the murder of Theo van Gogh change Europeans’ immigration policy preferences? Kyklos, 64, 396–409. 
 
@@ -285,7 +285,7 @@ Tackling this paradox can be the key to securing social cohesion in Germany and 
 
 - Iyengar, S. and Kinder, D. R. (2010). News that Matters: Television and American Opinion. Chicago: University of Chicago Press. 
 
-- Knobbe, M. et al. (2015). Locals step in to help refugees in need. Available from: [<http://www.spiegel.de/international/germany/ refugees-encounter-willing-helpers-in-germany-a-1048536.html](http://www.spiegel.de/international/germany/refugees-encounter-willing-helpers-in-germany-a-1048536.html) > [accessed 21 October 2016]. 
+- Knobbe, M. et al. (2015). Locals step in to help refugees in need. Available from: <[http://www.spiegel.de/international/germany/refugees-encounter-willing-helpers-in-germany-a-1048536.html](http://www.spiegel.de/international/germany/refugees-encounter-willing-helpers-in-germany-a-1048536.html) > [accessed 21 October 2016]. 
 
 - Kuhfeld, W. F. (2010). Marketing Research Methods in SAS. Experimental Design, Choice, Conjoint and Graphical Techniques. Cary: SAS-Institute TS-722. 
 
@@ -293,9 +293,9 @@ Tackling this paradox can be the key to securing social cohesion in Germany and 
 
 - Legewie, J. (2013). Terrorist events and attitudes toward immigrants: a natural experiment. American Journal of Sociology, 118, 1199–1245. 
 
-- Lutz, M. (2016). Das Phänomen ,,taharrush gamea “ist in [Deutschland angekommen. Available from: <https://www.welt. de/politik/deutschland/article150813517/Das-Phaenomen-tahar rush-gamea-ist-in-Deutschland-angekommen.html# > [accessed](https://www.welt.de/politik/deutschland/article150813517/Das-Phaenomen-taharrush-gamea-ist-in-Deutschland-angekommen.html#) 8 November 2016]. 
+- Lutz, M. (2016). Das Phänomen ,,taharrush gamea “ist in Deutschland angekommen. Available from: <[https://www.welt.de/politik/deutschland/article150813517/Das-Phaenomen-taharrush-gamea-ist-in-Deutschland-angekommen.html#](https://www.welt.de/politik/deutschland/article150813517/Das-Phaenomen-taharrush-gamea-ist-in-Deutschland-angekommen.html#) > [accessed 8 November 2016]. 
 
-- Meisner, M. and Wischmeyer, N. (2016). Rechtsextreme nutzen Köln für rassistische Hetze. Available from: [<http://www. tagesspiegel.de/politik/nach-der-silvesternacht-rechtsextreme- nutzen-koeln-fuer-rassistische-hetze/12790838.](http://www.tagesspiegel.de/politik/nach-der-silvesternacht-rechtsextreme-nutzen-koeln-fuer-rassistische-hetze/12790838.html) [html > [accessed 2 November 2016].](http://www.tagesspiegel.de/politik/nach-der-silvesternacht-rechtsextreme-nutzen-koeln-fuer-rassistische-hetze/12790838.html) 
+- Meisner, M. and Wischmeyer, N. (2016). Rechtsextreme nutzen Köln für rassistische Hetze. Available from: <[http://www.tagesspiegel.de/politik/nach-der-silvesternacht-rechtsextreme-nutzen-koeln-fuer-rassistische-hetze/12790838](http://www.tagesspiegel.de/politik/nach-der-silvesternacht-rechtsextreme-nutzen-koeln-fuer-rassistische-hetze/12790838.html). [html > [accessed 2 November 2016].](http://www.tagesspiegel.de/politik/nach-der-silvesternacht-rechtsextreme-nutzen-koeln-fuer-rassistische-hetze/12790838.html) 
 
 - Navarrete, C. D. et al. (2010). Prejudice at the nexus of race and gender: an outgroup male target hypothesis. Journal of Personality and Social Psychology, 98, 933–945. 
 
@@ -303,9 +303,9 @@ Tackling this paradox can be the key to securing social cohesion in Germany and 
 
 - Smiley, K. T., Emerson, M. O. and Markussen, J. W. (2017). Immigration attitudes before and after tragedy in Copenhagen: the importance of political affiliation and safety concerns. Sociological Forum, 32, 321–338. 
 
-- Spiegel Online. (2016). De Maizière nennt Kölner Silvesternacht “Wendepunkt”. Available from: [<http://www.spiegel.de/panor ama/gesellschaft/thomas-de-maiziere-nennt-koelner-silvesternacht- wendepunkt-a-1118162.html](http://www.spiegel.de/panorama/gesellschaft/thomas-de-maiziere-nennt-koelner-silvesternacht-wendepunkt-a-1118162.html) > [accessed 2 November 2016]. 
+- Spiegel Online. (2016). De Maizière nennt Kölner Silvesternacht “Wendepunkt”. Available from: <[http://www.spiegel.de/panorama/gesellschaft/thomas-de-maiziere-nennt-koelner-silvesternacht-wendepunkt-a-1118162.html](http://www.spiegel.de/panorama/gesellschaft/thomas-de-maiziere-nennt-koelner-silvesternacht-wendepunkt-a-1118162.html) > [accessed 2 November 2016]. 
 
-- Weiland, S. (2016). Wie die AfD die Übergriffe von Köln instrumentalisiert. Available from: [<http://www.spiegel.de/politik/ deutschland/koeln-afd-instrumentalisiert-uebergriffe-polit](http://www.spiegel.de/politik/deutschland/koeln-afd-instrumentalisiert-uebergriffe-politisch-a-1070895.html) [isch-a-1070895.html > [accessed 2 November 2016].](http://www.spiegel.de/politik/deutschland/koeln-afd-instrumentalisiert-uebergriffe-politisch-a-1070895.html) 
+- Weiland, S. (2016). Wie die AfD die Übergriffe von Köln instrumentalisiert. Available from: <[http://www.spiegel.de/politik/deutschland/koeln-afd-instrumentalisiert-uebergriffe-polit](http://www.spiegel.de/politik/deutschland/koeln-afd-instrumentalisiert-uebergriffe-politisch-a-1070895.html) [isch-a-1070895.html > [accessed 2 November 2016].](http://www.spiegel.de/politik/deutschland/koeln-afd-instrumentalisiert-uebergriffe-politisch-a-1070895.html) 
 
 Christian S. Czymara is a PhD fellow at the Cologne Graduate School in Management, Economics and Social Sciences at the University of Cologne. His research focuses on attitudes towards immigrants and their various individual and contextual determinants. He recently published a paper on the acceptance of immigrants in the Kölner Zeitschrift für Soziologie und Sozialpsychologie. 
 

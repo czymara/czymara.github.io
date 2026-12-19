@@ -169,7 +169,7 @@ Bedrohungswahrnehmung mit einer erhöhten Wahlneigung zugunsten der AfD assoziie
 
 Um die binäre Natur der abhängigen Variablen AfD-Wahl im zweiten Teil der Analyse zu berücksichtigen, verwenden wir dieselben Kontrollvariablen wie im ersten Teil der Regressionsanalyse, nutzen jedoch die von Karlson, Holm und Breen vorgestellte Methode zum Vergleich ineinander geschachtelter NichtWahrscheinlichkeitsmodelle (KHB-Methode) anstelle einer linearen Regression. Die KHB-Methode ist eine Dekompositionstechnik, mit der direkte und indirekte Korrelationen, d. h. Mediationseffekte, für binäre abhängige Variablen zerlegt werden können (Kohler et al., 2011; Kohler & Karlson, 2010). Wie von Kohler und Kollegen erläutert, ist das zentrale Problem beim Vergleich ineinander geschachtelter nichtlinearer Modelle, dass diese reskaliert werden, wenn neue Variablen hinzugefügt werden. Dies verändert den Haupteffekt der unabhängigen Variablen (X) auf das Ergebnis (Y), wenn eine Mediatorvariable (Z) enthalten ist, unabhängig davon, ob sich Z tatsächlich auf X bezieht oder nicht. Kurz zusammengefasst löst die KHB-Methode dieses Problem und erlaubt eine verlässliche Mediationsanalyse (Breen et al., 2021).<sup>4</sup> 
 
-> 4 Das Replikationsmaterial für sämtliche Analysen dieses Beitrags ist unter [https://osf.io/ rkp9u herunterladbar.](https://osf.io/rkp9u) 
+> 4 Das Replikationsmaterial für sämtliche Analysen dieses Beitrags ist unter [https://osf.io/rkp9u](https://osf.io/rkp9u) herunterladbar. 
 
 ### **4 Ergebnisse** 
 
@@ -288,124 +288,124 @@ Unsere Studie erweitert den bestehenden Forschungsstand und legt nahe, dass Zuwa
 
 ### **Literatur** 
 
-- Abou-Chadi, T. (2016). Niche party success and mainstream party policy shifts – How green and radical right parties differ in their impact. In _British Journal of Political Science, 46_ [(2). https://doi.org/10.1017/S0007123414000155.](https://doi.org/10.1017/S0007123414000155) 
+- Abou-Chadi, T. (2016). Niche party success and mainstream party policy shifts – How green and radical right parties differ in their impact. In _British Journal of Political Science, 46_ (2). [https://doi.org/10.1017/S0007123414000155](https://doi.org/10.1017/S0007123414000155). 
 
-- Alba, R., Rumbaut, R. G., & Marotz, K. (2005). A distorted nation: Perceptions of racial/ ethnic group sizes and attitudes toward immigrants and other minorities. _Social Forces, 84_ [(2). https://doi.org/10.1353/sof.2006.0002.](https://doi.org/10.1353/sof.2006.0002) 
+- Alba, R., Rumbaut, R. G., & Marotz, K. (2005). A distorted nation: Perceptions of racial/ ethnic group sizes and attitudes toward immigrants and other minorities. _Social Forces, 84_ (2). [https://doi.org/10.1353/sof.2006.0002](https://doi.org/10.1353/sof.2006.0002). 
 
 - Amnesty International. (2018). _Amnesty International Report 2017/2018: The state of the world’s human rights._ AMNESTY INTERNATIONAL UK. 
 
-- Anckar, C. (2020). The most-similar and most-different systems design in comparative policy analysis. In _Handbook of research methods and applications in comparative policy analysis_ [. https://doi.org/10.4337/9781788111195.00008.](https://doi.org/10.4337/9781788111195.00008) 
+- Anckar, C. (2020). The most-similar and most-different systems design in comparative policy analysis. In _Handbook of research methods and applications in comparative policy analysis_ . [https://doi.org/10.4337/9781788111195.00008](https://doi.org/10.4337/9781788111195.00008). 
 
-- Arzheimer, K. (2008). Protest, Neo-Liberalism or Anti-Immigrant Sentiment: What Motivates the Voters of the Extreme Right in Western Europe? _Zeitschrift Fur Vergleichende Politikwissenschaft, 2_ [(2). https://doi.org/10.1007/s12286-008-0011-4.](https://doi.org/10.1007/s12286-008-0011-4) 
+- Arzheimer, K. (2008). Protest, Neo-Liberalism or Anti-Immigrant Sentiment: What Motivates the Voters of the Extreme Right in Western Europe? _Zeitschrift Fur Vergleichende Politikwissenschaft, 2_ (2). [https://doi.org/10.1007/s12286-008-0011-4](https://doi.org/10.1007/s12286-008-0011-4). 
 
-- Atzpodien, D. S. (2022). Party competition in migration debates: The influence of the AfD on party positions in German state parliaments. _German Politics, 31_ (3). [https://doi.org/10.1080/09644008.2020.1860211.](https://doi.org/10.1080/09644008.2020.1860211) 
+- Atzpodien, D. S. (2022). Party competition in migration debates: The influence of the AfD on party positions in German state parliaments. _German Politics, 31_ (3). [https://doi.org/10.1080/09644008.2020.1860211](https://doi.org/10.1080/09644008.2020.1860211). 
 
 - Becker, S., & Fetzer, T. (2016). Does migration cause extreme voting? _Working Paper._ 
 
-- Bernhard, L., & Kriesi, H. (2019). Populism in election times: A comparative analysis of 11 countries in Western Europe. _West European Politics, 42_ [(6). https://doi.org/10.1080/014 02382.2019.1596694.](https://doi.org/10.1080/01402382.2019.1596694) 
+- Bernhard, L., & Kriesi, H. (2019). Populism in election times: A comparative analysis of 11 countries in Western Europe. _West European Politics, 42_ (6). [https://doi.org/10.1080/01402382.2019.1596694](https://doi.org/10.1080/01402382.2019.1596694). 
 
 - Bertelsman Stiftung. (2015). _Willkommenskultur in Deutschland: Entwicklungen und Herausforderungen._ Bertelsmann. 
 
-- Bitzl, C., & Kurze, M. (2021). Rechtsextreme Muslimhetze: Die Instrumentalisierung von Religion als Vote-Seeking-Strategie der AfD. _Zeitschrift Für Religion, Gesellschaft Und Politik, 5_ [(2). https://doi.org/10.1007/s41682-021-00076-y.](https://doi.org/10.1007/s41682-021-00076-y) 
+- Bitzl, C., & Kurze, M. (2021). Rechtsextreme Muslimhetze: Die Instrumentalisierung von Religion als Vote-Seeking-Strategie der AfD. _Zeitschrift Für Religion, Gesellschaft Und Politik, 5_ (2). [https://doi.org/10.1007/s41682-021-00076-y](https://doi.org/10.1007/s41682-021-00076-y). 
 
 - Blalock, H. M. (1957). Per cent non-white and discrimination in the south. _Source, 22_ (6). American Sociological Review. 
 
-- Blinder, S. (2015). Imagined immigration: The impact of different meanings of „immigrants“ in public opinion and policy debates in Britain. _Political Studies, 63_ [(1). https://doi.org/10. 1111/1467-9248.12053.](https://doi.org/10.1111/1467-9248.12053) 
+- Blinder, S. (2015). Imagined immigration: The impact of different meanings of „immigrants“ in public opinion and policy debates in Britain. _Political Studies, 63_ (1). [https://doi.org/10.1111/1467-9248.12053](https://doi.org/10.1111/1467-9248.12053). 
 
-- BMI. (2024, August 1). _Islamismus und Salafismus_ [. https://www.bmi.bund.de/de/themen/sic herheit/extremismus/islamismus-und-salafismus/islamismus-und-salafismus-node.html.](https://www.bmi.bund.de/de/themen/sicherheit/extremismus/islamismus-und-salafismus/islamismus-und-salafismus-node.html) 
+- BMI. (2024, August 1). _Islamismus und Salafismus_ . [https://www.bmi.bund.de/de/themen/sicherheit/extremismus/islamismus-und-salafismus/islamismus-und-salafismus-node.html](https://www.bmi.bund.de/de/themen/sicherheit/extremismus/islamismus-und-salafismus/islamismus-und-salafismus-node.html). 
 
-- Bolet, D. (2020). Local labour market competition and radical right voting: Evidence from France. _European Journal of Political Research, 59_ (4). [https://doi.org/10.1111/1475-6765.12378.](https://doi.org/10.1111/1475-6765.12378) 
+- Bolet, D. (2020). Local labour market competition and radical right voting: Evidence from France. _European Journal of Political Research, 59_ (4). [https://doi.org/10.1111/1475-6765.12378](https://doi.org/10.1111/1475-6765.12378). 
 
-- Brader, T., Valentino, N. A., & Suhay, E. (2008). What triggers public opposition to immigration? Anxiety, group cues, and immigration threat. _American Journal of Political Science, 52_ [(4). https://doi.org/10.1111/j.1540-5907.2008.00353.x.](https://doi.org/10.1111/j.1540-5907.2008.00353.x) 
+- Brader, T., Valentino, N. A., & Suhay, E. (2008). What triggers public opposition to immigration? Anxiety, group cues, and immigration threat. _American Journal of Political Science, 52_ (4). [https://doi.org/10.1111/j.1540-5907.2008.00353.x](https://doi.org/10.1111/j.1540-5907.2008.00353.x). 
 
-- Breen, R., Bernt Karlson, K., & Holm, A. (2021). A Note on a Reformulation of the KHB Method. _Sociological Methods and Research, 50_ (2). [https://doi.org/10.1177/0049124118789717.](https://doi.org/10.1177/0049124118789717) 
+- Breen, R., Bernt Karlson, K., & Holm, A. (2021). A Note on a Reformulation of the KHB Method. _Sociological Methods and Research, 50_ (2). [https://doi.org/10.1177/0049124118789717](https://doi.org/10.1177/0049124118789717). 
 
-- Czymara, C. S. (2020). Attitudes toward refugees in contemporary Europe: A longitudinal perspective on cross-national differences. _Social Forces_. [https://doi.org/10.1093/sf/soaa055.](https://doi.org/10.1093/sf/soaa055) 
+- Czymara, C. S. (2020). Attitudes toward refugees in contemporary Europe: A longitudinal perspective on cross-national differences. _Social Forces_. [https://doi.org/10.1093/sf/soaa055](https://doi.org/10.1093/sf/soaa055). 
 
-- Czymara, C. S., & Dochow, S. (2018). Mass media and concerns about immigration in Germany in the 21st century: Individual-level evidence over 15 years. _European Sociological Review, 34_ [(4). https://doi.org/10.1093/esr/jcy019.](https://doi.org/10.1093/esr/jcy019) 
+- Czymara, C. S., & Dochow, S. (2018). Mass media and concerns about immigration in Germany in the 21st century: Individual-level evidence over 15 years. _European Sociological Review, 34_ (4). [https://doi.org/10.1093/esr/jcy019](https://doi.org/10.1093/esr/jcy019). 
 
-- Czymara, C. S., & Klingeren, M. Van. (2021). New perspective? Comparing frame occurrence in online and traditional news media reporting on Europe’s „Migration Crisis.“ _Communications,_ [136–162. https://doi.org/10.1515/commun-2019-0188.](https://doi.org/10.1515/commun-2019-0188) 
+- Czymara, C. S., & Klingeren, M. Van. (2021). New perspective? Comparing frame occurrence in online and traditional news media reporting on Europe’s „Migration Crisis.“ _Communications,_ 136–162. [https://doi.org/10.1515/commun-2019-0188](https://doi.org/10.1515/commun-2019-0188). 
 
-- Daniel, H. (2010). How many immigrants? Foreign-born population innumeracy in Europe. _Public Opinion Quarterly, 74_ [(4). https://doi.org/10.1093/poq/nfq013.](https://doi.org/10.1093/poq/nfq013) 
+- Daniel, H. (2010). How many immigrants? Foreign-born population innumeracy in Europe. _Public Opinion Quarterly, 74_ (4). [https://doi.org/10.1093/poq/nfq013](https://doi.org/10.1093/poq/nfq013). 
 
-- Diekmann, I., & Janzen, O. (2024). Zwischen Pauschalisierung und Differenzierung – Einstellungen gegenüber Muslim:Innen und dem Islam in Deutschland. _Religionsmonitor Bertelsmann Stiftung_ [. https://doi.org/10.11586/2024084.](https://doi.org/10.11586/2024084) 
+- Diekmann, I., & Janzen, O. (2024). Zwischen Pauschalisierung und Differenzierung – Einstellungen gegenüber Muslim:Innen und dem Islam in Deutschland. _Religionsmonitor Bertelsmann Stiftung_ . [https://doi.org/10.11586/2024084](https://doi.org/10.11586/2024084). 
 
 - Elwert, F. (2013). Chapter 13 graphical causal models. In _Handbook of causal analysis for social research_. 
 
-- Gorodzeisky, A., & Semyonov, M. (2020). Perceptions and misperceptions: Actual size, perceived size and opposition to immigration in European societies. _Journal of Ethnic and Migration Studies, 46_ [(3). https://doi.org/10.1080/1369183X.2018.1550158.](https://doi.org/10.1080/1369183X.2018.1550158) 
+- Gorodzeisky, A., & Semyonov, M. (2020). Perceptions and misperceptions: Actual size, perceived size and opposition to immigration in European societies. _Journal of Ethnic and Migration Studies, 46_ (3). [https://doi.org/10.1080/1369183X.2018.1550158](https://doi.org/10.1080/1369183X.2018.1550158). 
 
-- Hainmueller, J., & Hopkins, D. J. (2014). Public attitudes toward immigration. _Annual Review of Political Science, 17_ [. https://doi.org/10.1146/annurev-polisci-102512-194818.](https://doi.org/10.1146/annurev-polisci-102512-194818) 
+- Hainmueller, J., & Hopkins, D. J. (2014). Public attitudes toward immigration. _Annual Review of Political Science, 17_ . [https://doi.org/10.1146/annurev-polisci-102512-194818](https://doi.org/10.1146/annurev-polisci-102512-194818). 
 
-- Hartmann, J., Kurz, K., & Lengfeld, H. (2022). Modernization Losers’ revenge? Income mobility and support for right- and left-wing populist parties in Germany. _European Sociological Review, 38_ [(1). https://doi.org/10.1093/esr/jcab024.](https://doi.org/10.1093/esr/jcab024) 
+- Hartmann, J., Kurz, K., & Lengfeld, H. (2022). Modernization Losers’ revenge? Income mobility and support for right- and left-wing populist parties in Germany. _European Sociological Review, 38_ (1). [https://doi.org/10.1093/esr/jcab024](https://doi.org/10.1093/esr/jcab024). 
 
-- Heiland, F. (2004). Trends in East-West German migration from 1989 to 2002. _Demographic Research, 11_ [. https://doi.org/10.4054/DemRes.2004.11.7.](https://doi.org/10.4054/DemRes.2004.11.7) 
+- Heiland, F. (2004). Trends in East-West German migration from 1989 to 2002. _Demographic Research, 11_ . [https://doi.org/10.4054/DemRes.2004.11.7](https://doi.org/10.4054/DemRes.2004.11.7). 
 
-- Hewstone, M., & Swart, H. (2011). Fifty-odd years of inter-group contact: From hypothesis to integrated theory. _British Journal of Social Psychology, 50_ [(3). https://doi.org/10.1111/ j.2044-8309.2011.02047.x.](https://doi.org/10.1111/j.2044-8309.2011.02047.x) 
+- Hewstone, M., & Swart, H. (2011). Fifty-odd years of inter-group contact: From hypothesis to integrated theory. _British Journal of Social Psychology, 50_ (3). [https://doi.org/10.1111/j.2044-8309.2011.02047.x](https://doi.org/10.1111/j.2044-8309.2011.02047.x). 
 
-- Hjerm, M. (2007). Do numbers really count? Group threat theory revisited. _Journal of Ethnic and Migration Studies, 33_ [(8). https://doi.org/10.1080/13691830701614056.](https://doi.org/10.1080/13691830701614056) 
+- Hjerm, M. (2007). Do numbers really count? Group threat theory revisited. _Journal of Ethnic and Migration Studies, 33_ (8). [https://doi.org/10.1080/13691830701614056](https://doi.org/10.1080/13691830701614056). 
 
-- Hopkins, D. J. (2010). Politicized places: Explaining where and when immigrants provoke local opposition. _American Political Science Review, 104_ [(1). https://doi.org/10.1017/S00 03055409990360.](https://doi.org/10.1017/S0003055409990360) 
+- Hopkins, D. J. (2010). Politicized places: Explaining where and when immigrants provoke local opposition. _American Political Science Review, 104_ (1). [https://doi.org/10.1017/S0003055409990360](https://doi.org/10.1017/S0003055409990360). 
 
-- Kaufmann, E., & Goodwin, M. J. (2018). The diversity wave: A meta-analysis of the nativeborn white response to ethnic diversity. _Social Science Research, 76_. [https://doi.org/10.1016/j.ssresearch.2018.07.008.](https://doi.org/10.1016/j.ssresearch.2018.07.008) 
+- Kaufmann, E., & Goodwin, M. J. (2018). The diversity wave: A meta-analysis of the nativeborn white response to ethnic diversity. _Social Science Research, 76_. [https://doi.org/10.1016/j.ssresearch.2018.07.008](https://doi.org/10.1016/j.ssresearch.2018.07.008). 
 
 - Kohler, U., & Karlson, K. B. (2010). KHB: Stata module to decompose total effects into direct and indirect via KHB-method. _Statistical Software Components, revised 24 Feb 2019_. 
 
-- Kohler, U., Karlson, K. B., & Holm, A. (2011). Comparing coefficients of nested nonlinear probability models. _Stata Journal, 11_ [(3). https://doi.org/10.1177/1536867x1101100306.](https://doi.org/10.1177/1536867x1101100306) 
+- Kohler, U., Karlson, K. B., & Holm, A. (2011). Comparing coefficients of nested nonlinear probability models. _Stata Journal, 11_ (3). [https://doi.org/10.1177/1536867x1101100306](https://doi.org/10.1177/1536867x1101100306). 
 
-- Lengfeld, H. (2017). Die „Alternative für Deutschland“: Eine Partei für Modernisierungsverlierer? _Kolner Zeitschrift Fur Soziologie Und Sozialpsychologie, 69_ [(2). https://doi.org/10. 1007/s11577-017-0446-1.](https://doi.org/10.1007/s11577-017-0446-1) 
+- Lengfeld, H. (2017). Die „Alternative für Deutschland“: Eine Partei für Modernisierungsverlierer? _Kolner Zeitschrift Fur Soziologie Und Sozialpsychologie, 69_ (2). [https://doi.org/10.1007/s11577-017-0446-1](https://doi.org/10.1007/s11577-017-0446-1). 
 
-- Lengfeld, H. (2018). Der „Kleine Mann“ und die AfD: Was steckt dahinter? _KZfSS Kölner Zeitschrift Für Soziologie Und Sozialpsychologie, 70_ [(2). https://doi.org/10.1007/s11577-018-0536-8.](https://doi.org/10.1007/s11577-018-0536-8) 
+- Lengfeld, H. (2018). Der „Kleine Mann“ und die AfD: Was steckt dahinter? _KZfSS Kölner Zeitschrift Für Soziologie Und Sozialpsychologie, 70_ (2). [https://doi.org/10.1007/s11577-018-0536-8](https://doi.org/10.1007/s11577-018-0536-8). 
 
-- Lewandowsky, M., & Wagner, A. (2023). Fighting for a lost cause? Availability of populist radical right voters for established parties. The case of Germany. _Representation, 59_ (3). [https://doi.org/10.1080/00344893.2022.2091012.](https://doi.org/10.1080/00344893.2022.2091012) 
+- Lewandowsky, M., & Wagner, A. (2023). Fighting for a lost cause? Availability of populist radical right voters for established parties. The case of Germany. _Representation, 59_ (3). [https://doi.org/10.1080/00344893.2022.2091012](https://doi.org/10.1080/00344893.2022.2091012). 
 
-- Liu, Z., Tan, Y., & Chai, Y. (2020). Neighbourhood-scale public spaces, inter-group attitudes and migrant integration in Beijing, China. _Urban Studies_, _57_ [(12). https://doi.org/10.1177/ 0042098019879376.](https://doi.org/10.1177/0042098019879376) 
+- Liu, Z., Tan, Y., & Chai, Y. (2020). Neighbourhood-scale public spaces, inter-group attitudes and migrant integration in Beijing, China. _Urban Studies_, _57_ (12). [https://doi.org/10.1177/0042098019879376](https://doi.org/10.1177/0042098019879376). 
 
-- Margalit, Y., & Solodoch, O. (2022). Against the flow: Differentiating between public opposition to the immigration stock and flow. _British Journal of Political Science, 52_ (3). [https://doi.org/10.1017/S0007123420000940.](https://doi.org/10.1017/S0007123420000940) 
+- Margalit, Y., & Solodoch, O. (2022). Against the flow: Differentiating between public opposition to the immigration stock and flow. _British Journal of Political Science, 52_ (3). [https://doi.org/10.1017/S0007123420000940](https://doi.org/10.1017/S0007123420000940). 
 
-- May, A. C., & Czymara, C. S. (2024). Careless whisper: Political elite discourses activate national identities for far-right voting preferences. _Nations and Nationalism, 30_ (1). [https://doi.org/10.1111/nana.12985.](https://doi.org/10.1111/nana.12985) 
+- May, A. C., & Czymara, C. S. (2024). Careless whisper: Political elite discourses activate national identities for far-right voting preferences. _Nations and Nationalism, 30_ (1). [https://doi.org/10.1111/nana.12985](https://doi.org/10.1111/nana.12985). 
 
-- Melcher, R., Meißelbach, C., Schöne, M., & Thieme, T. (2022). _Sicherheit und Kriminalität in Sachsen (SKiSAX) 2022 – Hauptdatensatz. ZA8883 Datenfile Version 1.0.0_. GESIS, [Köln. https://doi.org/10.4232/1.14424.](https://doi.org/10.4232/1.14424) 
+- Melcher, R., Meißelbach, C., Schöne, M., & Thieme, T. (2022). _Sicherheit und Kriminalität in Sachsen (SKiSAX) 2022 – Hauptdatensatz. ZA8883 Datenfile Version 1.0.0_. GESIS, Köln. [https://doi.org/10.4232/1.14424](https://doi.org/10.4232/1.14424). 
 
-- Melcher, R., Meißelbach, C., Schöne, M., & Thieme, T. (2024). _Sicherheit und Kriminalität in Sachsen (SKiSAX) 2022. Regionaldatensatz. ZA8884 Datenfile Version 1.0.0_. [https://doi.org/10.4232/1.14440.](https://doi.org/10.4232/1.14440) 
+- Melcher, R., Meißelbach, C., Schöne, M., & Thieme, T. (2024). _Sicherheit und Kriminalität in Sachsen (SKiSAX) 2022. Regionaldatensatz. ZA8884 Datenfile Version 1.0.0_. [https://doi.org/10.4232/1.14440](https://doi.org/10.4232/1.14440). 
 
-- Meltzer, C. E., Eberl, J. M., Theorin, N., Heidenreich, T., Strömbäck, J., Boomgaarden, H. G., & Schemer, C. (2021). Media effects on policy preferences toward free movement: Evidence from five EU member states. _Journal of Ethnic and Migration Studies, 47_ (15). [https://doi.org/10.1080/1369183X.2020.1778454.](https://doi.org/10.1080/1369183X.2020.1778454) 
+- Meltzer, C. E., Eberl, J. M., Theorin, N., Heidenreich, T., Strömbäck, J., Boomgaarden, H. G., & Schemer, C. (2021). Media effects on policy preferences toward free movement: Evidence from five EU member states. _Journal of Ethnic and Migration Studies, 47_ (15). [https://doi.org/10.1080/1369183X.2020.1778454](https://doi.org/10.1080/1369183X.2020.1778454). 
 
-- Meuleman, B., Davidov, E., & Billiet, J. (2009). Changing attitudes toward immigration in Europe, 2002–2007: A dynamic group conflict theory approach. _Social Science Research, 38_ [(2). https://doi.org/10.1016/j.ssresearch.2008.09.006.](https://doi.org/10.1016/j.ssresearch.2008.09.006) 
+- Meuleman, B., Davidov, E., & Billiet, J. (2009). Changing attitudes toward immigration in Europe, 2002–2007: A dynamic group conflict theory approach. _Social Science Research, 38_ (2). [https://doi.org/10.1016/j.ssresearch.2008.09.006](https://doi.org/10.1016/j.ssresearch.2008.09.006). 
 
 - Norris, P., & Inglehart, R. (2019). _Cultural backlash: Trump, Brexit, and authoritarian populism_. Cambridge University Press. 
 
-- Pettigrew, T. F., Tropp, L. R., Wagner, U., & Christ, O. (2011). Recent advances in intergroup contact theory. _International Journal of Intercultural Relations, 35_ [(3). https://doi.org/10. 1016/j.ijintrel.2011.03.001.](https://doi.org/10.1016/j.ijintrel.2011.03.001) 
+- Pettigrew, T. F., Tropp, L. R., Wagner, U., & Christ, O. (2011). Recent advances in intergroup contact theory. _International Journal of Intercultural Relations, 35_ (3). [https://doi.org/10.1016/j.ijintrel.2011.03.001](https://doi.org/10.1016/j.ijintrel.2011.03.001). 
 
-- Pottie-Sherman, Y., & Wilkes, R. (2017). Does size really matter? On the relationship between immigrant group size and anti-immigrant prejudice. _International Migration Review, 51_ [(1). https://doi.org/10.1111/imre.12191.](https://doi.org/10.1111/imre.12191) 
+- Pottie-Sherman, Y., & Wilkes, R. (2017). Does size really matter? On the relationship between immigrant group size and anti-immigrant prejudice. _International Migration Review, 51_ (1). [https://doi.org/10.1111/imre.12191](https://doi.org/10.1111/imre.12191). 
 
-- Preacher, K. J. (2015). Advances in mediation analysis: A survey and synthesis of new developments. _Annual Review of Psychology, 66_ [. https://doi.org/10.1146/annurev-psych-010 814-015258.](https://doi.org/10.1146/annurev-psych-010814-015258) 
+- Preacher, K. J. (2015). Advances in mediation analysis: A survey and synthesis of new developments. _Annual Review of Psychology, 66_ . [https://doi.org/10.1146/annurev-psych-010814-015258](https://doi.org/10.1146/annurev-psych-010814-015258). 
 
-- Quillian, L. (1995). Prejudice as a response to perceived group threat: Population composition and anti-immigrant and racial prejudice in Europe. _American Sociological Review, 60_ [(4). https://doi.org/10.2307/2096296.](https://doi.org/10.2307/2096296) 
+- Quillian, L. (1995). Prejudice as a response to perceived group threat: Population composition and anti-immigrant and racial prejudice in Europe. _American Sociological Review, 60_ (4). [https://doi.org/10.2307/2096296](https://doi.org/10.2307/2096296). 
 
-- Rooduijn, M. (2019). State of the field: How to study populism and adjacent topics? A plea for both more and less focus. _European Journal of Political Research, 58_ (1), 362–372. [https://doi.org/10.1111/1475-6765.12314.](https://doi.org/10.1111/1475-6765.12314) 
+- Rooduijn, M. (2019). State of the field: How to study populism and adjacent topics? A plea for both more and less focus. _European Journal of Political Research, 58_ (1), 362–372. [https://doi.org/10.1111/1475-6765.12314](https://doi.org/10.1111/1475-6765.12314). 
 
 - Rovira Kaltwasser, C. (2017). Populism and the question of how to respond to it. In _The Oxford handbook of populism_ (Bd. 1). 
 
-- Schlueter, E., & Scheepers, P. (2010). The relationship between outgroup size and antioutgroup attitudes: A theoretical synthesis and empirical test of group threat- and intergroup contact theory. _Social Science Research, 39_ (2). [https://doi.org/10.1016/j.ssresearch.2009.07.006.](https://doi.org/10.1016/j.ssresearch.2009.07.006) 
+- Schlueter, E., & Scheepers, P. (2010). The relationship between outgroup size and antioutgroup attitudes: A theoretical synthesis and empirical test of group threat- and intergroup contact theory. _Social Science Research, 39_ (2). [https://doi.org/10.1016/j.ssresearch.2009.07.006](https://doi.org/10.1016/j.ssresearch.2009.07.006). 
 
-- Schmidt-Catran, A. W., Fairbrother, M., & Andreß, H. J. (2019). Multilevel models for the analysis of comparative survey data: Common problems and some solutions. _Kolner Zeitschrift Fur Soziologie Und Sozialpsychologie, 71_. [https://doi.org/10.1007/s11577-019-00607-9.](https://doi.org/10.1007/s11577-019-00607-9) 
+- Schmidt-Catran, A. W., Fairbrother, M., & Andreß, H. J. (2019). Multilevel models for the analysis of comparative survey data: Common problems and some solutions. _Kolner Zeitschrift Fur Soziologie Und Sozialpsychologie, 71_. [https://doi.org/10.1007/s11577-019-00607-9](https://doi.org/10.1007/s11577-019-00607-9). 
 
-- Semyonov, M., Raijman, R., Tov, A. Y., & Schmidt, P. (2004). Population size, perceived threat, and exclusion: A multiple-indicators analysis of attitudes toward foreigners in Germany. _Social Science Research, 33_ (4). [https://doi.org/10.1016/j.ssresearch.2003.11.003.](https://doi.org/10.1016/j.ssresearch.2003.11.003) 
+- Semyonov, M., Raijman, R., Tov, A. Y., & Schmidt, P. (2004). Population size, perceived threat, and exclusion: A multiple-indicators analysis of attitudes toward foreigners in Germany. _Social Science Research, 33_ (4). [https://doi.org/10.1016/j.ssresearch.2003.11.003](https://doi.org/10.1016/j.ssresearch.2003.11.003). 
 
-- Sides, J., & Citrin, J. (2007). European opinion about immigration: The role of identities, interests and information. _British Journal of Political Science, 37_ (3). [https://doi.org/10.1017/S0007123407000257.](https://doi.org/10.1017/S0007123407000257) 
+- Sides, J., & Citrin, J. (2007). European opinion about immigration: The role of identities, interests and information. _British Journal of Political Science, 37_ (3). [https://doi.org/10.1017/S0007123407000257](https://doi.org/10.1017/S0007123407000257). 
 
-- Sidler, P., Knotz, C., & Ruedin, D. (2024). How do people perceive immigrants? Relating perceptions to numbers. _Journal of Race, Ethnicity and Politics_ [. https://doi.org/10.1017/ rep.2024.18.](https://doi.org/10.1017/rep.2024.18) 
+- Sidler, P., Knotz, C., & Ruedin, D. (2024). How do people perceive immigrants? Relating perceptions to numbers. _Journal of Race, Ethnicity and Politics_ . [https://doi.org/10.1017/rep.2024.18](https://doi.org/10.1017/rep.2024.18). 
 
-- Stecker, C., & Debus, M. (2019). Refugees Welcome? Zum Einfluss der Flüchtlingsunterbringung auf den Wahlerfolg der AfD bei der Bundestagswahl 2017 in Bayern. _Politische Vierteljahresschrift, 60_ [(2). https://doi.org/10.1007/s11615-019-00151-3.](https://doi.org/10.1007/s11615-019-00151-3) 
+- Stecker, C., & Debus, M. (2019). Refugees Welcome? Zum Einfluss der Flüchtlingsunterbringung auf den Wahlerfolg der AfD bei der Bundestagswahl 2017 in Bayern. _Politische Vierteljahresschrift, 60_ (2). [https://doi.org/10.1007/s11615-019-00151-3](https://doi.org/10.1007/s11615-019-00151-3). 
 
-- Steiner, N. D., Mader, M., & Schoen, H. (2024). Subjective losers of globalization. _European Journal of Political Research, 63_ [(1). https://doi.org/10.1111/1475-6765.12603.](https://doi.org/10.1111/1475-6765.12603) 
+- Steiner, N. D., Mader, M., & Schoen, H. (2024). Subjective losers of globalization. _European Journal of Political Research, 63_ (1). [https://doi.org/10.1111/1475-6765.12603](https://doi.org/10.1111/1475-6765.12603). 
 
-- Steinmayr, A. (2021). Contact versus exposure: Refugee presence and voting for the far right. _Review of Economics and Statistics, 103_ [(2). https://doi.org/10.1162/rest_a_00922.](https://doi.org/10.1162/rest_a_00922) 
+- Steinmayr, A. (2021). Contact versus exposure: Refugee presence and voting for the far right. _Review of Economics and Statistics, 103_ (2). [https://doi.org/10.1162/rest_a_00922](https://doi.org/10.1162/rest_a_00922). 
 
-- Stephan, W. G., & Stephan, C. W. (2017). Intergroup threat theory. In _The international encyclopedia of intercultural communication_ [. https://doi.org/10.1002/9781118783665.iei cc0162.](https://doi.org/10.1002/9781118783665.ieicc0162) 
+- Stephan, W. G., & Stephan, C. W. (2017). Intergroup threat theory. In _The international encyclopedia of intercultural communication_ . [https://doi.org/10.1002/9781118783665.ieicc0162](https://doi.org/10.1002/9781118783665.ieicc0162). 
 
-- van der Walt, S. (2020). Populism and the yearning for closure: From economic to cultural fragility. _European Journal of Social Theory, 23_ (4). [https://doi.org/10.1177/1368431019866338.](https://doi.org/10.1177/1368431019866338) 
+- van der Walt, S. (2020). Populism and the yearning for closure: From economic to cultural fragility. _European Journal of Social Theory, 23_ (4). [https://doi.org/10.1177/1368431019866338](https://doi.org/10.1177/1368431019866338). 
 
-- Weber, H. (2015). National and regional proportion of immigrants and perceived threat of immigration: A three-level analysis in Western Europe. _International Journal of Comparative Sociology, 56_ [(2). https://doi.org/10.1177/0020715215571950.](https://doi.org/10.1177/0020715215571950) 
+- Weber, H. (2015). National and regional proportion of immigrants and perceived threat of immigration: A three-level analysis in Western Europe. _International Journal of Comparative Sociology, 56_ (2). [https://doi.org/10.1177/0020715215571950](https://doi.org/10.1177/0020715215571950). 
 
-- Wong, C. J. (2007). „Little“ and „Big“ pictures in our heads race, local context, and innumeracy about racial groups in the United States. _Public Opinion Quarterly, 71_ [(3). https://doi.org/10.1093/poq/nfm023.](https://doi.org/10.1093/poq/nfm023)
+- Wong, C. J. (2007). „Little“ and „Big“ pictures in our heads race, local context, and innumeracy about racial groups in the United States. _Public Opinion Quarterly, 71_ (3). [https://doi.org/10.1093/poq/nfm023](https://doi.org/10.1093/poq/nfm023).

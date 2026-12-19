@@ -337,7 +337,7 @@ Christian Czymara is a postdoctoral researcher at the Department of Social Scien
 
 4. I use the lmer command of the R package from Bates et al. (2015) to calculate the hierarchical linear models and the very helpful packages of 
 
-[Lüdecke (2019) for plots and tables. All code is available at https://dx.doi.o rg/10.17605/OSF.IO/RPN92.](https://dx.doi.org/10.17605/OSF.IO/RPN92) 
+Lüdecke (2019) for plots and tables. All code is available at [https://dx.doi.org/10.17605/OSF.IO/RPN92](https://dx.doi.org/10.17605/OSF.IO/RPN92). 
 
 5. The models of Giesselmann and Schmidt-Catran (2019) include the original variables and their means. Using the variable’s means and demeaned versions yields identical estimates for the WE (see Bell, Fairbrother, and Jones 2019 or Andreß et al. 2013: 164 ff.). As a robustness check, I re-estimated the interaction models using the original variables and their means, as expected leading to the same results for the interactions. 
 
@@ -369,7 +369,7 @@ Christian Czymara is a postdoctoral researcher at the Department of Social Scien
 
 - Bates, Douglas, Martin Mächler, Ben Bolker, and Steve Walker. 2015. “Fitting Linear Mixed-Effects Models Using {lme4}.” _Journal of Statistical Software_ 67(1):1–48. 
 
-- BBC. 2016. “ _Migrant Crisis: EU-Turkey Deal Comes into Effect_ [.” Accessed: 2019-02-12. Retrieved https://www.bbc.com/news/world-europe-35854413](https://www.bbc.com/news/world-europe-35854413) 
+- BBC. 2016. “ _Migrant Crisis: EU-Turkey Deal Comes into Effect_ .” Accessed: 2019-02-12. Retrieved [https://www.bbc.com/news/world-europe-35854413](https://www.bbc.com/news/world-europe-35854413) 
 
 - Bell, Andrew, Malcolm Fairbrother, and Kelvyn Jones. 2019. “Fixed and Random Effects Models: Making an Informed Choice.” _Quality and Quantity_ 53(2):1051–1074. 
 
@@ -387,7 +387,7 @@ Christian Czymara is a postdoctoral researcher at the Department of Social Scien
 
 - Clark, Nicholas. 2014. “The EU’s Information Deficit: Comparing Political Knowledge across Levels of Governance.” _European Politics and Society_ 15(4):445–63. 
 
-- Connor, Phillip. 2016. “ _Number of Refugees to Europe Surges to Record 1.3 Million in 2015_ [, http://www. pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/.](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) Accessed: 2019-02-12.” Pew Research Center. 
+- Connor, Phillip. 2016. “ _Number of Refugees to Europe Surges to Record 1.3 Million in 2015_ , [http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/). Accessed: 2019-02-12.” Pew Research Center. 
 
 - Czymara, Christian S. 2019. “Propagated Preferences? Political Elite Discourses and Europeans’ Openness toward Muslim Immigrants.” _International Migration Review_ 1–26. 
 
@@ -455,7 +455,7 @@ Christian Czymara is a postdoctoral researcher at the Department of Social Scien
 
 - Kustov, Alexander. 2019. “Is there a Backlash against Immigration from Richer Countries? International Hierarchy and the Limits of Group Threat.” _Political Psychology_ 40(5):973–1000. 
 
-- Lüdecke, Daniel 2019. _SjPlot: Data Visualization for Statistics in Social Science_. [CRAN website: https:// CRAN.R-project.org/package=sjPlot.](https://CRAN.R-project.org/package=sjPlot) 
+- Lüdecke, Daniel 2019. _SjPlot: Data Visualization for Statistics in Social Science_. CRAN website: [https://CRAN.R-project.org/package=sjPlot](https://CRAN.R-project.org/package=sjPlot). 
 
 - McLaren, Lauren M. 2012. “The Cultural Divide in Europe: Migration, Multiculturalism, and Political Trust.” _World Politics_ 64(2):199–241. 
 
@@ -495,10 +495,10 @@ Christian Czymara is a postdoctoral researcher at the Department of Social Scien
 
 - Thorisdottir, Hulda, John T. Jost, Ido Liviatan, and Patrick E. Shrout. 2007. “Psychological Needs and Values Underlying Left-Right Political Orientation: Cross-National Evidence from Eastern and Western Europe.” _Public Opinion Quarterly_ 71(2):175–203. 
 
-- Trevelyan, Mark and Gareth Jones. 2015. “ _Which European Countries Offer the Most Social Benefits to Migrants_ [?” Accessed: 2019-06-28. Retrieved June 28, 2019. https://www.euronews.com/2015/09/16/ which-european-countries-offer-the-most-social-benefits-to-migrants](https://www.euronews.com/2015/09/16/which-european-countries-offer-the-most-social-benefits-to-migrants) 
+- Trevelyan, Mark and Gareth Jones. 2015. “ _Which European Countries Offer the Most Social Benefits to Migrants_ ?” Accessed: 2019-06-28. Retrieved June 28, 2019. [https://www.euronews.com/2015/09/16/which-european-countries-offer-the-most-social-benefits-to-migrants](https://www.euronews.com/2015/09/16/which-european-countries-offer-the-most-social-benefits-to-migrants) 
 
 - Weber, Hannes. 2015. “National and Regional Proportion of Immigrants and Perceived Threat of Immigration: A Three-Level Analysis in Western Europe.” _International Journal of Comparative Sociology_ 56(2):116–40. 
 
-- Ziller, Conrad and Sara Wallace Goodman 2019. “Local Government Efficiency and Anti-Immigrant Violence.” _Journal of Politics_. 1–13. Retrieved from [https://www.journals.uchicago.edu/doi/full/10.1086/707399.](https://www.journals.uchicago.edu/doi/full/10.1086/707399) 
+- Ziller, Conrad and Sara Wallace Goodman 2019. “Local Government Efficiency and Anti-Immigrant Violence.” _Journal of Politics_. 1–13. Retrieved from [https://www.journals.uchicago.edu/doi/full/10.1086/707399](https://www.journals.uchicago.edu/doi/full/10.1086/707399). 
 
 - Ziller, Conrad. 2015. “Ethnic Diversity, Economic and Cultural Contexts, and Social Trust: Cross-Sectional and Longitudinal Evidence from European Regions, 2002-2010.” _Social Forces_ 93(3):1211–40.

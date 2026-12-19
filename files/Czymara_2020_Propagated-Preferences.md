@@ -384,7 +384,7 @@ Supplemental material for this article is available online at [https://journals.
 
 - Bohman, A. 2011. “Articulated Antipathies: Political Influence on Anti-Immigrant Attitudes.” International Journal of Comparative Sociology 52(6):457–77. 
 
-———, and M. Hjerm. 2016. “In the Wake of Radical Right Electoral Success: A CrossCountry Comparative Study of Anti-Immigration Attitudes over Time.” Journal of Ethnic and Migration Studies 42(11):1729–47. 
+- ———, and M. Hjerm. 2016. “In the Wake of Radical Right Electoral Success: A CrossCountry Comparative Study of Anti-Immigration Attitudes over Time.” Journal of Ethnic and Migration Studies 42(11):1729–47. 
 
 - Breen, R., K. B. Karlson, and A. Holm 2018. Interpreting and Understanding Logits, Probits, and Other Non-Linear Probability Models. Annual Review of Sociology 44:39–54. 
 
@@ -440,7 +440,7 @@ Supplemental material for this article is available online at [https://journals.
 
 - Kalogeropoulos, A., and D. N. Hopmann. 2018. “Interpersonal Discussions and Immigration Attitudes.” Communications 44(2):185–203. 
 
-- [Kaminski, M. 2015. “All the Terrorists Are Migrants.” https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/) 
+- Kaminski, M. 2015. “All the Terrorists Are Migrants.” [https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/) 
 
 - Klingemann, H.-D., A. Volkens, J. Bara, I. Budge, and M. D. McDonald. 2006. Mapping Policy Preferences II: Estimates for Parties, Electors and Governments in Central and Eastern Europe, European Union and OECD 1990–2003. New York: Oxford University Press. 
 
@@ -460,11 +460,11 @@ Supplemental material for this article is available online at [https://journals.
 
 - Netjes, C. E., and H. A. Binnema. 2007. “The Salience of the European Integration Issue: Three Data Sources Compared.” Electoral Studies 26(1):39–49. 
 
-- [Peachey, P. 2018. “Hungary’s Muslims Fear Fallout from Anti-Islam Rhetoric.” https://www. thenational.ae/world/europe/hungary-s-muslims-fear-fallout-from-anti-islam-rhetoric-1. 711823](https://www.thenational.ae/world/europe/hungary-s-muslims-fear-fallout-from-anti-islam-rhetoric-1.711823) 
+- Peachey, P. 2018. “Hungary’s Muslims Fear Fallout from Anti-Islam Rhetoric.” [https://www.thenational.ae/world/europe/hungary-s-muslims-fear-fallout-from-anti-islam-rhetoric-1.711823](https://www.thenational.ae/world/europe/hungary-s-muslims-fear-fallout-from-anti-islam-rhetoric-1.711823) 
 
-- [Pew Research Center. 2017. Europe’s Growing Muslim Population. https://www.pewforum. org/2017/11/29/europes-growing-muslim-population/](https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/) 
+- Pew Research Center. 2017. Europe’s Growing Muslim Population. [https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/](https://www.pewforum.org/2017/11/29/europes-growing-muslim-population/) 
 
-- [Rinke, A. 2015. “Merkel Says Islam ‘Belongs to Germany’ Ahead of Dresden Rally.” https://www.reuters.com/article/us-germany-islam-merkel/merkel-says-islam-belongs-to- germany-ahead-of-dresden-rally-idUSKBN0KL1S020150112](https://www.reuters.com/article/us-germany-islam-merkel/merkel-says-islam-belongs-to-germany-ahead-of-dresden-rally-idUSKBN0KL1S020150112) 
+- Rinke, A. 2015. “Merkel Says Islam ‘Belongs to Germany’ Ahead of Dresden Rally.” [https://www.reuters.com/article/us-germany-islam-merkel/merkel-says-islam-belongs-to-germany-ahead-of-dresden-rally-idUSKBN0KL1S020150112](https://www.reuters.com/article/us-germany-islam-merkel/merkel-says-islam-belongs-to-germany-ahead-of-dresden-rally-idUSKBN0KL1S020150112) 
 
 - Sarrasin, O., E. G. T. Green, N. Fasel, and E. Davidov. 2015. “Does Survey Respondents’ Immigrant Background Affect the Measurement and Prediction of Immigration Attitudes? An Illustration in Two Steps.” International Journal of Public Opinion Research 27(2): 264–76. 
 
@@ -494,4 +494,4 @@ Supplemental material for this article is available online at [https://journals.
 
 - Werner, A., O. Lacewell, and A. Volkens. 2015. Manifesto Coding Instructions (5th Revised Edition). Berlin: WZB. 
 
-- Wong, C. J. 2007. “‘Little’ and ‘Big’ Pictures in Our Heads. Race, Local Context, and Innumeracy About Racial Groups in the United States.” Public Opinion Quarterly 71(3):393–412.
+- Wong, C. J. 2007. “‘Little’ and ‘Big’ Pictures in Our Heads. Race, Local Context, and Innumeracy About Racial Groups in the United States.” Public Opinion Quarterly 71(3):393–412. 

@@ -38,7 +38,7 @@ A Vignette Study on the Acceptance of Immigrants
 
 Die Frage nach dem Umgang mit Einwanderung wurde in den letzten Monaten zu einem der zentralen politischen Konflikte in Deutschland. Dies ist vor allem dem Umstand geschuldet, dass die Zahl der Einwanderer in Deutschland aktuell einen Höchststand erreicht hat (DeStatis 2015) und ein Rückgang in den nächsten Jahren kaum zu erwarten ist. Deutschland ist momentan nach den USA das zweitwichtigste Einwanderungsland unter den OECD-Mitgliedsstaaten (OECD 2014), zudem werden momentan in Deutschland weltweit die meisten Asylanträge gestellt (UNHCR 2014). In den letzten Monaten dominierte insbesondere der Zustrom von Geflüchteten die medialen und politischen Debatten. Die Nachrichten über steigende Migrationsraten werden zunehmend auch von fundamentalen Protesten gegen Einwanderung begleitet. Ausgehend von Diskussionen um sogenannte „Armutsmigration“ und „Islamisierung“ hat sich in Deutschland eine Gegenöffentlichkeit etabliert, welche die aktuelle Einwanderungspolitik grundsätzlich ablehnt. Prominentestes Beispiel hierfür sind die zahlreichen (PE)GIDA-Proteste, welche seit über einem Jahr wöchentlich bis zu 15.000 Teilnehmer anziehen. Nach eigener Darstellung ist das zentrale Anliegen dieser Proteste, klare Unterscheidungen zu treffen, welche Einwanderer in Deutschland willkommen sein sollten und welche nicht.<sup>1</sup> Dass die Ablehnung von Einwanderern auch reale Auswirkungen hat, zeigt sich am deutlichen Anstieg der physischen Gewalt gegen Geflüchtete und an Brandanschlägen auf deren Unterkünfte. Zeitgleich mit Aufkommen der (PE)GIDA-Bewegungen entstanden jedoch auch verschiedene Gruppierungen, deren Mitglieder für einen humanen Umgang mit Einwanderern und für ein generelles Bleiberecht protestie-ren. Die Frage, wie in Deutschland mit Einwanderern umgegangen werden sollte, gewinnt also zunehmend an Brisanz. 
 
-> 1 [Siehe http://www.i-finger.de/pegida-positionspapier.pdf.](http://www.i-finger.de/pegida-positionspapier.pdf) 
+> 1 Siehe [http://www.i-finger.de/pegida-positionspapier.pdf](http://www.i-finger.de/pegida-positionspapier.pdf). 
 
 In dieser Arbeit widmen wir uns dieser Frage mit Hilfe einer Vignettenstudie, bei der die Befragten fiktive Einwanderer auf Grundlage bestimmter Merkmale bewerten. Diese Methode erlaubt es, die Einflüsse, die verschiedene Merkmale von Einwanderern auf ihre Akzeptanz ausüben, gleichzeitig zu untersuchen und miteinander zu vergleichen. Dies ermöglicht, konkurrierende Hypothesen direkter zu testen, als es die Sekundärdaten der meisten großen Surveys erlauben, welche meist nicht primär zum Ziel der Untersuchung von Migrationseinstellungen erhoben wurden (vgl. Hainmueller und Hopkins 2014b, S. 15; Zick et al. 2011, S. 166), aber auch als es die meisten Experimente, bei denen typischerweise nur ein einzelner Stimulus variiert, erlauben (z. B. Hainmueller und Hiscox 2010; Hopkins 2015; Sniderman et al. 2004). Trotz ihrer Stärken sind Vignettenstudien in der Forschung zu Einstellungen gegenüber Einwanderern bisher relativ selten. So behandeln bisherige Studien entweder gänzlich andere Forschungsfragen (z. B. Mäs et al. 2005; Wright et al. 2014) oder beschränken sich auf andere Länder, vor allem den USamerikanischen Raum (z. B. Hainmueller und Hopkins 2014a; Iyengar et al. 2013; Jasso 1988). US-amerikanische Befunde sind aufgrund signifikanter Unterschiede in der historischen, kulturellen und politischen Bedeutung von Einwanderung jedoch kaum auf die deutsche Bevölkerung übertragbar. Diese Arbeit soll daher zur aktuellen Meinungsforschung im Bereich Migration und Integration beitragen, indem sie die Effekte verschiedener Eigenschaften von Einwanderern auf drei verschiedene Formen der Akzeptanz vergleicht (generelles Aufenthaltsrecht, Arbeitsrecht, Recht auf Sozialleistungen). Damit versuchen wir der Mehrdimensionalität, nicht nur der Determinanten, sondern auch der Akzeptanz an sich, gerecht zu werden. Durch die spezifische Auswahl der Einwanderermerkmale in unserer Studie versuchen wir außerdem, den aktuellen Diskurs in der Bundesrepublik adäquat einzufangen. 
 
@@ -181,7 +181,7 @@ Zu Beginn der Befragung wurden den Teilnehmern einige einfache und motivierende 
 
 Insgesamt wurden zu der Befragung 4991 Personen per Email eingeladen. Das Sample der potenziellen Befragten wurde nach Bildungsstand und Arbeitsmarktstatus geschichtet. Das Ziel dieser Schichtung war es, einen jeweils signifikanten Anteil von Personen mit niedriger Bildung und in Arbeitslosigkeit zu erreichen. Diese beiden Gruppen sind in Online-Panels häufig unterrepräsentiert, spielen für uns aber eine wichtige Rolle, da wir Interaktionen zwischen dem Bildungsniveau und dem Arbeitsmarktstatus der Befragten und dem Bildungsstatus der fiktiven Einwanderer schätzen. Von den eingeladenen 4991 Personen haben 1353 Personen den Fragebogen begonnen, wovon wiederum 1283 (94,8 %) alle 14 Vignetten beantwortet haben. Da der nachfolgende Teil des Fragebogens ohne Antwortzwang durchgeführt wurde, besteht unser Analysesample nach Ausschluss der Fälle mit ungültigen Werten auf einer der verwendeten Variablen (_listwise deletion_) aus 978 Personen und dementsprechend 13.692 Vignettenbewertungen. 
 
-> 7 [www.soscisurvey.de/panel.](http://www.soscisurvey.de/panel) 
+> 7 [www.soscisurvey.de/panel](http://www.soscisurvey.de/panel). 
 
 > 8 „Wir sind daran interessiert, inwieweit Einwanderer Ihrer Meinung nach aufgenommen werden sollen und welche staatlichen Leistungen sie bekommen sollen. Dafür werden Ihnen im Folgenden 14 verschiedene fiktive Einwanderer vorgestellt. Wir würden gerne Ihre Meinung darüber erfahren, ob diese Einwanderer prinzipiell in Deutschland aufgenommen werden sollen, ob sie die Möglichkeit haben sollten, hier zu arbeiten und ob sie ein Recht auf wohlfahrtsstaatliche Leistungen haben sollten. Bitte beachten Sie, dass es bei diesen Bewertungen keine richtigen oder falschen Antworten gibt, sondern Ihre persönliche Meinung von Interesse ist, unabhängig von der aktuellen Gesetzeslage.“. 
 
@@ -211,7 +211,7 @@ Abb. 2 zeigt deutlich, dass sich die Verteilungen der Vignettenbewertungen in Be
 
 Im nächsten Schritt wenden wir uns den Ergebnissen der Mehrebenenanalyse zu. Zuerst besprechen wir die Ergebnisse einer Analyse aller Haupteffekte. Im Anschluss gehen wir auf die Ergebnisse detaillierter Analysen von Interaktionseffekten ein. Die Varianzzerlegungen in leeren Modellen (Modelle M0 in Tab. 4) zeigen, dass wir für jede der drei abhängigen Variablen Varianz sowohl innerhalb als auch zwischen den Befragten beobachten. In Bezug auf das Aufenthaltsrecht lassen sich 47 % der Varianz auf der Vignettenebene beobachten, für die Arbeitserlaubnis sind es 41 % und für das das Recht auf Sozialhilfe sind es 31 %. Diese Zahlen legen nahe, dass die Befragten bezüglich der generellen Aufenthaltserlaubnis und der Arbeitserlaubnis stärker auf die Variation der Vignettenmerkmale reagieren, als dies für das Recht auf Sozialleistungen der Fall ist. Diese Beobachtung fügt sich in das obige Bild der Polarisierung ein: Während die Befragten in Bezug auf die Aufenthalts- und Arbeitserlaubnis relativ stark zwischen verschiedenen (fiktiven) Einwanderern dif- 
 
-> 10 Der Online-Anhang ist unter folgender Adresse verfügbar: [http://kzfss.uni-koeln.de/download/materialien/anhaenge/ks-68-2-czymara-et-al.pdf.](http://kzfss.uni-koeln.de/download/materialien/anhaenge/ks-68-2-czymara-et-al.pdf) Der verwendete Datensatz und Stata Do-Files zur Replikation unserer Analysen werden ebenfalls online bereitgestellt [unter: http://www.schmidt-catran.de/ kzfss.html.](http://www.schmidt-catran.de/kzfss.html) 
+> 10 Der Online-Anhang ist unter folgender Adresse verfügbar: [http://kzfss.uni-koeln.de/download/materialien/anhaenge/ks-68-2-czymara-et-al.pdf](http://kzfss.uni-koeln.de/download/materialien/anhaenge/ks-68-2-czymara-et-al.pdf). Der verwendete Datensatz und Stata Do-Files zur Replikation unserer Analysen werden ebenfalls online bereitgestellt unter: [http://www.schmidt-catran.de/kzfss.html](http://www.schmidt-catran.de/kzfss.html). 
 
 > 11 An dieser Stelle sei allerdings nochmals darauf hingewiesen, dass die verwendete Stichprobe nicht repräsentativ ist. 
 
@@ -506,9 +506,9 @@ _N_ (Befragte) = 978, _n_ (Vignetten) = 13.692 * _p_ < 0,05 ** _p_ < 0,01 *** _p
 
 ### **Literatur** 
 
-Allport, Gordon W. 1979. _The nature of prejudice_. New York: Basic Books. 
+- Allport, Gordon W. 1979. _The nature of prejudice_. New York: Basic Books. 
 
-Andreß, Hans-Jürgen, Alexander Schmidt-Catran und Katrin Golsch. 2013. _Applied panel data analysis_. Berlin: Heidelberg: Springer. 
+- Andreß, Hans-Jürgen, Alexander Schmidt-Catran und Katrin Golsch. 2013. _Applied panel data analysis_. Berlin: Heidelberg: Springer. 
 
 - Appelbaum, Lauren D. 2002. Who deserves help? Students’ opinions about the deservingness of different groups living in Germany to receive aid. _Social Justice Research_ 15:201–225. 
 
@@ -540,21 +540,21 @@ Andreß, Hans-Jürgen, Alexander Schmidt-Catran und Katrin Golsch. 2013. _Applie
 
 - Hainmueller, Jens, und Dominik Hangartner. 2013. Who gets a Swiss passport? A natural experiment in immigrant discrimination. _American Political Science Review_ 107:159–187. 
 
-Hainmueller, Jens, und Michael J. Hiscox. 2007. Educated preferences: Explaining attitudes toward immigration in Europe. _International Organization_ 61:399–442. 
+- Hainmueller, Jens, und Michael J. Hiscox. 2007. Educated preferences: Explaining attitudes toward immigration in Europe. _International Organization_ 61:399–442. 
 
 - Hainmueller, Jens, und Michael J. Hiscox. 2010. Attitudes toward highly skilled and low-skilled immigration: Evidence from a survey experiment. _American Political Science Review_ 104:61–84. 
 
-Hainmueller, Jens, und Michael J. Hiscox. 2013. Voter attitudes towards high-and low-skilled immigrants: evidence from a survey experiment. In _Immigration and public opinion in liberal democracies_, Hrsg. Gary P. Freeman, 158–204. New York: Routledge. 
+- Hainmueller, Jens, und Michael J. Hiscox. 2013. Voter attitudes towards high-and low-skilled immigrants: evidence from a survey experiment. In _Immigration and public opinion in liberal democracies_, Hrsg. Gary P. Freeman, 158–204. New York: Routledge. 
 
 - Hainmueller, Jens, und Daniel J. Hopkins. 2014a. The hidden American immigration consensus: A conjoint analysis of attitudes toward immigrants. _American Journal of Political Science_ 59:529–548. 
 
-Hainmueller, Jens, und Daniel J. Hopkins. 2014b. Public attitudes toward immigration. _Annual Review of Political Science_ 17:225–249. 
+- Hainmueller, Jens, und Daniel J. Hopkins. 2014b. Public attitudes toward immigration. _Annual Review of Political Science_ 17:225–249. 
 
-Hainmueller, Jens, Michael J. Hiscox und Yotam M. Margalit. 2011. Do concerns about labour market competition shape attitudes toward immigration? New evidence APSA 2011 Annual Meeting Paper. http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1900149 (Zugegriffen: 25. Nov. 2015). 
+- Hainmueller, Jens, Michael J. Hiscox und Yotam M. Margalit. 2011. Do concerns about labour market competition shape attitudes toward immigration? New evidence APSA 2011 Annual Meeting Paper. http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1900149 (Zugegriffen: 25. Nov. 2015). 
 
-Hanson, Gordon H., Kenneth Scheve und Matthew J. Slaughter. 2007. Public finance and individual preferences over globalization strategies. _Economics & Politics_ 19:1–33. 
+- Hanson, Gordon H., Kenneth Scheve und Matthew J. Slaughter. 2007. Public finance and individual preferences over globalization strategies. _Economics & Politics_ 19:1–33. 
 
-Hopkins, Daniel J. 2015. The upside of accents: language, inter-group difference, and attitudes toward immigration. _British Journal of Political Science_ 45:531–557. 
+- Hopkins, Daniel J. 2015. The upside of accents: language, inter-group difference, and attitudes toward immigration. _British Journal of Political Science_ 45:531–557. 
 
 - Iyengar, Shanto, Simon Jackman, Solomon Messing, Nicholas Valentino, Toril Aalberg, Raymond Duch, Kyu S. Hahn, Stuart Soroka, Allison Harell und Tetsuro Kobayashi. 2013. Do attitudes about immigration predict willingness to admit individual immigrants? A cross-national test of the personpositivity bias. _Public opinion quarterly_ 77:641–665. 
 
@@ -576,7 +576,7 @@ Hopkins, Daniel J. 2015. The upside of accents: language, inter-group difference
 
 - Möhring, Katja, und Alexander Schmidt. 2013. _Stata module to provide multilevel tools_. Boston: Boston College Department of Economics. Statistical Software Components S457577. 
 
-- OECD. 2014. Is migration really increasing?. [http://www.oecd.org/berlin/Is-migration-really-increasing. pdf (Zugegriffen: 12. Nov. 2015).](http://www.oecd.org/berlin/Is-migration-really-increasing.pdf) 
+- OECD. 2014. Is migration really increasing?. [http://www.oecd.org/berlin/Is-migration-really-increasing.pdf](http://www.oecd.org/berlin/Is-migration-really-increasing.pdf) (Zugegriffen: 12. Nov. 2015). 
 
 - Quillian, Lincoln. 1995. Prejudice as a response to perceived group threat: Population composition and anti-immigrant and racial prejudice in Europe. _American Sociological Review_ 60:586–611. 
 
@@ -596,7 +596,7 @@ Hopkins, Daniel J. 2015. The upside of accents: language, inter-group difference
 
 - Steiner, Peter M., und Christiane Atzmüller. 2006. Experimentelle Vignettendesigns in faktoriellen Surveys. _Kölner Zeitschrift für Soziologie und Sozialpsychologie_ 58:117–146. 
 
-- UNHCR. 2014. Asylum trends 2014. Levels and trends in industrialized countries. [http://www.unhcr.org/ 551128679.html (Zugegriffen: 12. Nov. 2015).](http://www.unhcr.org/551128679.html) 
+- UNHCR. 2014. Asylum trends 2014. Levels and trends in industrialized countries. [http://www.unhcr.org/551128679.html](http://www.unhcr.org/551128679.html) (Zugegriffen: 12. Nov. 2015). 
 
 - Van Oorschot, Wim. 2000. Who should get what, and why? On deservingness criteria and the conditionality of solidarity among the public. _Policy & Politics_ 28:33–48. 
 

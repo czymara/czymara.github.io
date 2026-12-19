@@ -300,7 +300,7 @@ To sum up, all three studies investigate the effects of different aspects of nat
 
 ### Status of studies & contributions of co-authors 
 
-Study I: Mass media and concerns about immigration in Germany in the 21st century: Individual-level evidence over 15 years is co-authored with Stephan Dochow and published the European Sociological Review (online: https://doi.org/10.1093/esr/jcy019). It is in the top 5% of all research outputs scored by Altmetric and scored higher than 96% of its peers.<sup>11</sup> The contributions to this study can be specified as follows (although both authors helped to develop all parts and contributed to the study equally): Christian S. Czymara: initial idea; argument and theoretical framework; literature review; Nexis data collection; discussion of results; revisions of all parts of the paper [11https://oxfordjournals.altmetric.com/details/44470307#score,](https://oxfordjournals.altmetric.com/details/44470307#score) checked 27 July 2018. 
+Study I: Mass media and concerns about immigration in Germany in the 21st century: Individual-level evidence over 15 years is co-authored with Stephan Dochow and published the European Sociological Review (online: https://doi.org/10.1093/esr/jcy019). It is in the top 5% of all research outputs scored by Altmetric and scored higher than 96% of its peers.<sup>11</sup> The contributions to this study can be specified as follows (although both authors helped to develop all parts and contributed to the study equally): Christian S. Czymara: initial idea; argument and theoretical framework; literature review; Nexis data collection; discussion of results; revisions of all parts of the paper 11 [https://oxfordjournals.altmetric.com/details/44470307#score](https://oxfordjournals.altmetric.com/details/44470307#score), checked 27 July 2018. 
 
 Stephan Dochow: GSOEP data collection; final models; discussion of results; revisions of all parts of the paper 
 
@@ -312,11 +312,11 @@ Christian S. Czymara: conceptualising the research design; developing the questi
 
 Alexander W. Schmidt-Catran: conceptualising the research design; feedback and revising the questionnaire/survey; final models; revisions of all parts of the paper 
 
-> [12https://oxfordjournals.altmetric.com/details/27636896#score,](https://oxfordjournals.altmetric.com/details/27636896#score) checked 16 March 2018. 
+> 12 [https://oxfordjournals.altmetric.com/details/27636896#score](https://oxfordjournals.altmetric.com/details/27636896#score), checked 16 March 2018. 
 
 in Germany in the 21st century: Individual-level evidence over 15 years
 
-With Stephan Dochow (Bremen International Graduate School of Social Sciences) Published in the European Sociological Review, issue 34, volume 4: pages 381 401, available at: [https://doi.org/10.1093/esr/jcy019,](https://doi.org/10.1093/esr/jcy019) reproduced by permission of 
+With Stephan Dochow (Bremen International Graduate School of Social Sciences) Published in the European Sociological Review, issue 34, volume 4: pages 381 401, available at: [https://doi.org/10.1093/esr/jcy019](https://doi.org/10.1093/esr/jcy019), reproduced by permission of 
 
 Oxford University Press 
 
@@ -336,7 +336,7 @@ Subsequently, we also investigate under which conditions effects of frequent med
 
 Germany is a very interesting case to study because it has been among the most popular destination countries in Europe since the turn of the millennium<sup>1</sup> and, accordingly, has an increasingly diverse ethnic composition.<sup>2</sup> The media attention on immigration and integration, on the other hand, has uctuated considerably (Boomgaarden and Vliegenthart, 2009). This is related to certain events such as the reform of the German immigration policy in 2005 (Bauder, 2008), several Islamist terrorist attacks in Europe (Legewie, 2013), and the emergence of the anti-immigration PEGIDA protests in 2014. Moreover, Germany has been the most important country of destination for refugees in Europe in the course of the so-called immigration crisis (Connor, 2016). Violent acts performed by individuals reported as refugees (Czymara and Schmidt-Catran, 2017) as well as performed against refugees (Jäckle and König, 2017) both lead to significant levels of media attention and started extensive national debates. Mass media will hence continue to play an important role in the formation of public opinion on immigration in the in the foreseeable future. 
 
-> 1 According to the International migrant stock 2015 database of the UN as well as the Organisation for Economic Co-operation and Development (OECD) Statistics, both retrieved 6 January 2018. [2https://de.statista.com/statistik/daten/studie/28347/umfrage/zuwanderung-nach-deutschland/](https://de.statista.com/statistik/daten/studie/28347/umfrage/zuwanderung-nach-deutschland/) (retrieved 16 August 2017). 
+> 1 According to the International migrant stock 2015 database of the UN as well as the Organisation for Economic Co-operation and Development (OECD) Statistics, both retrieved 6 January 2018. 2 [https://de.statista.com/statistik/daten/studie/28347/umfrage/zuwanderung-nach-deutschland/](https://de.statista.com/statistik/daten/studie/28347/umfrage/zuwanderung-nach-deutschland/) (retrieved 16 August 2017). 
 
 2.2 Mass media as a source of perceived threat 
 
@@ -396,7 +396,7 @@ Respondents are asked to rate how much they are concerned about certain topics i
 
 We combine the GSOEP with data from a quantitative content analysis of German newspapers and news magazines to measure the presence of issues related to immigration at a given day. To this end, we use digital full texts of the two weekly news magazines with the highest circulation in Germany: Der Spiegel and Stern, as well as one of the most highly circulated daily, non-tabloid national newspapers: the conservative Die Welt and the left taz.die tageszeitung. In combination, these outlets reach a large audience and have a balanced ideological position, likely to capture the broader national information environment. The full texts were provided by Nexis.<sup>5</sup> 
 
-> [5https://www.nexis.com/](https://www.nexis.com/) 
+> 5 [https://www.nexis.com/](https://www.nexis.com/) 
 
 We scanned the content of all newspaper articles in our period of investigation with a search string based on a keyword list of immigration-related terms based on re-occurring content from random newspaper articles and previous literature (e. g., Schlueter and Davidov, 2013; Van Klingeren et al., 2015). This search string identifies articles which simultaneously include (i) at least one of several terms directly referring to immigration, (ii) the term 'Germany' or synonyms, and (iii) at least one of several terms more broadly connected to immigration.<sup>6</sup> We manually checked the validity of the sample by investigating the content of randomly chosen articles. We deleted duplicates, letters from readers, table of contents, and short news. 
 
@@ -418,7 +418,7 @@ Most importantly, we include the share of individuals without German citizenship
 
 To control for economic conditions, we also add local unemployment rate, number of training positions, number of students, average household income, and population density to the models (all measured on the district level). We also include monthly immigration inflow to account for possible demographic developments that could confound the relationship under study.<sup>9</sup> 
 
-> 8 Source: [http://inkar.de/.](http://inkar.de/) Values for 2015 were forwarded from 2014. We also run models with a time-stable share of foreigners to rule out that artificial fluctuations affect our results (e. g., through changes in measurement in certain districts). 
+> 8 Source: [http://inkar.de/](http://inkar.de/). Values for 2015 were forwarded from 2014. We also run models with a time-stable share of foreigners to rule out that artificial fluctuations affect our results (e. g., through changes in measurement in certain districts). 
 
 ### Individual-level variables 
 
@@ -1347,7 +1347,7 @@ Measures of the national political elite discourses on immigration related issue
 
 > 4 Recent research on the measurement equivalence of these items suggests that they are comparable across countries, allowing to draw valid conclusions (Davidov et al., 2018), with the exception of France, Ireland and Slovenia. Excluding these countries from the analysis has little impact on the estimated effects of this study. 
 
-> 5 This set also includes an item on 'Gypsies.' However, I did not include this item into the analysis because debates about Sinti und Roma, arguably, are highly unequally distributed across Europe. [6https://manifestoproject.wzb.eu/](https://manifestoproject.wzb.eu/) 
+> 5 This set also includes an item on 'Gypsies.' However, I did not include this item into the analysis because debates about Sinti und Roma, arguably, are highly unequally distributed across Europe. 6 [https://manifestoproject.wzb.eu/](https://manifestoproject.wzb.eu/) 
 
 (issue not mentioned in a manifesto) to 100 percent (no other issues mentioned in a manifesto). Since these measures of national political elite discourses are systematically conducted across different countries, they are ideally suited for cross-national comparisons. 
 
@@ -1375,7 +1375,7 @@ Because of the hierarchical data structure, I employ hierarchical linear models 
 
 All continuous explanatory variables are linearly transformed to range from 0 to 1 for easier interpretation. In this way, the estimated coefficients represent the difference between the observed minimum of each variable and the observed maximum. Hence, these effects can be understood as maximum effect sizes, comparing each empirical minimum and maximum. To allow the comparison of the standardised coefficients, all analyses are based on the same sample, using only those respondents who answered all four outcome variables. This is necessary because standardisation is based on sample specific statistics (i. e., empirical minima and maxima). In total, the subsequent analyses are all based on the same 29,652 individuals from 19 countries. I run separate models for each of the four outcomes and both explanatory variables to avoid multicollinearity and to preserve degrees of freedom on the second level. Table 3.1 presents descriptive statistics of all the variables included in the analysis. 
 
-> 8I use the mixed command in Stata 13.1 to estimate the models. Final do-files for replication will be made available on my Open Science Foundations profile [(https://osf.io/b3ugm/)](https://osf.io/b3ugm/) after publication. 
+> 8I use the mixed command in Stata 13.1 to estimate the models. Final do-files for replication will be made available on my Open Science Foundations profile ([https://osf.io/b3ugm/](https://osf.io/b3ugm/)) after publication. 
 
 Table 3.1: Descriptives 
 
@@ -1617,7 +1617,7 @@ These findings have severe implications for political debates on immigrant integ
 
 With Alexander W. Schmidt-Catran (University of Frankfurt) 
 
-Published in the European Sociological Review, issue 33, volume 6: pages 735 751, available at: [https://doi.org/10.1093/esr/jcx071,](https://doi.org/10.1093/esr/jcx071) reproduced by permission of 
+Published in the European Sociological Review, issue 33, volume 6: pages 735 751, available at: [https://doi.org/10.1093/esr/jcx071](https://doi.org/10.1093/esr/jcx071), reproduced by permission of 
 
 Oxford University Press 
 
@@ -1701,7 +1701,7 @@ In an innovative and unique design, we combine the analysis of external events (
 
 Our data come from a two-wave panel survey of a convenience online pool administered through the SoSci-Panel.<sup>4</sup> Initially, 4,991 individuals were invited of which 1,352 participated in the first wave and 738 again in wave 2. The drop-out rate hence amounts to 45.41 per cent. We tested for selection into the second wave by using a logistic regression, where drop-out after wave 1 was regressed on the mean rating of each respondent across all immigrant profiles in wave 1<sup>5</sup> as well as on a large number of covariates.<sup>6</sup> Neither a single variable nor the complete model was significant [Likelihood-Ratio-test (LR-test): _χ_<sup>2</sup> (df = 12) = 18.45, P = 0.103]. Thus, there is no evidence indicating that unit non-response was selective. 
 
-> 4 Data and do-files for replication are available under the following link: [http://dx.doi.org/10.17605/OSF.IO/VEQRH.](http://dx.doi.org/10.17605/OSF.IO/VEQRH) 
+> 4 Data and do-files for replication are available under the following link: [http://dx.doi.org/10.17605/OSF.IO/VEQRH](http://dx.doi.org/10.17605/OSF.IO/VEQRH). 
 
 ### Outcome: acceptance of immigrants 
 

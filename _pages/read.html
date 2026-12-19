@@ -9,6 +9,9 @@ sticky_headings: false
 <style>
 /* the paper header below replaces the page's own "Paper" title */
 .page__inner-wrap > header { display: none; }
+/* this page has no sidebar: centre the paper in a comfortable reading width instead of leaving the sidebar's column empty */
+#main .page { float: none; width: auto; max-width: 46rem; margin-left: auto; margin-right: auto; padding-left: 0; padding-right: 0; }
+#main .page__inner-wrap { float: none; width: auto; }
 
 .paper-head { text-align: center; margin: 0 0 2em 0; }
 .paper-head[hidden] { display: none; }
@@ -89,7 +92,17 @@ sticky_headings: false
     var cm = cite.match(/^(.*?)\s*\((\d{4})\)\.\s*(.*?)\*(.+?)\*\.?,?\s*(.*?)\.?$/) || [];
     var authors = cm[1] || '', year = cm[2] || '', inEds = (cm[3] || '').trim(), venueRaw = cm[4] || '',
         venue = venueRaw.replace(/^In:\s*/, ''), details = cm[5] || '';
-    var meta = [inEds.replace(/,$/, ''), details].filter(Boolean).join(' · ');
+    /* "33(6), 735–751" -> "Volume 33, Issue 6, pages 735–751"; "5, 538926" -> "Volume 5, Article 538926" */
+    function spellOut(d) {
+      if (/^pp\.\s*/.test(d)) return d.replace(/^pp\.\s*/, 'pages ');
+      var m = d.match(/^(\d+)\s*(?:\(([^)]+)\))?\s*(?:,\s*(.+))?$/);
+      if (!m) return d;
+      var parts = ['Volume ' + m[1]];
+      if (m[2]) parts.push('Issue ' + m[2]);
+      if (m[3]) parts.push(/[–-]/.test(m[3]) ? 'pages ' + m[3] : 'Article ' + m[3]);
+      return parts.join(', ');
+    }
+    var meta = [inEds.replace(/,$/, ''), spellOut(details)].filter(Boolean).join(' · ');
     var pdf = (md.match(/^- PDF: (\S+)/m) || [])[1];
     var doiUrl = (md.match(/^- Published version: (\S+)/m) || [])[1];
 

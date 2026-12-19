@@ -98,7 +98,7 @@ consisted of 1,136 respondents. Table 1 shows the descriptive statistics of the 
 
 In the empirical analysis, we focus on the responses to the survey’s first and openended question, asking respondents to describe who comes to their mind when they think about immigrants. Specifically, the question reads: _“When you think about immigrants in [country]_, _which group do you think of first of all? Please describe the group in your own words_, _and in as much detail as possible.”_ In introducing this question, we follow a handful of studies that previously used a similar question in attitudinal survey research (Asbrock et al., 2014; Blinder, 2015; Braun et al., 2013; Flores & Azar, 2023). Notably, their respective approaches to the analysis of the responses to this question were remarkably different from ours. They either provided the respondents with a variety of closed categories as optional responses (Blinder, 2015), or manually coded the responses to the open-ended question, while focusing only on the first migrant group mentioned (Asbrock et al., 2014). We, on the other hand, let the algorithm reveal all the possible themes in the entire content of the 1,136 analyzable responses to this question. 
 
-[We use R for our analysis. The replication material is available at https://doi.org/10.17605/OSF.IO/4YDWNhe average length of the response in the survey was 10.62 words](https://doi.org/10.17605/OSF.IO/4YDWN) (standard deviation: 10.63). For subsequent analysis, we organized these responses into a Document Term Matrix (DTM). In this matrix, each row represents a respondent, and each column corresponds to a specific term. The frequency of each term in an answer is recorded in the cells of the matrix. To clean our data, we removed stop words and non-letter characters and applied stemming to the terms. We also replaced references to either Estonia, Latvia, or Lithuania with the term _ourcountry_. These pre-processing tasks 
+We use R for our analysis. The replication material is available at [https://doi.org/10.17605/OSF.IO/4YDWN](https://doi.org/10.17605/OSF.IO/4YDWN). The average length of the response in the survey was 10.62 words (standard deviation: 10.63). For subsequent analysis, we organized these responses into a Document Term Matrix (DTM). In this matrix, each row represents a respondent, and each column corresponds to a specific term. The frequency of each term in an answer is recorded in the cells of the matrix. To clean our data, we removed stop words and non-letter characters and applied stemming to the terms. We also replaced references to either Estonia, Latvia, or Lithuania with the term _ourcountry_. These pre-processing tasks 
 
 **Table 1** Descriptive statistics of the samples 
 
@@ -265,7 +265,7 @@ A fruitful direction for future research might be collecting contextual data on 
 
 ### **Supplementary Information** 
 
-[The online version contains supplementary material available at https://doi.org/10.1186/s40878-025-00490-8.](https://doi.org/10.1186/s40878-025-00490-8) 
+The online version contains supplementary material available at [https://doi.org/10.1186/s40878-025-00490-8](https://doi.org/10.1186/s40878-025-00490-8). 
 
 Supplementary Material 1 
 
@@ -283,7 +283,7 @@ This work was supported by Israel Science Foundation (Grant Number 948/20).
 
 ##### **Data availability** 
 
-[Supplemental materials and code to reproduce the analysis are available on the Open Science Framework at https://doi.org/10.17605/OSF.IO/4YDWNhe data underlying this article will be shared upon reasonable request.](https://doi.org/10.17605/OSF.IO/4YDWN) 
+Supplemental materials and code to reproduce the analysis are available on the Open Science Framework at [https://doi.org/10.17605/OSF.IO/4YDWN](https://doi.org/10.17605/OSF.IO/4YDWN). The data underlying this article will be shared upon reasonable request. 
 
 #### **Declarations** 
 
@@ -293,142 +293,142 @@ There are no competing interests.
 
 ##### **References** 
 
-Agarin, T. (2018). Nation-States into nationalising states: The impact of transformation on minority participation in the Baltic States. _Intersection: East European Journal of Society and Politics_, 4(3), 41–65. 
+- Agarin, T. (2018). Nation-States into nationalising states: The impact of transformation on minority participation in the Baltic States. _Intersection: East European Journal of Society and Politics_, 4(3), 41–65. 
 
-Alexseev, M. A. (2010). Majority and minority xenophobia in russia: The importance of being titulars. _Post-Soviet Affairs_, 26(2), 89–120. 
+- Alexseev, M. A. (2010). Majority and minority xenophobia in russia: The importance of being titulars. _Post-Soviet Affairs_, 26(2), 89–120. 
 
-Allport, G. W. (1954). _The nature of prejudice_. Addison-Wesley Publishing Company. 
+- Allport, G. W. (1954). _The nature of prejudice_. Addison-Wesley Publishing Company. 
 
-Anderson, B. (2016). _Imagined Communities: Reflections on the Origin and Spread of Nationalism_ (Revised edition). Verso. 
+- Anderson, B. (2016). _Imagined Communities: Reflections on the Origin and Spread of Nationalism_ (Revised edition). Verso. 
 
-Asbrock, F., Lemmer, G., Becker, J. C., Koller, J., & Wagner, U. (2014). Who are these foreigners anyway?? The content of the term foreigner and its impact on prejudice. _SAGE Open_, 4(2), 1–8. <https://doi.org/10.1177/2158244014532819> 
+- Asbrock, F., Lemmer, G., Becker, J. C., Koller, J., & Wagner, U. (2014). Who are these foreigners anyway?? The content of the term foreigner and its impact on prejudice. _SAGE Open_, 4(2), 1–8. <https://doi.org/10.1177/2158244014532819> 
 
-Bansak, K., Hainmueller, J., & Hangartner, D. (2016). How economic, humanitarian, and religious concerns shape European attitudes toward asylum seekers. _Science_, 354(6309), 217–222. <https://doi.org/10.1126/science.aag2147> 
+- Bansak, K., Hainmueller, J., & Hangartner, D. (2016). How economic, humanitarian, and religious concerns shape European attitudes toward asylum seekers. _Science_, 354(6309), 217–222. <https://doi.org/10.1126/science.aag2147> 
 
-BBC News (2021a, November 9). _Belarus Migrants: EU Accuses Lukashenko of Gangster-Style Abuse_. <https://www.bbc.com/news/world-europe-59215769> 
+- BBC News (2021a, November 9). _Belarus Migrants: EU Accuses Lukashenko of Gangster-Style Abuse_. <https://www.bbc.com/news/world-europe-59215769> 
 
-BBC News (2021b, November 26). _Belarus Border Crisis: How Are Migrants Getting There?_ <https://www.bbc.com/news/59233244> 
+- BBC News (2021b, November 26). _Belarus Border Crisis: How Are Migrants Getting There?_ <https://www.bbc.com/news/59233244> 
 
-Benoit, K., Watanabe, K., Wang, H., Nulty, P., Obeng, A., Müller, S., & Matsuo, A. (2018). Quanteda: An R package for the quantitative analysis of textual data. _Journal of Open Source Software_, 3(30), 774. <https://doi.org/10.21105/joss.00774> 
+- Benoit, K., Watanabe, K., Wang, H., Nulty, P., Obeng, A., Müller, S., & Matsuo, A. (2018). Quanteda: An R package for the quantitative analysis of textual data. _Journal of Open Source Software_, 3(30), 774. <https://doi.org/10.21105/joss.00774> 
 
-Blinder, S. (2015). Imagined immigration: The impact of different meanings of ‘immigrants’ in public opinion and policy debates in Britain. _Political Studies_, 63(1), 80–100. <https://doi.org/10.1111/1467-9248.12053> 
+- Blinder, S. (2015). Imagined immigration: The impact of different meanings of ‘immigrants’ in public opinion and policy debates in Britain. _Political Studies_, 63(1), 80–100. <https://doi.org/10.1111/1467-9248.12053> 
 
-Boumans, J. W., & Trilling, D. (2016). Taking stock of the toolkit: An overview of relevant automated content analysis approaches and techniques for digital journalism scholars. _Digital Journalism_, 4(1), 8–23. <https://doi.org/10.1080/21670811.2015.1096598> 
+- Boumans, J. W., & Trilling, D. (2016). Taking stock of the toolkit: An overview of relevant automated content analysis approaches and techniques for digital journalism scholars. _Digital Journalism_, 4(1), 8–23. <https://doi.org/10.1080/21670811.2015.1096598> 
 
-Braun, M., Behr, D., & Kaczmirek, L. (2013). Assessing Cross-National equivalence of measures of xenophobia: Evidence from probing in web surveys. _International Journal of Public Opinion Research_, 25(3), 383–395. <https://doi.org/10.1093/ijpor/eds034> 
+- Braun, M., Behr, D., & Kaczmirek, L. (2013). Assessing Cross-National equivalence of measures of xenophobia: Evidence from probing in web surveys. _International Journal of Public Opinion Research_, 25(3), 383–395. <https://doi.org/10.1093/ijpor/eds034> 
 
-Braw, E. (2021, August 24). _EU’s Belarus Border: A Hotspot in the Making_. <https://www.politico.eu/article/eu-belarus-border-migration-hotspot-lithuania-poland-latvia-alexander-lukashenko/> 
+- Braw, E. (2021, August 24). _EU’s Belarus Border: A Hotspot in the Making_. <https://www.politico.eu/article/eu-belarus-border-migration-hotspot-lithuania-poland-latvia-alexander-lukashenko/> 
 
-Brubaker, W. R. (1996). Nationalizing States in the old, ‘new europe’ and the new. _Ethnic and Racial Studies_, 19(2), 411–437. 
+- Brubaker, W. R. (1996). Nationalizing States in the old, ‘new europe’ and the new. _Ethnic and Racial Studies_, 19(2), 411–437. 
 
-Brubaker, W. R. (1997). Citizenship struggles in Soviet successor States. _International Migration Review_, 26(2), 269–291. 
+- Brubaker, W. R. (1997). Citizenship struggles in Soviet successor States. _International Migration Review_, 26(2), 269–291. 
 
-Brunarska, Z. (2019). Anti-immigrant attitudes in russia: The group position model reconsidered. _Europe-Asia Studies_, 71(9), 1508–1531. 
+- Brunarska, Z. (2019). Anti-immigrant attitudes in russia: The group position model reconsidered. _Europe-Asia Studies_, 71(9), 1508–1531. 
 
-Cheskin, A., & Kachuyevski, A. (2019). The Russian-Speaking populations in the Post-Soviet space: Language, politics and identity. _Europe-Asia Studies_, 71(1), 1–23. <https://doi.org/10.1080/09668136.2018.1529467> 
+- Cheskin, A., & Kachuyevski, A. (2019). The Russian-Speaking populations in the Post-Soviet space: Language, politics and identity. _Europe-Asia Studies_, 71(1), 1–23. <https://doi.org/10.1080/09668136.2018.1529467> 
 
-Czymara, C. S., & Gorodzeisky, A. (2024). Hostility on Twitter in the aftermath of terror attacks. _Journal of Computational Social Science_. <https://doi.org/10.1007/s42001-024-00272-9> 
+- Czymara, C. S., & Gorodzeisky, A. (2024). Hostility on Twitter in the aftermath of terror attacks. _Journal of Computational Social Science_. <https://doi.org/10.1007/s42001-024-00272-9> 
 
-Czymara, C. S., & Schmidt-Catran, A. W. (2017). Refugees unwelcome?? Changes in the public acceptance of immigrants and refugees in Germany in the course of europe’s ‘immigration crisis’. _European Sociological Review_, 33(6), 735–751. <https://doi.org/10.1093/esr/jcx071> 
+- Czymara, C. S., & Schmidt-Catran, A. W. (2017). Refugees unwelcome?? Changes in the public acceptance of immigrants and refugees in Germany in the course of europe’s ‘immigration crisis’. _European Sociological Review_, 33(6), 735–751. <https://doi.org/10.1093/esr/jcx071> 
 
-Dixon, R. (2021, August 7). _In Border Crisis between Belarus and Lithuania, Salvos Fly in ‘Propaganda War’_. <https://www.washingtonpost.com/world/europe/belarus-lithuania-lukashenko-border/2021/08/07/565b7f72-f6dc-11eb-a636-18cac59a98dc_story.html> 
+- Dixon, R. (2021, August 7). _In Border Crisis between Belarus and Lithuania, Salvos Fly in ‘Propaganda War’_. <https://www.washingtonpost.com/world/europe/belarus-lithuania-lukashenko-border/2021/08/07/565b7f72-f6dc-11eb-a636-18cac59a98dc_story.html> 
 
-Duina, F., & Miani, C. (2015). Fitting in the baltics: National identity, minorities and compliance with EU accession requirements in Lithuania and Latvia. _Comparative European Politics_, 13(5), 535–552. <https://doi.org/10.1057/cep.2014.5> 
+- Duina, F., & Miani, C. (2015). Fitting in the baltics: National identity, minorities and compliance with EU accession requirements in Lithuania and Latvia. _Comparative European Politics_, 13(5), 535–552. <https://doi.org/10.1057/cep.2014.5> 
 
-Dzenovska, D. (2012). The great departure: Rethinking national(Ist) common sense. _Journal of Ethnic & Migration Studies_, 39(2), 201–218. <https://doi.org/10.1080/1369183X.2013.723254> 
+- Dzenovska, D. (2012). The great departure: Rethinking national(Ist) common sense. _Journal of Ethnic & Migration Studies_, 39(2), 201–218. <https://doi.org/10.1080/1369183X.2013.723254> 
 
-Dzenovska, D. (2018). _School of europeanness: Tolerance and other lessons in political liberalism in Latvia_. Cornell University Press. 
+- Dzenovska, D. (2018). _School of europeanness: Tolerance and other lessons in political liberalism in Latvia_. Cornell University Press. 
 
-European Union Agency for Asylum. (2022). Asylum report 2022: Annual report on the situation of asylum in the European Union. Publications Office of the European Union. <https://euaa.europa.eu/asylum-report-2022/411-situation-eastern-borders> 
+- European Union Agency for Asylum. (2022). Asylum report 2022: Annual report on the situation of asylum in the European Union. Publications Office of the European Union. <https://euaa.europa.eu/asylum-report-2022/411-situation-eastern-borders> 
 
-Eurostat (2022). _Migration and migrant population statistics_. <https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Migration_and_migrant_population_statistics> 
+- Eurostat (2022). _Migration and migrant population statistics_. <https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Migration_and_migrant_population_statistics> 
 
-Eurostat (2024a). _Emigration by age and sex_. <https://ec.europa.eu/eurostat/databrowser/view/MIGR_EMI2/default/table> 
+- Eurostat (2024a). _Emigration by age and sex_. <https://ec.europa.eu/eurostat/databrowser/view/MIGR_EMI2/default/table> 
 
-Eurostat (2024b). _First-time asylum applicants_. <https://ec.europa.eu/eurostat/databrowser/product/page/MIGR_ASYAPP1MP> 
+- Eurostat (2024b). _First-time asylum applicants_. <https://ec.europa.eu/eurostat/databrowser/product/page/MIGR_ASYAPP1MP> 
 
-Eurostat (2024c). _Immigration by age and sex_. <https://ec.europa.eu/eurostat/databrowser/view/MIGR_IMM8/default/table> 
+- Eurostat (2024c). _Immigration by age and sex_. <https://ec.europa.eu/eurostat/databrowser/view/MIGR_IMM8/default/table> 
 
-Eurostat (2024, March 5). Statistics Explained. _Temporary protection for persons fleeing Ukraine—Monthly statistics_. Eurostat: Statistics Explained. <https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Temporary_protection_for_persons_fleeing_Ukraine_-_monthly_statistics> 
+- Eurostat (2024, March 5). Statistics Explained. _Temporary protection for persons fleeing Ukraine—Monthly statistics_. Eurostat: Statistics Explained. <https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Temporary_protection_for_persons_fleeing_Ukraine_-_monthly_statistics> 
 
-Feldman, G. (2005). Culture, state, and security in europe: The case of citizenship and integration policy in Estonia. _American Ethnologist_, 32(4), 676–694. <https://doi.org/10.1525/ae.2005.32.4.676> 
+- Feldman, G. (2005). Culture, state, and security in europe: The case of citizenship and integration policy in Estonia. _American Ethnologist_, 32(4), 676–694. <https://doi.org/10.1525/ae.2005.32.4.676> 
 
-Fetzer, J. S. (2000). Economic self-interest or cultural marginality? Anti-immigration sentiment and nativist political movements in france, Germany and the USA. _Journal of Ethnic and Migration Studies_, 26(1), 5–23. <https://doi.org/10.1080/136918300115615> 
+- Fetzer, J. S. (2000). Economic self-interest or cultural marginality? Anti-immigration sentiment and nativist political movements in france, Germany and the USA. _Journal of Ethnic and Migration Studies_, 26(1), 5–23. <https://doi.org/10.1080/136918300115615> 
 
-Flores, R. D., & Azar, A. (2023). Who are the immigrants?? How whites’ diverse perceptions of immigrants? shape their attitudes. _Social Forces_, 101(4), 2117–2146. <https://doi.org/10.1093/sf/soac113> 
+- Flores, R. D., & Azar, A. (2023). Who are the immigrants?? How whites’ diverse perceptions of immigrants? shape their attitudes. _Social Forces_, 101(4), 2117–2146. <https://doi.org/10.1093/sf/soac113> 
 
-Godefroidt, A. (2023). How terrorism does (and does Not) affect citizens’ political attitudes: A Meta-Analysis. _American Journal of Political Science_, 67(1), 22–38. <https://doi.org/10.1111/ajps.12692> 
+- Godefroidt, A. (2023). How terrorism does (and does Not) affect citizens’ political attitudes: A Meta-Analysis. _American Journal of Political Science_, 67(1), 22–38. <https://doi.org/10.1111/ajps.12692> 
 
-Gorodzeisky, A., & Leykin, I. (2020). When borders migrate: Reconstructing the category of ‘international migrant.’ _Sociology_, 54(1), 142–158. <https://doi.org/10.1177/0038038519860403> 
+- Gorodzeisky, A., & Leykin, I. (2020). When borders migrate: Reconstructing the category of ‘international migrant.’ _Sociology_, 54(1), 142–158. <https://doi.org/10.1177/0038038519860403> 
 
-Gorodzeisky, A. (2021). Public opinion toward asylum seekers in Post-Communist europe: A comparative perspective. _Problems of Post-Communism_, 0(0), 1–13. <https://doi.org/10.1080/10758216.2021.1987267> 
+- Gorodzeisky, A. (2021). Public opinion toward asylum seekers in Post-Communist europe: A comparative perspective. _Problems of Post-Communism_, 0(0), 1–13. <https://doi.org/10.1080/10758216.2021.1987267> 
 
-Gorodzeisky, A., & Leykin, I. (2022). On the west–east methodological bias in measuring international migration. _Journal of Ethnic and Migration Studies_, 48(13), 3160–3183. <https://doi.org/10.1080/1369183X.2021.1873116> 
+- Gorodzeisky, A., & Leykin, I. (2022). On the west–east methodological bias in measuring international migration. _Journal of Ethnic and Migration Studies_, 48(13), 3160–3183. <https://doi.org/10.1080/1369183X.2021.1873116> 
 
-Gorodzeisky, A., & Glikman, A. (2018). Two Peoples – Two stories: Anti-Immigrant attitudes in Post-Socialist Russia. _Social Problems_, 65(4), 543–563. <https://doi.org/10.1093/socpro/spx023> 
+- Gorodzeisky, A., & Glikman, A. (2018). Two Peoples – Two stories: Anti-Immigrant attitudes in Post-Socialist Russia. _Social Problems_, 65(4), 543–563. <https://doi.org/10.1093/socpro/spx023> 
 
-Grommé, F., & Scheel, S. (2020). Doing statistics, enacting the nation: The performative powers of categories. _Nations and Nationalism_, 26(3), 576–593. <https://doi.org/10.1111/nana.12596> 
+- Grommé, F., & Scheel, S. (2020). Doing statistics, enacting the nation: The performative powers of categories. _Nations and Nationalism_, 26(3), 576–593. <https://doi.org/10.1111/nana.12596> 
 
-Hiers, W., Soehl, T., & Wimmer, A. (2017). National trauma and the fear of foreigners: How past geopolitical threat heightens antiimmigration sentiment today. _Social Forces_, 96(1), 361–388. <https://doi.org/10.1093/sf/sox045> 
+- Hiers, W., Soehl, T., & Wimmer, A. (2017). National trauma and the fear of foreigners: How past geopolitical threat heightens antiimmigration sentiment today. _Social Forces_, 96(1), 361–388. <https://doi.org/10.1093/sf/sox045> 
 
-Hroch, M. (1993). From National movement to the Fully-formed Nation. _New Left Review_, 1(198), 3–20. 
+- Hroch, M. (1993). From National movement to the Fully-formed Nation. _New Left Review_, 1(198), 3–20. 
 
-Iyengar, S., & Kinder, D. R. (2010). _News that matters: Television and American opinion_ (2.). University of Chicago Press. 
+- Iyengar, S., & Kinder, D. R. (2010). _News that matters: Television and American opinion_ (2.). University of Chicago Press. 
 
-Kirch, A., Kirch, M., & Tuisk, T. (1993). Russians in the be?altic states: To be or not to be? _Journal of Baltic Studies_, 24(2), 173–188. 
+- Kirch, A., Kirch, M., & Tuisk, T. (1993). Russians in the be?altic states: To be or not to be? _Journal of Baltic Studies_, 24(2), 173–188. 
 
-Klumbytė, N., & Šliavaitė, K. (2021). Sovereignty and political belonging in post-Soviet lithuania: Ethnicity, migration, and historical justice. _Journal of Baltic Studies_, 52(3), 437–454. <https://doi.org/10.1080/01629778.2021.1944237> 
+- Klumbytė, N., & Šliavaitė, K. (2021). Sovereignty and political belonging in post-Soviet lithuania: Ethnicity, migration, and historical justice. _Journal of Baltic Studies_, 52(3), 437–454. <https://doi.org/10.1080/01629778.2021.1944237> 
 
-Kolstø, P. (1999). Territorialising diasporas: The case of Russians in the former Soviet republics. _Millennium_, 28(3), 607–631. <https://doi.org/10.1177/03058298990280031101> 
+- Kolstø, P. (1999). Territorialising diasporas: The case of Russians in the former Soviet republics. _Millennium_, 28(3), 607–631. <https://doi.org/10.1177/03058298990280031101> 
 
-Krūma, K. (2015). _Country Report on Citizenship Law: Latvia._ (Country Report RSCAS/EUDO-CIT-CR 2015/6. EUDO Citizenship Observatory). 
+- Krūma, K. (2015). _Country Report on Citizenship Law: Latvia._ (Country Report RSCAS/EUDO-CIT-CR 2015/6. EUDO Citizenship Observatory). 
 
-Kūris, E. (2010). _Country Report: Lithuania_ (Country Report No. RSCAS/EUDO-CIT-CR 2010/29; EUDO Citizenship Observatory Country Reports). European University Institute. <http://cadmus.eui.eu/bitstream/handle/1814/19622/Lithuania.pdf?sequence=1&isAllowed=y> 
+- Kūris, E. (2010). _Country Report: Lithuania_ (Country Report No. RSCAS/EUDO-CIT-CR 2010/29; EUDO Citizenship Observatory Country Reports). European University Institute. <http://cadmus.eui.eu/bitstream/handle/1814/19622/Lithuania.pdf?sequence=1&isAllowed=y> 
 
-Letki, N., Walentek, D., Dinesen, P. T., & Liebe, U. (2024a). Has the war in Ukraine changed europeans’ preferences on refugee policy? Evidence from a panel experiment in germany, Hungary and Poland. _Journal of European Public Policy_, 1–25. <https://doi.org/10.1080/13501763.2024.2304610> 
+- Letki, N., Walentek, D., Dinesen, P. T., & Liebe, U. (2024a). Has the war in Ukraine changed europeans’ preferences on refugee policy? Evidence from a panel experiment in germany, Hungary and Poland. _Journal of European Public Policy_, 1–25. <https://doi.org/10.1080/13501763.2024.2304610> 
 
-Letki, N., Walentek, D., Dinesen, P. T., & Liebe, U. (2024b). Has the war in Ukraine changed europeans’ preferences on refugee policy? Evidence from a panel experiment in germany, Hungary and Poland. _Journal of European Public Policy_, 1–25. <https://doi.org/10.1080/13501763.2024.2304610> 
+- Letki, N., Walentek, D., Dinesen, P. T., & Liebe, U. (2024b). Has the war in Ukraine changed europeans’ preferences on refugee policy? Evidence from a panel experiment in germany, Hungary and Poland. _Journal of European Public Policy_, 1–25. <https://doi.org/10.1080/13501763.2024.2304610> 
 
-Libman, A., & Obydenkova, A. V. (2020). Proletarian internationalism in action? Communist legacies and attitudes towards migrants in Russia. _Problems of Post-Communism_, 67(4–5), 402–416. 
+- Libman, A., & Obydenkova, A. V. (2020). Proletarian internationalism in action? Communist legacies and attitudes towards migrants in Russia. _Problems of Post-Communism_, 67(4–5), 402–416. 
 
-Matulionis, A., & Frėjutė-Rakauskienė, M. (2014). Identichnost’ Russkoi Etnicheskoii gruppy i Ee Vyrazhenie v litve i latvii. Sravnitel’nyii aspekt [Russian ethnic group’s identity in Lithuania and Latvia and its expression. Comparative aspects. _Mir Rossii_, 1, 87–114. 
+- Matulionis, A., & Frėjutė-Rakauskienė, M. (2014). Identichnost’ Russkoi Etnicheskoii gruppy i Ee Vyrazhenie v litve i latvii. Sravnitel’nyii aspekt [Russian ethnic group’s identity in Lithuania and Latvia and its expression. Comparative aspects. _Mir Rossii_, 1, 87–114. 
 
-Muiznieks, N., Rozenvalds, J., & Birka, I. (2013). Ethnicity and social cohesion in the post-Soviet Baltic States. _Patterns of Prejudice_, 47(3), 288–308. <https://doi.org/10.1080/0031322X.2013.812349> 
+- Muiznieks, N., Rozenvalds, J., & Birka, I. (2013). Ethnicity and social cohesion in the post-Soviet Baltic States. _Patterns of Prejudice_, 47(3), 288–308. <https://doi.org/10.1080/0031322X.2013.812349> 
 
-Nussio, E., Bove, V., & Steele, B. (2019). The consequences of terrorism on migration attitudes across Europe. _Political Geography_, 75, 1–10. <https://doi.org/10.1016/j.polgeo.2019.102047> 
+- Nussio, E., Bove, V., & Steele, B. (2019). The consequences of terrorism on migration attitudes across Europe. _Political Geography_, 75, 1–10. <https://doi.org/10.1016/j.polgeo.2019.102047> 
 
-OECD. (2013). Coping with emigration in Baltic and East European countries. _OECD Publishing_. <https://doi.org/10.1787/9789264204928-en> 
+- OECD. (2013). Coping with emigration in Baltic and East European countries. _OECD Publishing_. <https://doi.org/10.1787/9789264204928-en> 
 
-_International Migration Outlook 2021_. OECD OECD, & Publishing (2021). <https://doi.org/10.1787/29f23e9d-en> 
+- _International Migration Outlook 2021_. OECD OECD, & Publishing (2021). <https://doi.org/10.1787/29f23e9d-en> 
 
-Priit, J., & Poleshchuk, V. (2013). _Country report: Estonia_. EUDO Citizenship Observatory. 
+- Priit, J., & Poleshchuk, V. (2013). _Country report: Estonia_. EUDO Citizenship Observatory. 
 
-Roberts, M. E., Stewart, B. M., Tingley, D., Lucas, C., Leder-Luis, J., Gadarian, S. K., Albertson, B., & Rand, D. G. (2014). Structural topic models for open-ended survey responses. _American Journal of Political Science_, 58(4), 1064–1082. <https://doi.org/10.1111/ajps.12103> 
+- Roberts, M. E., Stewart, B. M., Tingley, D., Lucas, C., Leder-Luis, J., Gadarian, S. K., Albertson, B., & Rand, D. G. (2014). Structural topic models for open-ended survey responses. _American Journal of Political Science_, 58(4), 1064–1082. <https://doi.org/10.1111/ajps.12103> 
 
-Roberts, M. E., Stewart, B. M., & Tingley, D. (2019). Stm: An R package for structural topic models. _Journal of Statistical Software_, 91(2), 1–40. <https://doi.org/10.18637/jss.v091.i02> 
+- Roberts, M. E., Stewart, B. M., & Tingley, D. (2019). Stm: An R package for structural topic models. _Journal of Statistical Software_, 91(2), 1–40. <https://doi.org/10.18637/jss.v091.i02> 
 
-Schmidt-Catran, A. W., & Czymara, C. S. (2023). Political elite discourses polarize attitudes toward immigration along ideological lines. A comparative longitudinal analysis of Europe in the twenty-first century. _Journal of Ethnic and Migration Studies_, 49(1), 85–109. <https://doi.org/10.1080/1369183X.2022.2132222> 
+- Schmidt-Catran, A. W., & Czymara, C. S. (2023). Political elite discourses polarize attitudes toward immigration along ideological lines. A comparative longitudinal analysis of Europe in the twenty-first century. _Journal of Ethnic and Migration Studies_, 49(1), 85–109. <https://doi.org/10.1080/1369183X.2022.2132222> 
 
-Semyonov, M., Raijman, R., & Gorodzeisky, A. (2006). The rise of anti-foreigner sentiment in European societies, 1988-2000. _American Sociological Review_, 71(3), 426–449. <https://doi.org/10.1177/000312240607100304> 
+- Semyonov, M., Raijman, R., & Gorodzeisky, A. (2006). The rise of anti-foreigner sentiment in European societies, 1988-2000. _American Sociological Review_, 71(3), 426–449. <https://doi.org/10.1177/000312240607100304> 
 
-Smith, D. J., Lane, A. T., Purs, A., & Pabriks, A. (2002). _The Baltic States: Estonia, Latvia and Lithuania_. Routledge. <http://ezproxy.openu.ac.il/login?url=//search.ebscohost.com/login.aspx?direct=truedb=nlebkAN=661082site=eds-live> 
+- Smith, D. J., Lane, A. T., Purs, A., & Pabriks, A. (2002). _The Baltic States: Estonia, Latvia and Lithuania_. Routledge. <http://ezproxy.openu.ac.il/login?url=//search.ebscohost.com/login.aspx?direct=truedb=nlebkAN=661082site=eds-live> 
 
-Statistical Database: Latvia (2023). _Population by country of birth at the beginning of year 2000–2023_ [Dataset]. <https://data.stat.gov.lv:443/pxweb/en/OSP_PUB/START__POP__IR__IRV/IRV050/> 
+- Statistical Database: Latvia (2023). _Population by country of birth at the beginning of year 2000–2023_ [Dataset]. <https://data.stat.gov.lv:443/pxweb/en/OSP_PUB/START__POP__IR__IRV/IRV050/> 
 
-Statistics Estonia Population Census. (2021). _Native origin | Statistikaamet_ [Statistics Estonia: Population Census]. <https://rahvaloendus.ee/en/results/native-origin> 
+- Statistics Estonia Population Census. (2021). _Native origin | Statistikaamet_ [Statistics Estonia: Population Census]. <https://rahvaloendus.ee/en/results/native-origin> 
 
-Tajfel, H., Turner, J. C., Austin, W. G., & Worchel, S. (1979). An integrative theory of intergroup conflict. _Organizational Identity: A Reader_, 56(65), 9780203505984–9780203505916. 
+- Tajfel, H., Turner, J. C., Austin, W. G., & Worchel, S. (1979). An integrative theory of intergroup conflict. _Organizational Identity: A Reader_, 56(65), 9780203505984–9780203505916. 
 
-Todd, A. R., Bodenhausen, G. V., Richeson, J. A., & Galinsky, A. D. (2011). Perspective taking combats automatic expressions of Racial bias. _Journal of Personality and Social Psychology_, 100(6), 1027. 
+- Todd, A. R., Bodenhausen, G. V., Richeson, J. A., & Galinsky, A. D. (2011). Perspective taking combats automatic expressions of Racial bias. _Journal of Personality and Social Psychology_, 100(6), 1027. 
 
-Von Burchard, D. (2021, August 4). H. _Belarus Migrant Arrivals Could Reach 10,000 in Weeks, Warns Lithuanian Minister_. <https://www.politico.eu/article/belarus-migrant-arrivals-growing-lithuania-minister-warns/> 
+- Von Burchard, D. (2021, August 4). H. _Belarus Migrant Arrivals Could Reach 10,000 in Weeks, Warns Lithuanian Minister_. <https://www.politico.eu/article/belarus-migrant-arrivals-growing-lithuania-minister-warns/> 
 
-Weber, M., Grunow, D., Chen, Y., & Eger, S. (2023). Social solidarity with Ukrainian and Syrian refugees in the Twitter discourse. A comparison between 2015 and 2022. _European Societies_, 1–28. <https://doi.org/10.1080/14616696.2023.2275604> 
+- Weber, M., Grunow, D., Chen, Y., & Eger, S. (2023). Social solidarity with Ukrainian and Syrian refugees in the Twitter discourse. A comparison between 2015 and 2022. _European Societies_, 1–28. <https://doi.org/10.1080/14616696.2023.2275604> 
 
-Weston, S. J., Shryock, I., Light, R., & Fisher, P. A. (2023). Selecting the number and labels of topics in topic modeling: A tutorial. _Advances in Methods and Practices in Psychological Science_, 6(2), 251524592311601. <https://doi.org/10.1177/25152459231160105> 
+- Weston, S. J., Shryock, I., Light, R., & Fisher, P. A. (2023). Selecting the number and labels of topics in topic modeling: A tutorial. _Advances in Methods and Practices in Psychological Science_, 6(2), 251524592311601. <https://doi.org/10.1177/25152459231160105> 
 
-World Bank. (2025). _World bank open data_. World Bank Open Data. <https://data.worldbank.org> 
+- World Bank. (2025). _World bank open data_. World Bank Open Data. <https://data.worldbank.org> 
 
-Zaller, J. R. (1992). _The nature and origins of mass opinion_. Cambridge University Press. 
+- Zaller, J. R. (1992). _The nature and origins of mass opinion_. Cambridge University Press. 
 
 ### **Publisher’s note**

@@ -241,7 +241,7 @@ No potential conflict of interest was reported by the author(s).
 
 ### **Data availability statement** 
 
-Data cannot be shared publicly because of Germany’s copyright law, which allows scraping of openly available data for scientific purposes but not sharing copyprotected material. Interested researchers can download the data from [https://jf-archiv.de/](https://jf-archiv.de/) using the following scraper: [https://github.com/leo-bauer/junge-freiheit-scraper. The author had no special access privileges others would not have.](https://github.com/leo-bauer/junge-freiheit-scraper) 
+Data cannot be shared publicly because of Germany’s copyright law, which allows scraping of openly available data for scientific purposes but not sharing copyprotected material. Interested researchers can download the data from [https://jf-archiv.de/](https://jf-archiv.de/) using the following scraper: [https://github.com/leo-bauer/junge-freiheit-scraper](https://github.com/leo-bauer/junge-freiheit-scraper). The author had no special access privileges others would not have. 
 
 ### **Open scholarship** 
 
@@ -255,7 +255,7 @@ This article has earned the Center for Open Science badge for Open Materials. Th
 
 - Abdelaaty, L., & Steele, L. G. (2022). Explaining attitudes toward refugees and immigrants in Europe. _Political Studies_, _70_ (1), 110–130. [https://doi.org/10.1177/0032321720950217](https://doi.org/10.1177/0032321720950217) 
 
-- Abou-Chadi, T., Cohen, D., & Wagner, M. (2021). The centre-right versus the radical right: The role of migration issues and economic grievances. _Journal of Ethnic and Migration Studies_, _48_ [(2), 366–384. https://doi.org/10.1080/1369183X. 2020.1853903](https://doi.org/10.1080/1369183X.2020.1853903) 
+- Abou-Chadi, T., Cohen, D., & Wagner, M. (2021). The centre-right versus the radical right: The role of migration issues and economic grievances. _Journal of Ethnic and Migration Studies_, _48_ (2), 366–384. [https://doi.org/10.1080/1369183X.2020.1853903](https://doi.org/10.1080/1369183X.2020.1853903) 
 
 - Altheide, D. L. (1976). _Creating reality: How television news distorts events_. Beverly Hills. 
 
@@ -275,7 +275,7 @@ This article has earned the Center for Open Science badge for Open Materials. Th
 
 - Blumer, H. (1958). Race prejudice as a sense of group position. _The Pacific Sociological Review_, _1_ (1), 3–7. https://doi.org/10.2307/1388607 
 
-- Bohman, A. (2011). Articulated antipathies: Political influence on anti-immigrant attitudes. _International Journal of Comparative Sociology_, _52_ [(6), 457–477. https://doi.org/10.1177/0020715211428182](https://doi.org/10.1177/0020715211428182) 
+- Bohman, A. (2011). Articulated antipathies: Political influence on anti-immigrant attitudes. _International Journal of Comparative Sociology_, _52_ (6), 457–477. [https://doi.org/10.1177/0020715211428182](https://doi.org/10.1177/0020715211428182) 
 
 - Boomgaarden, H. G., & Vliegenthart, R. (2007). Explaining the rise of anti-immigrant parties: The role of news media content. _Electoral Studies_, _26_ (2), 404–417. https://doi.org/10.1016/j.electstud.2006.10.018 
 
@@ -299,9 +299,7 @@ This article has earned the Center for Open Science badge for Open Materials. Th
 
 - Dixon, T. L. (2008). Crime news and racialized beliefs: Understanding the relationship between local news viewing and perceptions of African Americans and crime. _Journal of Communication_, _58_ (1), 106–125. [https://doi.org/10.1111/j.1460-2466.2007.00376.x](https://doi.org/10.1111/j.1460-2466.2007.00376.x) 
 
-- Eberl, J.-M., Meltzer, C. E., Heidenreich, T., Herrero, B., Theorin, N., Lind, F., Berganza, R., Boomgaarden, H. G., Schemer, C., & Strömbäck, J. (2018). The European media discourse on immigration and its effects: A literature review. 
-
-_Annals of the International Communication Association_, _42_ (3), 207–223. [https://doi.org/10.1080/23808985.2018.1497452](https://doi.org/10.1080/23808985.2018.1497452) 
+- Eberl, J.-M., Meltzer, C. E., Heidenreich, T., Herrero, B., Theorin, N., Lind, F., Berganza, R., Boomgaarden, H. G., Schemer, C., & Strömbäck, J. (2018). The European media discourse on immigration and its effects: A literature review. _Annals of the International Communication Association_, _42_ (3), 207–223. [https://doi.org/10.1080/23808985.2018.1497452](https://doi.org/10.1080/23808985.2018.1497452) 
 
 - The Economist. (2016). _Politisch inkorrekt_. [https://www.economist.com/europe/2016/10/06/politisch-inkorrekt](https://www.economist.com/europe/2016/10/06/politisch-inkorrekt) 
 
@@ -341,7 +339,7 @@ _Annals of the International Communication Association_, _42_ (3), 207–223. [h
 
 - IVW. (2021). _JUNGE FREIHEIT (woe)_. https://www.ivw.eu/aw/print/qa/titel/8020 
 
-- Jäckle, S., & König, P. D. (2018). Threatening events and anti-refugee violence: An empirical analysis in the wake of the refugee crisis during the years 2015 and 2016 in Germany. _European Sociological Review_, _34_ [(6), 728–743. https://doi.org/ 10.1093/esr/jcy038](https://doi.org/10.1093/esr/jcy038) 
+- Jäckle, S., & König, P. D. (2018). Threatening events and anti-refugee violence: An empirical analysis in the wake of the refugee crisis during the years 2015 and 2016 in Germany. _European Sociological Review_, _34_ (6), 728–743. [https://doi.org/10.1093/esr/jcy038](https://doi.org/10.1093/esr/jcy038) 
 
 - Jacobi, C., Van Atteveldt, W., & Welbers, K. (2016). Quantitative analysis of large amounts of journalistic texts using topic modelling. _Digital Journalism_, _4_ (1), 89– 106. 
 
@@ -349,9 +347,9 @@ _Annals of the International Communication Association_, _42_ (3), 207–223. [h
 
 - Jacobs, L., Damstra, A., Boukes, M., & De Swert, K. (2018). Back to reality: The complex relationship between patterns in immigration news coverage and realworld developments in Dutch and Flemish newspapers (1999–2015). _Mass Communication and Society_, _21_ (4), 473–497. [https://doi.org/10.1080/15205436.2018.1442479](https://doi.org/10.1080/15205436.2018.1442479) 
 
-- Jacobs, L., & van Spanje, J. (2021). Not all terror is alike: How right-wing extremist and Islamist terror threat affect anti-immigration party support. _International Journal of Public Opinion Research_, _33_ [(4), 737–755. https://doi.org/10.1093/ijpor/ edaa037](https://doi.org/10.1093/ijpor/edaa037) 
+- Jacobs, L., & van Spanje, J. (2021). Not all terror is alike: How right-wing extremist and Islamist terror threat affect anti-immigration party support. _International Journal of Public Opinion Research_, _33_ (4), 737–755. [https://doi.org/10.1093/ijpor/edaa037](https://doi.org/10.1093/ijpor/edaa037) 
 
-- Kaminski, M. (2015). _All the terrorists are migrants_. Politico.Eu. [https://www.poli tico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin- borders-schengen/](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/) 
+- Kaminski, M. (2015). _All the terrorists are migrants_. Politico.Eu. [https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/](https://www.politico.eu/article/viktor-orban-interview-terrorists-migrants-eu-russia-putin-borders-schengen/) 
 
 - Klawier, T., Prochazka, F., & Schweiger, W. (2022). Comparing frame repertoires of mainstream and right-wing alternative media. _Digital Journalism_, _10_ (8), 1387–1408. https://doi.org/10.1080/21670811.2022.2048186 
 
@@ -375,7 +373,7 @@ _Annals of the International Communication Association_, _42_ (3), 207–223. [h
 
 - Mushaben, J. M. (2020). A spectre haunting Europe: Angela Merkel and the challenges of far-right populism. _German Politics and Society_, _38_ (1), 7–29. https://doi.org/10.3167/gps.2020.380102 
 
-- Nygaard, S. (2019). The appearance of objectivity: How immigration-critical alternative media report the news. _Journalism Practice_, _13_ [(10), 1147–1163. https://doi. org/10.1080/17512786.2019.1577697](https://doi.org/10.1080/17512786.2019.1577697) 
+- Nygaard, S. (2019). The appearance of objectivity: How immigration-critical alternative media report the news. _Journalism Practice_, _13_ (10), 1147–1163. [https://doi.org/10.1080/17512786.2019.1577697](https://doi.org/10.1080/17512786.2019.1577697) 
 
 - Pottie-Sherman, Y., & Wilkes, R. (2017). Does size really matter? On the relationship between immigrant group size and anti-immigrant prejudice. _International Migration Review_, _51_ (1), 218–250. https://doi.org/10.1111/imre.12191 
 
@@ -387,9 +385,9 @@ _Annals of the International Communication Association_, _42_ (3), 207–223. [h
 
 - Schlueter, E., & Davidov, E. (2013). Contextual sources of perceived group threat: Negative immigration-related news reports, immigrant group size and their interaction, Spain 1996-2007. _European Sociological Review_, _29_ (2), 179–191. https://doi.org/10.1093/esr/jcr054 
 
-- Schmidt-Catran, A. W., & Czymara, C. S. (2022). Political elite discourses polarize attitudes toward immigration along ideological lines. A comparative longitudinal analysis of Europe in the twenty-first century. _Journal of Ethnic and Migration Studies_, _49_ [(1), 85–109. https://doi.org/10.1080/1369183X.2022.2132222](https://doi.org/10.1080/1369183X.2022.2132222) 
+- Schmidt-Catran, A. W., & Czymara, C. S. (2022). Political elite discourses polarize attitudes toward immigration along ideological lines. A comparative longitudinal analysis of Europe in the twenty-first century. _Journal of Ethnic and Migration Studies_, _49_ (1), 85–109. [https://doi.org/10.1080/1369183X.2022.2132222](https://doi.org/10.1080/1369183X.2022.2132222) 
 
-- Schwemmer, C. (2021). The limited influence of right-wing movements on social media user engagement. _Social Media + Society_, _7_ [(3), 13. https://doi.org/10.1177/ 20563051211041650](https://doi.org/10.1177/20563051211041650) 
+- Schwemmer, C. (2021). The limited influence of right-wing movements on social media user engagement. _Social Media + Society_, _7_ (3), 13. [https://doi.org/10.1177/20563051211041650](https://doi.org/10.1177/20563051211041650) 
 
 - Semyonov, M., Raijman, R., & Gorodzeisky, A. (2006). The rise of anti-foreigner sentiment in European societies, 1988-2000. _American Sociological Review_, _71_ (3), 1988–2000. https://doi.org/10.1177/000312240607100304 
 

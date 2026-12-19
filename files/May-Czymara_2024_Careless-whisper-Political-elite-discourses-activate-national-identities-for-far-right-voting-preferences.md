@@ -274,7 +274,7 @@ We gratefully thank the two anonymous reviewers and the editors of Nations and N
 
 #### ENDNOTES 
 
-- 1 [All code is freely accessible at https://www.doi.org/10.17605/OSF.IO/NTEXG.](https://www.doi.org/10.17605/OSF.IO/NTEXG) 
+- 1 All code is freely accessible at [https://www.doi.org/10.17605/OSF.IO/NTEXG](https://www.doi.org/10.17605/OSF.IO/NTEXG). 
 
 > 2 For all robustness checks, regression tables are available in Appendix S1. 
 
@@ -282,37 +282,37 @@ We gratefully thank the two anonymous reviewers and the editors of Nations and N
 
 #### REFERENCES 
 
-Abou-Chadi, T., Cohen, D., & Wagner, M. (2022). The centre-right versus the radical right: The role of migration issues and [economic grievances. Journal of Ethnic and Migration Studies, 48(2), 366–384. https://doi.org/10.1080/1369183X.2020. 1853903](https://doi.org/10.1080/1369183X.2020.1853903) 
+- Abou-Chadi, T., Cohen, D., & Wagner, M. (2022). The centre-right versus the radical right: The role of migration issues and economic grievances. Journal of Ethnic and Migration Studies, 48(2), 366–384. [https://doi.org/10.1080/1369183X.2020.1853903](https://doi.org/10.1080/1369183X.2020.1853903) 
 
-- Alemán, J., & Woods, D. (2018). Inductive constructivism and national identities: Letting the data speak. Nations and Nationalism, [24(4), 1023–1045. https://doi.org/10.1111/nana.12320](https://doi.org/10.1111/nana.12320) 
+- Alemán, J., & Woods, D. (2018). Inductive constructivism and national identities: Letting the data speak. Nations and Nationalism, 24(4), 1023–1045. [https://doi.org/10.1111/nana.12320](https://doi.org/10.1111/nana.12320) 
 
-- Almond, G. A., & Verba, S. (1963). The civic culture. Political attitudes and democracy in five nations. Princeton University [Press. https://doi.org/10.1515/9781400874569](https://doi.org/10.1515/9781400874569) 
+- Almond, G. A., & Verba, S. (1963). The civic culture. Political attitudes and democracy in five nations. Princeton University Press. [https://doi.org/10.1515/9781400874569](https://doi.org/10.1515/9781400874569) 
 
-- Ariely, G. (2020). Measuring dimensions of national identity across countries: Theoretical and methodological reflections. [National Identities, 22(3), 265–282. https://doi.org/10.1080/14608944.2019.1694497](https://doi.org/10.1080/14608944.2019.1694497) 
+- Ariely, G. (2020). Measuring dimensions of national identity across countries: Theoretical and methodological reflections. National Identities, 22(3), 265–282. [https://doi.org/10.1080/14608944.2019.1694497](https://doi.org/10.1080/14608944.2019.1694497) 
 
 - Arzheimer, K. (2008). Protest, neo-liberalism or anti-immigrant sentiment: What motivates the voters of the extreme right in Western Europe? Zeitschrift für Vergleichende Politikwissenschaft, 2(2), 173. 
 
-- Arzheimer, K. (2009). Contextual factors and the extreme right vote in Western Europe, 1980–2002. American Journal of [Political Science, 53(2), 259–275. https://doi.org/10.1111/j.1540-5907.2009.00369.x](https://doi.org/10.1111/j.1540-5907.2009.00369.x) 
+- Arzheimer, K. (2009). Contextual factors and the extreme right vote in Western Europe, 1980–2002. American Journal of Political Science, 53(2), 259–275. [https://doi.org/10.1111/j.1540-5907.2009.00369.x](https://doi.org/10.1111/j.1540-5907.2009.00369.x) 
 
-- Arzheimer, K., & Carter, E. (2006). Political opportunity structures and right-wing extremist party success. European Journal [of Political Research, 45(3), 419–443. https://doi.org/10.1111/j.1475-6765.2006.00304.x](https://doi.org/10.1111/j.1475-6765.2006.00304.x) 
+- Arzheimer, K., & Carter, E. (2006). Political opportunity structures and right-wing extremist party success. European Journal of Political Research, 45(3), 419–443. [https://doi.org/10.1111/j.1475-6765.2006.00304.x](https://doi.org/10.1111/j.1475-6765.2006.00304.x) 
 
-- Bail, C. A. (2008). The configuration of symbolic boundaries against immigrants in Europe. American Sociological Review, [73(1), 37–59. https://doi.org/10.1177/000312240807300103](https://doi.org/10.1177/000312240807300103) 
+- Bail, C. A. (2008). The configuration of symbolic boundaries against immigrants in Europe. American Sociological Review, 73(1), 37–59. [https://doi.org/10.1177/000312240807300103](https://doi.org/10.1177/000312240807300103) 
 
-- Bail, C. A., Argyle, L. P., Brown, T. W., Bumpus, J. P., Chen, H., Hunzaker, M. B. F., Lee, J., Mann, M., Merhout, F., & Volfovsky, A. (2018). Exposure to opposing views on social media can increase political polarization. Proceedings of the [National Academy of Sciences, 115(37), 9216–9221. https://doi.org/10.1073/pnas.1804840115](https://doi.org/10.1073/pnas.1804840115) 
+- Bail, C. A., Argyle, L. P., Brown, T. W., Bumpus, J. P., Chen, H., Hunzaker, M. B. F., Lee, J., Mann, M., Merhout, F., & Volfovsky, A. (2018). Exposure to opposing views on social media can increase political polarization. Proceedings of the National Academy of Sciences, 115(37), 9216–9221. [https://doi.org/10.1073/pnas.1804840115](https://doi.org/10.1073/pnas.1804840115) 
 
-- Bell, A., Fairbrother, M., & Jones, K. (2019). Fixed and random effects models: Making an informed choice. Quality and Quantity, [53(2), 1051–1074. https://doi.org/10.1007/s11135-018-0802-x](https://doi.org/10.1007/s11135-018-0802-x) 
+- Bell, A., Fairbrother, M., & Jones, K. (2019). Fixed and random effects models: Making an informed choice. Quality and Quantity, 53(2), 1051–1074. [https://doi.org/10.1007/s11135-018-0802-x](https://doi.org/10.1007/s11135-018-0802-x) 
 
-- Berg, L., & Hjerm, M. (2010). National identity and political trust. Perspectives on European Politics and Society, 11(4), 390– [407. https://doi.org/10.1080/15705854.2010.524403](https://doi.org/10.1080/15705854.2010.524403) 
+- Berg, L., & Hjerm, M. (2010). National identity and political trust. Perspectives on European Politics and Society, 11(4), 390– 407. [https://doi.org/10.1080/15705854.2010.524403](https://doi.org/10.1080/15705854.2010.524403) 
 
-- Bohman, A. (2011). Articulated antipathies: Political influence on anti-immigrant attitudes. International Journal of Comparative [Sociology, 52(6), 457–477. https://doi.org/10.1177/0020715211428182](https://doi.org/10.1177/0020715211428182) 
+- Bohman, A. (2011). Articulated antipathies: Political influence on anti-immigrant attitudes. International Journal of Comparative Sociology, 52(6), 457–477. [https://doi.org/10.1177/0020715211428182](https://doi.org/10.1177/0020715211428182) 
 
 - Bohman, A., & Hjerm, M. (2016). In the wake of radical right electoral success: A cross-country comparative study of antiimmigration attitudes over time. Journal of Ethnic and Migration Studies, 42(11), 1729–1747. [https://doi.org/10.1080/1369183X.2015.1131607](https://doi.org/10.1080/1369183X.2015.1131607) 
 
-- Bonikowski, B. (2017). Ethno-nationalist populism and the mobilization of collective resentment. The British Journal of Sociology, [68(S1), S181–S213. https://doi.org/10.1111/1468-4446.12325](https://doi.org/10.1111/1468-4446.12325) 
+- Bonikowski, B. (2017). Ethno-nationalist populism and the mobilization of collective resentment. The British Journal of Sociology, 68(S1), S181–S213. [https://doi.org/10.1111/1468-4446.12325](https://doi.org/10.1111/1468-4446.12325) 
 
-- Bonikowski, B., & DiMaggio, P. (2016). Varieties of American popular nationalism. American Sociological Review, 81(5), 949– [980. https://doi.org/10.1177/0003122416663683](https://doi.org/10.1177/0003122416663683) 
+- Bonikowski, B., & DiMaggio, P. (2016). Varieties of American popular nationalism. American Sociological Review, 81(5), 949– 980. [https://doi.org/10.1177/0003122416663683](https://doi.org/10.1177/0003122416663683) 
 
-- Bonikowski, B., & DiMaggio, P. (2022). Mapping culture with latent class analysis: A response to Eger and Hjerm. Nations [and Nationalism, 28(1), 353–365. https://doi.org/10.1111/nana.12756](https://doi.org/10.1111/nana.12756) 
+- Bonikowski, B., & DiMaggio, P. (2022). Mapping culture with latent class analysis: A response to Eger and Hjerm. Nations and Nationalism, 28(1), 353–365. [https://doi.org/10.1111/nana.12756](https://doi.org/10.1111/nana.12756) 
 
 - Bonikowski, B., Feinstein, Y., & Bock, S. (2021). The partisan sorting of “America”: How nationalist cleavages shaped the 2016 U.S. presidential election. American Journal of Sociology, 127(2), 492–561. 
 
@@ -320,79 +320,79 @@ Abou-Chadi, T., Cohen, D., & Wagner, M. (2022). The centre-right versus the radi
 
 - Careja, R. (2015). Party discourse and prejudiced attitudes toward migrants in Western Europe at the beginning of 2000s. International Migration Review, 50(3), 599–627. 
 
-- Carter, M. J. (2013). Advancing identity theory: Examining the relationship between activated identities and behavior in different [social contexts. Social Psychology Quarterly, 76(3), 203–223. https://doi.org/10.1177/0190272513493095](https://doi.org/10.1177/0190272513493095) 
+- Carter, M. J. (2013). Advancing identity theory: Examining the relationship between activated identities and behavior in different social contexts. Social Psychology Quarterly, 76(3), 203–223. [https://doi.org/10.1177/0190272513493095](https://doi.org/10.1177/0190272513493095) 
 
 - Chong, D., & Druckman, J. N. (2007). A theory of framing and opinion formation in competitive elite environments. Journal of Communication, 57(1), 99–118. 
 
 - Citrin, J., Wong, C. J., & Duff, B. (2001). The meaning of American national identity: Patterns of ethnic conflict and consensus. In R. D. Ashmore, L. Jussim, & D. Wilder (Eds.), Social identity, intergroup conflict, and conflict reduction. Oxford University Press. 
 
-- Czymara, C. S. (2020). Propagated preferences? Political elite discourses and Europeans' openness toward Muslim immigrants. [International Migration Review, 54(4), 1212–1237. https://doi.org/10.1177/0197918319890270](https://doi.org/10.1177/0197918319890270) 
+- Czymara, C. S. (2020). Propagated preferences? Political elite discourses and Europeans' openness toward Muslim immigrants. International Migration Review, 54(4), 1212–1237. [https://doi.org/10.1177/0197918319890270](https://doi.org/10.1177/0197918319890270) 
 
 - Czymara, C. S. (2021). Attitudes toward refugees in contemporary Europe: A longitudinal perspective on cross-national differences. Social Forces, 99(3), 1306–1333. 
 
-- Dancygier, R., & Margalit, Y. (2020). The evolution of the immigration debate: Evidence from a new dataset of party positions [over the last half-century. Comparative Political Studies, 53(5), 734–774. https://doi.org/10.1177/0010414019858936](https://doi.org/10.1177/0010414019858936) 
+- Dancygier, R., & Margalit, Y. (2020). The evolution of the immigration debate: Evidence from a new dataset of party positions over the last half-century. Comparative Political Studies, 53(5), 734–774. [https://doi.org/10.1177/0010414019858936](https://doi.org/10.1177/0010414019858936) 
 
-- Ditlmann, R. K., & Kopf-Beck, J. (2019). The meaning of being German: An inductive approach to national identity. Journal of [Social and Political Psychology, 7(1), 423–447. https://doi.org/10.5964/jspp.v7i1.557](https://doi.org/10.5964/jspp.v7i1.557) 
+- Ditlmann, R. K., & Kopf-Beck, J. (2019). The meaning of being German: An inductive approach to national identity. Journal of Social and Political Psychology, 7(1), 423–447. [https://doi.org/10.5964/jspp.v7i1.557](https://doi.org/10.5964/jspp.v7i1.557) 
 
-- Eger, M. A., & Hjerm, M. (2022a). Identifying varieties of nationalism: A critique of a purely inductive approach. Nations and [Nationalism, 28(1), 341–352. https://doi.org/10.1111/nana.12722](https://doi.org/10.1111/nana.12722) 
+- Eger, M. A., & Hjerm, M. (2022a). Identifying varieties of nationalism: A critique of a purely inductive approach. Nations and Nationalism, 28(1), 341–352. [https://doi.org/10.1111/nana.12722](https://doi.org/10.1111/nana.12722) 
 
-- Eger, M. A., & Hjerm, M. (2022b). Argumentum Ad Populum: A reply to Bonikowski and DiMaggio. Nations and Nationalism, [28(1), 366–370. https://doi.org/10.1111/nana.12791](https://doi.org/10.1111/nana.12791) 
+- Eger, M. A., & Hjerm, M. (2022b). Argumentum Ad Populum: A reply to Bonikowski and DiMaggio. Nations and Nationalism, 28(1), 366–370. [https://doi.org/10.1111/nana.12791](https://doi.org/10.1111/nana.12791) 
 
-- Fairbrother, M. (2014). Two multilevel modeling techniques for analyzing comparative longitudinal survey datasets. Political [Science Research and Methods, 2(01), 119–140. https://doi.org/10.1017/psrm.2013.24](https://doi.org/10.1017/psrm.2013.24) 
+- Fairbrother, M. (2014). Two multilevel modeling techniques for analyzing comparative longitudinal survey datasets. Political Science Research and Methods, 2(01), 119–140. [https://doi.org/10.1017/psrm.2013.24](https://doi.org/10.1017/psrm.2013.24) 
 
 - Filsinger, M., Wamsler, S., Erhardt, J., & Freitag, M. (2021). National identity and populism: The relationship between conceptions of nationhood and populist attitudes. Nations and Nationalism, 27(3), 656–672. [https://doi.org/10.1111/nana.12689](https://doi.org/10.1111/nana.12689) 
 
-- Flores, R. D. (2018). Can elites shape public attitudes toward immigrants?: Evidence from the 2016 US presidential election. [Social Forces, 96(4), 1649–1690. https://doi.org/10.1093/sf/soy001](https://doi.org/10.1093/sf/soy001) 
+- Flores, R. D. (2018). Can elites shape public attitudes toward immigrants?: Evidence from the 2016 US presidential election. Social Forces, 96(4), 1649–1690. [https://doi.org/10.1093/sf/soy001](https://doi.org/10.1093/sf/soy001) 
 
-- Garand, J. C., Qi, D., & Magaña, M. (2020). Perceptions of immigrant threat, American identity, and vote choice in the 2016 [U.S. presidential election. Political Behavior, 44, 877–893. https://doi.org/10.1007/s11109-020-09644-z](https://doi.org/10.1007/s11109-020-09644-z) 
+- Garand, J. C., Qi, D., & Magaña, M. (2020). Perceptions of immigrant threat, American identity, and vote choice in the 2016 U.S. presidential election. Political Behavior, 44, 877–893. [https://doi.org/10.1007/s11109-020-09644-z](https://doi.org/10.1007/s11109-020-09644-z) 
 
-- Giesselmann, M., & Schmidt-Catran, A. W. (2019). Getting the within estimator of cross-level interactions in multilevel models with pooled cross-sections: Why country dummies (sometimes) do not do the job. Sociological Methodology, [49(1), 190–219. https://doi.org/10.1177/0081175018809150](https://doi.org/10.1177/0081175018809150) 
+- Giesselmann, M., & Schmidt-Catran, A. W. (2019). Getting the within estimator of cross-level interactions in multilevel models with pooled cross-sections: Why country dummies (sometimes) do not do the job. Sociological Methodology, 49(1), 190–219. [https://doi.org/10.1177/0081175018809150](https://doi.org/10.1177/0081175018809150) 
 
 - Golder, M. (2016). Far right parties in Europe. Annual Review of Political Science, 19(1), 477–497. [https://doi.org/10.1146/annurev-polisci-042814-012441](https://doi.org/10.1146/annurev-polisci-042814-012441) 
 
 - Hadler, M., & Flesken, A. (2018). Political rhetoric and attitudes toward nationhood: A time-comparative and cross-national analysis of 39 countries. International Journal of Comparative Sociology, 59(5–6), 362–382. [https://doi.org/10.1177/0020715218810331](https://doi.org/10.1177/0020715218810331) 
 
-- Heizmann, B., & Huth, N. (2021). Economic conditions and perceptions of immigrants as an economic threat in Europe: Temporal [dynamics and mediating processes. International Journal of Comparative Sociology, 62(1), 56–82. https://doi.org/10. 1177/0020715221993529](https://doi.org/10.1177/0020715221993529) 
+- Heizmann, B., & Huth, N. (2021). Economic conditions and perceptions of immigrants as an economic threat in Europe: Temporal dynamics and mediating processes. International Journal of Comparative Sociology, 62(1), 56–82. [https://doi.org/10.1177/0020715221993529](https://doi.org/10.1177/0020715221993529) 
 
 - Helbling, M., Reeskens, T., & Wright, M. (2016). The mobilisation of identities: A study on the relationship between elite rhetoric and public opinion on national identity in developed democracies. Nations and Nationalism, 22(4), 744–767. https://doi.org/10.1111/nana.12235 
 
 - Hellström, J. (2008). Who leads, who follows? Re-examining the party–electorate linkages on European integration. Journal of European Public Policy, 15(8), 1127–1144. 
 
-- Hjerm, M. (1998a). National identities, national pride and xenophobia: A comparison of four Western countries. Acta [Sociologica, 41(4), 335–347. https://doi.org/10.1177/000169939804100403](https://doi.org/10.1177/000169939804100403) 
+- Hjerm, M. (1998a). National identities, national pride and xenophobia: A comparison of four Western countries. Acta Sociologica, 41(4), 335–347. [https://doi.org/10.1177/000169939804100403](https://doi.org/10.1177/000169939804100403) 
 
 - Hjerm, M. (1998b). National identity: A comparison of Sweden, Germany and Australia. Journal of Ethnic and Migration Studies, 24(3), 451–469. 
 
-- Hochmann, O., Raijman, R., & Schmidt, P. (2016). National identity and exclusion of non-ethnic migrants. In Dynamics of [national identity. Routledge. https://doi.org/10.4324/9781315746111-5](https://doi.org/10.4324/9781315746111-5) 
+- Hochmann, O., Raijman, R., & Schmidt, P. (2016). National identity and exclusion of non-ethnic migrants. In Dynamics of national identity. Routledge. [https://doi.org/10.4324/9781315746111-5](https://doi.org/10.4324/9781315746111-5) 
 
-- Janmaat, J. G. (2006). Popular conceptions of nationhood in old and new European member states: Partial support for the [ethnic-civic framework. Ethnic and Racial Studies, 29(1), 50–78. https://doi.org/10.1080/01419870500352363](https://doi.org/10.1080/01419870500352363) 
+- Janmaat, J. G. (2006). Popular conceptions of nationhood in old and new European member states: Partial support for the ethnic-civic framework. Ethnic and Racial Studies, 29(1), 50–78. [https://doi.org/10.1080/01419870500352363](https://doi.org/10.1080/01419870500352363) 
 
-- Jones, F. L., & Smith, P. (2001). Diversity and commonality in national identities: An exploratory analysis of cross-national [patterns. Journal of Sociology, 37(1), 45–63. https://doi.org/10.1177/144078301128756193](https://doi.org/10.1177/144078301128756193) 
+- Jones, F. L., & Smith, P. (2001). Diversity and commonality in national identities: An exploratory analysis of cross-national patterns. Journal of Sociology, 37(1), 45–63. [https://doi.org/10.1177/144078301128756193](https://doi.org/10.1177/144078301128756193) 
 
 - Klingemann, H.-D., Volkens, A., Bara, J., Budge, I., & McDonald, M. D. (2006). Mapping policy preferences II: Estimates for parties, electors and governments in Central and Eastern Europe, European Union and OECD 1990–2003. Oxford University Press. 
 
 - Klüver, H., & Spoon, J.-J. (2016). Who responds? Voters, parties and issue attention. British Journal of Political Science, 46(3), 633–654. 
 
-- Kohn, H. (2005). In C. Calhoun (Ed.), The idea of nationalism. A study in its origins and background. With a new introduction by [Craig Calhoun (1st ed.). Routledge. https://doi.org/10.4324/9781315132556-1](https://doi.org/10.4324/9781315132556-1) 
+- Kohn, H. (2005). In C. Calhoun (Ed.), The idea of nationalism. A study in its origins and background. With a new introduction by Craig Calhoun (1st ed.). Routledge. [https://doi.org/10.4324/9781315132556-1](https://doi.org/10.4324/9781315132556-1) 
 
-- Krause, W., Cohen, D., & Abou-Chadi, T. (2023). Does accommodation work? Mainstream party strategies and the success [of radical right parties. Political Science Research and Methods, 11(1), 172–179. https://doi.org/10.1017/psrm.2022.8](https://doi.org/10.1017/psrm.2022.8) 
+- Krause, W., Cohen, D., & Abou-Chadi, T. (2023). Does accommodation work? Mainstream party strategies and the success of radical right parties. Political Science Research and Methods, 11(1), 172–179. [https://doi.org/10.1017/psrm.2022.8](https://doi.org/10.1017/psrm.2022.8) 
 
-- Kunovich, R. M. (2009). The sources and consequences of national identification. American Sociological Review, 74(4), 573– [593. https://doi.org/10.1177/000312240907400404](https://doi.org/10.1177/000312240907400404) 
+- Kunovich, R. M. (2009). The sources and consequences of national identification. American Sociological Review, 74(4), 573– 593. [https://doi.org/10.1177/000312240907400404](https://doi.org/10.1177/000312240907400404) 
 
 - Lamont, M., & Molnár, V. (2002). The study of boundaries in the social sciences. Annual Review of Sociology, 28(1), 167–195. https://doi.org/10.1146/annurev.soc.28.110601.141107 
 
 - Lochocki, T. (2018). The rise of populism in Western Europe. Springer International Publishing. [https://doi.org/10.1007/978-3-319-62855-4](https://doi.org/10.1007/978-3-319-62855-4) 
 
-- Lubbers, M., & Coenders, M. (2017). Nationalistic attitudes and voting for the radical right in Europe. European Union Politics, [18(1), 98–118. https://doi.org/10.1177/1465116516678932](https://doi.org/10.1177/1465116516678932) 
+- Lubbers, M., & Coenders, M. (2017). Nationalistic attitudes and voting for the radical right in Europe. European Union Politics, 18(1), 98–118. [https://doi.org/10.1177/1465116516678932](https://doi.org/10.1177/1465116516678932) 
 
-- Mader, M., Pesthy, M., & Schoen, H. (2021). Conceptions of national identity, turnout and party preference: Evidence from [Germany. Nations and Nationalism, 27(3), 638–655. https://doi.org/10.1111/nana.12652](https://doi.org/10.1111/nana.12652) 
+- Mader, M., Pesthy, M., & Schoen, H. (2021). Conceptions of national identity, turnout and party preference: Evidence from Germany. Nations and Nationalism, 27(3), 638–655. [https://doi.org/10.1111/nana.12652](https://doi.org/10.1111/nana.12652) 
 
-- Mader, M., & Schoen, H. (2023). Stability of national-identity content: Level, predictors, and implications. Political Psychology, [44, 871–891. https://doi.org/10.1111/pops.12888](https://doi.org/10.1111/pops.12888) 
+- Mader, M., & Schoen, H. (2023). Stability of national-identity content: Level, predictors, and implications. Political Psychology, 44, 871–891. [https://doi.org/10.1111/pops.12888](https://doi.org/10.1111/pops.12888) 
 
-- Marks, G., Hooghe, L., Steenbergen, M. R., & Bakker, R. (2007). Crossvalidating data on party positioning on European integration. [Electoral Studies, 26(1), 23–38. https://doi.org/10.1016/j.electstud.2006.03.007](https://doi.org/10.1016/j.electstud.2006.03.007) 
+- Marks, G., Hooghe, L., Steenbergen, M. R., & Bakker, R. (2007). Crossvalidating data on party positioning on European integration. Electoral Studies, 26(1), 23–38. [https://doi.org/10.1016/j.electstud.2006.03.007](https://doi.org/10.1016/j.electstud.2006.03.007) 
 
-- Mason, L., Wronski, J., & Kane, J. V. (2021). Activating animus: The uniquely social roots of trump support. American Political [Science Review, 115(4), 1508–1516. https://doi.org/10.1017/S0003055421000563](https://doi.org/10.1017/S0003055421000563) 
+- Mason, L., Wronski, J., & Kane, J. V. (2021). Activating animus: The uniquely social roots of trump support. American Political Science Review, 115(4), 1508–1516. [https://doi.org/10.1017/S0003055421000563](https://doi.org/10.1017/S0003055421000563) 
 
-- May, A. C. (2023). And if they don't dance, they are no friends of mine: Exploring boundaries of national identity. Nations and [Nationalism, 29, nana.12926. https://doi.org/10.1111/nana.12926](https://doi.org/10.1111/nana.12926) 
+- May, A. C. (2023). And if they don't dance, they are no friends of mine: Exploring boundaries of national identity. Nations and Nationalism, 29, nana.12926. [https://doi.org/10.1111/nana.12926](https://doi.org/10.1111/nana.12926) 
 
 - Meinecke, F. (1970). Cosmopolitanism and the national state. Princeton University Press. 
 
@@ -400,41 +400,41 @@ Abou-Chadi, T., Cohen, D., & Wagner, M. (2022). The centre-right versus the radi
 
 - Merz, N. (2017). Gaining voice in the mass media: The effect of parties' strategies on party–issue linkages in election news coverage. Acta Politica, 52(4), 436–460. 
 
-- Mitchell, J. (2021). Social trust and anti-immigrant attitudes in Europe: A longitudinal multi-level analysis. Frontiers in Sociology, [6, 604884. https://doi.org/10.3389/fsoc.2021.604884](https://doi.org/10.3389/fsoc.2021.604884) 
+- Mitchell, J. (2021). Social trust and anti-immigrant attitudes in Europe: A longitudinal multi-level analysis. Frontiers in Sociology, 6, 604884. [https://doi.org/10.3389/fsoc.2021.604884](https://doi.org/10.3389/fsoc.2021.604884) 
 
-- Mosimann, N., Rennwald, L., & Zimmermann, A. (2019). The radical right, the labour movement and the competition for the [workers' vote. Economic and Industrial Democracy, 40(1), 65–90. https://doi.org/10.1177/0143831X18780317](https://doi.org/10.1177/0143831X18780317) 
+- Mosimann, N., Rennwald, L., & Zimmermann, A. (2019). The radical right, the labour movement and the competition for the workers' vote. Economic and Industrial Democracy, 40(1), 65–90. [https://doi.org/10.1177/0143831X18780317](https://doi.org/10.1177/0143831X18780317) 
 
 - Mudde, C. (2007). Populist radical right parties in Europe. Cambridge University Press. [https://doi.org/10.1017/CBO9780511492037](https://doi.org/10.1017/CBO9780511492037) 
 
-- Netjes, C. E., & Binnema, H. A. (2007). The salience of the European integration issue: Three data sources compared. Electoral [Studies, 26(1), 39–49. https://doi.org/10.1016/j.electstud.2006.04.007](https://doi.org/10.1016/j.electstud.2006.04.007) 
+- Netjes, C. E., & Binnema, H. A. (2007). The salience of the European integration issue: Three data sources compared. Electoral Studies, 26(1), 39–49. [https://doi.org/10.1016/j.electstud.2006.04.007](https://doi.org/10.1016/j.electstud.2006.04.007) 
 
-- O'Grady, T., & Abou-Chadi, T. (2019). Not so responsive after all: European parties do not respond to public opinion shifts across [multiple issue dimensions. Research & Politics, 6(4), 205316801989138. https://doi.org/10.1177/2053168019891380](https://doi.org/10.1177/2053168019891380) 
+- O'Grady, T., & Abou-Chadi, T. (2019). Not so responsive after all: European parties do not respond to public opinion shifts across multiple issue dimensions. Research & Politics, 6(4), 205316801989138. [https://doi.org/10.1177/2053168019891380](https://doi.org/10.1177/2053168019891380) 
 
-- Pesthy, M., Mader, M., & Schoen, H. (2021). Why is the AfD so successful in eastern Germany? An analysis of the ideational [foundations of the AfD vote in the 2017 federal election. Politische Vierteljahresschrift, 62(1), 69–91. https://doi.org/10. 1007/s11615-020-00285-9](https://doi.org/10.1007/s11615-020-00285-9) 
+- Pesthy, M., Mader, M., & Schoen, H. (2021). Why is the AfD so successful in eastern Germany? An analysis of the ideational foundations of the AfD vote in the 2017 federal election. Politische Vierteljahresschrift, 62(1), 69–91. [https://doi.org/10.1007/s11615-020-00285-9](https://doi.org/10.1007/s11615-020-00285-9) 
 
 - Reeskens, T., & Hooghe, M. (2010). Beyond the civic–ethnic dichotomy: Investigating the structure of citizenship concepts across thirty-three countries. Nations and Nationalism, 16(4), 579–597. [https://doi.org/10.1111/j.1469-8129.2010.00446.x](https://doi.org/10.1111/j.1469-8129.2010.00446.x) 
 
 - Reijerse, A., Van Acker, K., Vanbeselaere, N., Phalet, K., & Duriez, B. (2013). Beyond the ethnic-civic dichotomy: Cultural citizenship as a new way of excluding immigrants. Political Psychology, 34(4), 611–630. [https://doi.org/10.1111/j.1467-9221.2012.00920.x](https://doi.org/10.1111/j.1467-9221.2012.00920.x) 
 
-- Schmidt, A. W., & Spies, D. C. (2014). Do parties “playing the race card” undermine natives' support for redistribution? Evidence [from Europe. Comparative Political Studies, 47(4), 519–549. https://doi.org/10.1177/0010414013488542](https://doi.org/10.1177/0010414013488542) 
+- Schmidt, A. W., & Spies, D. C. (2014). Do parties “playing the race card” undermine natives' support for redistribution? Evidence from Europe. Comparative Political Studies, 47(4), 519–549. [https://doi.org/10.1177/0010414013488542](https://doi.org/10.1177/0010414013488542) 
 
-- Schmidt-Catran, A. W., & Czymara, C. S. (2023). Political elite discourses polarize attitudes toward immigration along ideological lines. A comparative longitudinal analysis of Europe in the twenty-first century. Journal of Ethnic and Migration [Studies, 49(1), 85–109. https://doi.org/10.1080/1369183X.2022.2132222](https://doi.org/10.1080/1369183X.2022.2132222) 
+- Schmidt-Catran, A. W., & Czymara, C. S. (2023). Political elite discourses polarize attitudes toward immigration along ideological lines. A comparative longitudinal analysis of Europe in the twenty-first century. Journal of Ethnic and Migration Studies, 49(1), 85–109. [https://doi.org/10.1080/1369183X.2022.2132222](https://doi.org/10.1080/1369183X.2022.2132222) 
 
 - Schmidt-Catran, A. W., Fairbrother, M., & Andreß, H. J. (2019). Multilevel models for the analysis of comparative survey data: Common problems and some solutions. Kölner Zeitschrift Fur Soziologie Und Sozialpsychologie, 71, 99–128. [https://doi.org/10.1007/s11577-019-00607-9](https://doi.org/10.1007/s11577-019-00607-9) 
 
 - Schmitt-Beck, R. (2003). Mass communication, personal communication and vote choice: The filter hypothesis of media influence in comparative perspective. British Journal of Political Science, 33(02), 233–259. 
 
-- Schulte-Cloos, J. (2022). Political potentials, deep-seated nativism and the success of the German AfD. Frontiers in Political [Science, 3, 698085. https://doi.org/10.3389/fpos.2021.698085](https://doi.org/10.3389/fpos.2021.698085) 
+- Schulte-Cloos, J. (2022). Political potentials, deep-seated nativism and the success of the German AfD. Frontiers in Political Science, 3, 698085. [https://doi.org/10.3389/fpos.2021.698085](https://doi.org/10.3389/fpos.2021.698085) 
 
-- Sides, J., Tesler, M., & Vavreck, L. (2019). Identity crisis: The 2016 presidential campaign and the battle for the meaning of [America. First paperback edition edn. Princeton University Press. https://doi.org/10.2307/j.ctvktrvp5](https://doi.org/10.2307/j.ctvktrvp5) 
+- Sides, J., Tesler, M., & Vavreck, L. (2019). Identity crisis: The 2016 presidential campaign and the battle for the meaning of America. First paperback edition edn. Princeton University Press. [https://doi.org/10.2307/j.ctvktrvp5](https://doi.org/10.2307/j.ctvktrvp5) 
 
-- Siegers, P., & Jedinger, A. (2021). Religious immunity to populism: Christian religiosity and public support for the alternative [for Germany. German Politics, 30(2), 149–169. https://doi.org/10.1080/09644008.2020.1723002](https://doi.org/10.1080/09644008.2020.1723002) 
+- Siegers, P., & Jedinger, A. (2021). Religious immunity to populism: Christian religiosity and public support for the alternative for Germany. German Politics, 30(2), 149–169. [https://doi.org/10.1080/09644008.2020.1723002](https://doi.org/10.1080/09644008.2020.1723002) 
 
 - Smith, A. D. (1987). The ethnic origins of nations. B. Blackwell. 
 
-Smith, A. D. (1991). National identity. University of Nevada Press. 
+- Smith, A. D. (1991). National identity. University of Nevada Press. 
 
-- Soehl, T., & Karim, S. M. (2021). How legacies of geopolitical trauma shape popular nationalism today. American Sociological [Review, 86(3), 406–429. https://doi.org/10.1177/00031224211011981](https://doi.org/10.1177/00031224211011981) 
+- Soehl, T., & Karim, S. M. (2021). How legacies of geopolitical trauma shape popular nationalism today. American Sociological Review, 86(3), 406–429. [https://doi.org/10.1177/00031224211011981](https://doi.org/10.1177/00031224211011981) 
 
 - Stets, J. E., & Burke, P. J. (2000). Identity theory and social identity theory. Social Psychology Quarterly, 63(3), 224–237. https://doi.org/10.2307/2695870 
 
@@ -444,23 +444,23 @@ Smith, A. D. (1991). National identity. University of Nevada Press.
 
 - Stryker, S. (1980). Symbolic Interactionism: A Social Structural Version. Caldwell, N.J: Blackburn Press. 
 
-- Stryker, S., & Serpe, R.T. (1994). Identity Salience and Psychological Centrality: Equivalent, Overlapping, or Complementary [Concepts?. Social Psychology Quarterly, 57(1), 16–35. https://doi.org/10.2307/2786972](https://doi.org/10.2307/2786972) 
+- Stryker, S., & Serpe, R.T. (1994). Identity Salience and Psychological Centrality: Equivalent, Overlapping, or Complementary Concepts?. Social Psychology Quarterly, 57(1), 16–35. [https://doi.org/10.2307/2786972](https://doi.org/10.2307/2786972) 
 
 - Tajfel, H., & Turner, J. C. (1979). An integrative theory of intergroup conflict. In W. G. Austin & S. Worchel (Eds.), The social psychology of intergroup relations (pp. 33–37). Monterey, CA: Brooks/Cole. 
 
 - Thompson, J. (2021). What it means to be a “true American”: Ethnonationalism and voting in the 2016 U.S. presidential election. Nations and Nationalism, 27(1), 279–297. 
 
-- Transue, J. E. (2007). Identity salience, identity acceptance, and racial policy attitudes: American national identity as a uniting [force. American Journal of Political Science, 51(1), 78–91. https://doi.org/10.1111/j.1540-5907.2007.00238.x](https://doi.org/10.1111/j.1540-5907.2007.00238.x) 
+- Transue, J. E. (2007). Identity salience, identity acceptance, and racial policy attitudes: American national identity as a uniting force. American Journal of Political Science, 51(1), 78–91. [https://doi.org/10.1111/j.1540-5907.2007.00238.x](https://doi.org/10.1111/j.1540-5907.2007.00238.x) 
 
-- Trittler, S. (2017). Repertoires of national boundaries in France and Germany—Within-country cleavages and their political [consequences. Nations and Nationalism, 23(2), 367–394. https://doi.org/10.1111/nana.12291](https://doi.org/10.1111/nana.12291) 
+- Trittler, S. (2017). Repertoires of national boundaries in France and Germany—Within-country cleavages and their political consequences. Nations and Nationalism, 23(2), 367–394. [https://doi.org/10.1111/nana.12291](https://doi.org/10.1111/nana.12291) 
 
-- Volkens, A., Burst, T., Krause, W., Lehmann, P., Matthieß, T., Regel, S., Weßels, B., & Zehnter, L. (2021b). The Manifesto Project Dataset—Codebook Manifesto Project (MRG/CMP/MARPOR). Version 2021a. Berlin: Wissenschaftszentrum Berlin für [Sozialforschung (WZB). https://doi.org/10.25522/manifesto.mpds.2021a](https://doi.org/10.25522/manifesto.mpds.2021a) 
+- Volkens, A., Burst, T., Krause, W., Lehmann, P., Matthieß, T., Regel, S., Weßels, B., & Zehnter, L. (2021b). The Manifesto Project Dataset—Codebook Manifesto Project (MRG/CMP/MARPOR). Version 2021a. Berlin: Wissenschaftszentrum Berlin für Sozialforschung (WZB). [https://doi.org/10.25522/manifesto.mpds.2021a](https://doi.org/10.25522/manifesto.mpds.2021a) 
 
 - Wagner, M., & Meyer, T. M. (2014). Which issues do parties emphasise? Salience strategies and party organisation in multiparty systems. West European Politics, 37(5), 1019–1045. 
 
-- Wright, M. (2011). Diversity and the imagined community: Immigrant diversity and conceptions of national identity. Political [Psychology, 32(5), 837–862. https://doi.org/10.1111/j.1467-9221.2011.00843.x](https://doi.org/10.1111/j.1467-9221.2011.00843.x) 
+- Wright, M. (2011). Diversity and the imagined community: Immigrant diversity and conceptions of national identity. Political Psychology, 32(5), 837–862. [https://doi.org/10.1111/j.1467-9221.2011.00843.x](https://doi.org/10.1111/j.1467-9221.2011.00843.x) 
 
-- Wright, M., Citrin, J., & Wand, J. (2012). Alternative measures of American national identity: Implications for the civic-ethnic [distinction. Political Psychology, 33(4), 469–482. https://doi.org/10.1111/j.1467-9221.2012.00885.x](https://doi.org/10.1111/j.1467-9221.2012.00885.x) 
+- Wright, M., Citrin, J., & Wand, J. (2012). Alternative measures of American national identity: Implications for the civic-ethnic distinction. Political Psychology, 33(4), 469–482. [https://doi.org/10.1111/j.1467-9221.2012.00885.x](https://doi.org/10.1111/j.1467-9221.2012.00885.x) 
 
 #### DATASETS 
 
@@ -470,24 +470,22 @@ Smith, A. D. (1991). National identity. University of Nevada Press.
 
 - EVS. (2020a). European Values Study 2017: Integrated dataset (EVS 2017). GESIS, Köln. ZA7500 Datenfile Version 4.0.0, https://doi.org/10.4232/1.13560 
 
-- EVS. (2020b). European Values Study longitudinal data file 1981–2008 (EVS 1981–2008). GESIS Datenarchiv, Köln. ZA4804 [Datenfile Version 3.1.0, https://doi.org/10.4232/1.13486](https://doi.org/10.4232/1.13486) 
+- EVS. (2020b). European Values Study longitudinal data file 1981–2008 (EVS 1981–2008). GESIS Datenarchiv, Köln. ZA4804 Datenfile Version 3.1.0, [https://doi.org/10.4232/1.13486](https://doi.org/10.4232/1.13486) 
 
-- ISSP Research Group. (1998). International Social Survey Programme: National identity I—ISSP 1995. GESIS Datenarchiv, [Köln. ZA2880 Datenfile Version 1.0.0, https://doi.org/10.4232/1.2880](https://doi.org/10.4232/1.2880) 
+- ISSP Research Group. (1998). International Social Survey Programme: National identity I—ISSP 1995. GESIS Datenarchiv, Köln. ZA2880 Datenfile Version 1.0.0, [https://doi.org/10.4232/1.2880](https://doi.org/10.4232/1.2880) 
 
-- ISSP Research Group. (2012). International Social Survey Programme: National identity II—ISSP 2003. GESIS Datenarchiv, [Köln. ZA3910 Datenfile Version 2.1.0, https://doi.org/10.4232/1.11449](https://doi.org/10.4232/1.11449) 
+- ISSP Research Group. (2012). International Social Survey Programme: National identity II—ISSP 2003. GESIS Datenarchiv, Köln. ZA3910 Datenfile Version 2.1.0, [https://doi.org/10.4232/1.11449](https://doi.org/10.4232/1.11449) 
 
-- ISSP Research Group. (2015). International Social Survey Programme: National identity III—ISSP 2013. GESIS Datenarchiv, [Köln. ZA5950 Datenfile Version 2.0.0, https://doi.org/10.4232/1.12312](https://doi.org/10.4232/1.12312) 
+- ISSP Research Group. (2015). International Social Survey Programme: National identity III—ISSP 2013. GESIS Datenarchiv, Köln. ZA5950 Datenfile Version 2.0.0, [https://doi.org/10.4232/1.12312](https://doi.org/10.4232/1.12312) 
 
-- Rooduijn, M., Van Kessel, S., Froio, C., Pirro, A., De Lange, S., Halikiopoulou, D., Lewis, P., Mudde, C., & Taggert, P. (2019). [The PopuList: An overview of populist, far right, far left and Eurosceptic parties in Europe. www.populist.org](http://www.populist.org) 
+- Rooduijn, M., Van Kessel, S., Froio, C., Pirro, A., De Lange, S., Halikiopoulou, D., Lewis, P., Mudde, C., & Taggert, P. (2019). The PopuList: An overview of populist, far right, far left and Eurosceptic parties in Europe. [www.populist.org](http://www.populist.org) 
 
 - UNHCR. (2021). Population figures. https://www.unhcr.org/refugee-statistics/download/?url=1wI4tG (Accessed November 17, 2021). 
 
 - Volkens, A., Burst, T., Krause, W., Lehmann, P., Matthieß, T., Regel, S., Weßels, B., & Zehnter, L. (2021a). The Manifesto Project Dataset—Codebook. Manifesto Project (MRG/CMP/MARPOR). Version 2021a. Retrieved from [https://doi.org/10.25522/MANIFESTO.MPDS.2021A](https://doi.org/10.25522/MANIFESTO.MPDS.2021A) 
 
-- World Bank Data. (2021). World development indicators. [https://databank.worldbank.org/source/world-development-indicators. (Accessed November 17, 2021).](https://databank.worldbank.org/source/world-development-indicators) 
+- World Bank Data. (2021). World development indicators. [https://databank.worldbank.org/source/world-development-indicators](https://databank.worldbank.org/source/world-development-indicators). (Accessed November 17, 2021). 
 
 #### SUPPORTING INFORMATION 
 
 Additional supporting information can be found online in the Supporting Information section at the end of this article. 
-
-How to cite this article: May, A. C., & Czymara, C. S. (2024). Careless whisper: Political elite discourses activate national identities for far-right voting preferences. Nations and Nationalism, 30(1), 90–109. [https://doi.org/10.1111/nana.12985](https://doi.org/10.1111/nana.12985)

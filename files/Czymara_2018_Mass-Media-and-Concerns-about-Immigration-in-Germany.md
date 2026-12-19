@@ -343,7 +343,7 @@ While we believe that the general effect of media salience is highly interesting
 
 > 1 According to the International migrant stock 2015 database of the UN as well as the Organisation for Economic Co-operation and Development (OECD) Statistics, both retrieved 6 January 2018. 
 
-- 2 [https://de.statista.com/statistik/daten/studie/28347/ umfrage/zuwanderung-nach-deutschland/ (retrieved](https://de.statista.com/statistik/daten/studie/28347/umfrage/zuwanderung-nach-deutschland/) 16 August 2017). 
+- 2 [https://de.statista.com/statistik/daten/studie/28347/umfrage/zuwanderung-nach-deutschland/](https://de.statista.com/statistik/daten/studie/28347/umfrage/zuwanderung-nach-deutschland/) (retrieved 16 August 2017). 
 
 > 3 Mass media may affect the political public negatively through primarily focusing on negative news (Robinson, 1976). However, whether Western media indeed reported immigration-related news more often in a negative tone (Ter Wal, D’Haenens and Koeman, 2005) or in a rather balanced one (Lawlor, 2015) is far from clear. Since our study covers a large time span, it is very likely to include very different debates, topics, and sentiments. 
 
@@ -355,7 +355,7 @@ While we believe that the general effect of media salience is highly interesting
 
 > 7 While the time span of 21 days is somewhat arbitrary, it ensures that the topic was salient for long enough to be a discussed topic but short enough to be remembered at the time the interview took place. Generally, the results hold for different specifications of the chosen time span (see robustness checks). 
 
-> 8 Source: [http://inkar.de/.](http://inkar.de/) Values for 2015 were forwarded from 2014. We also run models with a time-stable share of foreigners to rule out that artificial fluctuations affect our results (e.g. through changes in measurement in certain districts). 
+> 8 Source: [http://inkar.de/](http://inkar.de/). Values for 2015 were forwarded from 2014. We also run models with a time-stable share of foreigners to rule out that artificial fluctuations affect our results (e.g. through changes in measurement in certain districts). 
 
 > 9 Data on monthly migration inflows from 2006 to 2015 stems from the German Statistical Office through email contact. We imputed monthly inflows from before 2006 by dividing the available yearly inflow by 12 for each year. 
 
@@ -363,7 +363,7 @@ While we believe that the general effect of media salience is highly interesting
 
 > 11 However, there may still be confounding factors on the aggregate level, that is, unmeasured period [effects. See the Online Appendix O2 for a variety of](https://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcy019#supplementary-data) strategies how we dealt with these issues. 
 
-> 12 We use Stata 13.1’s xtreg command for our RE and FE LPMs and xtlogit command the RE logistic regression models. The use of robust standard errors did not change our results in any substantive way. The analyses including district level variables were conducted with ‘SOEPremote’, a remote access possibility offered by the DIW Berlin. All do-files are available [at: http://dx.doi.org/10.17605/OSF.IO/W8UZ9](http://dx.doi.org/10.17605/OSF.IO/W8UZ9) 
+> 12 We use Stata 13.1’s xtreg command for our RE and FE LPMs and xtlogit command the RE logistic regression models. The use of robust standard errors did not change our results in any substantive way. The analyses including district level variables were conducted with ‘SOEPremote’, a remote access possibility offered by the DIW Berlin. All do-files are available at: [http://dx.doi.org/10.17605/OSF.IO/W8UZ9](http://dx.doi.org/10.17605/OSF.IO/W8UZ9) 
 
 > 13 For certain events, the coloured dots are not very likely to mark the actual time of the main public debate. For example, the Eastern Expansion of the EU was discussed before it legally became effective and the main debate on the Mohammed cartoons took place several months after their original publication. Moreover, we do not use these weekly totals in our statistical analysis but a measure on a daily basis. 
 
@@ -407,7 +407,7 @@ Hans-Jürgen Andreß, Eldad Davidov, Céline Teney, and Michael Windzio, as well
 
 - Ceobanu, A. M. and Escandell, X. (2010). Comparative analyses of public attitudes toward immigrants and immigration using multinational survey data: a review of theories and research. Annual Review of Sociology, 36, 309–328. 
 
-- Connor, P. (2016). Number of Refugees to Europe Surges to [Record 1.3 Million in 2015. Available from <http://www.pew global.org/2016/08/02/number-of-refugees-to-europe-surges-](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) [to-record-1-3-million-in-2015/> [accessed 26 April 2017].](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) 
+- Connor, P. (2016). Number of Refugees to Europe Surges to Record 1.3 Million in 2015. Available from <[http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) [to-record-1-3-million-in-2015/> [accessed 26 April 2017].](http://www.pewglobal.org/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/) 
 
 - Czymara, C. S. and Schmidt-Catran, A. W. (2017). Refugees unwelcome? Changes in the public acceptance of immigrants and refugees in Germany in the course of Europe’s ‘immigration crisis’. European Sociological Review, 33, 735–751. 
 

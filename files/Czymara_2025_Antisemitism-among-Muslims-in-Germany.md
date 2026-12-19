@@ -319,7 +319,7 @@ Our study is not without limitations. First, we identified three explanations fo
 
 Notwithstanding these limitations, our study systematically examined differences in antisemitic sentiments among Muslim and non-Muslim immigrant and native groups in Germany. Indeed, a religious and centuries-old devaluation of Jews exists in both Christianity and Islam (Arnold _et al._, 2024). These religious traditions pose a danger to Jews. Our study shows that, whereas antisemitism among Christians, religiously unaffiliated individuals, and natives in Germany should not be neglected (Voigtländer and Voth, 2015; Zick _et al._, 2023), it is particularly prevalent among Muslims and immigrants from the Middle East and North Africa and Turkey. Like any kind of group hostility, such antisemitic attitudes endanger peaceful coexistence in diverse, pluralistic societies. In this respect, we second Fischer and Wetzels’ (2024) conclusion that promoting the visibility of liberal reform movements within the Muslim community and their participation in the public discourse seems relevant. Similarly, national education programs addressing antisemitism critically (Nyhan _et al._, 2024) and combating antisemitic propaganda in origin countries can play a key role in reducing antisemitism. 
 
-> 1 The data are available from the Research Data Center Ruhr [(https://www.rwi-essen.de/en/research-advice/ further/research-data-center-ruhr-fdz).](https://www.rwi-essen.de/en/research-advice/further/research-data-center-ruhr-fdz) 
+> 1 The data are available from the Research Data Center Ruhr ([https://www.rwi-essen.de/en/research-advice/further/research-data-center-ruhr-fdz](https://www.rwi-essen.de/en/research-advice/further/research-data-center-ruhr-fdz)). 
 
 > 2 To ensure that listwise deletion did not bias the results, we also used multiple imputation via the bootstrap expectation–maximization algorithm of Honaker and colleagues (2011). Our robustness checks show that this procedure yielded similar results, with mean score deviations below 3.6 per cent. 
 
@@ -339,7 +339,7 @@ We presented prior versions of the study at the 2024 meeting of the American Soc
 
 ## **Data Availability** 
 
-The data underlying this study are available from the Forschungsdatenzentrum Ruhr (FDZ) of the RWI - Leibniz Institute for Economic Research by permission at [https://doi.org/10.7807/SVR_INT.v3.](https://doi.org/10.7807/SVR_INT.v3) [Supplemental materials and code to reproduce the analysis are avail-](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) able on the Open Science Framework at [https://doi.org/10.17605/OSF.IO/EQNW4.](https://doi.org/10.17605/OSF.IO/EQNW4) 
+The data underlying this study are available from the Forschungsdatenzentrum Ruhr (FDZ) of the RWI - Leibniz Institute for Economic Research by permission at [https://doi.org/10.7807/SVR_INT.v3](https://doi.org/10.7807/SVR_INT.v3). [Supplemental materials and code to reproduce the analysis are avail-](http://academic.oup.com/esr/article-lookup/doi/10.1093/esr/jcaf017#supplementary-data) able on the Open Science Framework at [https://doi.org/10.17605/OSF.IO/EQNW4](https://doi.org/10.17605/OSF.IO/EQNW4). 
 
 ## **References** 
 
@@ -347,7 +347,7 @@ The data underlying this study are available from the Forschungsdatenzentrum Ruh
 
 - Alba, R. and Nee, V. (1997). Rethinking assimilation theory for a new era of immigration. _The International Migration Review_, **31**, 826–874. 
 
-- Arnold, B. _et al._ (2024). _Warum ein großer Teil der Muslime in Deutschland antisemitische Einstellungen hat_. mdr. de, available from: [https://www.mdr.de/nachrichten/ deutschland/gesellschaft/muslime-antisemitismus-gru- ende-verschwoerungsmythen-israel-100.html [accessed 1](https://www.mdr.de/nachrichten/deutschland/gesellschaft/muslime-antisemitismus-gruende-verschwoerungsmythen-israel-100.html) April 2025]. 
+- Arnold, B. _et al._ (2024). _Warum ein großer Teil der Muslime in Deutschland antisemitische Einstellungen hat_. mdr. de, available from: [https://www.mdr.de/nachrichten/deutschland/gesellschaft/muslime-antisemitismus-gru-](https://www.mdr.de/nachrichten/deutschland/gesellschaft/muslime-antisemitismus-gruende-verschwoerungsmythen-israel-100.html) ende-verschwoerungsmythen-israel-100.html [accessed 1 April 2025]. 
 
 - Babka von Gostomski, C. (2021). Facetten antisemitischer Einstellungen bei ausgewählten Migrantengruppen in Deutschland. In Schulz, S. _et al._ (Eds.), _(In)Toleranz in der Einwanderungsgesellschaft? Blickpunkt Gesellschaft_. Wiesbaden: Springer VS, pp. 199–240. [https://doi.org/10.1007/978-3-658-32627-2_7](https://doi.org/10.1007/978-3-658-32627-2_7) 
 
@@ -357,7 +357,7 @@ The data underlying this study are available from the Forschungsdatenzentrum Ruh
 
 - Bergmann, W. and Erb, R. (1986). Kommunikationslatenz, moral und öffentliche meinung. Theoretische überlegungen zum antisemitismus in der bundesrepublik deutschland. _Kölner Zeitschrift Für Soziologie Und Sozialpsychologie_, **7**, 223–246. 
 
-- Bergmann, W. _et al_. (2024). Antisemitism in East and West Germany. Three decades after the wall: A comparative longitudinal study considering age-period-cohort effects. In Heller, A., and Schmidt, P. (Eds.), _Thirty years after the Berlin Wall: German Unification and Transformation Research_ [. New York: Routledge. pp. 125–152. https://doi. org/10.4324/9781003427469-8](https://doi.org/10.4324/9781003427469-8) 
+- Bergmann, W. _et al_. (2024). Antisemitism in East and West Germany. Three decades after the wall: A comparative longitudinal study considering age-period-cohort effects. In Heller, A., and Schmidt, P. (Eds.), _Thirty years after the Berlin Wall: German Unification and Transformation Research_ . New York: Routledge. pp. 125–152. [https://doi.org/10.4324/9781003427469-8](https://doi.org/10.4324/9781003427469-8) 
 
 - Black, J. H. (1987). The practice of politics in two settings: Political transferability among recent immigrants to Canada. _Canadian Journal of Political Science_, **20**, 731–753. 
 
@@ -373,7 +373,7 @@ The data underlying this study are available from the Forschungsdatenzentrum Ruh
 
 - Davidov, E. _et al_. (2019). Direct and indirect predictors of opposition to immigration in Europe: Individual values, cultural values, and symbolic threat. _Journal of Ethnic and Migration Studies_, **46**, 553–573. 
 
-- Decker, O. _et al_. (2022). _The Dynamics of Right-Wing Extremism within German Society: Escape into Authoritarianism_. London: [Routledge. https://doi.org/10.4324/9781003218616](https://doi.org/10.4324/9781003218616) 
+- Decker, O. _et al_. (2022). _The Dynamics of Right-Wing Extremism within German Society: Escape into Authoritarianism_. London: Routledge. [https://doi.org/10.4324/9781003218616](https://doi.org/10.4324/9781003218616) 
 
 - Doerschler, P. (2006). Push‐pull factors and immigrant political integration in germany. _Social Science Quarterly_, **87**, 1100–1116. 
 
@@ -383,7 +383,7 @@ The data underlying this study are available from the Forschungsdatenzentrum Ruh
 
 - Feldman, D. (2018). _Antisemitism and Immigration in Western Europe Today. Is there a connection? Findings and Recommendations from a five-nation Study_. Berlin/London: Stiftung EVZ/Pears Institute for the Study of Antisemitism. 
 
-- Fischer, J. M. K. and Wetzels, P. (2024). Die Verbreitung antisemitischer Einstellungen in Deutschland: Befunde aktueller repräsentativer Befragungen zu Trends seit 2021 und den Einflüssen von Migrationshintergrund, Religionszugehörigkeit und Religiosität. _Zeitschrift für Religion, Gesellschaft und Politik_ [. https://doi.org/10.1007/s41682-024-00167-6](https://doi.org/10.1007/s41682-024-00167-6) 
+- Fischer, J. M. K. and Wetzels, P. (2024). Die Verbreitung antisemitischer Einstellungen in Deutschland: Befunde aktueller repräsentativer Befragungen zu Trends seit 2021 und den Einflüssen von Migrationshintergrund, Religionszugehörigkeit und Religiosität. _Zeitschrift für Religion, Gesellschaft und Politik_ . [https://doi.org/10.1007/s41682-024-00167-6](https://doi.org/10.1007/s41682-024-00167-6) 
 
 - Friedrichs, N. and Storz, N. (2022). _Antimuslimische und antisemitische Einstellungen im Einwanderungsland–(k)ein Einzelfall? SVR-Studie 2022-2_. Berlin: Sachverständigenrat für integration und migration. 
 
@@ -421,7 +421,7 @@ The data underlying this study are available from the Forschungsdatenzentrum Ruh
 
 - Longerich, P. (2021). _Antisemitismus. Eine deutsche Geschichte: von der Aufklärung bis heute_. München: Siedler Verlag. 
 
-- Lüdecke, D. (2024). _sjPlot: Data Visualization for Statistics in Social Science_ [. R package. https://doi.org/10.32614/CRAN. package.sjPlot](https://doi.org/10.32614/CRAN.package.sjPlot) 
+- Lüdecke, D. (2024). _sjPlot: Data Visualization for Statistics in Social Science_ . R package. [https://doi.org/10.32614/CRAN.package.sjPlot](https://doi.org/10.32614/CRAN.package.sjPlot) 
 
 - Munson, H. (2018). Christianity, Antisemitism, and the Holocaust. _Religions1_, **9**, 26. 
 
@@ -435,13 +435,13 @@ The data underlying this study are available from the Forschungsdatenzentrum Ruh
 
 - Pew Research Center. (2017). _Europe’s Growing Muslim Population_. available from: [http://www.pewforum.org/2017/11/29/europes-growing-muslim-population](http://www.pewforum.org/2017/11/29/europes-growing-muslim-population) [accessed 1 April 2025]. 
 
-- Pupeter, M. _et al_. (2019). Muslimisches Leben (MLD). _Gesellschaft Und Zusammenleben in Deutschland 2019 (GuZ)_, available from: [https://www.bamf.de/SharedDocs/ Anlagen/DE/Forschung/Forschungsberichte/Kurzberichte/ fb38-muslimisches-leben-methodenbericht.pdf?__blob=-](https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Forschungsberichte/Kurzberichte/fb38-muslimisches-leben-methodenbericht.pdf?__blob=publicationFile&v=11) [publicationFile&v=11 [accessed 1 April 2025].](https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Forschungsberichte/Kurzberichte/fb38-muslimisches-leben-methodenbericht.pdf?__blob=publicationFile&v=11) 
+- Pupeter, M. _et al_. (2019). Muslimisches Leben (MLD). _Gesellschaft Und Zusammenleben in Deutschland 2019 (GuZ)_, available from: [https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Forschungsberichte/Kurzberichte/fb38-muslimisches-leben-methodenbericht.pdf?__blob=-](https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Forschungsberichte/Kurzberichte/fb38-muslimisches-leben-methodenbericht.pdf?__blob=publicationFile&v=11) [publicationFile&v=11 [accessed 1 April 2025].](https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Forschungsberichte/Kurzberichte/fb38-muslimisches-leben-methodenbericht.pdf?__blob=publicationFile&v=11) 
 
-- Pupeter, M. _et al._ (2015). _Repräsentativuntersuchung ausgewählter Migrantengruppen in Deutschland 2015 – RAM 2015: Methodenbericht_ [, available from: https://www.bamf. de/SharedDocs/Anlagen/DE/Forschung/Befragungen/befra- gung-ram2015-methodenbericht.pdf?__blob=publication-](https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Befragungen/befragung-ram2015-methodenbericht.pdf?__blob=publicationFile&v=3) [File&v=3 [accessed 1 April 2025].](https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Befragungen/befragung-ram2015-methodenbericht.pdf?__blob=publicationFile&v=3) 
+- Pupeter, M. _et al._ (2015). _Repräsentativuntersuchung ausgewählter Migrantengruppen in Deutschland 2015 – RAM 2015: Methodenbericht_ , available from: [https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Befragungen/befra-](https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Befragungen/befragung-ram2015-methodenbericht.pdf?__blob=publicationFile&v=3) gung-ram2015-methodenbericht.pdf?__blob=publication- [File&v=3 [accessed 1 April 2025].](https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Befragungen/befragung-ram2015-methodenbericht.pdf?__blob=publicationFile&v=3) 
 
-- R Core Team. (2024). _R: A language and environment for statistical computing_. R Foundation for Statistical Computing [Vienna, Austria. https://www.R-project.org/](https://www.R-project.org/) 
+- R Core Team. (2024). _R: A language and environment for statistical computing_. R Foundation for Statistical Computing Vienna, Austria. [https://www.R-project.org/](https://www.R-project.org/) 
 
-- Sachverständigenrat deutscher Stiftungen für Integration und Migration (SVR) (2021). _SVR-integrationsbarometer 2020. SVR-Integrationsbarometer. Version: 1._ RWI - Leibniz [Institute for Economic Research. Dataset. https://doi. org/10.7807/SVR_INT.v3](https://doi.org/10.7807/SVR_INT.v3) 
+- Sachverständigenrat deutscher Stiftungen für Integration und Migration (SVR) (2021). _SVR-integrationsbarometer 2020. SVR-Integrationsbarometer. Version: 1._ RWI - Leibniz Institute for Economic Research. Dataset. [https://doi.org/10.7807/SVR_INT.v3](https://doi.org/10.7807/SVR_INT.v3) 
 
 - Schmidt, P. _et al._ (2011). Ist die Kritik an Israel antisemitisch? Die politische Orientierung macht den Unterschied. In Langenohl, A.and Schraten J. (Eds.), _(Un)gleichzeitigkeiten: Die demokratische Frage im 21. Jahrhundert_. Marburg: Metropolis. pp. 189–222. 
 
@@ -449,7 +449,7 @@ The data underlying this study are available from the Forschungsdatenzentrum Ruh
 
 - Scholz, N. (2021). _Überblicksdossier über ausgewählte Studien, die antisemitische Einstellungen und Vorurteile in Deutschland und Österreich zum Thema hatten. Unter besonderer Berücksichtigung von Antisemitismus in muslimischen Communities in Österreich (ÖIF - Vergleichsanalyse)_. Österreichischer Integrationsfonds, available from: [https://www.integrationsfonds.at/fileadmin/content/AT/Downloads/Publikationen/OeIF_Vergleichsanalyse_End-](https://www.integrationsfonds.at/fileadmin/content/AT/Downloads/Publikationen/OeIF_Vergleichsanalyse_Endbericht.pdf) [bericht.pdf [accessed 1 April 2025].](https://www.integrationsfonds.at/fileadmin/content/AT/Downloads/Publikationen/OeIF_Vergleichsanalyse_Endbericht.pdf) 
 
-- Scholz, N. (2024). Islamic Antisemitism in Europe – A worrying direction. In Hartleb, F. (Ed.), _Antisemitism on the rise: New ideological dynamics_. European Institute for Counter Terrorism and Conflict Prevention, pp. 105–117, available [from: https://eictp.eu/wp-content/uploads/2024/05/EICTP_ Research_Papers_Antisemitism_FINAL.pdf](https://eictp.eu/wp-content/uploads/2024/05/EICTP_Research_Papers_Antisemitism_FINAL.pdf) [accessed 1 April 2025]. 
+- Scholz, N. (2024). Islamic Antisemitism in Europe – A worrying direction. In Hartleb, F. (Ed.), _Antisemitism on the rise: New ideological dynamics_. European Institute for Counter Terrorism and Conflict Prevention, pp. 105–117, available from: [https://eictp.eu/wp-content/uploads/2024/05/EICTP_Research_Papers_Antisemitism_FINAL.pdf](https://eictp.eu/wp-content/uploads/2024/05/EICTP_Research_Papers_Antisemitism_FINAL.pdf) [accessed 1 April 2025]. 
 
 - Schwarz-Friesel, M. (2019). _Judenhass im Internet: Antisemitismus als kulturelle Konstante und kollektives Gefühl_. Leipzig: Hentrich & Hentrich. 
 
@@ -461,7 +461,7 @@ The data underlying this study are available from the Forschungsdatenzentrum Ruh
 
 - Stern, J. (2003). _Terror in the Name of God_. New York: HarperCollins. 
 
-- Stichs, A. (2016). _Wie viele Muslime leben in Deutschland? Eine Hochrechnung über die Anzahl der Muslime in Deutschland zum Stand 31. Dezember 2015; im Auftrag der Deutschen Islam Konferenz_. Bundesamt für Migration und Flüchtlinge, available from: [https://www.bamf. de/SharedDocs/Anlagen/DE/Forschung/WorkingPapers/ wp71-zahl-muslime-deutschland.pdf?__blob=publication-](https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/WorkingPapers/wp71-zahl-muslime-deutschland.pdf?__blob=publicationFile&v=12) [File&v=12 [accessed 1 April 2025].](https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/WorkingPapers/wp71-zahl-muslime-deutschland.pdf?__blob=publicationFile&v=12) 
+- Stichs, A. (2016). _Wie viele Muslime leben in Deutschland? Eine Hochrechnung über die Anzahl der Muslime in Deutschland zum Stand 31. Dezember 2015; im Auftrag der Deutschen Islam Konferenz_. Bundesamt für Migration und Flüchtlinge, available from: [https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/WorkingPapers/wp71-zahl-muslime-deutschland.pdf?__blob=publication-](https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/WorkingPapers/wp71-zahl-muslime-deutschland.pdf?__blob=publicationFile&v=12) [File&v=12 [accessed 1 April 2025].](https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/WorkingPapers/wp71-zahl-muslime-deutschland.pdf?__blob=publicationFile&v=12) 
 
 - Taylor, P. (2023). As antisemitism soars, for many Jews in France nowhere feels safe. _The Guardian_, available from: [https://www.theguardian.com/commentisfree/2023/dec/02/antisemitism-jews-france-emmanuel-macron-israel-ha-](https://www.theguardian.com/commentisfree/2023/dec/02/antisemitism-jews-france-emmanuel-macron-israel-hamas-war) [mas-war [accessed 1 April 2025].](https://www.theguardian.com/commentisfree/2023/dec/02/antisemitism-jews-france-emmanuel-macron-israel-hamas-war) 
 
@@ -477,7 +477,7 @@ The data underlying this study are available from the Forschungsdatenzentrum Ruh
 
 - Weiss, B. (2019). _How to fight anti-semitism_. New York: Crown. 
 
-- Wernicke, C. (2023). _Demo in Essen: Gegen Israel und für ein Kalifat in Deutschland_. Süddeutsche.de, available from: [https://www.sueddeutsche.de/politik/essen-israel-demon-stration-kalifat-islamisten-1.6298354 [accessed 1 April](https://www.sueddeutsche.de/politik/essen-israel-demonstration-kalifat-islamisten-1.6298354) 2025]. 
+- Wernicke, C. (2023). _Demo in Essen: Gegen Israel und für ein Kalifat in Deutschland_. Süddeutsche.de, available from: [https://www.sueddeutsche.de/politik/essen-israel-demon-stration-kalifat-islamisten-1.6298354](https://www.sueddeutsche.de/politik/essen-israel-demonstration-kalifat-islamisten-1.6298354) [accessed 1 April 2025]. 
 
 - White, S. E. _et al_. (2008). The political resocialization of immigrants: Resistance or lifelong learning? _Political Research Quarterly_, **61**, 268–281. 
 
